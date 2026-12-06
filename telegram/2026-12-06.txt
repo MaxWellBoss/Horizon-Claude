@@ -35,4 +35,4 @@ Data engineering
 • Торги 23/5 на Nasdaq і NYSE Arca. https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html
 • Тиждень ФРС: сумніви щодо AI, долар на максимумі з березня 2025, звіти Adobe і Broadcom.
 
-Повна версія: https://maxwellboss.github.io/horizon-claude/digests/2026-12-06.html
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-06.html

@@ -1,0 +1,87 @@
+name: Telegram bot (deep dive requests)
+
+on:
+  schedule:
+    # Every 5 minutes (GitHub may run it a few minutes late).
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-bot
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out this repo
+        uses: actions/checkout@v4
+        with:
+          path: digest
+
+      - name: Read new messages
+        id: poll
+        working-directory: digest
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NEW_REQUESTS: /tmp/new_requests
+        run: |
+          python3 scripts/tg_poll.py
+          if [ -s /tmp/new_requests ]; then echo "has_new=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Check out last30days (pinned)
+        if: steps.poll.outputs.has_new == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: mvanhorn/last30days-skill
+          ref: f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7
+          path: l30
+
+      - uses: actions/setup-python@v5
+        if: steps.poll.outputs.has_new == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Collect 30 days per topic
+        if: steps.poll.outputs.has_new == 'true'
+        working-directory: digest
+        env:
+          LAST30DAYS_CONFIG_DIR: ''
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
+        run: |
+          pip install -q yt-dlp
+          while read -r name; do
+            [ -z "$name" ] && continue
+            bash scripts/run_l30.sh "$(head -1 "requests/$name.txt")" 30 "raw/deep/$name.json"
+          done < /tmp/new_requests
+
+      - name: Commit
+        working-directory: digest
+        run: |
+          git config user.name "horizon-bot"
+          git config user.email "horizon-bot@users.noreply.github.com"
+          git add -A state requests raw
+          git diff --cached --quiet && exit 0
+          git commit -m "bot: $(date -u +%FT%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+
+      - name: Tell Max the data is ready
+        if: steps.poll.outputs.has_new == 'true'
+        working-directory: digest
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          while read -r name; do
+            [ -z "$name" ] && continue
+            if [ -f "raw/deep/$name.json" ]; then T="Дані зібрано: $name. Бриф прийде протягом години."
+            else T="Не вдалося зібрати дані для $name. Бриф буде на основі вебпошуку."; fi
+            curl -s -o /dev/null "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+              --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$T"
+          done < /tmp/new_requests

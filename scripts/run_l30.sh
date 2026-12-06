@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Run last30days for one topic.
+# Usage: scripts/run_l30.sh "<query>" <days> <outfile.json>
+# Expects the last30days repo checked out at ../l30 (relative to repo root).
+set -u
+export LAST30DAYS_ALLOW_ENGINE_PLAN=1
+# Free keyless sources that last30days keeps off by default.
+export INCLUDE_SOURCES="${INCLUDE_SOURCES:-dripstack,devto}"
+L30="${L30:-../l30/skills/last30days/scripts/last30days.py}"
+QUERY="$1"; DAYS="$2"; OUT="$3"
+echo "== $QUERY ($DAYS days) -> $OUT"
+mkdir -p "$(dirname "$OUT")"
+if timeout 900 python3 -I "$L30" "$QUERY" --research-only --emit=json --days "$DAYS" \
+     --no-browser-cookies --save-dir /tmp/l30 > "$OUT.tmp" 2> "$OUT.log"; then
+  mv "$OUT.tmp" "$OUT"
+else
+  echo "failed: $QUERY"; tail -20 "$OUT.log"; rm -f "$OUT.tmp"
+fi
+rm -f "$OUT.log"

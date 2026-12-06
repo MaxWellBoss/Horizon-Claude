@@ -60,15 +60,7 @@ jobs:
           DAYS: ${{ inputs.days }}
         working-directory: digest
         run: |
-          L30=../l30/skills/last30days/scripts/last30days.py
-          run_l30 () {  # query days outfile
-            echo "== $1 ($2 days) -> $3"
-            mkdir -p "$(dirname "$3")"
-            timeout 900 python3 -I "$L30" "$1" --research-only --emit=json --days "$2" \
-              --no-browser-cookies --save-dir /tmp/l30 > "$3.tmp" 2> "$3.log" \
-              && mv "$3.tmp" "$3" || { echo "failed: $1"; tail -20 "$3.log"; rm -f "$3.tmp"; }
-            rm -f "$3.log"
-          }
+          run_l30 () { bash scripts/run_l30.sh "$1" "$2" "$3"; }
           slug () { echo "$1" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]\+/-/g; s/^-//; s/-$//' | cut -c1-50; }
           TODAY=$(TZ=Europe/Budapest date +%F)
 

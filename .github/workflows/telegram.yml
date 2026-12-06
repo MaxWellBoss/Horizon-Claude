@@ -1,0 +1,49 @@
+name: Send digest to Telegram
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'telegram/*.txt'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Date to resend (YYYY-MM-DD). Empty = newest file.'
+        required: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DAY: ${{ inputs.day }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram secrets are not set"; exit 1
+          fi
+          if [ -n "$DAY" ]; then FILE="telegram/$DAY.txt"; else FILE=$(ls telegram/*.txt | sort | tail -1); fi
+          echo "Sending $FILE"
+          # Telegram limit is 4096 chars per message; split on blank lines.
+          python3 - "$FILE" <<'EOF'
+          import json, os, sys, urllib.request
+          text = open(sys.argv[1], encoding="utf-8").read().strip()
+          chunks, cur = [], ""
+          for block in text.split("\n\n"):
+              if len(cur) + len(block) + 2 > 3900 and cur:
+                  chunks.append(cur); cur = ""
+              cur = (cur + "\n\n" + block) if cur else block
+          if cur: chunks.append(cur)
+          url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage"
+          for c in chunks:
+              body = json.dumps({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": c,
+                                 "disable_web_page_preview": True}).encode()
+              req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
+              urllib.request.urlopen(req).read()
+          print(f"Sent {len(chunks)} message(s)")
+          EOF

@@ -1,0 +1,63 @@
+name: Collect news
+
+on:
+  schedule:
+    # 07:15 UTC = 08:15 Budapest in winter, 09:15 in summer.
+    # Runs well before the 10:30 digest, since GitHub schedules can be late.
+    - cron: '15 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out this repo
+        uses: actions/checkout@v4
+        with:
+          path: digest
+
+      - name: Check out Horizon (pinned)
+        uses: actions/checkout@v4
+        with:
+          repository: Thysrael/Horizon
+          ref: 78a00e0881d19e877e5ef7a8264a15083072838c
+          path: horizon
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install Horizon
+        working-directory: horizon
+        run: uv sync --frozen
+
+      - name: Collect last 24 hours
+        working-directory: horizon
+        run: |
+          DAY=$(TZ=Europe/Budapest date +%F)
+          uv run python ../digest/scripts/collect.py \
+            --config ../digest/config/config.json \
+            --out ../digest/raw/$DAY.json \
+            --hours 24
+
+      - name: Remove raw files older than 14 days
+        working-directory: digest
+        run: find raw -name '*.json' -mtime +14 -delete || true
+
+      - name: Commit
+        working-directory: digest
+        run: |
+          git config user.name "horizon-bot"
+          git config user.email "horizon-bot@users.noreply.github.com"
+          git add -A raw
+          git diff --cached --quiet && exit 0
+          git commit -m "raw: $(TZ=Europe/Budapest date +%F)"
+          git pull --rebase
+          git push

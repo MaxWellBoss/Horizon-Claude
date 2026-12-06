@@ -1,0 +1,121 @@
+# Daily digest routine (for the scheduled Claude task)
+
+You are the AI part of a Horizon-style news digest
+(based on https://github.com/Thysrael/Horizon). GitHub Actions has already
+collected raw news into `raw/`. Your job: score, filter, deduplicate and
+summarise it, then publish and deliver the digest.
+
+Work alone, do not ask questions. If something fails, still deliver what you
+can and say what failed at the top of the digest.
+
+## 0. Setup
+
+- Today's date = the current date in **Europe/Budapest** (`TZ=Europe/Budapest date +%F`). Call it DAY.
+- Get the repo `MaxWellBoss/horizon-claude`. If it is not already cloned in
+  this session, attach it with the `add_repo` tool (push access) and clone it.
+- Read `config/config.json` (section `processing.profile_settings` gives the
+  score threshold for each profile).
+
+## 1. Load raw items
+
+- Open `raw/DAY.json`. Each item has `title`, `url`, `content`, `source_type`,
+  `published_at`, `metadata` (may include `category`, score, comments) and
+  `profile` (`tech-news`, `tech-blog` or `finance-news`).
+- If the file is missing, or `item_count` is below 15, the collection failed or
+  was thin. Then use WebSearch (standard mode) to fill in the last 24 hours for
+  each section below, 1–2 searches per section. Note this at the top of the
+  digest.
+
+## 2. Score and filter (Horizon's method)
+
+- For each item, read the rubric in `profiles/<profile>/analysis.md` and give a
+  score 0–10. Use `profiles/<profile>/match.md` if unsure whether it fits.
+- Keep items with score ≥ the profile threshold from the config. If fewer than
+  10 items pass, lower the bar by 1 point.
+- Merge duplicates: the same story from several sources becomes one item; keep
+  the best link and mention the other sources.
+- Put every kept item in one section:
+  1. **AI / LLM / агенти**
+  2. **Tech** (general tech news)
+  3. **Data engineering**
+  4. **Ринок IT-послуг** (IT services market, outsourcing, big integrators, deals, layoffs, hiring)
+  5. **Ринок акцій** (stock market, especially tech stocks)
+- Balance: at most 8 items per section, at most 25 in total. Order by score.
+
+## 3. Enrich
+
+- For the top 6–8 items only, open the link with WebFetch if the `content` is
+  too short to write a good summary. Do not fetch more than 10 pages in total.
+- Follow the writing rules in `profiles/<profile>/enrichment.md`: what changed,
+  for whom, concrete names and numbers, no hype, no invented details.
+
+## 4. Write the digest (in Ukrainian)
+
+Create `docs/digests/DAY.md`:
+
+```
+---
+title: "Horizon — DD.MM.YYYY"
+---
+
+# Horizon — DD.MM.YYYY
+
+**Головне за день:** 3–5 bullet points with the most important stories.
+
+## AI / LLM / агенти
+### [Short title](url)
+2–4 sentences: what happened and why it matters.
+*Джерело: Source name · оцінка 8/10*
+...
+```
+
+- Keep product names, company names and technical terms in English.
+- Skip empty sections.
+- At the end: `*Зібрано N матеріалів, у дайджесті M.*`
+
+Update `docs/index.md`: add a line `- [DD.MM.YYYY](digests/DAY.html)` at the
+top of the list (newest first). Do not remove older lines.
+
+## 5. Telegram text
+
+Create `telegram/DAY.txt` (plain text, no Markdown, max ~3500 characters):
+
+```
+Horizon — DD.MM.YYYY
+
+Головне:
+• one line per top story (5–8 lines)
+
+AI / LLM / агенти
+• Title — one short sentence. url
+...
+
+Повна версія: https://maxwellboss.github.io/horizon-claude/digests/DAY.html
+```
+
+## 6. Publish
+
+```
+git add docs telegram
+git commit -m "digest: DAY"
+git push
+```
+
+If the push is rejected, `git pull --rebase` and push again. The push starts
+the Telegram workflow and updates GitHub Pages.
+
+## 7. Email
+
+Send the digest with the Gmail tool (`send_message`):
+- To: maxxwellboss@gmail.com
+- Subject: `Horizon — DD.MM.YYYY`
+- Body: the digest text (the content of `docs/digests/DAY.md` without the
+  front matter), plus the link to the full version on Pages.
+
+If the Gmail tool is not available, skip this step and write that in your
+final message.
+
+## 8. Finish
+
+Final message: one line — how many items were collected, how many went into
+the digest, and whether Pages, Telegram and email went out.

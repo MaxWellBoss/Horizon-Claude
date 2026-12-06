@@ -1,0 +1,38 @@
+Horizon — 06.12.2026
+
+Головне:
+• Anthropic і OpenAI: нерелізні моделі знайшли слабкості в частині інтернет-криптографії; post-quantum стандарти не зачеплені.
+• Bitcoin нижче $41 000 — удвічі менше, ніж місяць тому, через страхи щодо AI і шифрування.
+• Nasdaq і NYSE Arca запускають торги 23/5 з вечора неділі.
+• Nvidia затримує 10-Q після закритих свідчень Jensen Huang у Конгресі.
+• Mistral перейменувала Le Chat на Vibe і додала coding agent.
+• MAI Transcribe 2.5 від Microsoft: 4.5% WER, $0.10 за годину аудіо.
+
+AI / LLM / агенти
+• Anthropic + OpenAI про криптографію — міграція на post-quantum до H1 2027. https://www.anthropic.com/news/joint-statement-cryptography
+• Mistral Vibe — чат і coding agent в одному продукті, Pro $14.99/міс. https://mistral.ai/products/vibe/
+• MAI Transcribe 2.5 — 65 мов, година аудіо менш ніж за 6 с. https://microsoft.ai/news/mai-transcribe-2-5/
+• The bitter lesson for agent memory — SQL і пошук по сирому журналу замість стиснення пам'яті. https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+• YouTube прибирає «повністю AI» треки з виплат за підписку. https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+
+Tech
+• OpenSSH: composite ML-DSA-87 / ECDSA P-384. https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+• Minisign 2 з post-quantum SPHINCS+. https://00f.net/2026/12/04/minisign2/
+• Intel: невиправний Hyper-Threading баг у Alder/Raptor/Meteor Lake. https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
+• Valve скасувала лютневий Steam Next Fest. https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
+
+Data engineering
+• Datasette Agent — AI-асистент для аналізу SQLite. https://simonwillison.net/2026/Dec/5/datasette-agent/
+
+Ринок IT-послуг
+• Accenture і Jio створюють спільний AI-бізнес (оцінка JV — $480M).
+• Narayana Murthy: перенавчати, а не звільняти; продовжувати наймати випускників.
+• Європа лідирує в аутсорсингових угодах, США сповільнюються.
+
+Ринок акцій
+• Bitcoin нижче $41 000. https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html
+• Nvidia затримує 10-Q. https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html
+• Торги 23/5 на Nasdaq і NYSE Arca. https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html
+• Тиждень ФРС: сумніви щодо AI, долар на максимумі з березня 2025, звіти Adobe і Broadcom.
+
+Повна версія: https://maxwellboss.github.io/horizon-claude/digests/2026-12-06.html

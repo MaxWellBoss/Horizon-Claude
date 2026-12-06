@@ -8,3 +8,5 @@ title: Horizon Digest
 
 ## Випуски
 
+- [06.12.2026](digests/2026-12-06.html)
+

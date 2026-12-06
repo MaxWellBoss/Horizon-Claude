@@ -80,7 +80,7 @@ jobs:
         run: |
           while read -r name; do
             [ -z "$name" ] && continue
-            if [ -f "raw/deep/$name.json" ]; then T="Дані зібрано: $name. Бриф прийде з ранковим дайджестом (~10:30)."
+            if [ -f "raw/deep/$name.json" ]; then T="Дані зібрано: $name. Бриф прийде з найближчим ранковим дайджестом (будні, ~10:30)."
             else T="Не вдалося зібрати дані для $name. Бриф буде на основі вебпошуку."; fi
             curl -s -o /dev/null "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
               --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$T"

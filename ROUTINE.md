@@ -21,6 +21,9 @@ can and say what failed at the top of the digest.
 - Open `raw/DAY.json`. Each item has `title`, `url`, `content`, `source_type`,
   `published_at`, `metadata` (may include `category`, score, comments) and
   `profile` (`tech-news`, `tech-blog` or `finance-news`).
+- The digest runs on weekdays only. On Monday the file covers 72 hours (the
+  weekend too): keep the same limits, so the bar for an item is higher, and
+  call the issue `Horizon — DD.MM.YYYY (з вихідними)`.
 - If the file is missing, or `item_count` is below 15, the collection failed or
   was thin. Then use WebSearch (standard mode) to fill in the last 24 hours for
   each section below, 1–2 searches per section. Note this at the top of the

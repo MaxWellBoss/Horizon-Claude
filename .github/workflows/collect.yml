@@ -2,9 +2,10 @@ name: Collect news
 
 on:
   schedule:
-    # 07:15 UTC = 08:15 Budapest in winter, 09:15 in summer.
+    # Weekdays 07:15 UTC = 08:15 Budapest in winter, 09:15 in summer.
     # Runs well before the 10:30 digest, since GitHub schedules can be late.
-    - cron: '15 7 * * *'
+    # On Monday it collects 72 hours, so the weekend is covered.
+    - cron: '15 7 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -42,10 +43,11 @@ jobs:
         working-directory: horizon
         run: |
           DAY=$(TZ=Europe/Budapest date +%F)
+          HOURS=24; [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && HOURS=72
           uv run python ../digest/scripts/collect.py \
             --config ../digest/config/config.json \
             --out ../digest/raw/$DAY.json \
-            --hours 24
+            --hours $HOURS
 
       - name: Remove raw files older than 14 days
         working-directory: digest

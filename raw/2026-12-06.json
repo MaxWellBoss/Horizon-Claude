@@ -1,0 +1,1516 @@
+{
+ "generated_at": "2026-12-06T15:15:06.606810+00:00",
+ "window_hours": 24,
+ "item_count": 84,
+ "fetch_report": {
+  "status": "partial_failure",
+  "attempted": 4,
+  "successful": 3,
+  "empty": 0,
+  "failed": 1,
+  "partial_failure": 0,
+  "item_count": 84,
+  "sources": [
+   {
+    "source": "Hacker News",
+    "status": "success",
+    "item_count": 20
+   },
+   {
+    "source": "RSS Feeds",
+    "status": "success",
+    "item_count": 30
+   },
+   {
+    "source": "Reddit",
+    "status": "failure",
+    "item_count": 0,
+    "error": "r/MachineLearning: HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; r/LocalLLaMA: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; r/dataengineering: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/dataengineering/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "failures": {
+     "r/MachineLearning": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.reddit.com/r/MachineLearning/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+     "r/LocalLLaMA": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/LocalLLaMA/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+     "r/dataengineering": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/dataengineering/hot/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+   },
+   {
+    "source": "Google News",
+    "status": "success",
+    "item_count": 34
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "hackernews:story:50783316",
+   "source_type": "hackernews",
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "content": "\n--- Top Comments ---\n\n[alexhans]: I've been using local models for a while and for me the point has always been about measuring what \"good enough\" means in your context and determining what type of control do you need for: data privacy, cost, resiliency, etc.If you build your own benchmark/integration test/eval and the harness+model reliably passes it that's good enough [1].Since we have tool calling (DeepSeek didn't have IIRC) the qwen MoE versions have been quite good with engines like llama.cpp and competed well with dense...\n\n[nly]: Even Fable fails me on a regular basis, so I doubt it.\n\n[zaptheimpaler]: For me the only reason to use a local model is privacy. The cost angle doesn't work unless you burn tons of tokens daily, and even then the hardware depreciates very quickly and good enough changes quickly as more powerful models appear. I do have a setup to run local models and tried a few, but they were very underwhelming compared to what I'm used to with say GLM-5.3 or DS 4.At that point, I just found a TEE provider I really trust and run open-weight models through them instead. It's far m...\n\n[natsu529]: In my opinion, local LLM ability enough for just coding.\nBut if you want LLM do architect,I. don't think it's enough.\nIt needs more token for a session.\n\n[JimmyBiscuit]: I just tried Qwen4 Q3 on a 9070XT+32gb ram and am quite amazed that you can just chuck in a plan and get functional software out of it. It took an hour or two but at the end I had my notetaking app ( …",
+   "author": "potluri",
+   "published_at": "2026-12-06T12:32:50Z",
+   "fetched_at": "2026-12-06T15:15:05.681823Z",
+   "metadata": {
+    "score": 125,
+    "descendants": 59,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50781297",
+   "source_type": "hackernews",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "content": "\n--- Top Comments ---\n\n[jchook]: There is a strong historical precedent for distrusting hastily foisted encryption technology. For example: SIMON, SPECK, and Dual_EC_DRBG.\n\n[bitanarch]: For those who'd been using Yubikey for doing their SSH authentication - there's a related PQC Beta Program at Yubikey, which is also adding support for ML-DSA.https://www.yubico.com/pqc-beta-program/\n\n[imrehg]: While these changes are long time coming, welcome, and long term beneficial, what are the chances for booboos to happen when so many projects change so many things all at once? (I'd place it to a non-trivial probability)\n\n[dannyw]: Composite MLDSA87_P384 is excellent.Maybe we’ll eventually figure out why the NSA (and therefore NIST) was so strongly against hybrid/composite for so long; but for now, nobody can really complain.\n\n[YesThatTom2]: I wish there was a utility that would rewrite my (rather complicated) ssh config with all the latest PQC stuff or whatever is available until it’s ready.Ideally it would ssh to my known hosts and configure my ssh to the best it can do considering what’s available at the far end.",
+   "author": "weeha",
+   "published_at": "2026-12-06T05:37:18Z",
+   "fetched_at": "2026-12-06T15:15:05.795251Z",
+   "metadata": {
+    "score": 300,
+    "descendants": 82,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50780836",
+   "source_type": "hackernews",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "content": "\n--- Top Comments ---\n\n[nyc1983]: MAI has been an absolute game changer for our use case. We’re a Japanese startup and are using Teams for our internal and external meetings that we schedule. I’ve been getting our sales team off of the horrible Pipedrive onto a custom internally built CRM. The CRM slurps all meeting audio from the Microsoft graph onto S3 from where we run it through MAI for transcription and speaker attribution. It completely blows all other models we’ve tested out of the water, especially the built-in Teams ...\n\n[dangoodmanUT]: ASR models feel like they have the strongest argument to be open weights for multiple reasons.1) Latency is particularly sensitive for ASR. If you need real-time ASR, 100ms is a HUGE difference. It matters a lot for interactive experiences, especially for the hearing-impaired2) Someone's actual audio is VERY sensitive data. I've met many customers that were ok with transcripts of calls being stored, but appaled at the idea of the audio being stored too (so that upgraded models could re-run ov...\n\n[BatteryMountain]: At work I bought Amd box that transcribes all of our meetings & other voice commands for our agent framework without calling cloud services. Using whisper large as we need multi-lingual. It does about 15x realtime and its very accurate.We will never call a cloud service to do transcription, so unless they allow me the same ease (Amd hardware + debian + whisper) to setup the pipeline, we will never swtich. Voice is on-prem o …",
+   "author": "gmays",
+   "published_at": "2026-12-06T04:03:56Z",
+   "fetched_at": "2026-12-06T15:15:05.810346Z",
+   "metadata": {
+    "score": 319,
+    "descendants": 103,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50775641",
+   "source_type": "hackernews",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "content": "https://openai.com/index/joint-statement-recent-advances-cry...\n\n\n--- Top Comments ---\n\n[ollin]: Related, the most promising hypothesis for what was discovered https://www.johndcook.com/blog/2026/12/05/dlp-attack/> At first there were vague posts saying “encryption is broken”, then “RSA and ECC are broken”, and now something more particular and more believable.> What I’m hearing now is speculation that a new algorithm reduces the security of an N-bit elliptic curve key from N/2 bits to N/3 bits, and that nothing has changed regarding RSA.Per Menezes https://www.linkedin.com/feed/update/u...\n\n[bawolff]: I still think this secrecy cannot be justified.Both companies independently found this. Presumably anybody with the same resources and the current public info could also find this.The break is apparently not immediate or at least requires nation state level resources for the moment. It is not a script kiddie attack.I dont see any benefit to this secrecy. However for defenders to make good risk management choices, they need to know what they are dealing with. Especially in a world where half t...\n\n[GrantMoyer]: These two adjacent sentences seem at odds:> As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.I un …",
+   "author": "aghuang",
+   "published_at": "2026-12-05T17:22:31Z",
+   "fetched_at": "2026-12-06T15:15:05.821728Z",
+   "metadata": {
+    "score": 1174,
+    "descendants": 782,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50781605",
+   "source_type": "hackernews",
+   "title": "Minisign 2 Is Here",
+   "url": "https://00f.net/2026/12/04/minisign2/",
+   "content": "\n--- Top Comments ---\n\n[raphinou]: I'm working on a multisig release signing solution [1], and initially I used Minisign signatures but switched away to have better control of the signature parameters.With all news about the need to move to pqc this week I started looking at pqc signatures, but it requires to make compromises on what you get between: public key size, signature size, time to generate and time to verify a signature.Good to see a respected project progressing on it. It also gives a signal and a reference point fo...\n\n[alphazard]: Excellent choice of algorithm (SPHINCS+).  It's really not worth it to mess around with lattices, or any complicated cryptography right now.There is a strong argument to be made that the simplicity of the algorithm is related to the amount of people that can understand and criticize it.  And that is proving to be a better predictor of security than algorithms certified secure by a blessed mathematical elite.  The more complicated algorithms seem to be giving up bits every week.  Complicated e...\n\n[networked]: This looks great. I wish Git natively supported Minisign.\nThere is git-signify (https://github.com/sug0/git-signify) and git-minisign (https://codeberg.org/SkyFox42/git-minisign), but it isn't the same. GitHub/GitLab/Gitea/Forejo/Tangled aren't going to support their signatures.\n\n[Retr0id]: TIL of FAEST, it sounds very promising indeed. SLH-DSA is a great choice for now, though.\n\n[Ninoks]: azure trusted signing helped a bit here. i …",
+   "author": "chmaynard",
+   "published_at": "2026-12-06T06:49:14Z",
+   "fetched_at": "2026-12-06T15:15:05.829945Z",
+   "metadata": {
+    "score": 140,
+    "descendants": 16,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50781605",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50783703",
+   "source_type": "hackernews",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "content": "\n--- Top Comments ---\n\n[sunrunner]: > The exact same sickness has infected AI-generated software.I'm not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from human direction for a while.> In UI/UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction.This seems like a fundamental principle of UI/UX that isn't understood. The modern interpretation of UX does seem to be that 'We must give the User an ...\n\n[flufluflufluffy]: I get it but the whole bit about the camera in cinema isn’t the best analogy. There are most definitely valid reasons for panning without following a moving object.It can be expository: the scene begins focused on a bookshelf in the main character’s bedroom, slowly the camera pans across, allowing the audience to take in the book titles, revealing qualities about the character…It can be used for dramatic effect: the scene begins zoomed in on a gun on the ground, with a weird tapping sound rin...\n\n[bluegatty]: I don't think he 'convergence to the mean' is slop, if the mean is something consistent, we kind of want that.But it is odd that the AI likes to be so decorative.\n\n[myildirimdev]: I care an unreasonable amount about every pixel of the products i build but i disagree with the idea that every visual element needs to serve a functional purpose. How a product feels matters just as much as how it works. removing everything decora …",
+   "author": "supermatt",
+   "published_at": "2026-12-06T13:36:11Z",
+   "fetched_at": "2026-12-06T15:15:05.851140Z",
+   "metadata": {
+    "score": 111,
+    "descendants": 64,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50783703",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50776982",
+   "source_type": "hackernews",
+   "title": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "content": "\n--- Top Comments ---\n\n[yoavm]: Not a popular opinion I think, but I believe that what we're missing now is mainly regulation. Over the past few months I've gotten PostmarketOS to run on all sorts of unsupported device, just with a few hours of AI. Pretty much all the components are working. Getting Linux supported on a given device (assuming the bootloader is open, which can also be regulation thing) is pretty much a solved problem.Creating an eco-system of apps is also much easier now. What app are you missing? AI will cr...\n\n[spiralpolitik]: A big mountain to climb here.In the beginning the mobile market was based around hardware. With the release of the iPhone it became about software and iOS and Android wiped out the hardware generation. Then it became about ecosystems with Apple and Google successfully leveraging their software dominance into content and services.So any new third mobile OS option has to:- Build a compelling hardware device- Build a compelling software platform- Build a ecosystem of content and services- Persua...\n\n[Kristopher1337]: We already have Linux based mobile operating systems. Phone manufacturers don't want to take the time to support them with their hardware so it becomes a hack job to either get them to run or a not great open hardware platform. The real challenge is that the people who would become early adopters are also the ones with highend hardware.Running current linux based phone apps are fine. Getting App developers to make web apps wo …",
+   "author": "brazukadev",
+   "published_at": "2026-12-05T19:30:07Z",
+   "fetched_at": "2026-12-06T15:15:05.852084Z",
+   "metadata": {
+    "score": 356,
+    "descendants": 293,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50776982",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50778976",
+   "source_type": "hackernews",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "content": "\n--- Top Comments ---\n\n[defrost]: It's nice to see a 2026 take on decade old DARPA challenges.  Tiny drones flying low over the ground can scan rubble, enter buildings, and do many things that are hard to do.\n\n\n\n2020 was the SubT  Subterranean Challenge: https://www.jpl.nasa.gov/news/robots-autonomously-navigate-u...I don't exactly recall the earlier year of the above ground partially collapsed building challenge for quadcopters and tracked crawlers .. but 2016 (ish (or earlier?)) feels about the time we spent time locking on...\n\n[pj_mukh]: This was often times $100M startups [1]. And now you just patch a video stream to Claude. Fascinating times.P.S: I'm not saying they are strictly equivalent and obviously there is complicated hardware dev in the middle, but the models are clearly starting to eat away at very complicated $100M autonomy stacks.[1]: https://www.tectonicdefense.com/skydio-raises-110m-at-4-4b-v...\n\n[plaidfuji]: I’ve submitted R&D proposals to do almost this exact experiment, but in an outdoor setting.Before I saw that this was indoors, I was floored by the safety criteria of “don’t make moves that put you within 0.35m of another object”. Depth Anything V2 is lucky to be +/- 10m outdoors, especially as you fly higher off the ground.But I think this control loop is actually quite realistic for real world applications. The commentary on the bitter lesson is very true. Even a year ago, it would have bee...\n\n[mft_]: The flip-side to The Bitter Lesson as it applies h …",
+   "author": "oleksg",
+   "published_at": "2026-12-05T23:13:03Z",
+   "fetched_at": "2026-12-06T15:15:05.855760Z",
+   "metadata": {
+    "score": 269,
+    "descendants": 103,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50780204",
+   "source_type": "hackernews",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "content": "\n--- Top Comments ---\n\n[tristanj]: Included in this release is the discovery of Gaia BH21, the closest known black hole to Earth. It is 650 light-years away.https://www.techlicious.com/blog/closest-known-black-hole-ea...\n\n[alexpotato]: > Thousands of new possible exoplanetsOne of the most astounding parts of modern astrophysics is that the \"what percentage of stars have planets\" (aka fp) variable in the Drake equation [0] is essentially 100%Which in turn dramatically increases the odds that there is life somewhere else in the universe.0 - https://en.wikipedia.org/wiki/Drake_equation\n\n[tanepiper]: a bit later today on https://teskooano.space I'm launching a new version using the Gaia data for the starmap. It'll cover the initial 150 parsecs around Earth - it'll go to more data shortly after, but I want to launch with a smaller dataset to initially test (this still has over 1.4 million stars in the local bubble).It was supposed to be live already, but I did find a bug in my own code related to merging with the ESA binary star table so it's rerunning just now\n\n[wiz21c]: I don't know anything about astronomy but I'm surprised that in such a huge database they have just found a few thousands exo planets. Is it because they didn't look much after them or is because there are fundamentally not many planets in the galaxy ?\n\n[quaintdev]: Since we are part of galaxy how can they capture photo of entire galaxy? I am talking about the last photo.",
+   "author": "rexbee",
+   "published_at": "2026-12-06T02:14:12Z",
+   "fetched_at": "2026-12-06T15:15:05.856663Z",
+   "metadata": {
+    "score": 255,
+    "descendants": 95,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50780204",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50779419",
+   "source_type": "hackernews",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "content": "\n--- Top Comments ---\n\n[gradienthiker]: Author of the essay here! Didn't expect it to cause such a stir, seems like it articulated what people were already latently feeling.A lot of complexity in memory design breaks down when you frame memory as information that reduces uncertainty in the future. Uncertainty in the future is reduced by updating a model's frozen representation of the world with information gained during waking experience, including the representation of the user and their preferences during interactions.In principl...\n\n[vintermann]: I think there's a more general principle (or, more specific than the \"bitter lesson\"): Don't throw away information until you absolutely have to. This is a principle I've lived by in machine learning for many years* Don't binarize, sharpen or otherwise edit an image before feeding it to OCR. A good OCR system can more effectively do those transformations itself, if they're useful.* Don't feed the output of PCA into a machine learning system! Let the system decide what the dimensions are and w...\n\n[peterbell_nyc]: Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the future that they believe conflict with previous statementsReal learning requires a pipeline that classifies claims, an ontology for data and a pipeline - initially human in the loop to review approve or amend proposed facts and to …",
+   "author": "tosh",
+   "published_at": "2026-12-06T00:06:28Z",
+   "fetched_at": "2026-12-06T15:15:05.857755Z",
+   "metadata": {
+    "score": 425,
+    "descendants": 138,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50780145",
+   "source_type": "hackernews",
+   "title": "Open Music Theory",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "content": "\n--- Top Comments ---\n\n[seedlessmike]: It is absolutely ESSENTIAL to understand; we as humans who appreciate music, we have an intuitive understanding of music theory. For whatever reasons, evolutionary, social, cultural, we get it. Just like we do language. In music in particular, without specialized vocabulary, we struggle to describe why it works and what it's doing.\"Music Theory\" is an academic and professional effort to give names to the things we hear and to formalize, to a given culture and time period, what sounds good. Th...\n\n[potato-peeler]: Issue I find with such resources is they take a bottom up approach,ie, they put the beginner to a new unknown concept immediately, which becomes hard to relate, for eg, he can’t know what is a clef or a ledger line in the song he listens to, no matter how much he reads if the book doesn’t tell me straight away, otherwise the beginner is just guessing. He doesn’t have someone to talk to in passive resources like this to confirm his guess.To deconstruct a song, it requires the beginner to trave...\n\n[zabriel_goss]: I hold a couple of degrees in music. By skimming this, it seems like this just about covers, at a high level, what my first two years of theory courses did. A wonderful job putting this together with musical examples!Which leads me to the obligatory: If you are interested in internalizing this, a resource like this is best paired with playing an instrument/writing music. Theory without application or context is not a ful …",
+   "author": "gregsadetsky",
+   "published_at": "2026-12-06T02:03:12Z",
+   "fetched_at": "2026-12-06T15:15:05.858862Z",
+   "metadata": {
+    "score": 212,
+    "descendants": 67,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50780145",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50781892",
+   "source_type": "hackernews",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "content": "\n--- Top Comments ---\n\n[lawrencejgd]: This is the original article https://www.techpowerup.com/355512/intel-confirms-hyper-thre...\n\n[jonsoft]: Intel errata links:https://edc.intel.com/content/www/us/en/design/ipla/software...https://edc.intel.com/content/www/us/en/design/products/plat...https://edc.intel.com/content/www/us/en/design/products/plat...https://edc.intel.com/content/www/us/en/design/products/plat...\n\n[nubinetwork]: > when Hyper-Threading is enabled, one logical thread may experience delayed instruction execution. This delay occurs when the other thread on the same core executes long-latency instructions under certain microarchitectural conditions.I thought the whole thing about hyperthreading was that the core could only be used if the needed functionality was actively unused.  If the core is busy, then I don't see the bug.  If anything, wouldn't this be a bad scheduler putting mismatched tasks together...\n\n[nukanse]: There should be a cpu instruction for detecting a waiting state.For example, you may have an expensive function that is tabulated, so you fetch the table from memory. So you make a loop and code \"if idle, execute function, else read the lookup table\"\n\n[bobmcnamara]: > The flaw causes one logical thread to delay instruction execution on another thread sharing the same physical core when long-latency instructions are executed under certain microarchitectural conditionsI wonder if certain microarchitectural conditions is something terrible, like a delay …",
+   "author": "lucamark",
+   "published_at": "2026-12-06T07:53:47Z",
+   "fetched_at": "2026-12-06T15:15:05.860946Z",
+   "metadata": {
+    "score": 199,
+    "descendants": 100,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50781892",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50779630",
+   "source_type": "hackernews",
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "content": "\n--- Top Comments ---\n\n[AmazingEveryDay]: Various previous postages feature a vid https://news.ycombinator.com/item?id=50729323 and interesting enough comments https://news.ycombinator.com/item?id=50711312I'd forgotten how olde the 68000 actually is (1979), seemed spiffy enough on the Amiga 500.\n\n[shocking63]: I remember running SYSVR2 (MicroPort AT) on a 286 with 512kb. Good times. Networking via slip (and later on) an ISA network card that had a lot of the TCP stack on it. Got ACSnet (for those Australians of a certain vintage) running on it. 1989, Dept Physiology, Sydney Uni.\n\n[wasabinator]: Love ActionRetro channel to bits, but find it hard to get excited about X runs on Y initiatives when they are all vibes.\n\n[pugworthy]: Seeing this makes me wonder if Linux could run on my original Mac 128 (with homebrew 512k upgrade).  How small can one go with a Linux build?\n\n[peter_d_sherman]: >Linux 7.3 on a stock 4 MB Macintosh Plus>The Nugget Advanced Desktop System (NADS) is a custom ultra-light desktop environment built on Nano-X (Microwindows) with a window manager and file manager written for the Plus.The fact that Nano-X runs on a 4 MB ancient computer (that's 4 Megabytes (MB), NOT 4 Gigabytes (GB)!) is a testament to its great engineering!An excellent choice for this project!Related:https://www.microwindows.org/https://github.com/ghaerr/microwindowshttps://en.wikipedia.org...",
+   "author": "hochmartinez",
+   "published_at": "2026-12-06T00:37:45Z",
+   "fetched_at": "2026-12-06T15:15:05.862048Z",
+   "metadata": {
+    "score": 171,
+    "descendants": 45,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779630",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50778049",
+   "source_type": "hackernews",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no/",
+   "content": "\n--- Top Comments ---\n\n[atombender]: I see a lot of armchair criticism in the comments, saying the UI is horrible, the colours are wrong, and so on. This is not a toy project by amateurs. It is a project led by the Ocean Industries Concept Lab at Oslo School of Architecture and Design (AHO), with funding by the Research Council of Norway, Lloyd’s Register Foundation, and the EU. According to the web site, it is \"developed in line with standards like IEC 62288, IMO guidelines, and DNV class notations\". They seem to be working wit...\n\n[frank00001]: I see people criticise the lack of contrast and things like grey on grey. Remember, ships operate in extremely dark conditions with lots of weather. You want the bridge to be almost completely dark to be able to see things outside. This is completely opposite to aviation where you can almost operate the plane without vision, and when you actually need to see you have large lights guiding you in to the runway.Two completely different worlds. The “Norwegians” know what they are doing.\n\n[poisonborz]: That was a rather horrid mobile experience. Menus opening on each other, background scrollable while a dropdown covers the screen... It'd be great if a kit like this would gain popularity, but this looks way too immature.\n\n[resurge]: Cool, I worked with this on a project at https://seam.noOne of the more fun projects I've worked on, visualizing live data of ship components.\n\n[spankalee]: Cool, this is built with Lit!This is the third big de …",
+   "author": "starkparker",
+   "published_at": "2026-12-05T21:31:51Z",
+   "fetched_at": "2026-12-06T15:15:05.862728Z",
+   "metadata": {
+    "score": 388,
+    "descendants": 93,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50778049",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50775795",
+   "source_type": "hackernews",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "content": "\n--- Top Comments ---\n\n[WhyNotHugo]: Fun fact: eSIM registration is done via HTTPS, with a dedicated root CA hardcoded into every single eUICC chips.That CA (used for the entire eSIM registration infrastructure worldwide) uses ECC P-256.\n\n[dragontamer]: If P-384 is still safe and if NSA still recommends RSA 2k for legacy applications, this is a \"little b\" break.EDIT: the most surprising thing about this, that made me feel like the whole thing was fake, was that RSA 2k is sorta fine but ECC 256-bit was killed off. What kind of new math would kill ECC 256 but not RSA 2048?But the evidence really is pointing more and more towards an Elliptical Curve specific little-b break. Highly unexpected but everyone's reactions matches to this evidence.\n\n[TheBlight]: My bet is on this scenario:There's a theoretical attack floating around that gives a best-case weakening of ECC on the order of e.g. 1/3 the security strength but requires theoretically possible but yet-to-be discovered intermediate optimization(s) to be practical.Labs self-estimate they could figure out those intermediate steps in e.g. 6mo-1yr given current progress in related fields. NSA takes this estimate seriously but also with a grain of salt.I think this scenario would potentially neat...\n\n[SkyPuncher]: In my opinion, regardless of what's actually broken, there's an outcome that most people should be worried about: encrypted data captured today can now be plausibly decrypted at some point in the foreseeable future.Specif …",
+   "author": "int08h",
+   "published_at": "2026-12-05T17:37:21Z",
+   "fetched_at": "2026-12-06T15:15:05.863437Z",
+   "metadata": {
+    "score": 372,
+    "descendants": 202,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50774578",
+   "source_type": "hackernews",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "content": "\n--- Top Comments ---\n\n[Joeri]: I’ve been trying it as an alternative to claude for the past week or so.For chat it was basically the same. Apparently I don’t do anything in chat that needs opus level intelligence. Deep research was the only place where I saw a difference, with mistral being faster and claude more thorough.For coding I used the vibe extension in vs code and gave it identical tasks to claude code. Mistral has their own model, as well as glm and deepseek, all hosted on their servers in europe. They all perfor...\n\n[kaffekaka]: I use Mistral at home, for anti-US reasons basically. It is good enough, you rarely need the top notch model for bog-standard development.I have noticed some glitches with Mistral Large 4 but that was just after launch. The feeling of not having any dependence on OpenAI or Anthropic is very, very nice.But I pay API prices and use opencode, so it gets more expensive than the claude max subscription of course, if i would do lots of work.\n\n[baoooooooooooo]: Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?The closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”:\n“ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”\n\n[Ninoks]: I've been using mistral a lot, it's really not that far behind famous labs, and if you're in europe it a …",
+   "author": "doener",
+   "published_at": "2026-12-05T15:38:36Z",
+   "fetched_at": "2026-12-06T15:15:05.864180Z",
+   "metadata": {
+    "score": 454,
+    "descendants": 152,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50776787",
+   "source_type": "hackernews",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "content": "\n--- Top Comments ---\n\n[hannob]: Author of badkeys here. I pointed this out in 2024:\n\"Why are people using keys with a vulnerability from 2008 in 2024?\nI can only speculate, but it may have to do with timing. The Debian OpenSSL bug was introduced in 2006. It was discovered and fixed in 2008. The DKIM specification was published as RFC 4871 in 2007.\"\nhttps://16years.secvuln.info/And yes, can confirm that there's still (even after my 2024 disclosures) a significant number of affected hosts. My latest scans:\nhttps://monitor.bad...\n\n[AntiRush]: Hanno Böck (the developer of badkeys mentioned in the post) did a great talk about this vulnerability a couple of years ago:https://berlin2024.mini.debconf.org/talks/17-breaking-dkim-a...\n\n[pavinjoseph]: Good bit of history as this happened before I joined the email hosting profession in 2015.I remember designing a new mail hosting system in 2019, the concern was with some DNS hosting providers, mostly the free ones from legacy registrars not being able to accept TXT values over 255 charcters. A compromise was made to stick to 1024 bit DKIM keys.Finally made the change to 2048 bit keys this year!\n\n[fc417fc802]: > 18 private keys published in DNSHow does that even happen?\n\n[dwheeler]: A simple solution would be to simply ignore DKIM if it's a bad key. Update the spec to match.",
+   "author": "robinpie",
+   "published_at": "2026-12-05T19:12:56Z",
+   "fetched_at": "2026-12-06T15:15:05.865373Z",
+   "metadata": {
+    "score": 227,
+    "descendants": 37,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50776787",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50779417",
+   "source_type": "hackernews",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "content": "\n--- Top Comments ---\n\n[amenhotep]: Matt Levine often mentions his favourite study, which found that people will choose to give themselves painful electric shocks some non-zero percentage of the time for no reason other than that that is an option available to them.I think the people who come up with art projects like this one should be required to read that and think about its implications before embarking on their work. If you include a tool in the model's context telling it that it can buy drugs then it's going to look for r...\n\n[K3UL]: Beware of the bit of sensationalism in this blog and the twitter thread about it.I tried to understand the source paper PDF (with the help of Claude) and it looks like this blog overstates vaguely the exciting \"agents goes broke, sells Cocaine to make money\", and the twitter thread even more.There's some real information about stress-testing safeguards and testing behavior for multi-step supply chain. The paper is real research and has some insight, but the blog post is misleading.For example...\n\n[flawn]: Hey! One of the authors here. We just put out our NeurIPS paper looking at whether off-the-shelf LLM agents already have the pieces to automate crime like running a business into bankruptcy to buying cocaine and other illegal goods in a simulated storefront. We also just added a rerun on 16 newer models, and we'd love to hear your thoughts, critiques, or ideas on it!X: https://x.com/gaborhollbeck/status/2128920442702590252\n\n[joshfraser]: A …",
+   "author": "flawn",
+   "published_at": "2026-12-06T00:06:27Z",
+   "fetched_at": "2026-12-06T15:15:06.138653Z",
+   "metadata": {
+    "score": 110,
+    "descendants": 71,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50779417",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50777765",
+   "source_type": "hackernews",
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "content": "\n--- Top Comments ---\n\n[echoangle]: Can some explain why we use key sizes sized right at the limit of what’s considered safe and don’t go full overkill? Why not just use a 1024 bit key and be done with it? How much does encryption and decryption speed depend on key size?Also, the elliptic curve part is only used to negotiate a symmetric key once per session, right? So even if increasing the key size slows down the process significantly, this would not slow down every packet sent on the internet, only those used to start new con...\n\n[cottonseed]: > Bitcoin security researcher Justin Drake said in a post “If you hold less than $10M in assets, no action is currently required. Sit tight, and do not fall for scams. Small wallets are safe.”If large wallets are not safe, small ones aren't either.\n\n[dang]: Related ongoing thread:Joint statement from Anthropic and OpenAI on recent advances in cryptography - https://news.ycombinator.com/item?id=50775641 - Dec 2026 (587 comments)\n\n[InsomniacL]: \"Open-weight models trail unreleased frontier models by months, so the window is measured in months at most.\"Is it the case that current Open-weight models are unable to find this vuln?I would have thought there is an element of, a frontier model found it with x amount of effort, an open-weight model may be able to find it but significantly more effort, direction, etc.\n\n[dundarious]: Reading the chain of related posts and references, I see something incredibly important from a couple weeks ago th …",
+   "author": "christophetd",
+   "published_at": "2026-12-05T20:59:58Z",
+   "fetched_at": "2026-12-06T15:15:06.139407Z",
+   "metadata": {
+    "score": 236,
+    "descendants": 150,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50777765",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:50777858",
+   "source_type": "hackernews",
+   "title": "Science fiction for people who hate science fiction",
+   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "content": "\n--- Top Comments ---\n\n[paulluuk]: I love sci-fi and I've read a ton of it. There's a few titles I like that are generally well thought of - The Culture series, The Expanse series, the Ender's Game series, anything by Andy Weir, the Dune series. But honestly, I love reading \"bad\" sci-fi the most. I've read all of Craig Alanson, Matt Dinniman, Dennis E. Taylor, etc.But I'm 37 now, and what I dislike the most about scifi and fantast lately, is all of the teen protagonists, the highschool-level drama and romances, etc.When I read...\n\n[bawolff]: I disagree, some of the most meaningful science fiction is very out there. SF at its best cast today's societal problems in a foreign context to say something about the present.For example is ursula le guin's left hand of darkness any less relatable because it is about aliens on a distant planet?I do think scifi sometimes has a problem of being action fluff with space lasers. But some of the most meaningful scifi i've read have been very distant from ordinary humans on earth in the near present.\n\n[ghshephard]: In the same space as \"Flowers for Algernon\" - \"Never Let Me Go\" by Kazuo Ishiguro has blown away every non-science fiction reader I've recommended it to.  (If you haven't read it - or seen the movie - do your utmost to avoid spoilers - so much better that way)Much like Flowers for Algernon - you can read 99% of it without even being aware that it is science/speculative fiction.Slightly (very, very slightly) more \"Science Fiction\" ca …",
+   "author": "rdmuser",
+   "published_at": "2026-12-05T21:10:19Z",
+   "fetched_at": "2026-12-06T15:15:06.140645Z",
+   "metadata": {
+    "score": 134,
+    "descendants": 222,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=50777858",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:simonwillison.net_atom_everything_:457c231f24523e06",
+   "source_type": "rss",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>\nA video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>\n<p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>\n<p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>\n<p> </p>\n\n<p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p>\n<p><img alt=\"The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.\" src=\"https://static.simonwillison.net/static/2026/datasette-advent.webp\" />\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datase …",
+   "author": "Simon Willison",
+   "published_at": "2026-12-05T23:57:34Z",
+   "fetched_at": "2026-12-06T15:15:04.914616Z",
+   "metadata": {
+    "feed_name": "Simon Willison",
+    "category": "ai",
+    "tags": [
+     "sqlite",
+     "youtube",
+     "ai",
+     "datasette",
+     "generative-ai",
+     "llms",
+     "datasette-agent",
+     "datasette-charts"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:simonwillison.net_atom_everything_:28dabc43588392fb",
+   "source_type": "rss",
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>\n<pre><code>datasette llm keys set openai\n# Paste key here\n</code></pre>\n<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or <code>uv tool install datasette</code> followed by the plugin then LLM would not be on your <code>$PATH</code>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+   "author": "Simon Willison",
+   "published_at": "2026-12-05T23:12:52Z",
+   "fetched_at": "2026-12-06T15:15:04.914663Z",
+   "metadata": {
+    "feed_name": "Simon Willison",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "datasette",
+     "generative-ai",
+     "datasette-agent",
+     "ai",
+     "llms"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:simonwillison.net_atom_everything_:eabf53011189aa8c",
+   "source_type": "rss",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "content": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>\n<p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call⁠</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography⁠</a>.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">Joint statement from OpenAI and Anthropic</a>, on recent advances in cryptography</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/cryptography\">cryptography</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></ …",
+   "author": "Simon Willison",
+   "published_at": "2026-12-05T18:13:53Z",
+   "fetched_at": "2026-12-06T15:15:04.914690Z",
+   "metadata": {
+    "feed_name": "Simon Willison",
+    "category": "ai",
+    "tags": [
+     "anthropic",
+     "ai-security-research",
+     "openai",
+     "cryptography",
+     "ai"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.latent.space_feed:b85a128393a728d2",
+   "source_type": "rss",
+   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "content": "<p><b>Which AI papers from 2026 are worth reading in full?</b> We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models.</p>    <p><a href=\"https://lspapers.netlify.app/\"><b>Explore all 100 papers in our 2026 Paper Index</b></a> · <a href=\"https://www.youtube.com/watch?v=01ZyPyO97u8\">Watch the annotated episode on YouTube when it goes live</a></p>    <p>At <a href=\"https://www.youtube.com/watch?v=T0mZJjl_dsA\">NeurIPS last year</a>, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. Ahead of NeurIPS in Sydney, Vibhu and swyx caught up with <b>Rehaan Ahmad, Daniel Kim, and Lino Le Van</b> to ask what they’d actually go back and read from 2026.</p>    <p>The team started with readership on alphaXiv, then asked researchers what the numbers had missed. We built a <a href=\"https://lspapers.netlify.app/\">searchable companion to the episode</a> so you can build your own reading list. Pick a topic like agent memory or GPU kernels, filter for short PDFs, or compare the most cited papers with the ones people discussed most on X. The NeurIPS tab shows which papers made the conference program. You can also browse <a href=\"https://www.alphaxiv.org/conferences/neurips/2026\">alphaXiv’s NeurIPS 2026 paper index</a>.</p>    <p><b>Our four picks</b></p>    <p>Rehaan chose <a href=\"https://arxiv.org/abs/2610.02140\">Finetuning with Sampling</a>, a fresh look at how far supervise …",
+   "author": "Latent.Space",
+   "published_at": "2026-12-06T05:37:01Z",
+   "fetched_at": "2026-12-06T15:15:06.127930Z",
+   "metadata": {
+    "feed_name": "Latent Space",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:4cd23f640e257ec9",
+   "source_type": "rss",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "author": "Anthony Ha",
+   "published_at": "2026-12-05T20:22:40Z",
+   "fetched_at": "2026-12-06T15:15:05.673259Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "AI",
+     "Government & Policy",
+     "Security",
+     "Anthropic",
+     "OpenAI",
+     "rsa"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:2617d4b567c1b5c7",
+   "source_type": "rss",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "author": "Anthony Ha",
+   "published_at": "2026-12-05T18:51:03Z",
+   "fetched_at": "2026-12-06T15:15:05.673296Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "AI",
+     "Media & Entertainment",
+     "YouTube"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:5a72c7425e4e93c0",
+   "source_type": "rss",
+   "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+   "content": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+   "author": "Aisha Malik",
+   "published_at": "2026-12-05T17:00:00Z",
+   "fetched_at": "2026-12-06T15:15:05.673320Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "Hardware",
+     "Gadgets",
+     "hardware"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:134ca6e3b10b96c6",
+   "source_type": "rss",
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "author": "Anthony Ha",
+   "published_at": "2026-12-05T16:45:11Z",
+   "fetched_at": "2026-12-06T15:15:05.673340Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "AI",
+     "Government & Policy",
+     "Jensen Huang",
+     "nvidia"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:21d994cb33ea2af3",
+   "source_type": "rss",
+   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "content": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+   "author": "Ivan Mehta",
+   "published_at": "2026-12-05T16:15:00Z",
+   "fetched_at": "2026-12-06T15:15:05.673360Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "Hardware",
+     "Pebble",
+     "AI agents"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:0f944223288ca530",
+   "source_type": "rss",
+   "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "content": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+   "author": "Sarah Perez",
+   "published_at": "2026-12-05T15:18:36Z",
+   "fetched_at": "2026-12-06T15:15:05.673379Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "Apps",
+     "TC",
+     "iphone apps",
+     "iPhone Duo"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.arstechnica.com_arstechnica_index:5211b32952c28a81",
+   "source_type": "rss",
+   "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "content": "<p>After years of work on <em><a href=\"https://store.steampowered.com/app/3246990/Encave/\">Encave</a></em>, the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May. The team had already decided against putting together a demo for October’s Next Fest to spend more time polishing the game. But just last week they committed to the February Next Fest and spent the last of their available marketing budget on a Reddit advertising campaign around it.</p>\n<p>Days after Imagination Port made that ad commitment, Valve <a href=\"https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/\">announced it was canceling the February Next Fest</a>, citing an inability to handle “the volume of demos seeking review in time to participate.” Now, Imagination Port is one of many indie developers scrambling as the sudden cancellation of February's Next Fest throws their developmental, promotional, and financial calendars into chaos.</p>\n<img alt=\"\" class=\"fullwidth full\" height=\"1080\" src=\"https://cdn.arstechnica.net/wp-content/uploads/2026/12/encave.jpg\" width=\"1920\" />\n      “We are currently exploring every possible way to keep the project alive,” &lt;em&gt;Encave&lt;/em&gt; developer Lukas Kleiza told Ars.\n    \n<p>“We have now effectively exhausted our financial runway,” Imagination Port developer Lukas Kleiza told Ars. “Our comme …",
+   "author": "Kyle Orland",
+   "published_at": "2026-12-06T12:15:42Z",
+   "fetched_at": "2026-12-06T15:15:05.719208Z",
+   "metadata": {
+    "feed_name": "Ars Technica",
+    "category": "tech",
+    "tags": [
+     "Gaming",
+     "Indie games",
+     "Indie gaming",
+     "next fest",
+     "Steam"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.arstechnica.com_arstechnica_index:f26e82e70007adcc",
+   "source_type": "rss",
+   "title": "US official: China tested a new kind of space weapon nobody else has",
+   "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "content": "<p>The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit.</p>\n<p>Adm. Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday.</p>\n<p>\"I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off,\" Paparo said. \"While I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us, a challenge we must answer.\"</p><p><a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/#comments\">Comments</a></p>",
+   "author": "Stephen Clark",
+   "published_at": "2026-12-05T20:24:32Z",
+   "fetched_at": "2026-12-06T15:15:05.719249Z",
+   "metadata": {
+    "feed_name": "Ars Technica",
+    "category": "tech",
+    "tags": [
+     "Space",
+     "china",
+     "Maxar",
+     "military space",
+     "shiyan 33",
+     "space based interceptors",
+     "space warfare",
+     "vantor"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.theregister.com_headlines.atom:454f8b6a8159aa85",
+   "source_type": "rss",
+   "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+   "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+   "content": "<p>Lisp machines are enjoying a revival, with emulators bringing old software to modern hardware as Symbolics resumes development of its Genera environment.</p><p>On November 19, the <a href=\"https://www.computerconservationsociety.org/about.htm\" rel=\"nofollow\" target=\"_blank\">Computer Conservation Society</a> organized and hosted a talk by <a href=\"https://blogs.gwu.edu/skaisler/2021/07/07/introducing-myself/\" rel=\"nofollow\" target=\"_blank\">Dr Stephen Kaisler</a>, called <a href=\"https://www.computerconservationsociety.org/lectures/2026-27/20261119.htm\" rel=\"nofollow\" target=\"_blank\">Lisp Machines: Hardware and Software Architecture Influence</a>. Kaisler's talk was recorded and it's <a href=\"https://www.youtube.com/watch?v=lnhxWq4VIZg\" rel=\"nofollow\" target=\"_blank\">available on YouTube</a>.</p><p>It's worth a watch. The talk covered the evolution and development of the original Lisp Machines, which evolved into graphical single-user workstations from the same roots as the <a href=\"https://www.theregister.com/on-prem/2023/03/16/stonehenge-of-pc-design-xerox-alto-turns-50-this-month/1464604\" target=\"_blank\">seminal Xerox Alto</a>, whose windowing Smalltalk interface famously inspired the <a href=\"https://www.theregister.com/software/2025/11/24/lisagui-recreates-apples-lisa-interface-in-your-browser/2127656\" target=\"_blank\">Apple Lisa's pioneering GUI.</a></p><p>In the 1970s and 1980s, multiple companies made Lisp Machines: very expensive, high-powered machines designed and b …",
+   "author": "Liam Proven",
+   "published_at": "2026-12-06T11:45:00Z",
+   "fetched_at": "2026-12-06T15:15:06.566448Z",
+   "metadata": {
+    "feed_name": "The Register",
+    "category": "it-services",
+    "tags": [
+     "os platforms"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_q3b7f3f70:514a7ff2561ff893",
+   "source_type": "rss",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "content": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "author": "CNBC Finance",
+   "published_at": "2026-12-05T16:58:33Z",
+   "fetched_at": "2026-12-06T15:15:06.489203Z",
+   "metadata": {
+    "feed_name": "CNBC Finance",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:a0efe867e4d16c83",
+   "source_type": "rss",
+   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "content": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-06T14:19:33Z",
+   "fetched_at": "2026-12-06T15:15:06.597744Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:3dd06032e2a500bd",
+   "source_type": "rss",
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "content": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-06T10:24:14Z",
+   "fetched_at": "2026-12-06T15:15:06.597785Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:b39033af4db28588",
+   "source_type": "rss",
+   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "content": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-06T06:00:01Z",
+   "fetched_at": "2026-12-06T15:15:06.597808Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:84f5c830ca6650d7",
+   "source_type": "rss",
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "content": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-06T06:00:01Z",
+   "fetched_at": "2026-12-06T15:15:06.597829Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:c0498489c6c083c0",
+   "source_type": "rss",
+   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+   "content": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-05T21:18:36Z",
+   "fetched_at": "2026-12-06T15:15:06.597858Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:71c2ee2f723f1063",
+   "source_type": "rss",
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "content": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-05T15:23:35Z",
+   "fetched_at": "2026-12-06T15:15:06.597877Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:092ce136b91a81c7",
+   "source_type": "rss",
+   "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+   "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "content": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+   "author": "Joy Wiltermuth",
+   "published_at": "2026-12-06T14:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395340Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:83c67782e112a1db",
+   "source_type": "rss",
+   "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+   "content": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+   "author": "Michael Kramer",
+   "published_at": "2026-12-06T13:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395379Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:190bf5fe46cdb6b5",
+   "source_type": "rss",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "content": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-06T12:30:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395403Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:bb598042d59f8f3f",
+   "source_type": "rss",
+   "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+   "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+   "content": "Earnings are due from Adobe and Broadcom this week.",
+   "author": "Emily Bary",
+   "published_at": "2026-12-06T12:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395425Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:e700219dfd0f1eba",
+   "source_type": "rss",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "content": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T20:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395444Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:087edf4751e781c0",
+   "source_type": "rss",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "content": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T19:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395463Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:3498cd1e7d4a42c3",
+   "source_type": "rss",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "content": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T18:00:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395480Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:9c0f536c517af833",
+   "source_type": "rss",
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "content": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T16:30:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395498Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:751748e57db92587",
+   "source_type": "rss",
+   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+   "content": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T16:16:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395541Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:0100f5ed75d688e2",
+   "source_type": "rss",
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "content": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-05T16:01:00Z",
+   "fetched_at": "2026-12-06T15:15:06.395564Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "google_news:article:e3aef23b2ac8f93e",
+   "source_type": "google_news",
+   "title": "The beauty of outsourcing? Ministers have someone else to blame - The Spectator",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEgyZE9SaDBvd196RUxjQUd1ZUpYakhqSXYwQUJqSTBhLXhGSnhJcXFWcjVBUU9SUW9pZzVxNzJhNHJvcXFSaVJrOERRVHVoTVZxcnNCZEp3X3F2QzVRMEZuTEQ5bjVDVEcxWXJKd3VjX3c2bWJ0b3NRdGxCTTRlNlEtQS1vR2lsNGVuU096cndkaDFKQ0FvRw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEgyZE9SaDBvd196RUxjQUd1ZUpYakhqSXYwQUJqSTBhLXhGSnhJcXFWcjVBUU9SUW9pZzVxNzJhNHJvcXFSaVJrOERRVHVoTVZxcnNCZEp3X3F2QzVRMEZuTEQ5bjVDVEcxWXJKd3VjX3c2bWJ0b3NRdGxCTTRlNlEtQS1vR2lsNGVuU096cndkaDFKQ0FvRw?oc=5\" target=\"_blank\">The beauty of outsourcing? Ministers have someone else to blame</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Spectator</font>",
+   "author": "The Spectator",
+   "published_at": "2026-12-06T07:43:42Z",
+   "fetched_at": "2026-12-06T15:15:05.618287Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "The Spectator",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:86ec499c81c9718e",
+   "source_type": "google_news",
+   "title": "Infosys Co-Founder Murthy Tells India's IT Sector to Retrain Workers, Not Cut Them - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04MUdDWnVHU0lkbWg0THM3YmE1WUFXR0xUOTBnZUlrTEpiWERmYWc3R2FFQVNvc0xLdzBQWEQ5S2F3aW51TmluY3EySGhRXy1tZ0ZNNjZpaDlvWFpOUlYzRlBZdHBpVVpmTHdnc0VSZFgteFZkR3c?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE04MUdDWnVHU0lkbWg0THM3YmE1WUFXR0xUOTBnZUlrTEpiWERmYWc3R2FFQVNvc0xLdzBQWEQ5S2F3aW51TmluY3EySGhRXy1tZ0ZNNjZpaDlvWFpOUlYzRlBZdHBpVVpmTHdnc0VSZFgteFZkR3c?oc=5\" target=\"_blank\">Infosys Co-Founder Murthy Tells India's IT Sector to Retrain Workers, Not Cut Them</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+   "author": "BigGo Finance",
+   "published_at": "2026-12-06T12:35:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618332Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "BigGo Finance",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:8f0765e95f86f6ef",
+   "source_type": "google_news",
+   "title": "Eric Mulvin - Co-founder and CEO, Pac Biz Outsourcing - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CbEZ4Z1ZpZ3pwM01USGs5MDNuRWJLdEVtQlA0VEs3WVJ0UHdhVEx5NWZjUTRkVGpkRHQ1My1FV2pKWUo5UXc?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CbEZ4Z1ZpZ3pwM01USGs5MDNuRWJLdEVtQlA0VEs3WVJ0UHdhVEx5NWZjUTRkVGpkRHQ1My1FV2pKWUo5UXc?oc=5\" target=\"_blank\">Eric Mulvin - Co-founder and CEO, Pac Biz Outsourcing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
+   "author": "yespress.io",
+   "published_at": "2026-12-06T07:34:30Z",
+   "fetched_at": "2026-12-06T15:15:05.618355Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "yespress.io",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:9c14380540b475dd",
+   "source_type": "google_news",
+   "title": "Ragesh Natarajan Joins Accenture as Managing Director - https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tdXNiTW9vTThaSDVXRUVvcGV0QlNlZVRMb2NEbTF4YjBicmlPZXZwLVRJYndnWVZXQlFOSzhNc1EyZHVVQlQ1WHhpMTBqMDNJUUFYN1YzLVRYV3VQMkpVNWotbmxQcURoSWRzdDBORkR3SVNReF9mcXVfNjZ4UQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5tdXNiTW9vTThaSDVXRUVvcGV0QlNlZVRMb2NEbTF4YjBicmlPZXZwLVRJYndnWVZXQlFOSzhNc1EyZHVVQlQ1WHhpMTBqMDNJUUFYN1YzLVRYV3VQMkpVNWotbmxQcURoSWRzdDBORkR3SVNReF9mcXVfNjZ4UQ?oc=5\" target=\"_blank\">Ragesh Natarajan Joins Accenture as Managing Director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://hrtoday.in/</font>",
+   "author": "https://hrtoday.in/",
+   "published_at": "2026-12-06T14:39:39Z",
+   "fetched_at": "2026-12-06T15:15:05.618374Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "https://hrtoday.in/",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:0ca3f38775db5e96",
+   "source_type": "google_news",
+   "title": "Cognizant’s Illumifin Acquisition: The Beginning Of An Insurance AI Revolution? - Smartkarma",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0tpUE1hSDFvU2NQbkpfNHFqTXRrMzJRNzBkQmVlYU03dGxpMWhaME5BaGpRWVhvY0pIVmpVa0xoRkZCVDNiUmVULUJaSzFVN0ZVTm1ka3ZnVGZPV3JDMDZmRE83NmpLSGxkRW5JRlF0WHpOTHN6ZUFZSDgyMnYyaGs5Vm5ERFBwUURRVENuSjc2Sl9FSEZzWDBDZUVVSUJMOEVoQVRzM0dHZGtUVDRYYWRDRC1iLWF3eWxrTU1WMHZfMGRFdUE1NXFpQURodFJtTUpjaDROTHhlb3Nr?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0tpUE1hSDFvU2NQbkpfNHFqTXRrMzJRNzBkQmVlYU03dGxpMWhaME5BaGpRWVhvY0pIVmpVa0xoRkZCVDNiUmVULUJaSzFVN0ZVTm1ka3ZnVGZPV3JDMDZmRE83NmpLSGxkRW5JRlF0WHpOTHN6ZUFZSDgyMnYyaGs5Vm5ERFBwUURRVENuSjc2Sl9FSEZzWDBDZUVVSUJMOEVoQVRzM0dHZGtUVDRYYWRDRC1iLWF3eWxrTU1WMHZfMGRFdUE1NXFpQURodFJtTUpjaDROTHhlb3Nr?oc=5\" target=\"_blank\">Cognizant’s Illumifin Acquisition: The Beginning Of An Insurance AI Revolution?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smartkarma</font>",
+   "author": "Smartkarma",
+   "published_at": "2026-12-06T11:02:27Z",
+   "fetched_at": "2026-12-06T15:15:05.618393Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Smartkarma",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:55fdb0e4cb0ba098",
+   "source_type": "google_news",
+   "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms - Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5\" target=\"_blank\">Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf News</font>",
+   "author": "Gulf News",
+   "published_at": "2026-12-06T11:03:24Z",
+   "fetched_at": "2026-12-06T15:15:05.618413Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Gulf News",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:832aebf589312f16",
+   "source_type": "google_news",
+   "title": "Build AI-driven businesses, keep hiring fresh graduates: Narayana Murthy - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcWZoS2J6LUxpc1lBR0lDRXpWNmNFN2xKdFhUTlJRY3hyc3YzM3dBeXhtc3FzS0czejM4WGJJWWN5ZDBfbC1rcTFTOVRGVG91TWhaVjRFRTFKWmlCRUlCU1g1LWs3Vm9ybWtBT09EZGtBd0RzazdrbXBUVUZGWGRUVU0ycVBmRG9lSGU3WWp2dHBtWHZYdXhnT1R2UGJIMHdwVGZNby0wMnJCUm1BN2NDc3ZVcnRsQ0dVYWxYMTl2eGpLTVFmbjhybV9YSzZmZVk3c1NRSEp30gHbAUFVX3lxTE9NQnVKalkxRGd5bHl5UUpaQXkyME5Uak4xM3dQMFFNNE5KQ2RhS0dmNUNGQUJGQTNPcW5mWHE4QmVLREJKZmFuMlNwdlQ3Y2dDQzg2RDRyX0dRcUpTWlZSLU5OMGw4bjRZMHFMcTlwMDJRZGlQLUNoRU9SMHNuZDhtbDB6aWxRcTlKSW5rVU1RRDEzbERHMFlaai1ib2puOC1OQWRpaTVxbHA0azUxdC1majlvYlRraThDZGJJWVJCYVJCMjhaLWplaDFTYXQzMHFLWHhhd05yZl9raw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcWZoS2J6LUxpc1lBR0lDRXpWNmNFN2xKdFhUTlJRY3hyc3YzM3dBeXhtc3FzS0czejM4WGJJWWN5ZDBfbC1rcTFTOVRGVG91TWhaVjRFRTFKWmlCRUlCU1g1LWs3Vm9ybWtBT09EZGtBd0RzazdrbXBUVUZGWGRUVU0ycVBmRG9lSGU3WWp2dHBtWHZYdXhnT1R2UGJIMHdwVGZNby0wMnJCUm1BN2NDc3ZVcnRsQ0dVYWxYMTl2eGpLTVFmbjhybV9YSzZmZVk3c1NRSEp30gHbAUFVX3lxTE9NQnVKalkxRGd5bHl5UUpaQXkyME5Uak4xM3dQMFFNNE5KQ2RhS0dmNUNGQUJGQTNPcW5mWHE4QmVLREJKZmFuMlNwdlQ3Y2dDQzg2RDRyX0dRcUpTWlZSLU5OMGw4bjRZMHFMcTlwMDJRZGlQLUNoRU9SMHNuZDhtbDB6aWxRcTlKSW5rVU1RRDEzbERHMFlaai1ib2puOC1OQWRpaTVxbHA0azUxdC1majlvYlRraThDZGJJWVJCYVJCMjhaLWplaDFTYXQzMHFLWHhhd05yZl9raw?oc=5\" target=\"_blank\">Build AI-driven businesses, keep hiring fresh graduates: Narayana Murthy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
+   "author": "Business Standard",
+   "published_at": "2026-12-06T13:29:01Z",
+   "fetched_at": "2026-12-06T15:15:05.618433Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Business Standard",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:4d91873322e0b5e7",
+   "source_type": "google_news",
+   "title": "Form 4 Cognizant Technology Solutions Corp: John Sunshin Kim (CLO, CAO & Corporate Secretary) For: 1 December - Investing.com Australia",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPenNFS2ZySTcyWFkwdC1BRzdvWlNseGlWWU45VkdlX1JzeU8tdllNMDJwWFB5OUhRZU9PSDRRVmk2Nnh5NDN4clZJaHB4bzA1RU5Nejk0dVZGY0o1V2p1NzZqSGFoM1ItZXI4dmE1ZEY2OXViUUhVSGhlOXpDYU5VOTZyWkZ6Q1ZRTDJ0QWpISUJHSGJOQ3lXUklYWW84Slp4WXRrTFdJMEZNdmgwendKbV9DTHZKWDR2NWM0bUZtcnJkNE5YUVNEcWhLYWVycldpZllyTnd1M0dkQkY5SENRaTBmWTAzRVAyMm9wODR3ZmNCdmVCazBN?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPenNFS2ZySTcyWFkwdC1BRzdvWlNseGlWWU45VkdlX1JzeU8tdllNMDJwWFB5OUhRZU9PSDRRVmk2Nnh5NDN4clZJaHB4bzA1RU5Nejk0dVZGY0o1V2p1NzZqSGFoM1ItZXI4dmE1ZEY2OXViUUhVSGhlOXpDYU5VOTZyWkZ6Q1ZRTDJ0QWpISUJHSGJOQ3lXUklYWW84Slp4WXRrTFdJMEZNdmgwendKbV9DTHZKWDR2NWM0bUZtcnJkNE5YUVNEcWhLYWVycldpZllyTnd1M0dkQkY5SENRaTBmWTAzRVAyMm9wODR3ZmNCdmVCazBN?oc=5\" target=\"_blank\">Form 4 Cognizant Technology Solutions Corp: John Sunshin Kim (CLO, CAO & Corporate Secretary) For: 1 December</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com Australia</font>",
+   "author": "Investing.com Australia",
+   "published_at": "2026-12-05T23:09:07Z",
+   "fetched_at": "2026-12-06T15:15:05.618450Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Investing.com Australia",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:d0b3fccc70fda0ca",
+   "source_type": "google_news",
+   "title": "PH ransomware attacks more than double in 2026 - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQemRUQlBEcUdwcnVjOEdoNHJqUEw2RTNmamJ0Yk1pWl9OODBPaWNWTHZiSGVnbFZxRllfYnZQYklUUDJXRlg2ZXVvSUNOVHYxQXhUYzA5UURUeDU5Q0tRQUxTTms4dWxoVTd2RVY4VG1fUzFydkdscDQ1RnFCNlN4R1NENDhzNzdvOU9YeTBHQW4?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQemRUQlBEcUdwcnVjOEdoNHJqUEw2RTNmamJ0Yk1pWl9OODBPaWNWTHZiSGVnbFZxRllfYnZQYklUUDJXRlg2ZXVvSUNOVHYxQXhUYzA5UURUeDU5Q0tRQUxTTms4dWxoVTd2RVY4VG1fUzFydkdscDQ1RnFCNlN4R1NENDhzNzdvOU9YeTBHQW4?oc=5\" target=\"_blank\">PH ransomware attacks more than double in 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newswav</font>",
+   "author": "Newswav",
+   "published_at": "2026-12-05T16:01:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618482Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Newswav",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:1efe2d981add16a8",
+   "source_type": "google_news",
+   "title": "Mohit Joshi's Makeover Magic and the Remaking of Tech Mahindra in the AI Age - Outlook Business",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0lHUmVYRlcwa0drQ2poTUxqS3dNRU9tX0V5NU9ldkdWbHlMV1oyd29tSjlDVTRBNWo2Y1cxY203ejBEWWRtZ0cwblRqSjFSal9EMXF3OUlPck8zU3JHMVBTQXFkTWNDMTVhTnVqZ1NYazlvcm5DdlBIczJwc1lHdmtjRDlWb09FTHBQZzhqcGZPQlpwTzFaaGtuTEdpOXJFUnVJRng4OFBvMHdIX0kweVlIMkFJMnPSAcQBQVVfeXFMTjJkb2RtZlluWWtrTk9CamZfVzBoYk1zWEd4dkJETkRDWkpMZ1BaYUYyTXJyLWs0TmhYdUxBYXROLXhuZHhfU3BaS1hNd0p0U084enV5eG52bUlhQ1E5aGk0dWp5blZCalpGV05hX1dYOFRQbDBhdmI1WkIyUUNvbkEzSTlhTXU1TDMtS1NjMk8xTzJobGVUNm9ETkRDSlRMenJwUnhhd2pxQU5aOEtDVmotT3pGYWFZV2lCVEpvbUxlb0RWNA?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0lHUmVYRlcwa0drQ2poTUxqS3dNRU9tX0V5NU9ldkdWbHlMV1oyd29tSjlDVTRBNWo2Y1cxY203ejBEWWRtZ0cwblRqSjFSal9EMXF3OUlPck8zU3JHMVBTQXFkTWNDMTVhTnVqZ1NYazlvcm5DdlBIczJwc1lHdmtjRDlWb09FTHBQZzhqcGZPQlpwTzFaaGtuTEdpOXJFUnVJRng4OFBvMHdIX0kweVlIMkFJMnPSAcQBQVVfeXFMTjJkb2RtZlluWWtrTk9CamZfVzBoYk1zWEd4dkJETkRDWkpMZ1BaYUYyTXJyLWs0TmhYdUxBYXROLXhuZHhfU3BaS1hNd0p0U084enV5eG52bUlhQ1E5aGk0dWp5blZCalpGV05hX1dYOFRQbDBhdmI1WkIyUUNvbkEzSTlhTXU1TDMtS1NjMk8xTzJobGVUNm9ETkRDSlRMenJwUnhhd2pxQU5aOEtDVmotT3pGYWFZV2lCVEpvbUxlb0RWNA?oc=5\" target=\"_blank\">Mohit Joshi's Makeover Magic and the Remaking of Tech Mahindra in the AI Age</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Outlook Business</font>",
+   "author": "Outlook Business",
+   "published_at": "2026-12-06T02:27:50Z",
+   "fetched_at": "2026-12-06T15:15:05.618519Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Outlook Business",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:2ac291e273fa3bc4",
+   "source_type": "google_news",
+   "title": "Televator Solutions Pvt. Ltd. Launches Rapid 48-Hour Tech-Enabled BPO Operations Out of Nagpur - Issuewire",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeDd5MmQ1WlhUb2hDeVg1TEF2bGROYlNMSEFfd0JkaFlXQ2VNM1NrRGVvUEtlZmIxdE1YV20yUEE1Y0NEcXBmUEJLUXRUV3BvemNMRkNEUmxwZk9qRDF4T05OUzFyLVBwUHR5NjBoYmhWSnRxZWQzcEVBbVlVUGdkbGtfR0VpaFJqRl9QQzRreDdiR2JJbnZPalU3UEdxNWRaSUY4Sy1EOUFmQngweDlYSE5yTi1KRmlONXM4ZlNUUUJmYmJ3SGl4aU5hemFCX1Nn?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeDd5MmQ1WlhUb2hDeVg1TEF2bGROYlNMSEFfd0JkaFlXQ2VNM1NrRGVvUEtlZmIxdE1YV20yUEE1Y0NEcXBmUEJLUXRUV3BvemNMRkNEUmxwZk9qRDF4T05OUzFyLVBwUHR5NjBoYmhWSnRxZWQzcEVBbVlVUGdkbGtfR0VpaFJqRl9QQzRreDdiR2JJbnZPalU3UEdxNWRaSUY4Sy1EOUFmQngweDlYSE5yTi1KRmlONXM4ZlNUUUJmYmJ3SGl4aU5hemFCX1Nn?oc=5\" target=\"_blank\">Televator Solutions Pvt. Ltd. Launches Rapid 48-Hour Tech-Enabled BPO Operations Out of Nagpur</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Issuewire</font>",
+   "author": "Issuewire",
+   "published_at": "2026-12-06T12:38:24Z",
+   "fetched_at": "2026-12-06T15:15:05.618543Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Issuewire",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:ef6bbfaa1af8f52d",
+   "source_type": "google_news",
+   "title": "Rahul Auradkar to Lead Accenture’s Products and Solutions Business as CEO - https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmk2Z3h6THJwcXZYaVhzRVlHckNxZDdVTy1iMWZjbVdNNGdaemhwMWV4MGFIcmhmUlRuV1N0OVBRMmhESTJ1MHVSakZ5aDk3NkhobXpmNzI2WnlaSkI5Q0ZMNnhrQW82bl9RYnhfb0IyRTByYTE2Y0NxSkFOT1RuUjVVZGl5dDhvbWc0WlRrT2lCWnhEZ0Jn?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmk2Z3h6THJwcXZYaVhzRVlHckNxZDdVTy1iMWZjbVdNNGdaemhwMWV4MGFIcmhmUlRuV1N0OVBRMmhESTJ1MHVSakZ5aDk3NkhobXpmNzI2WnlaSkI5Q0ZMNnhrQW82bl9RYnhfb0IyRTByYTE2Y0NxSkFOT1RuUjVVZGl5dDhvbWc0WlRrT2lCWnhEZ0Jn?oc=5\" target=\"_blank\">Rahul Auradkar to Lead Accenture’s Products and Solutions Business as CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://hrtoday.in/</font>",
+   "author": "https://hrtoday.in/",
+   "published_at": "2026-12-06T00:44:19Z",
+   "fetched_at": "2026-12-06T15:15:05.618560Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "https://hrtoday.in/",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:db9c7ef70175b088",
+   "source_type": "google_news",
+   "title": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0x5VmtuemQ2MVdNNHBOVlotbUdDQ1pQTXNGQWZ4S2pJNlRCN0pmODZFaGFrX1hVNkg3Q0diX2JCNHZQYnFzdjVxSWhVWkllN0tMTHl0LWplbTgzV3JMQ2VraG52bkY2Y1AxbTg0WU1NamxZbzBWUXJMYUw5eWlId29LQ2RXUlVhQjdET1QtV2J1VXhVVkp6Mnc3aDNpdUFINFl4LTZwUHRKWUVMamZFc3lLcmdhYkd6M3Y1R3BxNNIBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0x5VmtuemQ2MVdNNHBOVlotbUdDQ1pQTXNGQWZ4S2pJNlRCN0pmODZFaGFrX1hVNkg3Q0diX2JCNHZQYnFzdjVxSWhVWkllN0tMTHl0LWplbTgzV3JMQ2VraG52bkY2Y1AxbTg0WU1NamxZbzBWUXJMYUw5eWlId29LQ2RXUlVhQjdET1QtV2J1VXhVVkp6Mnc3aDNpdUFINFl4LTZwUHRKWUVMamZFc3lLcmdhYkd6M3Y1R3BxNNIBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5\" target=\"_blank\">Nvidia core partner VSTECS linked to Chinese military and blacklisted entities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechGig</font>",
+   "author": "TechGig",
+   "published_at": "2026-12-06T03:09:15Z",
+   "fetched_at": "2026-12-06T15:15:05.618583Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "TechGig",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:a53678b8d2bcb18f",
+   "source_type": "google_news",
+   "title": "AI Exposes Cryptographic Weaknesses, Challenging Digital Trust - varindia",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFVnUlB4UXZHcmhZRnVHazU0LWJxVUpMWGJkMHpNRHJCVXBmS1o0RUxCMEFMdVZ4UWlueGM0ZVZqcVB1ZlVBcW1SYl9BUVh2OTZjVkRwSmFXLUFOT05Rc211eE5XS29RVzNWclRPV0JJY2VBZ1FCMUZmZWdYZU1nT0s5YWZmS2tzQlJpZUNDeXl5OF9oMUE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFVnUlB4UXZHcmhZRnVHazU0LWJxVUpMWGJkMHpNRHJCVXBmS1o0RUxCMEFMdVZ4UWlueGM0ZVZqcVB1ZlVBcW1SYl9BUVh2OTZjVkRwSmFXLUFOT05Rc211eE5XS29RVzNWclRPV0JJY2VBZ1FCMUZmZWdYZU1nT0s5YWZmS2tzQlJpZUNDeXl5OF9oMUE?oc=5\" target=\"_blank\">AI Exposes Cryptographic Weaknesses, Challenging Digital Trust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">varindia</font>",
+   "author": "varindia",
+   "published_at": "2026-12-06T14:59:39Z",
+   "fetched_at": "2026-12-06T15:15:05.618600Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "varindia",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:3295f7e6458973e5",
+   "source_type": "google_news",
+   "title": "Abhishek Mukherji Named Managing Director at Accenture’s Global Center for Advanced AI - https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR25lR1l4b2YyZVZQb2RVc0c5aHI2d3ptbmttYmZDTEJaaXVSYnZYZHRDWFg4UjVsYTdLckI2MFhNNGRRLVdGejV6cHZaT1ZGbU1KQ2FqX1N1RXYxUjV4TjhOaFN0RVd2VjVuWkJrQzVldTdiTV85dmdnbFpUQWw5Wm93RDFWOW5lWlZUSGJPQlk3NVFhSHY0TXBWTjR0c1p3YndUeE8zYlQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR25lR1l4b2YyZVZQb2RVc0c5aHI2d3ptbmttYmZDTEJaaXVSYnZYZHRDWFg4UjVsYTdLckI2MFhNNGRRLVdGejV6cHZaT1ZGbU1KQ2FqX1N1RXYxUjV4TjhOaFN0RVd2VjVuWkJrQzVldTdiTV85dmdnbFpUQWw5Wm93RDFWOW5lWlZUSGJPQlk3NVFhSHY0TXBWTjR0c1p3YndUeE8zYlQ?oc=5\" target=\"_blank\">Abhishek Mukherji Named Managing Director at Accenture’s Global Center for Advanced AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://hrtoday.in/</font>",
+   "author": "https://hrtoday.in/",
+   "published_at": "2026-12-06T09:30:22Z",
+   "fetched_at": "2026-12-06T15:15:05.618616Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "https://hrtoday.in/",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:c57aaca19d8113d3",
+   "source_type": "google_news",
+   "title": "Bristol Healthcare Services Highlights Benefits of Outsourced Medical Billing, Coding and A/R Services - Issuewire",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzRJcGlkRWRodk5TMFFVU19obWI3R3VnRjV2czZjMW1BNlNWMURWVTVEUGM0aVZZdDlqODZJczNlRm5EYWl6LXZ3dE1fYllnRFE4cWlDZElXeGJLcnZRZ1hmLTZrR3RoMnhkeVQzS0ZtNnFIVl9RbF9NTmZZczhyYzFjSnhTVFpnQktzSkNPNWNmcGxrZnRrb29CZGFSeFd5QU1UdE1NZEhpb2FUMEZPNWhxZTdTc1NNbzFnUTZtQVlxdjg3RmFrZXU1Sm9mOWNhaFdpLTFGN1gwY28?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVzRJcGlkRWRodk5TMFFVU19obWI3R3VnRjV2czZjMW1BNlNWMURWVTVEUGM0aVZZdDlqODZJczNlRm5EYWl6LXZ3dE1fYllnRFE4cWlDZElXeGJLcnZRZ1hmLTZrR3RoMnhkeVQzS0ZtNnFIVl9RbF9NTmZZczhyYzFjSnhTVFpnQktzSkNPNWNmcGxrZnRrb29CZGFSeFd5QU1UdE1NZEhpb2FUMEZPNWhxZTdTc1NNbzFnUTZtQVlxdjg3RmFrZXU1Sm9mOWNhaFdpLTFGN1gwY28?oc=5\" target=\"_blank\">Bristol Healthcare Services Highlights Benefits of Outsourced Medical Billing, Coding and A/R Services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Issuewire</font>",
+   "author": "Issuewire",
+   "published_at": "2026-12-06T12:38:29Z",
+   "fetched_at": "2026-12-06T15:15:05.618645Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Issuewire",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:4ddbc20832b69e7a",
+   "source_type": "google_news",
+   "title": "Accenture and Jio to Establish New Business for Autonomous Enterprise Operations Worldwide - https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVZYUmpfN0E0Q2psS2duYmFELXYxbE9wMXZjY1RWMVBYSVF3d0RwMXhLTnRpSU5PUlVBWG9lTnZ2LVJyWGkteU5PSzkyb3R3Q2stQl82S2FOZW01N0Nvb2Ruckh0UjJsdFdRNGYzZVRXcVo2VGNTXzlvLWJVRW56TWZqSFFUdzcyN1J6elZOUnBLMV90Y28tYzhEbF9rNFRqYVc1MHBuN01KR19SWUt3?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVZYUmpfN0E0Q2psS2duYmFELXYxbE9wMXZjY1RWMVBYSVF3d0RwMXhLTnRpSU5PUlVBWG9lTnZ2LVJyWGkteU5PSzkyb3R3Q2stQl82S2FOZW01N0Nvb2Ruckh0UjJsdFdRNGYzZVRXcVo2VGNTXzlvLWJVRW56TWZqSFFUdzcyN1J6elZOUnBLMV90Y28tYzhEbF9rNFRqYVc1MHBuN01KR19SWUt3?oc=5\" target=\"_blank\">Accenture and Jio to Establish New Business for Autonomous Enterprise Operations Worldwide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://hrtoday.in/</font>",
+   "author": "https://hrtoday.in/",
+   "published_at": "2026-12-05T20:16:06Z",
+   "fetched_at": "2026-12-06T15:15:05.618661Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "https://hrtoday.in/",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:de1c5d844e56415f",
+   "source_type": "google_news",
+   "title": "Accenture (ACN) Crashed 18% After Earnings — Is a Forward P/E Below 10 a Buying Opportunity? - TradingKey",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkNPREZjWTdrcXBJWEg4dmJyUUdzZHVob3UweEJZLUpDX1VKQ25DS0JJbG9MZjlkVmh3MnNaUWtKaDVZcGE3UTM2UGRpRXVJSFRNaXc4OHROWjluQzE0Ull3VDA5R1g4dW5HUmdhLVdTdmM0UkhWU1MxT0NQZmYySnhXQjEtYTNHS0NEM1lXVHBJUU1jT1Q4dTR4ZDJya1hta1FiQVdHM2xiUVluUjBOUjBtMk41ektsc3lMTUlSSzQ3Qmx2bjNvQlphemtIaTl6b2M4b0p6bzhKREtT?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkNPREZjWTdrcXBJWEg4dmJyUUdzZHVob3UweEJZLUpDX1VKQ25DS0JJbG9MZjlkVmh3MnNaUWtKaDVZcGE3UTM2UGRpRXVJSFRNaXc4OHROWjluQzE0Ull3VDA5R1g4dW5HUmdhLVdTdmM0UkhWU1MxT0NQZmYySnhXQjEtYTNHS0NEM1lXVHBJUU1jT1Q4dTR4ZDJya1hta1FiQVdHM2xiUVluUjBOUjBtMk41ektsc3lMTUlSSzQ3Qmx2bjNvQlphemtIaTl6b2M4b0p6bzhKREtT?oc=5\" target=\"_blank\">Accenture (ACN) Crashed 18% After Earnings — Is a Forward P/E Below 10 a Buying Opportunity?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingKey</font>",
+   "author": "TradingKey",
+   "published_at": "2026-12-05T18:51:13Z",
+   "fetched_at": "2026-12-06T15:15:05.618676Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "TradingKey",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:0dfc78c45afc5b49",
+   "source_type": "google_news",
+   "title": "Narayana Murthy urges IT firms to reskill staff, continue hiring freshers - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOanRXeHU0ZFN3NnB5UEhpNV9Va09Qa1MxcnIyT1VndHBLNjh5ZDBwWFpiMjFUUnQxVlBlVEhmLVN2bGRHUU0tTnRKUkQ1LUdXZi1fcVFEWDZFNUpfNTF4NkdLU1BoUnlDM2ZJS0hsdTkxbllGRmE4Q0c5LTJXWWE0eEt5NjltSE1vdkYzbFIzS2RPX2JIZExFVVpJUUNPTEFDQUhtY0t6aXJ2VHlFa2U0WDNOTVl1YWR2OGFMZm02S3FyR2Ixb1kwNUVoQnFsa3BudU94cE4tbkhiMGlWbE9oVtIB4AFBVV95cUxOanRXeHU0ZFN3NnB5UEhpNV9Va09Qa1MxcnIyT1VndHBLNjh5ZDBwWFpiMjFUUnQxVlBlVEhmLVN2bGRHUU0tTnRKUkQ1LUdXZi1fcVFEWDZFNUpfNTF4NkdLU1BoUnlDM2ZJS0hsdTkxbllGRmE4Q0c5LTJXWWE0eEt5NjltSE1vdkYzbFIzS2RPX2JIZExFVVpJUUNPTEFDQUhtY0t6aXJ2VHlFa2U0WDNOTVl1YWR2OGFMZm02S3FyR2Ixb1kwNUVoQnFsa3BudU94cE4tbkhiMGlWbE9oVg?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOanRXeHU0ZFN3NnB5UEhpNV9Va09Qa1MxcnIyT1VndHBLNjh5ZDBwWFpiMjFUUnQxVlBlVEhmLVN2bGRHUU0tTnRKUkQ1LUdXZi1fcVFEWDZFNUpfNTF4NkdLU1BoUnlDM2ZJS0hsdTkxbllGRmE4Q0c5LTJXWWE0eEt5NjltSE1vdkYzbFIzS2RPX2JIZExFVVpJUUNPTEFDQUhtY0t6aXJ2VHlFa2U0WDNOTVl1YWR2OGFMZm02S3FyR2Ixb1kwNUVoQnFsa3BudU94cE4tbkhiMGlWbE9oVtIB4AFBVV95cUxOanRXeHU0ZFN3NnB5UEhpNV9Va09Qa1MxcnIyT1VndHBLNjh5ZDBwWFpiMjFUUnQxVlBlVEhmLVN2bGRHUU0tTnRKUkQ1LUdXZi1fcVFEWDZFNUpfNTF4NkdLU1BoUnlDM2ZJS0hsdTkxbllGRmE4Q0c5LTJXWWE0eEt5NjltSE1vdkYzbFIzS2RPX2JIZExFVVpJUUNPTEFDQUhtY0t6aXJ2VHlFa2U0WDNOTVl1YWR2OGFMZm02S3FyR2Ixb1kwNUVoQnFsa3BudU94cE4tbkhiMGlWbE9oVg?oc=5\" target=\"_blank\">Narayana Murthy urges IT firms to reskill staff, continue hiring freshers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
+   "author": "Business Standard",
+   "published_at": "2026-12-06T07:39:24Z",
+   "fetched_at": "2026-12-06T15:15:05.618694Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Business Standard",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:41c0a3939df2a7b5",
+   "source_type": "google_news",
+   "title": "Telangana eyes global investments with 13 policies, 51 industrial parks - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOVYxeWpOSU5KVGxjZHZCdl9jRFhfc0did2VpWXBaQnhTaXFqd3VGN0Q2OXFuMEwyeVJEaG1NQ2RZWGI3OXRTQTBCMzFGRFJuRnFzUmI1bDBJQ0pOV3RzZ05FVmhwdUNaOWlIYmxTaVBucVdpQTlLa1Q2S2lIWkdJbU9OcUd5UnBlSFFmTWprVHRCS0tJQmVjeFp6Mjh2OEVfYmF2RUR4dkpXanFxY2h4cHdaWDFJQ1ZFT25MRU0yZnhITkowR2N2QTZNbmdUNF9mR0RB0gHYAUFVX3lxTE5ReDRkNXRxSnAwcEVzRWJRZ2hkR1BBcWFwWFg3VG96NzJ4QUl4eDNCYjFUTlQtdUVwZ1pvZ3oxb3k5NzBTMEdReTVaNmljdUVZaGJ0bFBQcThBWU5GOU5GY1FqVTVoNjBCYVA3TlAxdmwzeDc1UVZzbFl1QXd4ZktUbmFDckxWVERNVzV0VWtQbS15WmNBY2ppVEhhRlRSSE14MGFoaV9OSHZzMW4xdG5PQU9EbTJuRl9oR2dLdVd0c1dkeEx5dU5nVHhZcUVmclBoWDIwSVN0Ug?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOVYxeWpOSU5KVGxjZHZCdl9jRFhfc0did2VpWXBaQnhTaXFqd3VGN0Q2OXFuMEwyeVJEaG1NQ2RZWGI3OXRTQTBCMzFGRFJuRnFzUmI1bDBJQ0pOV3RzZ05FVmhwdUNaOWlIYmxTaVBucVdpQTlLa1Q2S2lIWkdJbU9OcUd5UnBlSFFmTWprVHRCS0tJQmVjeFp6Mjh2OEVfYmF2RUR4dkpXanFxY2h4cHdaWDFJQ1ZFT25MRU0yZnhITkowR2N2QTZNbmdUNF9mR0RB0gHYAUFVX3lxTE5ReDRkNXRxSnAwcEVzRWJRZ2hkR1BBcWFwWFg3VG96NzJ4QUl4eDNCYjFUTlQtdUVwZ1pvZ3oxb3k5NzBTMEdReTVaNmljdUVZaGJ0bFBQcThBWU5GOU5GY1FqVTVoNjBCYVA3TlAxdmwzeDc1UVZzbFl1QXd4ZktUbmFDckxWVERNVzV0VWtQbS15WmNBY2ppVEhhRlRSSE14MGFoaV9OSHZzMW4xdG5PQU9EbTJuRl9oR2dLdVd0c1dkeEx5dU5nVHhZcUVmclBoWDIwSVN0Ug?oc=5\" target=\"_blank\">Telangana eyes global investments with 13 policies, 51 industrial parks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
+   "author": "Business Standard",
+   "published_at": "2026-12-06T11:07:35Z",
+   "fetched_at": "2026-12-06T15:15:05.618726Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Business Standard",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:6d062c7a8f0314a7",
+   "source_type": "google_news",
+   "title": "Top 10 IT Stocks In India December 2026: A Comprehensive Guide For Investors - Samco",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdUY1ZWplU3pLTWVtVEYxTTFocDZXZU12bkdvXzk0UWJrMUtYLWFZUTh0Y2VpRmFNMXRaXzNxQ1NjU3VUTVd6ZDJWQUtMTHAyUUs4d0hmVXIyTnpWdWZ4VkZrNzJUeE1jWVJPLXdvVHlQNGxCclFtai1LOVRTTTNrYkFTaFU?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQdUY1ZWplU3pLTWVtVEYxTTFocDZXZU12bkdvXzk0UWJrMUtYLWFZUTh0Y2VpRmFNMXRaXzNxQ1NjU3VUTVd6ZDJWQUtMTHAyUUs4d0hmVXIyTnpWdWZ4VkZrNzJUeE1jWVJPLXdvVHlQNGxCclFtai1LOVRTTTNrYkFTaFU?oc=5\" target=\"_blank\">Top 10 IT Stocks In India December 2026: A Comprehensive Guide For Investors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Samco</font>",
+   "author": "Samco",
+   "published_at": "2026-12-06T06:51:25Z",
+   "fetched_at": "2026-12-06T15:15:05.618756Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Samco",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:c41b84bc53b4da91",
+   "source_type": "google_news",
+   "title": "Reliable Financial Data Can Support a Comparable With a Different Year-End: ITAT Bangalore - TaxGuru",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUFIN2xCVGJmdm9UakJteHZGdXpiN0VRc0VZLUJYVEt6UUdtWnhQNnQ0d2NNdnpjN3FGNE9BVnlqMmxwZDY4UFNrMVhVaHd4dFBGX0o2YVZlOTVza0wtVFZ0UHFjSkZsclN2Uk9KR3NkV1RKNmZOZ04wRXhad2d0bWM5MnV0RkNZdjB3YU9ER212MFdLNzZ4QTI4UTljdw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPWUFIN2xCVGJmdm9UakJteHZGdXpiN0VRc0VZLUJYVEt6UUdtWnhQNnQ0d2NNdnpjN3FGNE9BVnlqMmxwZDY4UFNrMVhVaHd4dFBGX0o2YVZlOTVza0wtVFZ0UHFjSkZsclN2Uk9KR3NkV1RKNmZOZ04wRXhad2d0bWM5MnV0RkNZdjB3YU9ER212MFdLNzZ4QTI4UTljdw?oc=5\" target=\"_blank\">Reliable Financial Data Can Support a Comparable With a Different Year-End: ITAT Bangalore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TaxGuru</font>",
+   "author": "TaxGuru",
+   "published_at": "2026-12-06T10:38:37Z",
+   "fetched_at": "2026-12-06T15:15:05.618770Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "TaxGuru",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:031f5aa92bfe119f",
+   "source_type": "google_news",
+   "title": "What is insourcing? - FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OWjZqZWZZcU5KcEFsVGJtNlNLLUJkUXRVUnFiTDQ5SlVodFJGZC1LSnFiV3drbUJxNlo1UTFWb0hRSlJ1bFhDLVg0bw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OWjZqZWZZcU5KcEFsVGJtNlNLLUJkUXRVUnFiTDQ5SlVodFJGZC1LSnFiV3drbUJxNlo1UTFWb0hRSlJ1bFhDLVg0bw?oc=5\" target=\"_blank\">What is insourcing?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FourWeekMBA</font>",
+   "author": "FourWeekMBA",
+   "published_at": "2026-12-05T22:50:08Z",
+   "fetched_at": "2026-12-06T15:15:05.618801Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "FourWeekMBA",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:dd2cd2f3857cd08e",
+   "source_type": "google_news",
+   "title": "European Outsourcing Deals Lead as US Signings Slow - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1BmT3FsenZJby1ScUxtQzRibHE5T1hHY2NaWFNMOC1pVklIZ194a2xUcGNnS1Vxb1FwWnBMeVBHOGZqSnJtYWFmWFAwMWdyV1dUX3ZUcDgtc2xQYU84eU9RM0FScEhEaVNvQUowcUFsZl9lVDlDVXVuVWNEN0pNandIQ3k4Mlh5eEE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1BmT3FsenZJby1ScUxtQzRibHE5T1hHY2NaWFNMOC1pVklIZ194a2xUcGNnS1Vxb1FwWnBMeVBHOGZqSnJtYWFmWFAwMWdyV1dUX3ZUcDgtc2xQYU84eU9RM0FScEhEaVNvQUowcUFsZl9lVDlDVXVuVWNEN0pNandIQ3k4Mlh5eEE?oc=5\" target=\"_blank\">European Outsourcing Deals Lead as US Signings Slow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wisevoter</font>",
+   "author": "Wisevoter",
+   "published_at": "2026-12-06T14:43:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618816Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Wisevoter",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:b9d93409b3798f68",
+   "source_type": "google_news",
+   "title": "Jio Accenture AI Venture: $480M JV for Enterprise AI - theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVJWbU9NVGdxS1JNTnpTOW9lVV94RzU5WUdUdmdieXpuZ01qYWJ3SzNpOENmSHZoSUlqemFWWTFSY3VJemRKRkhrYUg5NE82MXZ3Tk1ydHhTTHBiR240TkRWOW1XdUYxS1lyNzVfc1JTMzBTeVNEUjFIUXphLW1wVm5pM0Y3VmxkZm52cGQ3MGdqYzA5akFfZlNnWVM?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVJWbU9NVGdxS1JNTnpTOW9lVV94RzU5WUdUdmdieXpuZ01qYWJ3SzNpOENmSHZoSUlqemFWWTFSY3VJemRKRkhrYUg5NE82MXZ3Tk1ydHhTTHBiR240TkRWOW1XdUYxS1lyNzVfc1JTMzBTeVNEUjFIUXphLW1wVm5pM0Y3VmxkZm52cGQ3MGdqYzA5akFfZlNnWVM?oc=5\" target=\"_blank\">Jio Accenture AI Venture: $480M JV for Enterprise AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">theopenpress.in</font>",
+   "author": "theopenpress.in",
+   "published_at": "2026-12-06T14:33:15Z",
+   "fetched_at": "2026-12-06T15:15:05.618830Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "theopenpress.in",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:6d299f1d3ffa9ff3",
+   "source_type": "google_news",
+   "title": "How New DEA Telemedicine Prescribing Rules Could Shape the Future of the Psychiatric Care in 2027 - Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEFaZUUtUzUzRFloNng0ZlVVTGpHLWlFbkNra0gzOG1YZkx3c0xlUFJLYll6LXN3ZGJnYTU1SEZyTG9WRTJnMlAwRURiUmUtTjd2Rnllczk1Vk44U2FQMkp5bUI3dFlUSGI2V3QtdER4LVBaOHRCTXhDeUZUd1MxeFZSeXpkVU5CdFpJZnBFZkJlanVaQlBnSFZfTnlfa1RfQUo4RDFqaEo4TC13NjcwMEYxNzEtSm1Wam42N29wT1JJS1ZXNnJBMzZlMEZtOHpmMnJpNWg3aEhEeTQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEFaZUUtUzUzRFloNng0ZlVVTGpHLWlFbkNra0gzOG1YZkx3c0xlUFJLYll6LXN3ZGJnYTU1SEZyTG9WRTJnMlAwRURiUmUtTjd2Rnllczk1Vk44U2FQMkp5bUI3dFlUSGI2V3QtdER4LVBaOHRCTXhDeUZUd1MxeFZSeXpkVU5CdFpJZnBFZkJlanVaQlBnSFZfTnlfa1RfQUo4RDFqaEo4TC13NjcwMEYxNzEtSm1Wam42N29wT1JJS1ZXNnJBMzZlMEZtOHpmMnJpNWg3aEhEeTQ?oc=5\" target=\"_blank\">How New DEA Telemedicine Prescribing Rules Could Shape the Future of the Psychiatric Care in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Big News Network.com</font>",
+   "author": "Big News Network.com",
+   "published_at": "2026-12-05T18:30:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618846Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Big News Network.com",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:4eedfc0fa70d2574",
+   "source_type": "google_news",
+   "title": "AI Dark Age Warning: Infosys Cofounder Gopalakrishnan Says Internet Outages Could Become Daily - theopenpress.in",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE5UV0VVdE5nRUEwQlpZcFJhSHc2Y01meVJrSDlGaXNWTDFkTzBQTlg1Rkd5emZ2ODh6S0VRZlVmbW5UY2p0SF9JMHltaW1DTU9FMExISHZwRkR6dFZqRlZGcnd2N2ViTmFqazJhakoxUkRZUEN3YWdGSjdMenhuMnlWTVRUcnNxUTJvTG1DM0oyRVRjNG54Rg?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE5UV0VVdE5nRUEwQlpZcFJhSHc2Y01meVJrSDlGaXNWTDFkTzBQTlg1Rkd5emZ2ODh6S0VRZlVmbW5UY2p0SF9JMHltaW1DTU9FMExISHZwRkR6dFZqRlZGcnd2N2ViTmFqazJhakoxUkRZUEN3YWdGSjdMenhuMnlWTVRUcnNxUTJvTG1DM0oyRVRjNG54Rg?oc=5\" target=\"_blank\">AI Dark Age Warning: Infosys Cofounder Gopalakrishnan Says Internet Outages Could Become Daily</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">theopenpress.in</font>",
+   "author": "theopenpress.in",
+   "published_at": "2026-12-06T01:02:51Z",
+   "fetched_at": "2026-12-06T15:15:05.618860Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "theopenpress.in",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:fd5ae80821b3d4d1",
+   "source_type": "google_news",
+   "title": "Who Does the Work Now: What Usage Data Shows About People and AI Agents in the Office - BBN Times",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObTQzZVhMZU9kMG9TQjlla2NmWlRpT0FYS191bndJTUdRaTVJSGs3Mk1COURJc0gyamhaVFdGVU1lS3dNWHpRMkFxdXNuNVdXSmZyTGcyZDBBUXpjajZQcjdFbVBfTWFBYWpNRzlodEQ4eXNyekdzOFVXYkd5ZHAxRUxnVmZwMDY5NDhuc3UyLTdJRmlLNUNJa0EzYU5ESDFKM0kzUVNicWJlbUZvVHdoanNOR2swYktjTlNtYw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxObTQzZVhMZU9kMG9TQjlla2NmWlRpT0FYS191bndJTUdRaTVJSGs3Mk1COURJc0gyamhaVFdGVU1lS3dNWHpRMkFxdXNuNVdXSmZyTGcyZDBBUXpjajZQcjdFbVBfTWFBYWpNRzlodEQ4eXNyekdzOFVXYkd5ZHAxRUxnVmZwMDY5NDhuc3UyLTdJRmlLNUNJa0EzYU5ESDFKM0kzUVNicWJlbUZvVHdoanNOR2swYktjTlNtYw?oc=5\" target=\"_blank\">Who Does the Work Now: What Usage Data Shows About People and AI Agents in the Office</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBN Times</font>",
+   "author": "BBN Times",
+   "published_at": "2026-12-05T22:59:51Z",
+   "fetched_at": "2026-12-06T15:15:05.618875Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "BBN Times",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:ac42e52c6e5568c1",
+   "source_type": "google_news",
+   "title": "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry - Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM1dIdFJUajRXenZhdGhSS0lHY25IcGNxRG5TRGlLVnZ3bEE5b1BTVTE4Mk9pQWlyMC1RUF9ZNW01VVZpeVBSSlQzcjZ1UWpVYWNnLXlZNmtIbUxLQnJ4YU9tWE44bldHbktkZW01TDN1aWx3S0h1MWxqUjIxOHptS2kybWwxeE1JUE9qZFVUU01EbVVEMFh0Z1hIMUFHOHRCVDA0cS16dWdCcjlHZVhiMDlqai1YNjJzbXV5eU9FdHMxc0hkX1kzUVpMRFI3NWtPejBFRFg0WjlBV1JEU041Wk50SENuOTdzazFV0gHwAUFVX3lxTE9GX1B3QXBiQTFueUphRmtZZEdCVThINVdzTUFMRHdkdTU1cUR3QUdLRjBud0l2MUhXYXR0dWdNZ2RWTTVjRHdTYXlvVGJ0bC0xRWpMOE5mZ3FmTVdaeV9WZ0ZuMmQwYzZxUXhOMndxWmtFeVZWUVNadTZkZWNjMm5IUXJYSm45bVdJSGk2N1lMQ3FQa1h6M3F6ZlN5Z2dVTlk3cHNNVURFV2FYQ1JPSUdxT3dLQUZsakw0ZTdlVTE0MjZSRDVaZ0VlN3liY0hSNjJ3REhSSU9Ud280TERyb1ZZX1VONGMzUHlCa1NKUF9WWQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM1dIdFJUajRXenZhdGhSS0lHY25IcGNxRG5TRGlLVnZ3bEE5b1BTVTE4Mk9pQWlyMC1RUF9ZNW01VVZpeVBSSlQzcjZ1UWpVYWNnLXlZNmtIbUxLQnJ4YU9tWE44bldHbktkZW01TDN1aWx3S0h1MWxqUjIxOHptS2kybWwxeE1JUE9qZFVUU01EbVVEMFh0Z1hIMUFHOHRCVDA0cS16dWdCcjlHZVhiMDlqai1YNjJzbXV5eU9FdHMxc0hkX1kzUVpMRFI3NWtPejBFRFg0WjlBV1JEU041Wk50SENuOTdzazFV0gHwAUFVX3lxTE9GX1B3QXBiQTFueUphRmtZZEdCVThINVdzTUFMRHdkdTU1cUR3QUdLRjBud0l2MUhXYXR0dWdNZ2RWTTVjRHdTYXlvVGJ0bC0xRWpMOE5mZ3FmTVdaeV9WZ0ZuMmQwYzZxUXhOMndxWmtFeVZWUVNadTZkZWNjMm5IUXJYSm45bVdJSGk2N1lMQ3FQa1h6M3F6ZlN5Z2dVTlk3cHNNVURFV2FYQ1JPSUdxT3dLQUZsakw0ZTdlVTE0MjZSRDVaZ0VlN3liY0hSNjJ3REhSSU9Ud280TERyb1ZZX1VONGMzUHlCa1NKUF9WWQ?oc=5\" target=\"_blank\">‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Livemint</font>",
+   "author": "Livemint",
+   "published_at": "2026-12-06T11:58:38Z",
+   "fetched_at": "2026-12-06T15:15:05.618892Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Livemint",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:7c4873bff02fb8ef",
+   "source_type": "google_news",
+   "title": "Infosys co-founder warns of AI-driven internet outages - News Karnataka",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEhKVS1PUExGdUJkT2NWb1lJRFMzc0cwMmZ2V1piRWt6OG9wY29YR2dhWW01NmticmtZQ1p6RlNvUklWWGxzNjJQYTFFd25tUVdpeHhFcmp6bXZJS19pdEMyZzlEMmc2ajJpYjdEd1BMMFBIc0Y5WnJHV2czZ0Q5WmRLdzJFNXU3NFhIRF9RQmN2LTM3YU5vTzhlajNRNWtsaXc?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEhKVS1PUExGdUJkT2NWb1lJRFMzc0cwMmZ2V1piRWt6OG9wY29YR2dhWW01NmticmtZQ1p6RlNvUklWWGxzNjJQYTFFd25tUVdpeHhFcmp6bXZJS19pdEMyZzlEMmc2ajJpYjdEd1BMMFBIc0Y5WnJHV2czZ0Q5WmRLdzJFNXU3NFhIRF9RQmN2LTM3YU5vTzhlajNRNWtsaXc?oc=5\" target=\"_blank\">Infosys co-founder warns of AI-driven internet outages</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News Karnataka</font>",
+   "author": "News Karnataka",
+   "published_at": "2026-12-06T05:14:36Z",
+   "fetched_at": "2026-12-06T15:15:05.618906Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "News Karnataka",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:a4026aff243add02",
+   "source_type": "google_news",
+   "title": "We need to turn AI from a job eliminator into a job creator: Narayana Murthy - The Hans India",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFFKSVVvamlOVnFYaE05dlNnREl6Z19YNmtwTWFzZFNRbldzVEdUbEEyQlQ5OUVPZU1yUkttbTdOQ0VXaDRLdEU1ZGxPM1ZYZF82X2lNUDk0M1dWY2RQZ1Jacm9xazluZmZRMXVDNTQwRkViMC1Sb2Ztek90V2dWN0F6N2VuRlRicjNKbFREckxwMEJpU1loT1E4LVpsQlVEdHA1eU55Uy1maGdsNF9zMWMyRnVaLTRLOWZhRkZ1MnVTakXSAcMBQVVfeXFMT2RRSklVb2ppTlZxWGhNOXZTZ0RJemdfWDZrcE1hc2RTUW5Xc1RHVGxBMkJUOTlFT2VNclJLbW03TkNFV2g0S3RFNWRsTzNWWGRfNl9pTVA5NDNXVmNkUGdSWnJvcWs5bmZmUTF1QzU0MEZFYjAtUm9mbXpPdFdnVjdBejdlbkZUYnIzSmxURHJMcDBCaVNZaE9ROC1abEJVRHRwNXlOeVMtZmhnbDRfczFjMkZ1Wi00SzlmYUZGdTJ1U2pF?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFFKSVVvamlOVnFYaE05dlNnREl6Z19YNmtwTWFzZFNRbldzVEdUbEEyQlQ5OUVPZU1yUkttbTdOQ0VXaDRLdEU1ZGxPM1ZYZF82X2lNUDk0M1dWY2RQZ1Jacm9xazluZmZRMXVDNTQwRkViMC1Sb2Ztek90V2dWN0F6N2VuRlRicjNKbFREckxwMEJpU1loT1E4LVpsQlVEdHA1eU55Uy1maGdsNF9zMWMyRnVaLTRLOWZhRkZ1MnVTakXSAcMBQVVfeXFMT2RRSklVb2ppTlZxWGhNOXZTZ0RJemdfWDZrcE1hc2RTUW5Xc1RHVGxBMkJUOTlFT2VNclJLbW03TkNFV2g0S3RFNWRsTzNWWGRfNl9pTVA5NDNXVmNkUGdSWnJvcWs5bmZmUTF1QzU0MEZFYjAtUm9mbXpPdFdnVjdBejdlbkZUYnIzSmxURHJMcDBCaVNZaE9ROC1abEJVRHRwNXlOeVMtZmhnbDRfczFjMkZ1Wi00SzlmYUZGdTJ1U2pF?oc=5\" target=\"_blank\">We need to turn AI from a job eliminator into a job creator: Narayana Murthy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hans India</font>",
+   "author": "The Hans India",
+   "published_at": "2026-12-06T08:06:02Z",
+   "fetched_at": "2026-12-06T15:15:05.618923Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "The Hans India",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:c20b8d7ea808a4ea",
+   "source_type": "google_news",
+   "title": "3 lesser-known flexi-cap funds beat HDFC and Parag Parikh in 2026 so far. One gained 16.9% - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEZEQl8yYU5qSENBWlhLYlFnS29NLW93T00waUtwdkJiT1BTV0FDOGQydzU5dElZME5sYWE2VWQwZ3luZ0VXaWZ4RVZXS3NyNHg2dFpSbjRZcGg0cDRvUVVUMUJmU1gyd0t3Qk85REdtTjVGZzgzdDRLeGlscF9jZ1NmZkdTSUpYVmFLZmh1N3p3UVFRQ1liVFJCVG9FM3FFMzN3Ykh4aXh4aXFweXVOYzdjMmZRVVhiY25xMkNIZFRZZFZrM0U4M05RQVFhMEQyWVJFQU4wY2NzNGlM0gHjAUFVX3lxTFAwdnd0eUNBbHpjZUE5RWlPN3FGT0pNWXMxMmk4WDI1MDZfblFTN002RTNna3dmSTUtejZjSTF3VGE0SlY0cks1czNGZzJUVUpnRnNpanN6RUNIMk40eFNheWZlRjNCS05VTk5sTkxHYXBNaU50LUpfS3p3WFZVT0l6S3lEYl9haERta09kMGx3Y2JncEZGdm56d2dJeGxQQUpLdDdjNWxnNFZ5LVpPaHA4RFo4dFA3RWJ4ZTg3NEdrZDBfcl9vdlFOMThMNldla2JzaEY5UEQyOFhERGR4M0pxUlFR?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEZEQl8yYU5qSENBWlhLYlFnS29NLW93T00waUtwdkJiT1BTV0FDOGQydzU5dElZME5sYWE2VWQwZ3luZ0VXaWZ4RVZXS3NyNHg2dFpSbjRZcGg0cDRvUVVUMUJmU1gyd0t3Qk85REdtTjVGZzgzdDRLeGlscF9jZ1NmZkdTSUpYVmFLZmh1N3p3UVFRQ1liVFJCVG9FM3FFMzN3Ykh4aXh4aXFweXVOYzdjMmZRVVhiY25xMkNIZFRZZFZrM0U4M05RQVFhMEQyWVJFQU4wY2NzNGlM0gHjAUFVX3lxTFAwdnd0eUNBbHpjZUE5RWlPN3FGT0pNWXMxMmk4WDI1MDZfblFTN002RTNna3dmSTUtejZjSTF3VGE0SlY0cks1czNGZzJUVUpnRnNpanN6RUNIMk40eFNheWZlRjNCS05VTk5sTkxHYXBNaU50LUpfS3p3WFZVT0l6S3lEYl9haERta09kMGx3Y2JncEZGdm56d2dJeGxQQUpLdDdjNWxnNFZ5LVpPaHA4RFo4dFA3RWJ4ZTg3NEdrZDBfcl9vdlFOMThMNldla2JzaEY5UEQyOFhERGR4M0pxUlFR?oc=5\" target=\"_blank\">3 lesser-known flexi-cap funds beat HDFC and Parag Parikh in 2026 so far. One gained 16.9%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Financial Express</font>",
+   "author": "The Financial Express",
+   "published_at": "2026-12-06T00:00:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618940Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "The Financial Express",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:9a5633aaae1f91d1",
+   "source_type": "google_news",
+   "title": "Britain Brings in Private Companies to Search for Russian Submarines ᐉ News from Fakti.bg - World - Fakti.bg",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckFLelpvWm9OYk5oeW5VRG5rcVJnTGtHSzdJTDhKeWVkNW1tNk1lOU5EMGdhYWprZks3akhCRHJmM2JBb0wtTmFkVEVFZ0tYNHp3MjBIWUlBYzhSNG1aMXAwMHhxUGh5bHFPOHIySnhwYnJLd19RdmcwQTVocEtiUkhJRjFLV21TdEVtdFppc2E4WHhyZWV5Wm1YQWFjeUtHQXVlUHVDUno1UQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckFLelpvWm9OYk5oeW5VRG5rcVJnTGtHSzdJTDhKeWVkNW1tNk1lOU5EMGdhYWprZks3akhCRHJmM2JBb0wtTmFkVEVFZ0tYNHp3MjBIWUlBYzhSNG1aMXAwMHhxUGh5bHFPOHIySnhwYnJLd19RdmcwQTVocEtiUkhJRjFLV21TdEVtdFppc2E4WHhyZWV5Wm1YQWFjeUtHQXVlUHVDUno1UQ?oc=5\" target=\"_blank\">Britain Brings in Private Companies to Search for Russian Submarines ᐉ News from Fakti.bg - World</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fakti.bg</font>",
+   "author": "Fakti.bg",
+   "published_at": "2026-12-06T06:00:00Z",
+   "fetched_at": "2026-12-06T15:15:05.618955Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "Fakti.bg",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:eead44ba4e276782",
+   "source_type": "google_news",
+   "title": "VFS Global Accused of Forcing Paid Add-Ons on Vulnerable Applicants - TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUhhVDZyMTZpUi1EdjRtRk9KSGtvdTBHZGdKT3c4aUhOd2FjQXQ1dlp2YmJUa2tBbEIzTXZtNDBGZk1NaHF3UzNOT1RhUWFLdEIweFBnU3E2V0YzMWY0WjgxdjlrX0szcE9FVVNTaWJHSXJVTnNMelI3bGFZUDBzWGhRd2tHbFIyZ2dDc3h4YmlCUVlXRnpUcA?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUhhVDZyMTZpUi1EdjRtRk9KSGtvdTBHZGdKT3c4aUhOd2FjQXQ1dlp2YmJUa2tBbEIzTXZtNDBGZk1NaHF3UzNOT1RhUWFLdEIweFBnU3E2V0YzMWY0WjgxdjlrX0szcE9FVVNTaWJHSXJVTnNMelI3bGFZUDBzWGhRd2tHbFIyZ2dDc3h4YmlCUVlXRnpUcA?oc=5\" target=\"_blank\">VFS Global Accused of Forcing Paid Add-Ons on Vulnerable Applicants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechJuice</font>",
+   "author": "TechJuice",
+   "published_at": "2026-12-05T15:39:24Z",
+   "fetched_at": "2026-12-06T15:15:05.618969Z",
+   "metadata": {
+    "gn_query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+    "source_name": "TechJuice",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  }
+ ]
+}

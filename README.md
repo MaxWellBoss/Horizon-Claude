@@ -19,10 +19,10 @@ The AI part runs on a Claude subscription instead of an API key.
   for each topic in `config/trends.json`; the Monday digest run turns it into
   a Trends brief (see `DEEP_DIVE.md`).
 - **Deep dive on request:** ask Claude "розбір: <topic>" (it runs the
-  *Horizon deep dive* scheduled task), or in GitHub run *Actions → Trends and
+  *Horizon deep dive* scheduled task right away), or in GitHub run *Actions → Trends and
   deep dives → Run workflow* with a topic (then it comes with the next daily digest).
 - Extra free sources (DripStack, dev.to) are switched on in `scripts/run_l30.sh` (`INCLUDE_SOURCES`).
-- **Telegram bot:** send `/deep <topic>` to the bot. `telegram-bot.yml` checks it every 5 min, collects 30 days of data, and the hourly *Horizon deep dive* task writes the brief.
+- **Telegram bot:** send `/deep <topic>` to the bot. `telegram-bot.yml` checks it every 5 min, collects 30 days of data, and the next morning digest run writes the brief.
 - Optional keys as secrets: `BRAVE_API_KEY`, `SCRAPECREATORS_API_KEY`.
 
 ## Change things

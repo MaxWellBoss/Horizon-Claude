@@ -32,7 +32,8 @@ HELP = (
     "/deep <тема>\n"
     "наприклад: /deep spec-driven development\n\n"
     "Пиши тему англійською: так соцмережі шукаються краще.\n"
-    "Дані збираються за 5–15 хв, бриф приходить протягом години."
+    "Дані збираються за 5–15 хв, бриф приходить з ранковим дайджестом (~10:30).\n"
+    "Терміново? Попроси Claude в чаті: «розбір: <тема>»."
 )
 
 
@@ -100,14 +101,14 @@ def main():
             done = Path(f"docs/deep/{existing}.md").exists()
             reply(
                 f"Дані на цю тему вже є ({existing[:10]}), збирати ще раз не буду.\n"
-                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде протягом години.")
+                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде з ранковим дайджестом (~10:30).")
             )
             continue
         name = f"{today}-{slug}"
         Path("requests").mkdir(exist_ok=True)
         Path(f"requests/{name}.txt").write_text(topic + "\n", encoding="utf-8")
         new.append(name)
-        reply(f"Прийнято: {topic}\nЗбираю дані за 30 днів (5–15 хв), бриф прийде протягом години.")
+        reply(f"Прийнято: {topic}\nЗбираю дані за 30 днів (5–15 хв), бриф прийде з ранковим дайджестом (~10:30).")
         time.sleep(1)
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(str(offset))

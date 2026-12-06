@@ -90,7 +90,7 @@ AI / LLM / агенти
 • Title — one short sentence. url
 ...
 
-Повна версія: https://maxwellboss.github.io/horizon-claude/digests/DAY.html
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/DAY.html
 ```
 
 ## 6. Publish

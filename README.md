@@ -13,6 +13,16 @@ The AI part runs on a Claude subscription instead of an API key.
    and emails the digest.
 3. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram text.
 
+## last30days: weekly Trends and deep dives
+
+- **Monday 06:30 UTC** `trends.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)
+  for each topic in `config/trends.json`; the Monday digest run turns it into
+  a Trends brief (see `DEEP_DIVE.md`).
+- **Deep dive on request:** ask Claude "розбір: <topic>" (it runs the
+  *Horizon deep dive* scheduled task), or in GitHub run *Actions → Trends and
+  deep dives → Run workflow* with a topic (then it comes with the next daily digest).
+- Optional keys as secrets: `BRAVE_API_KEY`, `SCRAPECREATORS_API_KEY`.
+
 ## Change things
 
 - Sources: `config/config.json` (`sources`).

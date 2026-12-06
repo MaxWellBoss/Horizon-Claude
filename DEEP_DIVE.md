@@ -1,0 +1,93 @@
+# last30days briefs: weekly Trends and deep dives
+
+The data comes from [last30days](https://github.com/mvanhorn/last30days-skill),
+run by `.github/workflows/trends.yml`. Each JSON file has:
+
+- `query`, `window_days`, `generated_at`
+- `results`: items with `source`, `title`, `url`, `summary`, `published_at`,
+  `engagement` (upvotes, likes, views, comments…), `relevance_score`, `cluster`
+- `clusters`: groups of results about the same story, with `engagement_total`
+  and `sources`
+- `source_status`: which sources worked (`ok`, `no-results`, errors)
+
+What this adds to the daily digest: not "what was announced", but **what people
+actually discuss and how strongly** (engagement, several platforms at once,
+prediction markets).
+
+## How to write a brief (in Ukrainian)
+
+1. Rank clusters by engagement and by how many different sources mention them.
+   A story seen on 3+ platforms beats one viral post.
+2. Write 4–7 findings. Each finding:
+   - `### Short title`
+   - 2–4 sentences: what people discuss, the main positions or disagreement,
+     concrete numbers (versions, prices, percentages, Polymarket odds).
+   - `*Сигнал:* source names with engagement, e.g. "HN 640 балів, GitHub 3.2k ⭐, YouTube 210k переглядів"`
+   - 1–3 links to the strongest sources.
+3. Add `**Що це означає:**` — 2–3 sentences for someone who leads AI and data
+   services in an IT services company: risks, opportunities, what to watch.
+   Only conclusions the data supports.
+4. Mark opinions as opinions. Do not invent numbers. If engagement is low or
+   only one source worked, say the signal is weak.
+5. Keep product, company and technical names in English.
+6. End with: `*Джерела, що спрацювали: …*` (from `source_status`).
+
+If a JSON file is missing or has fewer than 5 results, run 2–3 WebSearch
+queries on the topic for the last 30 days instead, and say so in the brief.
+
+## Weekly Trends (Monday)
+
+Input: all files in `raw/trends/<ISO week>/` (e.g. `raw/trends/2026-W50/`).
+Topics and sections are in `config/trends.json`.
+
+Output `docs/trends/<ISO week>.md`:
+
+```
+---
+title: "Тренди тижня — <ISO week>"
+---
+
+# Тренди тижня — DD.MM–DD.MM.YYYY
+
+**Головне:** 3–5 bullets across all sections.
+
+## <section>
+(2–4 findings per section, format above)
+```
+
+Telegram: `telegram/<DAY>-trends.txt`, plain text, max ~3500 characters,
+top 1–2 findings per section, one line each, plus the link
+`https://maxwellboss.github.io/Horizon-Claude/trends/<ISO week>.html`.
+
+Email subject: `Horizon — тренди тижня <ISO week>`.
+
+Add a line at the top of the `## Тренди тижня` list in `docs/index.md`.
+
+## Deep dive (on request)
+
+Input: `raw/deep/<name>.json`; the topic is in `requests/<name>.txt`.
+
+Output `docs/deep/<name>.md`:
+
+```
+---
+title: "Розбір: <topic>"
+---
+
+# Розбір: <topic>
+
+*Останні N днів · згенеровано DD.MM.YYYY*
+
+**Коротко:** 3–5 bullets.
+
+(4–7 findings, format above)
+
+**Що це означає:** …
+```
+
+Telegram: `telegram/<name>.txt` — "Розбір: <topic>", the short bullets,
+and the link `https://maxwellboss.github.io/Horizon-Claude/deep/<name>.html`.
+
+Email subject: `Horizon — розбір: <topic>`.
+
+Add a line at the top of the `## Розбори` list in `docs/index.md`.

@@ -74,7 +74,7 @@ title: "Horizon — DD.MM.YYYY"
 - At the end: `*Зібрано N матеріалів, у дайджесті M.*`
 
 Update `docs/index.md`: add a line `- [DD.MM.YYYY](digests/DAY.html)` at the
-top of the list (newest first). Do not remove older lines.
+top of the `## Випуски` list (newest first). Do not remove older lines.
 
 ## 5. Telegram text
 
@@ -115,7 +115,18 @@ Send the digest with the Gmail tool (`send_message`):
 If the Gmail tool is not available, skip this step and write that in your
 final message.
 
-## 8. Finish
+## 8. last30days briefs (only if there is input)
+
+Follow `DEEP_DIVE.md` for both:
+
+- **Monday:** if `raw/trends/<ISO week>/` exists and `docs/trends/<ISO week>.md`
+  does not, write the weekly Trends brief. Publish and deliver it the same way
+  (commit, push, email) as a separate message.
+- **Any day:** for every `raw/deep/<name>.json` without `docs/deep/<name>.md`,
+  write that deep dive and deliver it.
+
+## 9. Finish
 
 Final message: one line — how many items were collected, how many went into
-the digest, and whether Pages, Telegram and email went out.
+the digest, whether Pages, Telegram and email went out, and which Trends or
+deep dive briefs were made.

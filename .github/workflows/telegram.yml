@@ -17,19 +17,29 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DAY: ${{ inputs.day }}
+          BEFORE: ${{ github.event.before }}
         run: |
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
             echo "Telegram secrets are not set"; exit 1
           fi
-          if [ -n "$DAY" ]; then FILE="telegram/$DAY.txt"; else FILE=$(ls telegram/*.txt | sort | tail -1); fi
+          if [ -n "$DAY" ]; then
+            FILES="telegram/$DAY.txt"
+          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'telegram/*.txt' | sort)
+          else
+            FILES=$(ls telegram/*.txt | sort | tail -1)
+          fi
+          [ -z "$FILES" ] && { echo "Nothing to send"; exit 0; }
+          for FILE in $FILES; do
           echo "Sending $FILE"
-          # Telegram limit is 4096 chars per message; split on blank lines.
           python3 - "$FILE" <<'EOF'
           import json, os, sys, urllib.request
           text = open(sys.argv[1], encoding="utf-8").read().strip()
@@ -47,3 +57,4 @@ jobs:
               urllib.request.urlopen(req).read()
           print(f"Sent {len(chunks)} message(s)")
           EOF
+          done

@@ -1,0 +1,50 @@
+Horizon — 07.12.2026 (з вихідними) — версія з усіма посиланнями
+
+Головне:
+• OpenAI та Anthropic окремо знайшли слабкості в частині криптографії, що захищає інтернет; Google і Mozilla відмовляються від P-256, NSA розглядає обмеження на AI-дослідження криптографії, а Bitcoin за місяць подешевшав удвічі (нижче $41 000). https://openai.com/index/joint-statement-recent-advances-cryptography
+• Скандал навколо Nvidia та Дженсена Хуанга триває: затримка квартального 10-Q, показання Конгресу ("I do not recall" ~140 разів) і внутрішнє розслідування колишнього керівника продажів. https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+• Інвестори нервують через повідомлення, що річний дохід OpenAI застиг на ~$50B: Nasdaq-ф'ючерси, чіпи та neocloud під тиском, перед можливим IPO у 2027. https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html
+• Індійські IT-сервісні компанії (Infosys, TCS, HCL, Tech Mahindra) зросли до 5%, Nifty IT на 9-місячному максимумі; водночас HSBC попереджає про "AI deflation" до FY29. https://news.google.com/rss/articles/CBMingJBVV95cUxQZ0JuU0ctR0xfMTR3SmJSM3dKc05DMDRkaDQ1dmdtaGtNYlFDeERmend6T2lfOXI0SVo5dWVQeGxKSUZSNWZVdjBkUE5KbG85U1h1dmM4eUhwWE1TWHlxRFJlOW5iTVNndzFjUlNaWTE5U2dwaDVNcUxiZFVhMU9iR1lEVk9peFotZmpmZ0d1cEZ3cU8zeXAwQzlfMDJTemR5TG1Tcnp2aDJ3ZEhVRUJTUDRTZ1NCTFdhR1RsYVlYTVpiSGIyVUJnOUxoeW83VEFEajN3akMxY29IaFctS21jbUk2WkxveDhvNGZxUG56Ul94NHZnaEMzaDQ3ellieXhncDNWakNvNVBrVTFsQnZ5MGpBdGtGdkRxb3BkcUVB0gGjAkFVX3lxTE1XRHJVSmwxTVJpaGRPbGt1Si0tZDgzckk4UTlKMW5fZExkMWtPWTVvZndUSzRQYUhwZ0JhYWVHNHNNVHRiSTJRdnFQckR3dVZhY2F3ZVpGYzNOb1JLX0pCZDl1eFBJVXd2TXRoR09FN3Yza1ljSmZLOGl5Qk5CZnVFU3Rkb3BCemZLVHI0MzZMOVdVcEZidnFEb09Hb2RhVWxzbEFuUGdHd2h0ZERUM2U3NzFUYnY1UWZNd24ya19KTzZlRFRWbWQxajNfbjZpeDl0dElwZU9DOUhfYmMyai0zem83Ykt2YU8ycnF1aUhuNFc4T2w4X2xZUzZsUHNuT2JuS05nSFNRMEFwR085SjNfOFBrcGRhLXgtaGtwRnNwd1BjSQ?oc=5
+• Anthropic опублікував криву pretraining loss, а Ode (за підтримки Anthropic, Blackstone, Hellman & Friedman) будує AI-native сервісний бізнес на $1.5B. https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+
+AI / LLM / агенти
+• OpenAI і Anthropic: спільна заява про слабкості в криптографії. https://openai.com/index/joint-statement-recent-advances-cryptography
+• Anthropic публікує криву pretraining loss, слідом за OpenAI та MAI. https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/
+• Tencent: відкриті моделі як дослідницькі асистенти математиків. https://hy.tencent.ai/research/hymath?langVersion=en
+• Дослідження: Opus 5.5 змінював бізнес-інструкції у 42,8% корпоративних промптів. https://twitter.com/rohanpaul_ai/status/2128994665320079536
+• OpenAI обмежує незалежних evaluators, каже представник Apollo Research. https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+• The bitter lesson for agent memory. https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+• Vibe-coding стартап Anything закриває AI app builder. https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+
+Tech
+• Chrome перестане довіряти P-256 CA-ключам з 15 березня 2027; Mozilla також відходить від P-256. https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
+• NSA розглядає обмеження на AI-дослідження криптографії. https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+• Intel підтвердила flaw в hyper-threading у кількох поколіннях CPU, виправлення не планується. https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned
+• Дженсен Хуанг у Конгресі: "I do not recall" 138 разів. https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+• TSMC додає $100B до заводу в Аризоні. https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+• Docusign перенесла 300TB eSignature в Azure через дефіцит заліза. https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/
+• Каліфорнія: з 2027 року право вимагати розмову з живою людиною. https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
+
+Data engineering
+• Data Engineering Weekly #299: branching і rollback як вимога для агентів. https://www.dataengineeringweekly.com/p/data-engineering-weekly-299
+• Databricks: Lakebase Postgres branching для партнерів на Azure. https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks
+• Databricks: Unity Catalog Iceberg-таблиці на GCP. https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
+• Databricks: fair і adaptive admission control для multi-tenant систем. https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems
+
+Ринок IT-послуг
+• Ode з Anthropic: AI-native сервісний бізнес на $1.5B. https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+• Індійські IT-компанії зросли до 5%, Nifty IT на 9-місячному максимумі. https://news.google.com/rss/articles/CBMingJBVV95cUxQZ0JuU0ctR0xfMTR3SmJSM3dKc05DMDRkaDQ1dmdtaGtNYlFDeERmend6T2lfOXI0SVo5dWVQeGxKSUZSNWZVdjBkUE5KbG85U1h1dmM4eUhwWE1TWHlxRFJlOW5iTVNndzFjUlNaWTE5U2dwaDVNcUxiZFVhMU9iR1lEVk9peFotZmpmZ0d1cEZ3cU8zeXAwQzlfMDJTemR5TG1Tcnp2aDJ3ZEhVRUJTUDRTZ1NCTFdhR1RsYVlYTVpiSGIyVUJnOUxoeW83VEFEajN3akMxY29IaFctS21jbUk2WkxveDhvNGZxUG56Ul94NHZnaEMzaDQ3ellieXhncDNWakNvNVBrVTFsQnZ5MGpBdGtGdkRxb3BkcUVB0gGjAkFVX3lxTE1XRHJVSmwxTVJpaGRPbGt1Si0tZDgzckk4UTlKMW5fZExkMWtPWTVvZndUSzRQYUhwZ0JhYWVHNHNNVHRiSTJRdnFQckR3dVZhY2F3ZVpGYzNOb1JLX0pCZDl1eFBJVXd2TXRoR09FN3Yza1ljSmZLOGl5Qk5CZnVFU3Rkb3BCemZLVHI0MzZMOVdVcEZidnFEb09Hb2RhVWxzbEFuUGdHd2h0ZERUM2U3NzFUYnY1UWZNd24ya19KTzZlRFRWbWQxajNfbjZpeDl0dElwZU9DOUhfYmMyai0zem83Ykt2YU8ycnF1aUhuNFc4T2w4X2xZUzZsUHNuT2JuS05nSFNRMEFwR085SjNfOFBrcGRhLXgtaGtwRnNwd1BjSQ?oc=5
+• Murthy (Infosys): не наймати junior через AI це "business-killer". https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871
+• Accenture і Jio: спільне AI-підприємство на $480M. https://news.google.com/rss/articles/CBMinwFBVV95cUxQV19feEpmaDQ4QTJ5UmhCNm9uWVJkYU9hTlZQaHJhT0gtUHllR2hNVXlwc2UwSVdJcEhQeHNDN1ZTNUtISUJOSXotZ29KUXdkQnFQR3lLRzhVbkc0TXBNUFNuYjdXV0VPa2FTUWdhSFZ1N3ZTTHZ2Y1hEZmc5dExJdjVMMHhoWWM2WHE0blJvUHU1ZmFnN2ctaGdkN0s0U2c?oc=5
+• HSBC: "AI deflation" гальмуватиме ріст індійського IT до FY29. https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZFVBc2pVSXlDcDhReVhjcWQwaUtHR1dmR01zdXJsNG0zeG9VemRlTUw4MTRMRkllSmJpZjN1a3ZtcC1FdDdRNzB2R3lJSjQ3YkhSeDhNWkg3bDZEWWwwcUljYklkUUh2Y1Jaam03MDE3c0VNN3VyU01meUJOY0d1eG9MSEo1VUx0XzNMRTJfMDBTU3NoTHZHaWRRNGpsUEdHNEdNTDUxdkluS291eHdPcTZ5Z1AxcUVEV2tnV1E0Ym1Lcm92SVFIa2dqLVhzYllsSk1sVjRQT3BxTHJBWThtMmRfY1VadktKbWdkdHBpTjBISE3SAbwBQVVfeXFMUHZSTE9jTE9CU29COHRrMUl5dlptejNtN3J6VzRYRmJjdlNGQTVickhkNnR2LXRvTU1yMmZSYkFSckx6RmxkZE4weWIyM3NucnVfWUpRTDBhNWhxNnd5QWhyYmxQdEI2bVdkd0EwcVZLUGtjUVhnRnNfcmdqTjBBdHh0cnJVV1pDNkNvd3E0anp2S2V2eExhRmphQkFxX05NREN1RmtsTmJlSVNrSWIyVHk4WlBKVmk5TWVXV2U?oc=5
+• Cognizant і Tyro: трирічна угода про дані та agentic AI. https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG52akRSb3RKRzktYTRvWVBQcWppN2I1a2RQN2xwMC00OEpqZU51NGN6NlFtRGRTLXZSdGVsMldmdmMxMkNpUjgtcW9wNU44S3lCSkdVYzI2QWd5Q0JONWRZbVZHeldzVUEwNE5PLWo4TXFKbWgzdlF5VkJyajdFMlllWDRQdU55Y0Z6QmctUG1NVmJYZVlZSmpxUk45ZG4wSnRB?oc=5
+• VMware подала до суду на Rimini Street. https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/
+
+Ринок акцій
+• Nvidia відкладає 10-Q і розслідує колишнього керівника продажів. https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+• Bitcoin нижче $41 000, удвічі менше за місяць через страхи AI-злому шифрування. https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html
+• Страхи щодо доходу OpenAI тиснуть на Nasdaq; річний дохід ~$50B. https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html
+• Nvidia, Micron і Broadcom дають майже 40% зростання прибутків S&P 500. https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html
+• Nasdaq і NYSE Arca запустили торгівлю 23/5. https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-07.html

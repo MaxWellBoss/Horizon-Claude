@@ -120,7 +120,9 @@ top of the `## Випуски` list (newest first). Do not remove older lines.
 
 ## 5. Telegram text
 
-Create `telegram/DAY.txt` (plain text, no Markdown, up to ~7000 characters;
+Create `telegram/DAY.txt` (plain text, no Markdown, no HTML, up to ~7000 characters;
+write full URLs at the end of each line: the sending workflow hides them under
+the title automatically, so the title is the part before " — ";
 the workflow splits it into several messages, so never drop links to save space):
 
 ```
@@ -162,8 +164,10 @@ the Telegram workflow and updates GitHub Pages.
 Send the digest with the Gmail tool (`send_message`):
 - To: maxxwellboss@gmail.com
 - Subject: `Horizon — DD.MM.YYYY`
-- Body: the digest text (the content of `docs/digests/DAY.md` without the
-  front matter), plus the link to the full version on Pages.
+- Body: the digest (the content of `docs/digests/DAY.md` without the front
+  matter), plus the link to the full version on Pages. If the Gmail tool can
+  send an HTML body, send HTML with each title as a link (like the page);
+  otherwise plain text with the full URLs.
 
 If the Gmail tool is not available, skip this step and write that in your
 final message.

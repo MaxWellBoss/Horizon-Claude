@@ -14,22 +14,22 @@ The AI part runs on a Claude subscription instead of an API key.
 3. GitHub's own schedule (`morning.yml` 07:15 UTC) is only a best-effort extra:
    GitHub often delays or skips it.
 
-## Telegram bot (Google Apps Script)
+## Commands: through the Claude chat
 
-`apps-script/Code.gs` runs every minute in Max's Google account, reads new bot
-messages and starts the Claude tasks through their API triggers:
-`/deep <topic>` (deep dive, ~20–30 min) and `/news` (intraday issue with news
-since midnight). Setup: `apps-script/SETUP.md`. GitHub no longer polls the bot
-(`telegram-bot.yml` is a manual fallback only).
+Telegram is output only. Ask Claude in the chat:
+- "розбір: <topic>" → it runs the *Horizon deep dive* task (brief in ~25 min);
+- "свіжі новини" → it runs *Horizon daily digest* with `INTRADAY` (news since midnight).
+GitHub cannot react to Telegram messages by itself (it can only poll on a
+schedule, and GitHub delays or skips schedules), so the bot does not read commands.
+`telegram-bot.yml` stays as a manual fallback only.
 
 ## last30days: weekly Trends and deep dives
 
 - **Monday:** `morning.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)
   for each topic in `config/trends.json`; the Monday digest run turns it into
   a Trends brief (see `DEEP_DIVE.md`).
-- **Deep dive on request:** ask Claude "розбір: <topic>" (it runs the
-  *Horizon deep dive* scheduled task right away), or in GitHub run *Actions → Trends and
-  deep dives → Run workflow* with a topic (then it comes with the next daily digest).
+- **Deep dive on request:** ask Claude "розбір: <topic>" in the chat (it runs the
+  *Horizon deep dive* task right away).
 - Extra free sources (DripStack, dev.to) are switched on in `scripts/run_l30.sh` (`INCLUDE_SOURCES`).
 - Optional keys as secrets: `BRAVE_API_KEY`, `SCRAPECREATORS_API_KEY`.
 

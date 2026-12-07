@@ -187,8 +187,8 @@
       "channels": []
     },
     "gdelt": {
-      "enabled": false,
-      "query": "IT services outsourcing",
+      "enabled": true,
+      "query": "(outsourcing OR \"IT consulting\" OR \"technology services\" OR \"IT services\") (AI OR deal OR contract OR earnings OR layoffs)",
       "mode": "ArtList",
       "max_records": 50,
       "category": "it-services",
@@ -196,7 +196,7 @@
     },
     "google_news": {
       "enabled": true,
-      "query": "IT services outsourcing OR Accenture OR EPAM OR Globant OR Infosys OR Cognizant",
+      "query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
       "language": "en",
       "country": "US",
       "max_results": 40,

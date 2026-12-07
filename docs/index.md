@@ -4,7 +4,7 @@ title: Horizon Digest
 
 # Horizon Digest
 
-Щоденний дайджест: AI, tech, data engineering, ринок IT-послуг і ринок акцій.
+Щоденний дайджест: AI, tech, data engineering, IT services, outsourcing і consulting і ринок акцій.
 
 ## Випуски
 

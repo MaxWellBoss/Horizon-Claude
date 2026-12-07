@@ -62,7 +62,13 @@ and push it, so it reaches Telegram.
   1. **AI / LLM / агенти**
   2. **Tech** (general tech news)
   3. **Data engineering**
-  4. **Ринок IT-послуг** (IT services market, outsourcing, big integrators, deals, layoffs, hiring)
+  4. **IT services, outsourcing і consulting** — the market of outsourcing,
+     IT consulting, technology services and IT services: big integrators and
+     consultancies (Accenture, Capgemini, Cognizant, Infosys, TCS, Wipro, EPAM,
+     Globant, Endava, Deloitte, McKinsey/QuantumBlack and similar), earnings and
+     guidance, big deals and M&A, pricing and delivery models, nearshore and
+     offshore shifts, hiring and layoffs, and how AI changes the services
+     business (AI services lines, fewer billable hours, outcome-based pricing)
   5. **Ринок акцій** (stock market, especially tech stocks)
 - Balance: at most 8 items per section, at most 25 in total. Order by score.
 

@@ -2,10 +2,29 @@
   "_note": "Weekly Trends topics. One last30days run per topic. Temporary list, to be revised together with the digest sections.",
   "days": 7,
   "topics": [
-    { "section": "AI / LLM / агенти", "query": "AI agents and LLMs" },
-    { "section": "Tech", "query": "technology industry news" },
-    { "section": "Data engineering", "query": "data engineering" },
-    { "section": "Ринок IT-послуг", "query": "IT services outsourcing market" },
-    { "section": "Ринок акцій", "query": "tech stocks market" }
+    {
+      "section": "AI / LLM / агенти",
+      "query": "AI agents and LLMs"
+    },
+    {
+      "section": "Tech",
+      "query": "technology industry news"
+    },
+    {
+      "section": "Data engineering",
+      "query": "data engineering"
+    },
+    {
+      "section": "IT services, outsourcing і consulting",
+      "query": "IT outsourcing and IT consulting market"
+    },
+    {
+      "section": "IT services, outsourcing і consulting",
+      "query": "Accenture EPAM Globant Endava Cognizant AI services"
+    },
+    {
+      "section": "Ринок акцій",
+      "query": "tech stocks market"
+    }
   ]
 }

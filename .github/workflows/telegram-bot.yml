@@ -1,8 +1,14 @@
-name: Telegram bot (manual fallback)
+name: Telegram bot check
 
-# Commands go through the Claude chat; the bot is output only.
-# This workflow is only a manual fallback: Actions → Run workflow.
+# Started by the "Horizon bot check" Claude task: it pushes triggers/poll-<DAY>-<HHMM>.txt
+# (GitHub's own schedule is unreliable, a push starts at once).
+# Reads new bot commands, collects 30 days of data for each /deep, and writes
+# raw/poll/<KEY>.json so Claude knows what to make.
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'triggers/poll-*.txt'
   workflow_dispatch:
 
 permissions:
@@ -22,6 +28,14 @@ jobs:
         with:
           path: digest
 
+      - name: Which check is this
+        id: key
+        working-directory: digest
+        run: |
+          T=$(git log -1 --name-only --format= -- triggers/ | grep -E '^triggers/poll-.*\.txt$' | head -1)
+          K=$(basename "${T:-poll-manual-$(date -u +%H%M)}" .txt); K=${K#poll-}
+          echo "key=$K" >> "$GITHUB_OUTPUT"; echo "Check $K"
+
       - name: Read new messages
         id: poll
         working-directory: digest
@@ -29,6 +43,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NEW_REQUESTS: /tmp/new_requests
+          NEWS_FLAG: /tmp/news_flag
         run: |
           python3 scripts/tg_poll.py
           if [ -s /tmp/new_requests ]; then echo "has_new=true" >> "$GITHUB_OUTPUT"; fi
@@ -67,44 +82,23 @@ jobs:
             bash scripts/run_l30.sh "$(head -1 "requests/$name.txt")" 30 "raw/deep/$name.json"
           done < /tmp/new_requests
 
-      - name: Commit
+      - name: Write the summary for Claude and commit
         working-directory: digest
         run: |
+          python3 - "${{ steps.key.outputs.key }}" <<'EOF'
+          import json, os, sys
+          from pathlib import Path
+          names = [l.strip() for l in open("/tmp/new_requests") if l.strip()] if os.path.exists("/tmp/new_requests") else []
+          news = os.path.exists("/tmp/news_flag") and open("/tmp/news_flag").read().strip() == "yes"
+          deep = [{"name": n, "data": os.path.exists(f"raw/deep/{n}.json")} for n in names]
+          Path("raw/poll").mkdir(parents=True, exist_ok=True)
+          Path(f"raw/poll/{sys.argv[1]}.json").write_text(json.dumps({"deep": deep, "news": news}, ensure_ascii=False))
+          print("summary:", deep, "news:", news)
+          EOF
+          find raw/poll -name '*.json' -mtime +7 -delete || true
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
           git add -A state requests raw
           git diff --cached --quiet && exit 0
-          git commit -m "bot: $(date -u +%FT%H:%M)"
+          git commit -m "bot check: ${{ steps.key.outputs.key }}"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
-
-      - name: Start the Claude deep dive task (if its API trigger is set up)
-        if: steps.poll.outputs.has_new == 'true'
-        working-directory: digest
-        env:
-          ROUTINE_DEEP_URL: ${{ secrets.ROUTINE_DEEP_URL }}
-          ROUTINE_DEEP_TOKEN: ${{ secrets.ROUTINE_DEEP_TOKEN }}
-        run: |
-          [ -z "$ROUTINE_DEEP_URL" ] && { echo "No ROUTINE_DEEP_URL: brief comes with the morning digest"; exit 0; }
-          while read -r name || [ -n "$name" ]; do
-            [ -z "$name" ] && continue
-            BODY=$(python3 -c "import json,sys;print(json.dumps({'text':'Topic: '+open('requests/'+sys.argv[1]+'.txt').read().strip()+'\nData is ready: raw/deep/'+sys.argv[1]+'.json (reuse it, name '+sys.argv[1]+')'}))" "$name")
-            curl -sS -X POST "$ROUTINE_DEEP_URL" -H "Authorization: Bearer $ROUTINE_DEEP_TOKEN" \
-              -H "anthropic-version: 2026-10-21" -H "Content-Type: application/json" -d "$BODY" | head -c 300; echo
-          done < /tmp/new_requests
-
-      - name: Tell Max the data is ready
-        if: steps.poll.outputs.has_new == 'true'
-        working-directory: digest
-        env:
-          ROUTINE_DEEP_URL: ${{ secrets.ROUTINE_DEEP_URL }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          while read -r name || [ -n "$name" ]; do
-            [ -z "$name" ] && continue
-            if [ -f "raw/deep/$name.json" ]; then T="Дані зібрано: $name. Бриф прийде з найближчим ранковим дайджестом (будні, ~10:30)."
-              [ -n "$ROUTINE_DEEP_URL" ] && T="Дані зібрано: $name. Пишу бриф, прийде за ~10–15 хв."
-            else T="Не вдалося зібрати дані для $name. Бриф буде на основі вебпошуку."; fi
-            curl -s -o /dev/null "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
-              --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$T"
-          done < /tmp/new_requests

@@ -14,14 +14,17 @@ The AI part runs on a Claude subscription instead of an API key.
 3. GitHub's own schedule (`morning.yml` 07:15 UTC) is only a best-effort extra:
    GitHub often delays or skips it.
 
-## Commands: through the Claude chat
+## Commands: Telegram bot or Claude chat
 
-Telegram is output only. Ask Claude in the chat:
-- "розбір: <topic>" → it runs the *Horizon deep dive* task (brief in ~25 min);
-- "свіжі новини" → it runs *Horizon daily digest* with `INTRADAY` (news since midnight).
-GitHub cannot react to Telegram messages by itself (it can only poll on a
-schedule, and GitHub delays or skips schedules), so the bot does not read commands.
-`telegram-bot.yml` stays as a manual fallback only.
+- **Bot:** `/deep <topic>` (deep dive) and `/news` (intraday issue). The
+  *Horizon bot check* Claude task runs on weekdays at ~11:42, 14:42, 17:42 and
+  pushes `triggers/poll-<key>.txt`; the push starts `telegram-bot.yml`, which
+  reads the bot, collects data and writes `raw/poll/<key>.json`; Claude then
+  writes the brief or issue (`BOT_CHECK.md`). The morning run also reads the bot.
+  Result: about 25 min after the next check.
+- **Chat:** ask Claude "розбір: <topic>" or "свіжі новини" for an immediate run.
+- Why a push: GitHub cannot react to Telegram by itself, and GitHub's own
+  schedules are often delayed or skipped. A push starts a workflow at once.
 
 ## last30days: weekly Trends and deep dives
 

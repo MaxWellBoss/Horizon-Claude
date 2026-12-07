@@ -26,15 +26,15 @@ API = f"https://api.telegram.org/bot{TOKEN}"
 STATE = Path("state/telegram_offset")
 REUSE_DAYS = 3
 PAGES = "https://maxwellboss.github.io/Horizon-Claude"
+WHEN = ("Команди бот забирає під час перевірок у будні: ~10:00, 12:00, 15:00, 18:00. "
+        "Результат приходить приблизно через 25 хв після перевірки.")
 
 HELP = (
     "Horizon bot\n\n"
-    "Розбір теми за останні 30 днів:\n"
-    "/deep <тема>\n"
-    "наприклад: /deep spec-driven development\n\n"
-    "Пиши тему англійською: так соцмережі шукаються краще.\n"
-    "Дані збираються за 5–15 хв, бриф приходить з найближчим ранковим дайджестом (будні, ~10:30).\n"
-    "Терміново? Попроси Claude в чаті: «розбір: <тема>»."
+    "/deep <тема> — розбір теми за останні 30 днів.\n"
+    "  наприклад: /deep spec-driven development (тему краще англійською)\n"
+    "/news — свіжі новини за сьогодні (денний випуск).\n\n"
+    + WHEN
 )
 
 
@@ -85,10 +85,12 @@ def main():
         if e.code == 409:  # a webhook (Cloudflare Worker) receives the messages now
             print("Webhook is active: polling is not needed")
             Path(os.environ.get("NEW_REQUESTS", "/tmp/new_requests")).write_text("")
+            Path(os.environ.get("NEWS_FLAG", "/tmp/news_flag")).write_text("")
             return
         raise
     today = dt.datetime.now(ZoneInfo("Europe/Budapest")).date().isoformat()
     new = []
+    news = False
     for u in updates:
         offset = max(offset, u["update_id"] + 1)
         msg = u.get("message") or {}  # new messages only, no edits or service events
@@ -97,6 +99,10 @@ def main():
         text = (msg.get("text") or "").strip()
         if text.lower().startswith(("/help", "/start")):
             reply(HELP)
+            continue
+        if re.match(r"^/news(@\w+)?\b", text, re.I):
+            news = True
+            reply("Прийнято: свіжі новини за сьогодні. Денний випуск прийде за ~25 хв.")
             continue
         topic = parse_topic(text)
         if topic is None:
@@ -111,18 +117,19 @@ def main():
             done = Path(f"docs/deep/{existing}.md").exists()
             reply(
                 f"Дані на цю тему вже є ({existing[:10]}), збирати ще раз не буду.\n"
-                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде з найближчим ранковим дайджестом (будні, ~10:30).")
+                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде після найближчої перевірки.")
             )
             continue
         name = f"{today}-{slug}"
         Path("requests").mkdir(exist_ok=True)
         Path(f"requests/{name}.txt").write_text(topic + "\n", encoding="utf-8")
         new.append(name)
-        reply(f"Прийнято: {topic}\nЗбираю дані за 30 днів (5–15 хв), бриф прийде з найближчим ранковим дайджестом (будні, ~10:30).")
+        reply(f"Прийнято: {topic}\nДані за 30 днів уже збираю, бриф прийде за ~25 хв.")
         time.sleep(1)
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(str(offset))
     Path(os.environ.get("NEW_REQUESTS", "/tmp/new_requests")).write_text("".join(n + "\n" for n in new))
+    Path(os.environ.get("NEWS_FLAG", "/tmp/news_flag")).write_text("yes" if news else "")
     print(f"updates={len(updates)} new_requests={len(new)}")
 
 

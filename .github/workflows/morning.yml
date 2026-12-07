@@ -79,6 +79,18 @@ jobs:
             --out ../digest/raw/${{ steps.plan.outputs.key }}.json \
             --hours ${{ steps.plan.outputs.hours }}
 
+      # ---------- Telegram bot commands ----------
+      - name: Read bot messages
+        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
+        working-directory: digest
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NEW_REQUESTS: /tmp/new_requests
+          NEWS_FLAG: /tmp/news_flag
+        run: python3 scripts/tg_poll.py
+
       # ---------- last30days: Trends (Monday) + pending deep dives ----------
       - name: Check out last30days (pinned)
         if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
@@ -136,7 +148,7 @@ jobs:
           find raw -maxdepth 1 -name '*.json' -mtime +14 -delete || true
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
-          git add -A raw requests
+          git add -A raw requests state
           git diff --cached --quiet && exit 0
           git commit -m "${{ steps.plan.outputs.mode }} data: ${{ steps.plan.outputs.key }}"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

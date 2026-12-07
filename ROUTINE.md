@@ -90,7 +90,9 @@ title: "Horizon — DD.MM.YYYY"
 
 # Horizon — DD.MM.YYYY
 
-**Головне за день:** 3–5 bullet points with the most important stories.
+**Головне за день:**
+- One story per bullet, one or two sentences, ending with its link. (url)
+- (3–5 bullets)
 
 ## AI / LLM / агенти
 ### [Short title](url)
@@ -103,6 +105,11 @@ title: "Horizon — DD.MM.YYYY"
 - Every item ALWAYS has a link that opens the original (article, post,
   announcement), in the page, in Telegram and in the email. For Hacker News
   items give the article and the discussion link. Write "Hacker News", not "HN".
+- **"Головне" is a summary of items below, never extra news.** Each bullet is
+  ONE story (do not merge several stories into one bullet), and that story
+  MUST also appear as a full `###` item in its section, with its link. If a
+  fact (e.g. a Bitcoin price, an analyst warning) is worth a headline, give it
+  its own `###` item with its own source link, or leave it out.
 - Skip empty sections.
 - At the end: `*Зібрано N матеріалів, у дайджесті M.*`
 
@@ -111,13 +118,14 @@ top of the `## Випуски` list (newest first). Do not remove older lines.
 
 ## 5. Telegram text
 
-Create `telegram/DAY.txt` (plain text, no Markdown, max ~3500 characters):
+Create `telegram/DAY.txt` (plain text, no Markdown, up to ~7000 characters;
+the workflow splits it into several messages, so never drop links to save space):
 
 ```
 Horizon — DD.MM.YYYY
 
 Головне:
-• one line per top story (5–8 lines)
+• one line per top story, ending with its link (same stories as on the page)
 
 AI / LLM / агенти
 • Title — one short sentence. url
@@ -126,7 +134,17 @@ AI / LLM / агенти
 Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/DAY.html
 ```
 
-## 6. Publish
+## 6. Check links, then publish
+
+Run the link check and fix every problem it lists (add the missing link, or
+remove the line), then run it again until it prints "Link check OK":
+
+```
+python3 scripts/check_links.py docs/digests/DAY.md telegram/DAY.txt
+```
+
+Do the same for any Trends or deep-dive files you write
+(`docs/trends/….md`, `docs/deep/….md` and their `telegram/….txt`).
 
 ```
 git add docs telegram

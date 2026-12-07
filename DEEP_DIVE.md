@@ -46,6 +46,9 @@ prediction markets).
 5. Keep product, company and technical names in English.
 6. End with: `*Джерела, що спрацювали: …*` (from `source_status`).
 
+Before publishing, run `python3 scripts/check_links.py <page.md> <telegram.txt>` and fix
+everything it lists.
+
 If a JSON file is missing or has fewer than 5 results, run 2–3 WebSearch
 queries on the topic for the last 30 days instead, and say so in the brief.
 
@@ -63,13 +66,13 @@ title: "Тренди тижня — <ISO week>"
 
 # Тренди тижня — DD.MM–DD.MM.YYYY
 
-**Головне:** 3–5 bullets across all sections.
+**Головне:** 3–5 bullets across all sections, each one finding from below, ending with its link.
 
 ## <section>
 (2–4 findings per section, format above)
 ```
 
-Telegram: `telegram/<DAY>-trends.txt`, plain text, max ~3500 characters,
+Telegram: `telegram/<DAY>-trends.txt`, plain text, up to ~7000 characters,
 top 1–2 findings per section, plus the link
 `https://maxwellboss.github.io/Horizon-Claude/trends/<ISO week>.html`.
 Every finding line MUST end with a link (see "Links" below), e.g.:
@@ -95,7 +98,7 @@ title: "Розбір: <topic>"
 
 *Останні N днів · згенеровано DD.MM.YYYY*
 
-**Коротко:** 3–5 bullets.
+**Коротко:** 3–5 bullets, each ending with its link.
 
 (4–7 findings, format above)
 

@@ -121,6 +121,11 @@ def main():
             )
             continue
         name = f"{today}-{slug}"
+        if name in new:
+            continue  # the same topic twice in one check: one request is enough
+        if Path(f"requests/{name}.txt").exists():
+            reply(f"Ця тема вже в роботі сьогодні: {topic}. Бриф прийде, щойно буде готовий.")
+            continue
         Path("requests").mkdir(exist_ok=True)
         Path(f"requests/{name}.txt").write_text(topic + "\n", encoding="utf-8")
         new.append(name)

@@ -14,6 +14,17 @@ What this adds to the daily digest: not "what was announced", but **what people
 actually discuss and how strongly** (engagement, several platforms at once,
 prediction markets).
 
+## Links (required everywhere: page, Telegram, email)
+
+- Every finding gets a link to **the event itself**: the original article,
+  announcement, paper, repo or post. A discussion link is extra, not instead.
+- Hacker News results have `url` (the original article) and `hn_url` (the
+  discussion). Give both: `https://article… (обговорення: https://news.ycombinator.com/item?id=…)`.
+- If a dev.to or blog post retells someone else's event, link the original
+  source named in it when the content shows one; otherwise say it is the
+  author's own report.
+- Write source names in full: "Hacker News", not "HN".
+
 ## How to write a brief (in Ukrainian)
 
 1. Rank clusters by engagement and by how many different sources mention them.
@@ -56,8 +67,11 @@ title: "Тренди тижня — <ISO week>"
 ```
 
 Telegram: `telegram/<DAY>-trends.txt`, plain text, max ~3500 characters,
-top 1–2 findings per section, one line each, plus the link
+top 1–2 findings per section, plus the link
 `https://maxwellboss.github.io/Horizon-Claude/trends/<ISO week>.html`.
+Every finding line MUST end with a link (see "Links" below), e.g.:
+`• Title — one short sentence. Hacker News 882 бали. https://original-article…`
+If a section has no real finding, write one line saying so, with no filler.
 
 Email subject: `Horizon — тренди тижня <ISO week>`.
 
@@ -85,8 +99,8 @@ title: "Розбір: <topic>"
 **Що це означає:** …
 ```
 
-Telegram: `telegram/<name>.txt` — "Розбір: <topic>", the short bullets,
-and the link `https://maxwellboss.github.io/Horizon-Claude/deep/<name>.html`.
+Telegram: `telegram/<name>.txt` — "Розбір: <topic>", the short bullets
+(each ending with its link, see "Links"), and the link `https://maxwellboss.github.io/Horizon-Claude/deep/<name>.html`.
 
 Email subject: `Horizon — розбір: <topic>`.
 

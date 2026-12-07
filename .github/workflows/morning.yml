@@ -98,10 +98,17 @@ jobs:
         continue-on-error: true
         env:
           LAST30DAYS_CONFIG_DIR: ''
+          GITHUB_TOKEN: ${{ github.token }}
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
         run: |
           pip install -q yt-dlp
+          # Free keyless CLIs that last30days uses when present (best effort).
+          for c in techmeme arxiv yahoo-finance; do
+            npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
+              && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
+          done
+          export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
           slug () { echo "$1" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]\+/-/g; s/^-//; s/-$//' | cut -c1-50; }
           # Deep dives: every request without data yet (bot or chat).
           for f in requests/*.txt; do

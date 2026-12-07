@@ -44,12 +44,22 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install yt-dlp (free YouTube source)
-        run: pip install -q yt-dlp
+      - name: Install free source tools
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q yt-dlp
+          # Free keyless CLIs that last30days uses when present (best effort).
+          for c in techmeme arxiv yahoo-finance; do
+            npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
+              && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
+          done
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"; echo "$HOME/go/bin" >> "$GITHUB_PATH"
 
       - name: Run
         env:
           LAST30DAYS_CONFIG_DIR: ''
+          GITHUB_TOKEN: ${{ github.token }}
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
           EVENT: ${{ github.event_name }}

@@ -52,10 +52,17 @@ jobs:
         working-directory: digest
         env:
           LAST30DAYS_CONFIG_DIR: ''
+          GITHUB_TOKEN: ${{ github.token }}
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
         run: |
           pip install -q yt-dlp
+          # Free keyless CLIs that last30days uses when present (best effort).
+          for c in techmeme arxiv yahoo-finance; do
+            npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
+              && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
+          done
+          export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
           while read -r name; do
             [ -z "$name" ] && continue
             bash scripts/run_l30.sh "$(head -1 "requests/$name.txt")" 30 "raw/deep/$name.json"

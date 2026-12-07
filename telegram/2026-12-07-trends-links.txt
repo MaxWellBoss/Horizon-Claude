@@ -1,0 +1,22 @@
+Тренди тижня 2026-W50 (30.11–07.12) — виправлена версія з посиланнями
+
+Сигнал слабкий: працювали Hacker News, dev.to, GitHub, DripStack. Reddit і YouTube блокують сервери GitHub.
+
+AI / LLM / агенти
+• "Я пішов із big tech будувати з AI" — Hacker News 882 бали, 494 коментарі. https://drawsolve.com/blog/building-with-ai
+• Воркфлоу 100x дешевший після відмови від LLM для рішень (самозвіт команди, dev.to). https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper
+
+Tech
+• Сильних сигналів немає (на Hacker News до 10 балів).
+
+Data engineering
+• Форми банків шлють хеші SSN в X і Reddit — Hacker News 718 балів. https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-
+• AI-агент "полагодив" пайплайн і втратив 38% рядків (власний досвід автора, dev.to). https://dev.to/galadev/i-let-an-ai-agent-fix-my-public-data-pipeline-it-quietly-dropped-38-of-rows
+
+Ринок IT-послуг
+• Майже немає даних.
+
+Ринок акцій
+• Чутки про застій доходу OpenAI і розпродаж — Hacker News 272 бали, 152 коментарі. https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-prompt-tech-sell-off
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/trends/2026-W50.html

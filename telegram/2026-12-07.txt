@@ -1,0 +1,35 @@
+Horizon — 07.12.2026 (з вихідними)
+
+Головне:
+• OpenAI і Anthropic знайшли слабкості в частині криптографії; Chrome і Mozilla відходять від P-256, NSA розглядає обмеження на AI-крипто-дослідження
+• Bitcoin нижче $41 000, удвічі менше за місяць через страхи AI-злому шифрування
+• Nvidia відклала 10-Q, Хуанг у Конгресі 138 разів "I do not recall"
+• Дохід OpenAI ~$50B без росту за квартал: тиск на Nasdaq, чіпи і neocloud
+• Індійські IT-сервіси +5%, але HSBC попереджає про "AI deflation" до FY29
+
+AI / LLM / агенти
+• Спільна заява OpenAI і Anthropic про криптографію — не загроза зараз, підтримка PQC. https://openai.com/index/joint-statement-recent-advances-cryptography
+• Anthropic показав криву pretraining loss, як OpenAI і MAI. https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/
+• Tencent: 65 з 140 відкритих задач розв'язано (заява розробника). https://hy.tencent.ai/research/hymath?langVersion=en
+• Apollo: OpenAI обмежує незалежних evaluators. https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+Tech
+• Chrome не довірятиме P-256 CA-ключам з 15.03.2027. https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
+• Intel: flaw у hyper-threading, виправлення не планується. https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned
+• TSMC додає $100B до Аризони (разом $265B). https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+
+Data engineering
+• Branching і rollback як вимога для агентів (DE Weekly #299). https://www.dataengineeringweekly.com/p/data-engineering-weekly-299
+• Databricks: Lakebase branching на Azure. https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks
+
+Ринок IT-послуг
+• Ode (Anthropic, Blackstone) будує AI-native сервісний бізнес на $1.5B. https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+• Murthy: не наймати junior через AI — business-killer. https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871
+• Accenture і Jio: AI JV на $480M (за заголовками).
+
+Ринок акцій
+• Nvidia відкладає 10-Q, розслідує ex-sales chief. https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+• Bitcoin нижче $41 000. https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html
+• Страхи щодо доходу OpenAI тиснуть на Nasdaq. https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-07.html

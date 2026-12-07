@@ -1,0 +1,169 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI is changing the labor market \u2013 even if it's not killing jobs",
+      "title": "AI is changing the labor market \u2013 even if it's not killing jobs"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It",
+      "title": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "$BTC It's been quite the 2 years as you can see. This recent move down is the biggest leg down this bear market yet. Not surprising that we have the most uncertainty, fear and headwinds going on all...",
+      "title": "$BTC It's been quite the 2 years as you can see. This recent move down is the biggest leg down this bear market yet. Not surprising that we have the most uncertainty, fear and headwinds going on all..."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "The global semiconductor process digital twin services market is entering a period of sustained expansion as chip manufacturers face increasingly complex fabrication sequences and seek to reduce the cost of physical experimentation. These services create or maintain predictive virtual representation",
+      "title": "Semiconductor Process Digital Twin Services Market to Reach US$77.4 Million by 2034 at 15.0% CAGR as Advanced Fabrication Increases Demand for Predictive Process Engineering"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "@SkCg160762 I have been investing since 2005 And when have we had an extended bear market that is longer than 18 months? 5 times in the last 100+ years Times are so different now",
+      "title": "@SkCg160762 I have been investing since 2005 And when have we had an extended bear market that is longer than 18 months? 5 times in the last 100+ years Times are so different now"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Customer service providers are increasingly incorporating autonomous AI agents into outsourced support operations. These systems can manage authorized customer interactions and workflow actions while human specialists oversee exceptions, complex requests and service quality.\nThe global Agentic Custo",
+      "title": "Agentic Customer Service Outsourcing Market: AI Agents Reshape Managed Customer Support Operations"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "advisers . A proxy adviser is a company \u2014 the two main ones are Institutional Shareholder Services and Glass Lewis \u2014 that reads all the proxies for all the companies and tells investment",
+      "title": "Money Stuff: You Don\u2019t Have to Vote Your Stock"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T10:33:47.803824Z",
+  "query": "IT services outsourcing market",
+  "results": [
+    {
+      "candidate_id": "https://cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "cluster": 0,
+      "engagement": {
+        "comments": 1,
+        "points": 6
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.2793,
+      "source": "hackernews",
+      "summary": "AI is changing the labor market \u2013 even if it's not killing jobs",
+      "title": "AI is changing the labor market \u2013 even if it's not killing jobs",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+    },
+    {
+      "candidate_id": "https://promarket.org/2026/11/30/humanity-is-no-longer-replacing-itself-and-no-market-will-fix-it",
+      "cluster": 1,
+      "engagement": {
+        "comments": 3,
+        "points": 3
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.2745,
+      "source": "hackernews",
+      "summary": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It",
+      "title": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It",
+      "url": "https://www.promarket.org/2026/11/30/humanity-is-no-longer-replacing-itself-and-no-market-will-fix-it/"
+    },
+    {
+      "candidate_id": "https://twitter-daancrypto/2129682290330517934",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-06",
+      "relevance_score": 0.2573,
+      "source": "dripstack",
+      "summary": "$BTC It's been quite the 2 years as you can see. This recent move down is the biggest leg down this bear market yet. Not surprising that we have the most uncertainty, fear and headwinds going on all...",
+      "title": "$BTC It's been quite the 2 years as you can see. This recent move down is the biggest leg down this bear market yet. Not surprising that we have the most uncertainty, fear and headwinds going on all...",
+      "url": "https://twitter-daancrypto/2129682290330517934"
+    },
+    {
+      "candidate_id": "https://github.com/harshx1o/intelmarketresearch/issues/70",
+      "cluster": 3,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.2439,
+      "source": "github",
+      "summary": "The global semiconductor process digital twin services market is entering a period of sustained expansion as chip manufacturers face increasingly complex fabrication sequences and seek to reduce the cost of physical experimentation. These services create or maintain predictive virtual representation",
+      "title": "Semiconductor Process Digital Twin Services Market to Reach US$77.4 Million by 2034 at 15.0% CAGR as Advanced Fabrication Increases Demand for Predictive Process Engineering",
+      "url": "https://github.com/harshx1o/intelmarketresearch/issues/70"
+    },
+    {
+      "candidate_id": "https://twitter-wealthcoachmak/2129683174540341744",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-06",
+      "relevance_score": 0.2321,
+      "source": "dripstack",
+      "summary": "@SkCg160762 I have been investing since 2005 And when have we had an extended bear market that is longer than 18 months? 5 times in the last 100+ years Times are so different now",
+      "title": "@SkCg160762 I have been investing since 2005 And when have we had an extended bear market that is longer than 18 months? 5 times in the last 100+ years Times are so different now",
+      "url": "https://twitter-wealthcoachmak/2129683174540341744"
+    },
+    {
+      "candidate_id": "https://github.com/pratikimr6-source/Pratikimr/issues/70",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.2269,
+      "source": "github",
+      "summary": "Customer service providers are increasingly incorporating autonomous AI agents into outsourced support operations. These systems can manage authorized customer interactions and workflow actions while human specialists oversee exceptions, complex requests and service quality.\nThe global Agentic Custo",
+      "title": "Agentic Customer Service Outsourcing Market: AI Agents Reshape Managed Customer Support Operations",
+      "url": "https://github.com/pratikimr6-source/Pratikimr/issues/70"
+    },
+    {
+      "candidate_id": "https://newsletter.matt-levine-at-bloomberg-opinion.news.bloomberg.com/money-stuff-you-dont-have-to-vote-your-stock-20261203",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-12-03",
+      "relevance_score": 0.1892,
+      "source": "dripstack",
+      "summary": "advisers . A proxy adviser is a company \u2014 the two main ones are Institutional Shareholder Services and Glass Lewis \u2014 that reads all the proxies for all the companies and tells investment",
+      "title": "Money Stuff: You Don\u2019t Have to Vote Your Stock",
+      "url": "https://newsletter.matt-levine-at-bloomberg-opinion.news.bloomberg.com/money-stuff-you-dont-have-to-vote-your-stock-20261203"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "devto": "no-results",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "instagram": "error",
+    "jobs": "no-results",
+    "reddit": "unreachable",
+    "tiktok": "error",
+    "youtube": "rate-limited"
+  },
+  "usage": null,
+  "window_days": 7
+}

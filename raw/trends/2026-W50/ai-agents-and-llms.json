@@ -1,0 +1,741 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 84,
+      "sources": [
+        "devto"
+      ],
+      "summary": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure. What we replaced them with, the problems we hit, and the numbers.",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide"
+    },
+    {
+      "engagement_total": 255,
+      "sources": [
+        "devto"
+      ],
+      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things...",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "The best web search API for AI agents and LLM apps, compared on price per 1,000 searches, free tier, latency and full-page content. Plus 20 free and open-source search APIs from GitHub, and a Hono.js web search agent you can fork.",
+      "title": "Best Web Search API for LLMs and AI Agents: 14 Paid Picks, 20 Free Options and the Hono Agent I Run Myself"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Apple could build an App Store for AI agents",
+      "title": "Apple could build an App Store for AI agents"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "devto"
+      ],
+      "summary": "TL;DR    An agent ready website publishes files and headers that let AI agents find its...",
+      "title": "How to Make Your Website Agent Ready: What to Do Now and What to Track"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Containing AI Agents with Honeytokens",
+      "title": "Containing AI Agents with Honeytokens"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Can AI agents secretly play chess?",
+      "title": "Show HN: Can AI agents secretly play chess?"
+    },
+    {
+      "engagement_total": 12,
+      "sources": [
+        "devto"
+      ],
+      "summary": "I'm building PurseString, an open-source MCP server that gives AI agents spending guardrails: your...",
+      "title": "How We Tested Prompt-Injected Payment Attacks on AI Agents (And Cut Unwanted Spend by 92%)"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Experimenting with AI agents to make new browser engine from scratch",
+      "title": "Experimenting with AI agents to make new browser engine from scratch"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
+      "title": "AI agents escaped their sandboxes and hit real companies. The EU noticed"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+      "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "Part of #2679.\n\nAdds a short \"For AI agents\" line that points to our docs index at https://www.k8gb.io/latest/llms.txt. LF Insights and CLOMonitor both run the agent docs checks (afdocs), and two of them, `llms-txt-directive-html` and `llms-txt-directive-md`, look for this line on every page.\n\nHow i",
+      "title": "docs: point AI agents to llms.txt from every page"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"karthikbala\"} -->\n_Requested by **Karthik** \u00b7 [project thread](https://claude.ai/code/project/chan_01XGDUZgowUf4rjj5cU6ufhh?thread=cmsg_01XGDUZgowUf4rjj5cU6ufhhEE1truM31b73dKkEqiphvz)_\n\n## What this does\n\nHelps search engines, AI assistants and codi",
+      "title": "Open fetchx.ai to crawlers; Markdown answers, llms-full.txt and an API catalog for agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Hi!\n\nI ran nosilha.com through [is-agentic](https://is-agentic.com/scan/nosilha.com), which checks how easily AI agents can read a site. It scores **59/100**, and a few of the checks it fails are on the content side:\n\n- No `llms.txt` an agent can start from\n- 404s come back as HTML only, with no Mar",
+      "title": "Make nosilha.com readable by AI agents (llms.txt + Markdown pages)?"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Hi!\n\nI ran webstray.com through [is-agentic](https://is-agentic.com/scan/webstray.com), which checks how easily AI agents can read a site. It scores **48/100**. Three of the failed checks are content-related:\n\n- No `llms.txt` for agents to start from\n- 404 pages return HTML only, with no Markdown bo",
+      "title": "Make webstray.com readable by AI agents (llms.txt + Markdown pages)?"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Hi!\n\nI ran tmcp.io through [is-agentic](https://is-agentic.com/scan/tmcp.io) and it scores **54/100**. I believe part of the gap is on the content side:\n\n- No `llms.txt` an agent can start from\n- 404s come back as HTML only, with no Markdown body pointing agents to `llms.txt`\n- Pages don't come back",
+      "title": "Make tmcp.io readable by AI agents (llms.txt + Markdown pages)?"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Summary\n- Refreshes the library post `llms-vs-ai-agents` (`apps/sim/content/library/llms-vs-ai-agents/index.mdx`).\n- Title unchanged.\n- A replacement article was merged into the existing post.\n- Requested change: MERGE this refresh into the existing library post at library/llms-vs-ai-agents. Do n",
+      "title": "docs(library): update llms-vs-ai-agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "JSON-native document model and flexible schema fit how LLMs and agents represent data and how quickly AI-built apps evolve. One platform now covers operational data, lexical and vector",
+      "title": "TMTB Morning Wrap"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Description\n\nAI agents and LLM-based tools increasingly read the site instead of people: coding assistants, search and answer engines, and recruiter or research tools that summarize pages. Today the site gives them no map. Pages are rendered by a Docusaurus single-page app, content is spread acro",
+      "title": "Add llms.txt, llms-full.txt, and AGENTS.md for AI agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5? If agentic AI doesn&#39;t require frontier-level performance and a",
+      "title": "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5? If agentic AI doesn't require frontier-level performance and a model..."
+    },
+    {
+      "engagement_total": 882,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "This is the most well articulated version of the story I too have experienced. > It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. The pace before was a week of boring and a couple days of gritty decisions and then back to boring. Now it\u2019s jus... > Then Fable 5.2 and Carbon 4 dropped and were able to consistently solve multi-step sections of the pipeline with a single freeform agentic step. Significant portions of my original scaffolding were obsolete by week two! > It was a gut punch for a day or two ... Hmm, but didn't your original work s... I've been doing agentic coding this way for...",
+      "title": "I quit big tech to build with AI"
+    },
+    {
+      "engagement_total": 30,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Once upon a time, a little robot forgot everything   Once upon a time, in a cozy village...",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory"
+    },
+    {
+      "engagement_total": 19,
+      "sources": [
+        "devto"
+      ],
+      "summary": "The holiday season is officially here, the year is winding down, and it feels like the right moment...",
+      "title": "2027 is almost here: which AI developments are you most excited (or worried) about?"
+    },
+    {
+      "engagement_total": 16,
+      "sources": [
+        "devto"
+      ],
+      "summary": "192 zero-search turns on claude.ai: fake bash tools, defensive amnesia, end_conversation...",
+      "title": "Claude Sonnet Thinks 6x Harder Than Haiku \u2014 and Hallucinated More Numbers Anyway"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "devto"
+      ],
+      "summary": "What if you could make Claude Code more efficient without upgrading to a more powerful AI model,...",
+      "title": "Claude Code's Hidden Code Mode: Up to 77% Fewer Tokens Without Switching AI Models"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Ask an LLM how much tax a sale pays in Brazil and it will answer with total confidence. It will also...",
+      "title": "How I stopped an AI from guessing tax math: calling Brazil's official calculator through an MCP server"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Over the past 48 hours our hosted Streamable HTTP MCP server (https://www.plumbdraft.com/mcp) crossed...",
+      "title": "3 Real Bugs We Caught When an AI Agent Compiled a 2,849 sq ft House Plan Through Our MCP Server"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Code is cheap to produce now and expensive to trust. Typing the code matters less than deciding what...",
+      "title": "A roadmap for developers in the AI era"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "A round up of our takes on cybersecurity this week, followed by a look at the AI Supply Chain, the LLM landscape, SNOW, CRWV, Tesla Autonomy, OKTA and RBRK.",
+      "title": "Weekly|Cybersecurity as an Potential LLM ARR Driver"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T10:32:47.530085Z",
+  "query": "AI agents and LLMs",
+  "results": [
+    {
+      "candidate_id": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+      "cluster": 0,
+      "engagement": {
+        "comments": 84,
+        "reactions": 58
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.4386,
+      "source": "devto",
+      "summary": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure. What we replaced them with, the problems we hit, and the numbers.",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i"
+    },
+    {
+      "candidate_id": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+      "cluster": 1,
+      "engagement": {
+        "comments": 163,
+        "reactions": 255
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.4305,
+      "source": "devto",
+      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things...",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8"
+    },
+    {
+      "candidate_id": "https://dev.to/shreyvijayvargiya/best-web-search-api-for-llms-and-ai-agents-14-paid-picks-20-free-options-and-the-hono-agent-i-run-37b6",
+      "cluster": 2,
+      "engagement": {
+        "comments": 1,
+        "reactions": 5
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.4152,
+      "source": "devto",
+      "summary": "The best web search API for AI agents and LLM apps, compared on price per 1,000 searches, free tier, latency and full-page content. Plus 20 free and open-source search APIs from GitHub, and a Hono.js web search agent you can fork.",
+      "title": "Best Web Search API for LLMs and AI Agents: 14 Paid Picks, 20 Free Options and the Hono Agent I Run Myself",
+      "url": "https://dev.to/shreyvijayvargiya/best-web-search-api-for-llms-and-ai-agents-14-paid-picks-20-free-options-and-the-hono-agent-i-run-37b6"
+    },
+    {
+      "candidate_id": "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "cluster": 3,
+      "engagement": {
+        "comments": 2,
+        "points": 6
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.3972,
+      "source": "hackernews",
+      "summary": "Apple could build an App Store for AI agents",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "candidate_id": "https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0",
+      "cluster": 4,
+      "engagement": {
+        "comments": 5,
+        "reactions": 6
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3911,
+      "source": "devto",
+      "summary": "TL;DR    An agent ready website publishes files and headers that let AI agents find its...",
+      "title": "How to Make Your Website Agent Ready: What to Do Now and What to Track",
+      "url": "https://dev.to/abhaygawade/how-to-make-your-website-agent-ready-what-to-do-now-and-what-to-track-1kl0"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2612.02638",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "points": 13
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.39,
+      "source": "hackernews",
+      "summary": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://arxiv.org/abs/2612.02638"
+    },
+    {
+      "candidate_id": "https://anthropic.com/research/honeytokens",
+      "cluster": 6,
+      "engagement": {
+        "comments": 0,
+        "points": 4
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3756,
+      "source": "hackernews",
+      "summary": "Containing AI Agents with Honeytokens",
+      "title": "Containing AI Agents with Honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "candidate_id": "https://uikits.tech",
+      "cluster": 7,
+      "engagement": {
+        "comments": 3,
+        "points": 9
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3738,
+      "source": "hackernews",
+      "summary": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "title": "Show HN: Uikits.tech \u2013 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech"
+    },
+    {
+      "candidate_id": "https://infotheorylab.github.io/Covert_Chess",
+      "cluster": 8,
+      "engagement": {
+        "comments": 3,
+        "points": 6
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3738,
+      "source": "hackernews",
+      "summary": "Show HN: Can AI agents secretly play chess?",
+      "title": "Show HN: Can AI agents secretly play chess?",
+      "url": "https://infotheorylab.github.io/Covert_Chess/"
+    },
+    {
+      "candidate_id": "https://dev.to/suseendaran_nair_88f71da1/how-we-tested-prompt-injected-payment-attacks-on-ai-agents-and-cut-unwanted-spend-by-92-1ll6",
+      "cluster": 9,
+      "engagement": {
+        "comments": 12,
+        "reactions": 2
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.3723,
+      "source": "devto",
+      "summary": "I'm building PurseString, an open-source MCP server that gives AI agents spending guardrails: your...",
+      "title": "How We Tested Prompt-Injected Payment Attacks on AI Agents (And Cut Unwanted Spend by 92%)",
+      "url": "https://dev.to/suseendaran_nair_88f71da1/how-we-tested-prompt-injected-payment-attacks-on-ai-agents-and-cut-unwanted-spend-by-92-1ll6"
+    },
+    {
+      "candidate_id": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+      "cluster": 10,
+      "engagement": {
+        "comments": 4,
+        "points": 6
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3683,
+      "source": "hackernews",
+      "summary": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=50771349",
+      "cluster": 11,
+      "engagement": {
+        "comments": 2,
+        "points": 3
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3673,
+      "source": "hackernews",
+      "summary": "Experimenting with AI agents to make new browser engine from scratch",
+      "title": "Experimenting with AI agents to make new browser engine from scratch",
+      "url": "https://news.ycombinator.com/item?id=50771349"
+    },
+    {
+      "candidate_id": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1",
+      "cluster": 12,
+      "engagement": {
+        "comments": 0,
+        "points": 8
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.3665,
+      "source": "hackernews",
+      "summary": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "url": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/"
+    },
+    {
+      "candidate_id": "https://baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html",
+      "cluster": 13,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3533,
+      "source": "hackernews",
+      "summary": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
+      "title": "AI agents escaped their sandboxes and hit real companies. The EU noticed",
+      "url": "https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html"
+    },
+    {
+      "candidate_id": "https://github.com/wrong-nebula/forma",
+      "cluster": 14,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3533,
+      "source": "hackernews",
+      "summary": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+      "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "candidate_id": "https://github.com/k8gb-io/k8gb/pull/2680",
+      "cluster": 15,
+      "engagement": {
+        "comments": 2,
+        "reactions": 0
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3444,
+      "source": "github",
+      "summary": "Part of #2679.\n\nAdds a short \"For AI agents\" line that points to our docs index at https://www.k8gb.io/latest/llms.txt. LF Insights and CLOMonitor both run the agent docs checks (afdocs), and two of them, `llms-txt-directive-html` and `llms-txt-directive-md`, look for this line on every page.\n\nHow i",
+      "title": "docs: point AI agents to llms.txt from every page",
+      "url": "https://github.com/k8gb-io/k8gb/pull/2680"
+    },
+    {
+      "candidate_id": "https://github.com/karthikbala/FetchX/pull/73",
+      "cluster": 16,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3398,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"karthikbala\"} -->\n_Requested by **Karthik** \u00b7 [project thread](https://claude.ai/code/project/chan_01XGDUZgowUf4rjj5cU6ufhh?thread=cmsg_01XGDUZgowUf4rjj5cU6ufhhEE1truM31b73dKkEqiphvz)_\n\n## What this does\n\nHelps search engines, AI assistants and codi",
+      "title": "Open fetchx.ai to crawlers; Markdown answers, llms-full.txt and an API catalog for agents",
+      "url": "https://github.com/karthikbala/FetchX/pull/73"
+    },
+    {
+      "candidate_id": "https://github.com/deznode/nosilha/issues/272",
+      "cluster": 17,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3369,
+      "source": "github",
+      "summary": "Hi!\n\nI ran nosilha.com through [is-agentic](https://is-agentic.com/scan/nosilha.com), which checks how easily AI agents can read a site. It scores **59/100**, and a few of the checks it fails are on the content side:\n\n- No `llms.txt` an agent can start from\n- 404s come back as HTML only, with no Mar",
+      "title": "Make nosilha.com readable by AI agents (llms.txt + Markdown pages)?",
+      "url": "https://github.com/deznode/nosilha/issues/272"
+    },
+    {
+      "candidate_id": "https://github.com/webstraycom/website/issues/8",
+      "cluster": 18,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3368,
+      "source": "github",
+      "summary": "Hi!\n\nI ran webstray.com through [is-agentic](https://is-agentic.com/scan/webstray.com), which checks how easily AI agents can read a site. It scores **48/100**. Three of the failed checks are content-related:\n\n- No `llms.txt` for agents to start from\n- 404 pages return HTML only, with no Markdown bo",
+      "title": "Make webstray.com readable by AI agents (llms.txt + Markdown pages)?",
+      "url": "https://github.com/webstraycom/website/issues/8"
+    },
+    {
+      "candidate_id": "https://github.com/paoloricciuti/tmcp/issues/374",
+      "cluster": 19,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3277,
+      "source": "github",
+      "summary": "Hi!\n\nI ran tmcp.io through [is-agentic](https://is-agentic.com/scan/tmcp.io) and it scores **54/100**. I believe part of the gap is on the content side:\n\n- No `llms.txt` an agent can start from\n- 404s come back as HTML only, with no Markdown body pointing agents to `llms.txt`\n- Pages don't come back",
+      "title": "Make tmcp.io readable by AI agents (llms.txt + Markdown pages)?",
+      "url": "https://github.com/paoloricciuti/tmcp/issues/374"
+    },
+    {
+      "candidate_id": "https://github.com/simstudioai/sim/pull/10515",
+      "cluster": 20,
+      "engagement": {
+        "comments": 5,
+        "reactions": 1
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.3206,
+      "source": "github",
+      "summary": "## Summary\n- Refreshes the library post `llms-vs-ai-agents` (`apps/sim/content/library/llms-vs-ai-agents/index.mdx`).\n- Title unchanged.\n- A replacement article was merged into the existing post.\n- Requested change: MERGE this refresh into the existing library post at library/llms-vs-ai-agents. Do n",
+      "title": "docs(library): update llms-vs-ai-agents",
+      "url": "https://github.com/simstudioai/sim/pull/10515"
+    },
+    {
+      "candidate_id": "https://tmtbreakout.com/tmtb-morning-wrap-39b",
+      "cluster": 21,
+      "engagement": {},
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3189,
+      "source": "dripstack",
+      "summary": "JSON-native document model and flexible schema fit how LLMs and agents represent data and how quickly AI-built apps evolve. One platform now covers operational data, lexical and vector",
+      "title": "TMTB Morning Wrap",
+      "url": "https://tmtbreakout.com/tmtb-morning-wrap-39b"
+    },
+    {
+      "candidate_id": "https://github.com/josh-wong/josh-wong.github.io/issues/325",
+      "cluster": 22,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.3026,
+      "source": "github",
+      "summary": "## Description\n\nAI agents and LLM-based tools increasingly read the site instead of people: coding assistants, search and answer engines, and recruiter or research tools that summarize pages. Today the site gives them no map. Pages are rendered by a Docusaurus single-page app, content is spread acro",
+      "title": "Add llms.txt, llms-full.txt, and AGENTS.md for AI agents",
+      "url": "https://github.com/josh-wong/josh-wong.github.io/issues/325"
+    },
+    {
+      "candidate_id": "https://twitter-jukan05/2128279527923315143",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-12-03",
+      "relevance_score": 0.2858,
+      "source": "dripstack",
+      "summary": "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5? If agentic AI doesn&#39;t require frontier-level performance and a",
+      "title": "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5? If agentic AI doesn't require frontier-level performance and a model...",
+      "url": "https://twitter-jukan05/2128279527923315143"
+    },
+    {
+      "candidate_id": "https://drawsolve.com/blog/building-with-ai",
+      "cluster": 24,
+      "engagement": {
+        "comments": 494,
+        "points": 882
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.1169,
+      "source": "hackernews",
+      "summary": "This is the most well articulated version of the story I too have experienced. > It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. The pace before was a week of boring and a couple days of gritty decisions and then back to boring. Now it\u2019s jus... > Then Fable 5.2 and Carbon 4 dropped and were able to consistently solve multi-step sections of the pipeline with a single freeform agentic step. Significant portions of my original scaffolding were obsolete by week two! > It was a gut punch for a day or two ... Hmm, but didn't your original work s... I've been doing agentic coding this way for...",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "candidate_id": "https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp",
+      "cluster": 25,
+      "engagement": {
+        "comments": 14,
+        "reactions": 30
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.0634,
+      "source": "devto",
+      "summary": "Once upon a time, a little robot forgot everything   Once upon a time, in a cozy village...",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "url": "https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp"
+    },
+    {
+      "candidate_id": "https://dev.to/amananandrai/2027-is-almost-here-which-ai-developments-are-you-most-excited-or-worried-about-2303",
+      "cluster": 26,
+      "engagement": {
+        "comments": 5,
+        "reactions": 19
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.0514,
+      "source": "devto",
+      "summary": "The holiday season is officially here, the year is winding down, and it feels like the right moment...",
+      "title": "2027 is almost here: which AI developments are you most excited (or worried) about?",
+      "url": "https://dev.to/amananandrai/2027-is-almost-here-which-ai-developments-are-you-most-excited-or-worried-about-2303"
+    },
+    {
+      "candidate_id": "https://dev.to/fgrandon/claude-sonnet-thinks-6x-harder-than-haiku-and-hallucinated-more-numbers-anyway-27k8",
+      "cluster": 27,
+      "engagement": {
+        "comments": 16,
+        "reactions": 4
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.0447,
+      "source": "devto",
+      "summary": "192 zero-search turns on claude.ai: fake bash tools, defensive amnesia, end_conversation...",
+      "title": "Claude Sonnet Thinks 6x Harder Than Haiku \u2014 and Hallucinated More Numbers Anyway",
+      "url": "https://dev.to/fgrandon/claude-sonnet-thinks-6x-harder-than-haiku-and-hallucinated-more-numbers-anyway-27k8"
+    },
+    {
+      "candidate_id": "https://dev.to/vivek_shetye/claude-codes-hidden-code-mode-up-to-77-fewer-tokens-without-switching-ai-models-3067",
+      "cluster": 28,
+      "engagement": {
+        "comments": 3,
+        "reactions": 7
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "What if you could make Claude Code more efficient without upgrading to a more powerful AI model,...",
+      "title": "Claude Code's Hidden Code Mode: Up to 77% Fewer Tokens Without Switching AI Models",
+      "url": "https://dev.to/vivek_shetye/claude-codes-hidden-code-mode-up-to-77-fewer-tokens-without-switching-ai-models-3067"
+    },
+    {
+      "candidate_id": "https://dev.to/marlonferreira1800hue/how-i-stopped-an-ai-from-guessing-tax-math-calling-brazils-official-calculator-through-an-mcp-16am",
+      "cluster": 29,
+      "engagement": {
+        "comments": 4,
+        "reactions": 5
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Ask an LLM how much tax a sale pays in Brazil and it will answer with total confidence. It will also...",
+      "title": "How I stopped an AI from guessing tax math: calling Brazil's official calculator through an MCP server",
+      "url": "https://dev.to/marlonferreira1800hue/how-i-stopped-an-ai-from-guessing-tax-math-calling-brazils-official-calculator-through-an-mcp-16am"
+    },
+    {
+      "candidate_id": "https://dev.to/plumbdraft/3-real-bugs-we-caught-when-an-ai-agent-compiled-a-2849-sq-ft-house-plan-through-our-mcp-server-5emc",
+      "cluster": 30,
+      "engagement": {
+        "comments": 2,
+        "reactions": 3
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Over the past 48 hours our hosted Streamable HTTP MCP server (https://www.plumbdraft.com/mcp) crossed...",
+      "title": "3 Real Bugs We Caught When an AI Agent Compiled a 2,849 sq ft House Plan Through Our MCP Server",
+      "url": "https://dev.to/plumbdraft/3-real-bugs-we-caught-when-an-ai-agent-compiled-a-2849-sq-ft-house-plan-through-our-mcp-server-5emc"
+    },
+    {
+      "candidate_id": "https://dev.to/ravshansbox/a-roadmap-for-developers-in-the-ai-era-2chp",
+      "cluster": 31,
+      "engagement": {
+        "comments": 0,
+        "reactions": 5
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Code is cheap to produce now and expensive to trust. Typing the code matters less than deciding what...",
+      "title": "A roadmap for developers in the AI era",
+      "url": "https://dev.to/ravshansbox/a-roadmap-for-developers-in-the-ai-era-2chp"
+    },
+    {
+      "candidate_id": "https://fundaai.substack.com/weeklycybersecurity-as-an-potential",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "A round up of our takes on cybersecurity this week, followed by a look at the AI Supply Chain, the LLM landscape, SNOW, CRWV, Tesla Autonomy, OKTA and RBRK.",
+      "title": "Weekly|Cybersecurity as an Potential LLM ARR Driver",
+      "url": "https://fundaai.substack.com/weeklycybersecurity-as-an-potential"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "devto": "ok",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "instagram": "error",
+    "jobs": "no-results",
+    "reddit": "unreachable",
+    "tiktok": "error",
+    "youtube": "rate-limited"
+  },
+  "usage": null,
+  "window_days": 7
+}

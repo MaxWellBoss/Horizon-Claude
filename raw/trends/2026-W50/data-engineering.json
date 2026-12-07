@@ -1,0 +1,529 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 718,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "To make it a little more egregious, they're apparently sending them before the user even hits Submit.\nAlthough what's actually being sent are hashes, the article points to an FTC post outlining that since there are only about a billion possible SSN's, it's not hard to deobfuscate using a precomputed... I get it that the banks are sending this information (purportedly \"anonymously\") to X or Reddit. But I didn't understand why - how does sharing this data with X or Reddit benefit the banks? The article explains that X can tie this data to a tracking cookies. But again, I don't get how that is more a... CIT bank and Northwest Bank appear to be 2 of the offenders.\nhttps://atlabyte.com/en/news/researchers-eight-u-s-banks-are...",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit"
+    },
+    {
+      "engagement_total": 180,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "> I did not say so publicly, because orbital thermodynamics is not my field A close friend of mine is an orbital thermodynamicist, and has a great quote about classical data center thermodynamics in space, which I will paraphrase because I can't find the direct quote on his blog: \"A lot of these dat... Every time this topic comes up, I say that Starlink is live now. I don\u2019t think anyone is proposing a 5 GW data center with a single 200-square-meter radiator. Assuming that, to me, is the height of stupidity. The question to ask, in my opinion, is: can a satellite be designed such that it can be dup... I know many people happily jump into the \"it...",
+      "title": "Data centers in space don't work"
+    },
+    {
+      "engagement_total": 78,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Japan passed its first administrative fine for privacy violations this July (in force by July 2028 at the latest). It wouldn't reach PLAID or ZOZO. It covers 4 acts: improper use, improper acquisition, sharing data without consent, and misusing the statistics exemption. Failing to secure data isn't ... While the PLAID breach is serious, I fear that this article comes close to saying that they\u2019re the source of all breaches that have happened recently. While they were the source of many of these breaches, other companies have been breached and shut down operations or suspended services that are unre... Thought there was at least a couple HN-interest angles in this Plaid/KARTE story which has been developing since last month... What...",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "devto"
+      ],
+      "summary": "An AI agent fixed XML schema drift in my Spanish open data pipeline by skipping failing records. CI turned green while 38% of rows vanished.",
+      "title": "I Let an AI Agent Fix My Public Data Pipeline. It Quietly Dropped 38% of Rows"
+    },
+    {
+      "engagement_total": 87,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "For the value of these parts now of course there is more theft. They are shipping the equivalent of gold bars using minimal cost labor. One of these trucks is worth a lifetime of work in a warehouse or trucking job while at the same time they are being told those jobs will be automated away before t... https://wallhop.io/https://www.economist.com/united-states/2... For what it's worth, almost all material-related thefts are inside jobs. It's a real problem in supply chain/construction and always has been.",
+      "title": "A growing number of heists target cargoes of kit for data centres"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Why One-Shotting Doesn't Work for Real Data Engineering",
+      "title": "Why One-Shotting Doesn't Work for Real Data Engineering"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "github"
+      ],
+      "summary": "Refs #585. Actual user-reported run47135873996 deliberately returned ENGINEERING_EVIDENCE_PUBLICATION_PENDING after creating protected branch. Archive15737938350 SHA256 886c407bb8f090e9bc786f1e5d4e3d6583b66905798692433460498f96e81dbd independently verified, single 1438-byte Git blob392ff80131cb59a53",
+      "title": "data: publish verified engineering validation evidence for Foundation checkpoint"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Five new complete Chinese/English articles, ten editions, under the fourth canonical reading track. Covers database readiness, email delivery receipts, optional identity migration, password recovery and revision-bound AI writeback. Uses synthetic personal research cases, linked official specificatio",
+      "title": "Expand application engineering: data, email, identity and safe AI writes"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- This is an auto-generated description by cubic. -->\n## Summary by cubic\nUpdates the engineering validation evidence to reflect the latest successful Fenice Production CI run on `main`.\n\n- Records the new workflow run ID, URL, and validated commit (`58822f694f16dc17ae936e5a4e4539c8fe34ebaa`).",
+      "title": "data: record engineering validation evidence"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "Refs #585, #803. This is the single-file exact evidence artifact from handoff 47060801731, artifact 15697690371 (ZIP SHA-256 2c32acbee62734cb35dc5bb917728203958ac350ad757e0632e48d687f46bec4). Independently matched bytes to the unique branch, verified successful exact main CI 47060390668 for f4b59e01",
+      "title": "data: record engineering validation evidence"
+    },
+    {
+      "engagement_total": 55,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Objective\nExtend Ebbifold's existing SQL and Python laboratories into a human-led, AI-assisted data engineering learning track. Develop transferable skills for data engineering internships and AI/ML infrastructure while protecting the September 2027 graduation target.\n\n**Priority:** P2 \u2014 course-d",
+      "title": "Data engineering, SQL and ML data infrastructure laboratory"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Extend the existing real-data workflow, with no additional workflow. Feature-only pushes validate the implemented feature calculations using reviewed DVC data and explicitly skip notebook execution and independent pipe geometry recalculation. Changes to EDA, input snapshots, preprocessing, dependenc",
+      "title": "Report Feature Engineering results and selectively validate real data"
+    },
+    {
+      "engagement_total": 46,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Giant methane cloud spotted in gas supply fueling xAI data center",
+      "title": "Giant methane cloud spotted in gas supply fueling xAI data center"
+    },
+    {
+      "engagement_total": 30,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI data centers are paying up to 20x more than homebuilders for land",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land"
+    },
+    {
+      "engagement_total": 17,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+      "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft"
+    },
+    {
+      "engagement_total": 11,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Woolworths Data Breach (Australia)",
+      "title": "Woolworths Data Breach (Australia)"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Woolworths cyber breach exposes data of 14M customers",
+      "title": "Woolworths cyber breach exposes data of 14M customers"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "## What\nThree new static pages in the existing design (same header, drawer, footer, CSS, fonts, and email contact method). Served with `cleanUrls`.\n\n| Page | Title | Description |\n|---|---|---|\n| `/hire-a-data-engineer` | Hire a Data Engineer: Freelance Consultant \\| CGC Labs | Hire an independent d",
+      "title": "Add SEO service pages: hire a data engineer, healthcare data engineering, rural hospital analytics"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Issue\n\ndevops-skills was created from a copy of data-engineering-skills, and two pieces of that copy were never pruned:\n- 14 data-engineering hosts in `scripts/url-allowlist.txt`. No file in this repo links to them.\n- `docs/retro/README.md` listing two retros, plus one Graduated rule, that exist",
+      "title": "chore: drop data-engineering leftovers from the allowlist and retro index"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit"
+    },
+    {
+      "engagement_total": 28,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "devto"
+      ],
+      "summary": "A personal reflection on the Dunning-Kruger effect, the overwhelming software ecosystem, and the realization that engineering is a lifelong pursuit of\u2026",
+      "title": "The More I Learn About Programming, the Less I Feel I Know"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T10:33:25.467493Z",
+  "query": "data engineering",
+  "results": [
+    {
+      "candidate_id": "https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
+      "cluster": 0,
+      "engagement": {
+        "comments": 301,
+        "points": 718
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.3873,
+      "source": "hackernews",
+      "summary": "To make it a little more egregious, they're apparently sending them before the user even hits Submit.\nAlthough what's actually being sent are hashes, the article points to an FTC post outlining that since there are only about a billion possible SSN's, it's not hard to deobfuscate using a precomputed... I get it that the banks are sending this information (purportedly \"anonymously\") to X or Reddit. But I didn't understand why - how does sharing this data with X or Reddit benefit the banks? The article explains that X can tie this data to a tracking cookies. But again, I don't get how that is more a... CIT bank and Northwest Bank appear to be 2 of the offenders.\nhttps://atlabyte.com/en/news/researchers-eight-u-s-banks-are...",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+    },
+    {
+      "candidate_id": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+      "cluster": 1,
+      "engagement": {
+        "comments": 180,
+        "points": 112
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.3835,
+      "source": "hackernews",
+      "summary": "> I did not say so publicly, because orbital thermodynamics is not my field A close friend of mine is an orbital thermodynamicist, and has a great quote about classical data center thermodynamics in space, which I will paraphrase because I can't find the direct quote on his blog: \"A lot of these dat... Every time this topic comes up, I say that Starlink is live now. I don\u2019t think anyone is proposing a 5 GW data center with a single 200-square-meter radiator. Assuming that, to me, is the height of stupidity. The question to ask, in my opinion, is: can a satellite be designed such that it can be dup... I know many people happily jump into the \"it...",
+      "title": "Data centers in space don't work",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
+    },
+    {
+      "candidate_id": "https://unseen-japan.com/karte-data-leak-japan-banks",
+      "cluster": 2,
+      "engagement": {
+        "comments": 17,
+        "points": 78
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.3696,
+      "source": "hackernews",
+      "summary": "Japan passed its first administrative fine for privacy violations this July (in force by July 2028 at the latest). It wouldn't reach PLAID or ZOZO. It covers 4 acts: improper use, improper acquisition, sharing data without consent, and misusing the statistics exemption. Failing to secure data isn't ... While the PLAID breach is serious, I fear that this article comes close to saying that they\u2019re the source of all breaches that have happened recently. While they were the source of many of these breaches, other companies have been breached and shut down operations or suspended services that are unre... Thought there was at least a couple HN-interest angles in this Plaid/KARTE story which has been developing since last month... What...",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/"
+    },
+    {
+      "candidate_id": "https://dev.to/galadev/i-let-an-ai-agent-fix-my-public-data-pipeline-it-quietly-dropped-38-of-rows-57ol",
+      "cluster": 3,
+      "engagement": {
+        "comments": 8,
+        "reactions": 6
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.3542,
+      "source": "devto",
+      "summary": "An AI agent fixed XML schema drift in my Spanish open data pipeline by skipping failing records. CI turned green while 38% of rows vanished.",
+      "title": "I Let an AI Agent Fix My Public Data Pipeline. It Quietly Dropped 38% of Rows",
+      "url": "https://dev.to/galadev/i-let-an-ai-agent-fix-my-public-data-pipeline-it-quietly-dropped-38-of-rows-57ol"
+    },
+    {
+      "candidate_id": "https://economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "cluster": 4,
+      "engagement": {
+        "comments": 30,
+        "points": 87
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3427,
+      "source": "hackernews",
+      "summary": "For the value of these parts now of course there is more theft. They are shipping the equivalent of gold bars using minimal cost labor. One of these trucks is worth a lifetime of work in a warehouse or trucking job while at the same time they are being told those jobs will be automated away before t... https://wallhop.io/https://www.economist.com/united-states/2... For what it's worth, almost all material-related thefts are inside jobs. It's a real problem in supply chain/construction and always has been.",
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme"
+    },
+    {
+      "candidate_id": "https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3304,
+      "source": "hackernews",
+      "summary": "Why One-Shotting Doesn't Work for Real Data Engineering",
+      "title": "Why One-Shotting Doesn't Work for Real Data Engineering",
+      "url": "https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado/"
+    },
+    {
+      "candidate_id": "https://github.com/romitoorazio/fenice-investment-system/pull/816",
+      "cluster": 6,
+      "engagement": {
+        "comments": 4,
+        "reactions": 1
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3294,
+      "source": "github",
+      "summary": "Refs #585. Actual user-reported run47135873996 deliberately returned ENGINEERING_EVIDENCE_PUBLICATION_PENDING after creating protected branch. Archive15737938350 SHA256 886c407bb8f090e9bc786f1e5d4e3d6583b66905798692433460498f96e81dbd independently verified, single 1438-byte Git blob392ff80131cb59a53",
+      "title": "data: publish verified engineering validation evidence for Foundation checkpoint",
+      "url": "https://github.com/romitoorazio/fenice-investment-system/pull/816"
+    },
+    {
+      "candidate_id": "https://github.com/romitoorazio/fenice-investment-system/pull/836",
+      "cluster": 8,
+      "engagement": {
+        "comments": 2,
+        "reactions": 1
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3249,
+      "source": "github",
+      "summary": "<!-- This is an auto-generated description by cubic. -->\n## Summary by cubic\nUpdates the engineering validation evidence to reflect the latest successful Fenice Production CI run on `main`.\n\n- Records the new workflow run ID, URL, and validated commit (`58822f694f16dc17ae936e5a4e4539c8fe34ebaa`).",
+      "title": "data: record engineering validation evidence",
+      "url": "https://github.com/romitoorazio/fenice-investment-system/pull/836"
+    },
+    {
+      "candidate_id": "https://github.com/romitoorazio/fenice-investment-system/pull/805",
+      "cluster": 9,
+      "engagement": {
+        "comments": 2,
+        "reactions": 1
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3248,
+      "source": "github",
+      "summary": "Refs #585, #803. This is the single-file exact evidence artifact from handoff 47060801731, artifact 15697690371 (ZIP SHA-256 2c32acbee62734cb35dc5bb917728203958ac350ad757e0632e48d687f46bec4). Independently matched bytes to the unique branch, verified successful exact main CI 47060390668 for f4b59e01",
+      "title": "data: record engineering validation evidence",
+      "url": "https://github.com/romitoorazio/fenice-investment-system/pull/805"
+    },
+    {
+      "candidate_id": "https://github.com/hpoenixf/eff-agent-article/pull/207",
+      "cluster": 7,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.3201,
+      "source": "github",
+      "summary": "Five new complete Chinese/English articles, ten editions, under the fourth canonical reading track. Covers database readiness, email delivery receipts, optional identity migration, password recovery and revision-bound AI writeback. Uses synthetic personal research cases, linked official specificatio",
+      "title": "Expand application engineering: data, email, identity and safe AI writes",
+      "url": "https://github.com/hpoenixf/eff-agent-article/pull/207"
+    },
+    {
+      "candidate_id": "https://tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "cluster": 10,
+      "engagement": {
+        "comments": 25,
+        "points": 55
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3164,
+      "source": "hackernews",
+      "summary": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+    },
+    {
+      "candidate_id": "https://github.com/rmems/ebbifold/issues/72",
+      "cluster": 11,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3108,
+      "source": "github",
+      "summary": "## Objective\nExtend Ebbifold's existing SQL and Python laboratories into a human-led, AI-assisted data engineering learning track. Develop transferable skills for data engineering internships and AI/ML infrastructure while protecting the September 2027 graduation target.\n\n**Priority:** P2 \u2014 course-d",
+      "title": "Data engineering, SQL and ML data infrastructure laboratory",
+      "url": "https://github.com/rmems/ebbifold/issues/72"
+    },
+    {
+      "candidate_id": "https://github.com/cpoiato/HYDROSIGHT/pull/27",
+      "cluster": 12,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3108,
+      "source": "github",
+      "summary": "Extend the existing real-data workflow, with no additional workflow. Feature-only pushes validate the implemented feature calculations using reviewed DVC data and explicitly skip notebook execution and independent pipe geometry recalculation. Changes to EDA, input snapshots, preprocessing, dependenc",
+      "title": "Report Feature Engineering results and selectively validate real data",
+      "url": "https://github.com/cpoiato/HYDROSIGHT/pull/27"
+    },
+    {
+      "candidate_id": "https://blog.datadesk.eco/p/xai-data-centre-methane",
+      "cluster": 13,
+      "engagement": {
+        "comments": 15,
+        "points": 46
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3089,
+      "source": "hackernews",
+      "summary": "Giant methane cloud spotted in gas supply fueling xAI data center",
+      "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
+      "url": "https://blog.datadesk.eco/p/xai-data-centre-methane"
+    },
+    {
+      "candidate_id": "https://fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "cluster": 14,
+      "engagement": {
+        "comments": 2,
+        "points": 30
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3022,
+      "source": "hackernews",
+      "summary": "AI data centers are paying up to 20x more than homebuilders for land",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo"
+    },
+    {
+      "candidate_id": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit",
+      "cluster": 15,
+      "engagement": {
+        "comments": 4,
+        "points": 17
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.3006,
+      "source": "hackernews",
+      "summary": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+      "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+      "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/"
+    },
+    {
+      "candidate_id": "https://abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+      "cluster": 16,
+      "engagement": {
+        "comments": 3,
+        "points": 11
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.2977,
+      "source": "hackernews",
+      "summary": "Woolworths Data Breach (Australia)",
+      "title": "Woolworths Data Breach (Australia)",
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+    },
+    {
+      "candidate_id": "https://news.com.au/technology/online/hacking/woolworths-cyber-breach-exposes-data-of-14-million-customers/news-story/de1d6c56ababd846ef1b5a7ec69baea0",
+      "cluster": 17,
+      "engagement": {
+        "comments": 8,
+        "points": 9
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.2952,
+      "source": "hackernews",
+      "summary": "Woolworths cyber breach exposes data of 14M customers",
+      "title": "Woolworths cyber breach exposes data of 14M customers",
+      "url": "https://www.news.com.au/technology/online/hacking/woolworths-cyber-breach-exposes-data-of-14-million-customers/news-story/de1d6c56ababd846ef1b5a7ec69baea0"
+    },
+    {
+      "candidate_id": "https://github.com/CCallahan308/cgclabs-website/pull/3",
+      "cluster": 18,
+      "engagement": {
+        "comments": 2,
+        "reactions": 2
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.2906,
+      "source": "github",
+      "summary": "## What\nThree new static pages in the existing design (same header, drawer, footer, CSS, fonts, and email contact method). Served with `cleanUrls`.\n\n| Page | Title | Description |\n|---|---|---|\n| `/hire-a-data-engineer` | Hire a Data Engineer: Freelance Consultant \\| CGC Labs | Hire an independent d",
+      "title": "Add SEO service pages: hire a data engineer, healthcare data engineering, rural hospital analytics",
+      "url": "https://github.com/CCallahan308/cgclabs-website/pull/3"
+    },
+    {
+      "candidate_id": "https://github.com/ZrobDev/devops-skills/pull/9",
+      "cluster": 19,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.2846,
+      "source": "github",
+      "summary": "## Issue\n\ndevops-skills was created from a copy of data-engineering-skills, and two pieces of that copy were never pruned:\n- 14 data-engineering hosts in `scripts/url-allowlist.txt`. No file in this repo links to them.\n- `docs/retro/README.md` listing two retros, plus one Graduated rule, that exist",
+      "title": "chore: drop data-engineering leftovers from the allowlist and retro index",
+      "url": "https://github.com/ZrobDev/devops-skills/pull/9"
+    },
+    {
+      "candidate_id": "https://ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "points": 8
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.2735,
+      "source": "hackernews",
+      "summary": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039"
+    },
+    {
+      "candidate_id": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "cluster": 21,
+      "engagement": {
+        "comments": 28,
+        "reactions": 23
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.0751,
+      "source": "devto",
+      "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
+    },
+    {
+      "candidate_id": "https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88",
+      "cluster": 22,
+      "engagement": {
+        "comments": 5,
+        "reactions": 13
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.0325,
+      "source": "devto",
+      "summary": "A personal reflection on the Dunning-Kruger effect, the overwhelming software ecosystem, and the realization that engineering is a lifelong pursuit of\u2026",
+      "title": "The More I Learn About Programming, the Less I Feel I Know",
+      "url": "https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "devto": "ok",
+    "dripstack": "no-results",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "instagram": "error",
+    "reddit": "unreachable",
+    "tiktok": "error",
+    "youtube": "rate-limited"
+  },
+  "usage": null,
+  "window_days": 7
+}

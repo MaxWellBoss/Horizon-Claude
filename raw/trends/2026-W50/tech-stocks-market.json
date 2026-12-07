@@ -1,0 +1,128 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 882,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "This is the most well articulated version of the story I too have experienced. > It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. The pace before was a week of boring and a couple days of gritty decisions and then back to boring. Now it\u2019s jus... > Then Fable 5.2 and Carbon 4 dropped and were able to consistently solve multi-step sections of the pipeline with a single freeform agentic step. Significant portions of my original scaffolding were obsolete by week two! > It was a gut punch for a day or two ... Hmm, but didn't your original work s... I've been doing agentic coding this way for...",
+      "title": "I quit big tech to build with AI"
+    },
+    {
+      "engagement_total": 272,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Really odd for the article to connect OpenAI's rumored revenue to the tech sell off when the entire market is down 1.3% as of writing because of the jobs report being unexpectedly bad for November: https://apnews.com/article/jobs-unemployment-artificial-inte...\nReports on OpenAI's revenue are import... 2027 is going to get messy. Buckle up folks.\nWe\u2019re overdue for a massive forest fire to wipe out over-valued startups and VCs and allow common sense to be restored from the ashes. The forecast for 2027 is very dry with high winds and lightning. The Ramp AI Index has shown stagnant revenue growth since August despite climbing token usage.",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off"
+    },
+    {
+      "engagement_total": 170,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "I agree that broadly tech is no longer as glamorized as it used to be. However, I hope that the change leads to more people in the profession joining in because of their fascinations with the occupation, not because it pays handsomely. And yes, it's become nearly mandatory to use AI agents to get wo... The only thing that has surprised me is how quickly the perception changed. I switched into tech from another healthcare related profession which had suffered a similar fate yet few places online talked about it and most students at the time seemed unaware of the job market realities they were headi... Software engineering is just tending towards becoming a mature engineering discipline like civil /...",
+      "title": "How tech lost its dream job status"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Stock Market Recap \ud83d\udd39 Tech & AI Outperform, $QQQ now +10% from lows \ud83d\udd39 1st of month flows powering todays moves \ud83d\udd39 Crude, Rates, Dollar all higher https://t.co/C0iVr9eWcf cfromhertz",
+      "title": "CF's Stock Market Recap \ud83d\udd39 Tech & AI Outperform, $QQQ now +10% from lows \ud83d\udd39 1st of month flows powering todays moves \ud83d\udd39 Crude, Rates, Dollar all higher   https://t.co/C0iVr9eWcf"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Stock Market Recap \ud83d\udd39 $QQQ & Tech related $DRAM $FOTO $CIBR $BUG outperformed today / $RSP ended lower \ud83d\udd39 November Review https://t.co/3TDQChOkN8 cfromhertz",
+      "title": "CF's Stock Market Recap \ud83d\udd39 $QQQ & Tech related $DRAM $FOTO $CIBR $BUG outperformed today / $RSP ended lower \ud83d\udd39 November Review   https://t.co/3TDQChOkN8"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T10:34:06.253854Z",
+  "query": "tech stocks market",
+  "results": [
+    {
+      "candidate_id": "https://drawsolve.com/blog/building-with-ai",
+      "cluster": 0,
+      "engagement": {
+        "comments": 494,
+        "points": 882
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.4123,
+      "source": "hackernews",
+      "summary": "This is the most well articulated version of the story I too have experienced. > It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. The pace before was a week of boring and a couple days of gritty decisions and then back to boring. Now it\u2019s jus... > Then Fable 5.2 and Carbon 4 dropped and were able to consistently solve multi-step sections of the pipeline with a single freeform agentic step. Significant portions of my original scaffolding were obsolete by week two! > It was a gut punch for a day or two ... Hmm, but didn't your original work s... I've been doing agentic coding this way for...",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "candidate_id": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "cluster": 1,
+      "engagement": {
+        "comments": 152,
+        "points": 272
+      },
+      "published_at": "2026-12-04",
+      "relevance_score": 0.4039,
+      "source": "hackernews",
+      "summary": "Really odd for the article to connect OpenAI's rumored revenue to the tech sell off when the entire market is down 1.3% as of writing because of the jobs report being unexpectedly bad for November: https://apnews.com/article/jobs-unemployment-artificial-inte...\nReports on OpenAI's revenue are import... 2027 is going to get messy. Buckle up folks.\nWe\u2019re overdue for a massive forest fire to wipe out over-valued startups and VCs and allow common sense to be restored from the ashes. The forecast for 2027 is very dry with high winds and lightning. The Ramp AI Index has shown stagnant revenue growth since August despite climbing token usage.",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+      "candidate_id": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
+      "cluster": 2,
+      "engagement": {
+        "comments": 170,
+        "points": 141
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.3875,
+      "source": "hackernews",
+      "summary": "I agree that broadly tech is no longer as glamorized as it used to be. However, I hope that the change leads to more people in the profession joining in because of their fascinations with the occupation, not because it pays handsomely. And yes, it's become nearly mandatory to use AI agents to get wo... The only thing that has surprised me is how quickly the perception changed. I switched into tech from another healthcare related profession which had suffered a similar fate yet few places online talked about it and most students at the time seemed unaware of the job market realities they were headi... Software engineering is just tending towards becoming a mature engineering discipline like civil /...",
+      "title": "How tech lost its dream job status",
+      "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
+    },
+    {
+      "candidate_id": "https://twitter-cfromhertz/2127882914108940731",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-01",
+      "relevance_score": 0.2269,
+      "source": "dripstack",
+      "summary": "Stock Market Recap \ud83d\udd39 Tech & AI Outperform, $QQQ now +10% from lows \ud83d\udd39 1st of month flows powering todays moves \ud83d\udd39 Crude, Rates, Dollar all higher https://t.co/C0iVr9eWcf cfromhertz",
+      "title": "CF's Stock Market Recap \ud83d\udd39 Tech & AI Outperform, $QQQ now +10% from lows \ud83d\udd39 1st of month flows powering todays moves \ud83d\udd39 Crude, Rates, Dollar all higher   https://t.co/C0iVr9eWcf",
+      "url": "https://twitter-cfromhertz/2127882914108940731"
+    },
+    {
+      "candidate_id": "https://twitter-cfromhertz/2127523530627772608",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-11-30",
+      "relevance_score": 0.2189,
+      "source": "dripstack",
+      "summary": "Stock Market Recap \ud83d\udd39 $QQQ & Tech related $DRAM $FOTO $CIBR $BUG outperformed today / $RSP ended lower \ud83d\udd39 November Review https://t.co/3TDQChOkN8 cfromhertz",
+      "title": "CF's Stock Market Recap \ud83d\udd39 $QQQ & Tech related $DRAM $FOTO $CIBR $BUG outperformed today / $RSP ended lower \ud83d\udd39 November Review   https://t.co/3TDQChOkN8",
+      "url": "https://twitter-cfromhertz/2127523530627772608"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "devto": "no-results",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "instagram": "error",
+    "reddit": "unreachable",
+    "stocktwits": "error",
+    "tiktok": "error",
+    "youtube": "rate-limited"
+  },
+  "usage": null,
+  "window_days": 7
+}

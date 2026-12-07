@@ -1,0 +1,260 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 10,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "James Russell Has Died. He Created the Technology Behind Compact Discs",
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Ask HN: The next step after the commercialization of a technology?",
+      "title": "Ask HN: The next step after the commercialization of a technology?"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "title": "Godot Foundation Receives donation of console porting technology from W4 Games"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"mandlikonkar03-maker\"} -->\n_Requested by **OM** \u00b7 [project thread](https://claude.ai/code/project/chan_01LJXEhSh9GxdXjH7W1Gpm2R?thread=cmsg_01LJXEhSh9GxdXjH7W1Gpm2RBWr7PZwTo4tb1wWE4vU5yp)_\n\nRenames the **Industry** filter pill and category on /news",
+      "title": "News: rename Industry category to Technology"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "goals are related but not fully overlapping. We, as the chip industry, the technology industry, have to develop additional capabilities so that we could be in support of United States",
+      "title": "LIVE: THE JENSEN NVDA HEARING"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"peterliu2357-sky\"} -->\n_Requested by **Peter** \u00b7 [project thread](https://claude.ai/code/project/chan_016sN9c8WJbCAea3P6VuuuAp?thread=cmsg_016sN9c8WJbCAea3P6VuuuAp8M2HHop9GLuU8uFJB72pVH)_\n\n## Why\n\nThe site exists to monitor Micron and the memory cyc",
+      "title": "Count a batch run's source sweep as the industry and technology check"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Perhaps, when Google's CEO said \"We\u2019ll have more improvements, stay tuned, team is on it.\" he meant blocking people pre-emptively - while they are still at school?",
+      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "institutions would possess over its development and use. The implications extend far beyond the technology industry. As intelligence becomes embedded in the productive infrastructure of the economy, the architecture through",
+      "title": "NVIDIA, the Blob, and the Eleven-Day Battle for the Future of AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- radar-id:75de1762b77cb236acce -->\\n## First-public-source alert\\n\\n- **Score:** 8\\n- **Source:** Analyst initiations and upgrades\\n- **Source class:** industry\\n- **Published timestamp:** 2026-12-03T17:47:20+00:00\\n- **Detected UTC:** 2026-12-03T19:55:26.529489+00:00\\n- **Tickers matched:** RKL",
+      "title": "[MARKET-REACTING 8] $RKLB \u2014 Yorkville Ives Initiates Coverage Of RKLB Stock \u2013 Highlights Market\u2019s Recognition Of Generational Shift In US Military, Space Technology - TradingView"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "https://en.wikipedia.org/wiki/James_Russell_(inventor)\nhttps://web.archive.org/web/20141030093812/http://history-co...\nhttps://web.archive.org/web/20261130175156/https://peoplefor...\nhttps://patents.google.com/?inventor=James+T+Russell\n(\"Despite his foundational optical media work which was used ext...",
+      "title": "WA inventor who pioneered CD, DVD technology dies at 95"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "github"
+      ],
+      "summary": "Summary of request: Add a new organization to ROR\n\nAdd record:\nName of organization: Innovative Technologies in Science and Industry (Kazakhstan)*en\nWebsite: https://www.itsi.kz\nDomains: kz\nLink to publications: Up to this no DOIs\nOrganization type: Company (A private for-profit corporate entity inv",
+      "title": "Add a new organization to ROR: \n \nInnovative Technologies in Science and Industry"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T10:33:04.203282Z",
+  "query": "technology industry news",
+  "results": [
+    {
+      "candidate_id": "https://nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "cluster": 0,
+      "engagement": {
+        "comments": 0,
+        "points": 10
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.282,
+      "source": "hackernews",
+      "summary": "James Russell Has Died. He Created the Technology Behind Compact Discs",
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs",
+      "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=50775020",
+      "cluster": 1,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.2586,
+      "source": "hackernews",
+      "summary": "Ask HN: The next step after the commercialization of a technology?",
+      "title": "Ask HN: The next step after the commercialization of a technology?",
+      "url": "https://news.ycombinator.com/item?id=50775020"
+    },
+    {
+      "candidate_id": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games",
+      "cluster": 2,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.2543,
+      "source": "hackernews",
+      "summary": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
+      "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/"
+    },
+    {
+      "candidate_id": "https://github.com/mandlikonkar03-maker/Vritti-Website/pull/76",
+      "cluster": 3,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.2503,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"mandlikonkar03-maker\"} -->\n_Requested by **OM** \u00b7 [project thread](https://claude.ai/code/project/chan_01LJXEhSh9GxdXjH7W1Gpm2R?thread=cmsg_01LJXEhSh9GxdXjH7W1Gpm2RBWr7PZwTo4tb1wWE4vU5yp)_\n\nRenames the **Industry** filter pill and category on /news",
+      "title": "News: rename Industry category to Technology",
+      "url": "https://github.com/mandlikonkar03-maker/Vritti-Website/pull/76"
+    },
+    {
+      "candidate_id": "https://youtube-notthreadguy/qTSnuZAB5js",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-03",
+      "relevance_score": 0.2486,
+      "source": "dripstack",
+      "summary": "goals are related but not fully overlapping. We, as the chip industry, the technology industry, have to develop additional capabilities so that we could be in support of United States",
+      "title": "LIVE: THE JENSEN NVDA HEARING",
+      "url": "https://youtube-notthreadguy/qTSnuZAB5js"
+    },
+    {
+      "candidate_id": "https://github.com/peterliu2357-sky/mu-checklist/pull/117",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.2345,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"peterliu2357-sky\"} -->\n_Requested by **Peter** \u00b7 [project thread](https://claude.ai/code/project/chan_016sN9c8WJbCAea3P6VuuuAp?thread=cmsg_016sN9c8WJbCAea3P6VuuuAp8M2HHop9GLuU8uFJB72pVH)_\n\n## Why\n\nThe site exists to monitor Micron and the memory cyc",
+      "title": "Count a batch run's source sweep as the industry and technology check",
+      "url": "https://github.com/peterliu2357-sky/mu-checklist/pull/117"
+    },
+    {
+      "candidate_id": "https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "cluster": 6,
+      "engagement": {
+        "comments": 1,
+        "points": 8
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.2265,
+      "source": "hackernews",
+      "summary": "Perhaps, when Google's CEO said \"We\u2019ll have more improvements, stay tuned, team is on it.\" he meant blocking people pre-emptively - while they are still at school?",
+      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+    },
+    {
+      "candidate_id": "https://tanviratna.substack.com/nvidia-the-blob-and-the-eleven-day",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-11-30",
+      "relevance_score": 0.2066,
+      "source": "dripstack",
+      "summary": "institutions would possess over its development and use. The implications extend far beyond the technology industry. As intelligence becomes embedded in the productive infrastructure of the economy, the architecture through",
+      "title": "NVIDIA, the Blob, and the Eleven-Day Battle for the Future of AI",
+      "url": "https://tanviratna.substack.com/nvidia-the-blob-and-the-eleven-day"
+    },
+    {
+      "candidate_id": "https://github.com/ammarxz9333-cell/diffrent/issues/243",
+      "cluster": 8,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-03",
+      "relevance_score": 0.1934,
+      "source": "github",
+      "summary": "<!-- radar-id:75de1762b77cb236acce -->\\n## First-public-source alert\\n\\n- **Score:** 8\\n- **Source:** Analyst initiations and upgrades\\n- **Source class:** industry\\n- **Published timestamp:** 2026-12-03T17:47:20+00:00\\n- **Detected UTC:** 2026-12-03T19:55:26.529489+00:00\\n- **Tickers matched:** RKL",
+      "title": "[MARKET-REACTING 8] $RKLB \u2014 Yorkville Ives Initiates Coverage Of RKLB Stock \u2013 Highlights Market\u2019s Recognition Of Generational Shift In US Military, Space Technology - TradingView",
+      "url": "https://github.com/ammarxz9333-cell/diffrent/issues/243"
+    },
+    {
+      "candidate_id": "https://seattletimes.com/business/technology/wa-inventor-who-pioneered-cd-dvd-technology-dies-at-95",
+      "cluster": 9,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-11-30",
+      "relevance_score": 0.1894,
+      "source": "hackernews",
+      "summary": "https://en.wikipedia.org/wiki/James_Russell_(inventor)\nhttps://web.archive.org/web/20141030093812/http://history-co...\nhttps://web.archive.org/web/20261130175156/https://peoplefor...\nhttps://patents.google.com/?inventor=James+T+Russell\n(\"Despite his foundational optical media work which was used ext...",
+      "title": "WA inventor who pioneered CD, DVD technology dies at 95",
+      "url": "https://www.seattletimes.com/business/technology/wa-inventor-who-pioneered-cd-dvd-technology-dies-at-95/"
+    },
+    {
+      "candidate_id": "https://github.com/ror-community/ror-updates/issues/46565",
+      "cluster": 10,
+      "engagement": {
+        "comments": 3,
+        "reactions": 0
+      },
+      "published_at": "2026-12-06",
+      "relevance_score": 0.0,
+      "source": "github",
+      "summary": "Summary of request: Add a new organization to ROR\n\nAdd record:\nName of organization: Innovative Technologies in Science and Industry (Kazakhstan)*en\nWebsite: https://www.itsi.kz\nDomains: kz\nLink to publications: Up to this no DOIs\nOrganization type: Company (A private for-profit corporate entity inv",
+      "title": "Add a new organization to ROR: \n \nInnovative Technologies in Science and Industry",
+      "url": "https://github.com/ror-community/ror-updates/issues/46565"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "devto": "no-results",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "instagram": "error",
+    "polymarket": "no-results",
+    "reddit": "unreachable",
+    "tiktok": "error",
+    "youtube": "rate-limited"
+  },
+  "usage": null,
+  "window_days": 7
+}

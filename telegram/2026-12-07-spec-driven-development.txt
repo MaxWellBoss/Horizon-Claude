@@ -1,0 +1,14 @@
+Розбір: spec-driven development (30 днів)
+
+Сигнал слабкий: Reddit і YouTube не спрацювали, найбільше 20 балів на Hacker News.
+
+• Спір: SDD — «новий waterfall», і це добре (думка автора). 15 реакцій на dev.to. https://dev.to/zyxist/spec-driven-development-the-new-waterfall-and-its-a-good-thing-4fm5
+• Контраргумент: не писати специфікацію наперед, а доводити її, дивлячись на міркування LLM. Hacker News 20 балів. https://github.com/waywardgeek/ensemble
+• Дослідження про SDD «як є на практиці», а не від вендорів (препринт). https://arxiv.org/abs/2608.25202v5
+• Пілот SDD у Dify: рецензент бачить обіцяну поведінку без читання коду. https://github.com/langgenius/dify/issues/47602
+• Вартість у токенах у Kiro: власний журнал автора. https://dev.to/aws-builders/where-the-ai-development-cost-really-goes-a-step-by-step-log-from-kiros-spec-driven-workflow-49ic
+• Michael Dell згадав «spec-driven design» як зміну за рік. https://colossus.com/built-to-keep-changing
+
+Висновок: SDD стає спільною лексикою, але незалежних доказів ефекту мало. Для клієнтів — спершу пілот і підрахунок токенів.
+
+Повний розбір: https://maxwellboss.github.io/Horizon-Claude/deep/2026-12-07-spec-driven-development.html

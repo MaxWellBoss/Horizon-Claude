@@ -17,3 +17,4 @@ title: Horizon Digest
 
 ## Розбори
 
+- [spec-driven development, 2026-12-07](deep/2026-12-07-spec-driven-development.html)

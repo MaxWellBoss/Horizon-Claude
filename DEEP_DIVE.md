@@ -44,7 +44,10 @@ prediction markets).
 4. Mark opinions as opinions. Do not invent numbers. If engagement is low or
    only one source worked, say the signal is weak.
 5. Keep product, company and technical names in English.
-6. End with: `*Джерела, що спрацювали: …*` (from `source_status`).
+6. End with: `*Джерела, що спрацювали: …*` (from `source_status`). Do not list
+   sources that are switched off on purpose (marked off or excluded in
+   `source_status`) as failed: mention only sources that were tried and gave
+   an error. Call the signal weak only because of few or low-engagement results.
 
 Before publishing, run `python3 scripts/check_links.py <page.md> <telegram.txt>` and fix
 everything it lists.

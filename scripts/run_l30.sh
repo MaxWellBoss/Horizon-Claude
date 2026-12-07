@@ -8,8 +8,13 @@ export LAST30DAYS_ALLOW_ENGINE_PLAN=1
 export INCLUDE_SOURCES="${INCLUDE_SOURCES:-dripstack,devto}"
 # Not useful for this digest, and they only fail without a paid key.
 export EXCLUDE_SOURCES="${EXCLUDE_SOURCES:-instagram,tiktok,threads,pinterest,instagram_comments,tiktok_comments}"
-# Reddit and YouTube block GitHub's servers. With a ScrapeCreators key, use it for Reddit.
-if [ -n "${SCRAPECREATORS_API_KEY:-}" ]; then export LAST30DAYS_REDDIT_BACKEND=scrapecreators; fi
+# Reddit and YouTube block GitHub's servers. With a ScrapeCreators key they work
+# through it; without the key they are switched off, so briefs do not report them as failed.
+if [ -n "${SCRAPECREATORS_API_KEY:-}" ]; then
+  export LAST30DAYS_REDDIT_BACKEND=scrapecreators
+else
+  EXCLUDE_SOURCES="$EXCLUDE_SOURCES,reddit,reddit_comments,youtube,youtube_comments"
+fi
 L30="${L30:-../l30/skills/last30days/scripts/last30days.py}"
 QUERY="$1"; DAYS="$2"; OUT="$3"
 echo "== $QUERY ($DAYS days) -> $OUT"

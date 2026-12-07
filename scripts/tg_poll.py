@@ -83,14 +83,16 @@ def main():
     new = []
     for u in updates:
         offset = max(offset, u["update_id"] + 1)
-        msg = u.get("message") or u.get("edited_message") or {}
+        msg = u.get("message") or {}  # new messages only, no edits or service events
         if str(msg.get("chat", {}).get("id")) != CHAT_ID:
             continue  # ignore everyone except Max
-        text = msg.get("text") or ""
-        topic = parse_topic(text)
-        if topic is None or text.strip().lower().startswith(("/help", "/start")):
+        text = (msg.get("text") or "").strip()
+        if text.lower().startswith(("/help", "/start")):
             reply(HELP)
             continue
+        topic = parse_topic(text)
+        if topic is None:
+            continue  # not a command: stay silent
         if not topic:
             reply("Напиши тему після команди, наприклад: /deep AI agents in banking")
             continue

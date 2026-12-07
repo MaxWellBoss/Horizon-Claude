@@ -63,7 +63,7 @@ jobs:
               && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
           done
           export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
-          while read -r name; do
+          while read -r name || [ -n "$name" ]; do
             [ -z "$name" ] && continue
             bash scripts/run_l30.sh "$(head -1 "requests/$name.txt")" 30 "raw/deep/$name.json"
           done < /tmp/new_requests
@@ -78,16 +78,33 @@ jobs:
           git commit -m "bot: $(date -u +%FT%H:%M)"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
 
+      - name: Start the Claude deep dive task (if its API trigger is set up)
+        if: steps.poll.outputs.has_new == 'true'
+        working-directory: digest
+        env:
+          ROUTINE_DEEP_URL: ${{ secrets.ROUTINE_DEEP_URL }}
+          ROUTINE_DEEP_TOKEN: ${{ secrets.ROUTINE_DEEP_TOKEN }}
+        run: |
+          [ -z "$ROUTINE_DEEP_URL" ] && { echo "No ROUTINE_DEEP_URL: brief comes with the morning digest"; exit 0; }
+          while read -r name || [ -n "$name" ]; do
+            [ -z "$name" ] && continue
+            BODY=$(python3 -c "import json,sys;print(json.dumps({'text':'Topic: '+open('requests/'+sys.argv[1]+'.txt').read().strip()+'\nData is ready: raw/deep/'+sys.argv[1]+'.json (reuse it, name '+sys.argv[1]+')'}))" "$name")
+            curl -sS -X POST "$ROUTINE_DEEP_URL" -H "Authorization: Bearer $ROUTINE_DEEP_TOKEN" \
+              -H "anthropic-version: 2026-10-21" -H "Content-Type: application/json" -d "$BODY" | head -c 300; echo
+          done < /tmp/new_requests
+
       - name: Tell Max the data is ready
         if: steps.poll.outputs.has_new == 'true'
         working-directory: digest
         env:
+          ROUTINE_DEEP_URL: ${{ secrets.ROUTINE_DEEP_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          while read -r name; do
+          while read -r name || [ -n "$name" ]; do
             [ -z "$name" ] && continue
             if [ -f "raw/deep/$name.json" ]; then T="Дані зібрано: $name. Бриф прийде з найближчим ранковим дайджестом (будні, ~10:30)."
+              [ -n "$ROUTINE_DEEP_URL" ] && T="Дані зібрано: $name. Пишу бриф, прийде за ~10–15 хв."
             else T="Не вдалося зібрати дані для $name. Бриф буде на основі вебпошуку."; fi
             curl -s -o /dev/null "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
               --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$T"

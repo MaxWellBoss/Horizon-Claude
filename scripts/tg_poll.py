@@ -14,6 +14,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -78,7 +79,14 @@ def recent_existing(slug):
 
 def main():
     offset = int(STATE.read_text().strip()) if STATE.exists() else 0
-    updates = call("getUpdates", offset=offset, timeout=0).get("result", [])
+    try:
+        updates = call("getUpdates", offset=offset, timeout=0).get("result", [])
+    except urllib.error.HTTPError as e:
+        if e.code == 409:  # a webhook (Cloudflare Worker) receives the messages now
+            print("Webhook is active: polling is not needed")
+            Path(os.environ.get("NEW_REQUESTS", "/tmp/new_requests")).write_text("")
+            return
+        raise
     today = dt.datetime.now(ZoneInfo("Europe/Budapest")).date().isoformat()
     new = []
     for u in updates:
@@ -114,7 +122,7 @@ def main():
         time.sleep(1)
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(str(offset))
-    Path(os.environ.get("NEW_REQUESTS", "/tmp/new_requests")).write_text("\n".join(new))
+    Path(os.environ.get("NEW_REQUESTS", "/tmp/new_requests")).write_text("".join(n + "\n" for n in new))
     print(f"updates={len(updates)} new_requests={len(new)}")
 
 

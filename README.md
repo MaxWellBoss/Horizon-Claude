@@ -15,6 +15,14 @@ The AI part runs on a Claude subscription instead of an API key.
 3. GitHub's own schedules (`morning.yml` 07:15 UTC, bot every 5 min) are only a
    best-effort extra: GitHub often delays or skips them.
 
+## Instant Telegram bot (Cloudflare Worker)
+
+`cloudflare/worker.js` receives Telegram messages via webhook and starts the
+Claude tasks through their API triggers: `/deep <topic>` (deep dive, ~20–30 min)
+and `/news` (intraday issue with news since midnight). Setup: `cloudflare/SETUP.md`.
+Without the Worker, GitHub polls the bot (`telegram-bot.yml`), which GitHub
+often delays by hours.
+
 ## last30days: weekly Trends and deep dives
 
 - **Monday:** `morning.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)

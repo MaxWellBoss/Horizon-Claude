@@ -1,4 +1,4 @@
-name: Morning data (news, bot requests, Trends)
+name: Morning data (news, bot requests, Trends; intraday news)
 
 # Started by the Claude digest task: it pushes triggers/<date>.txt.
 # The schedule is only a best-effort early start, GitHub may skip it.
@@ -33,15 +33,27 @@ jobs:
       - name: What to do today
         id: plan
         working-directory: digest
+        env:
+          EVENT: ${{ github.event_name }}
         run: |
           DAY=$(TZ=Europe/Budapest date +%F)
-          echo "day=$DAY" >> "$GITHUB_OUTPUT"
-          if [ -f "raw/$DAY.done" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
+          KEY=$DAY; MODE=morning
           HOURS=24; [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && HOURS=72
-          echo "hours=$HOURS" >> "$GITHUB_OUTPUT"
+          if [ "$EVENT" = "push" ]; then
+            # A trigger named triggers/<DAY>-<HHMM>.txt asks for an intraday run.
+            T=$(git log -1 --name-only --format= -- triggers/ | grep -E '^triggers/[0-9-]+\.txt$' | head -1)
+            K=$(basename "${T:-x}" .txt)
+            if echo "$K" | grep -Eq "^${DAY}-[0-9]{4}$"; then
+              KEY=$K; MODE=intraday; HOURS=$(( $(TZ=Europe/Budapest date +%-H) + 1 ))
+            fi
+          fi
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"; echo "hours=$HOURS" >> "$GITHUB_OUTPUT"
+          echo "Mode $MODE, key $KEY, $HOURS hours"
+          if [ -f "raw/$KEY.done" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
           WEEK=$(TZ=Europe/Budapest date +%G-W%V)
           echo "week=$WEEK" >> "$GITHUB_OUTPUT"
-          if [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && [ ! -d "raw/trends/$WEEK" ]; then
+          if [ "$MODE" = "morning" ] && [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && [ ! -d "raw/trends/$WEEK" ]; then
             echo "trends=true" >> "$GITHUB_OUTPUT"; fi
 
       # ---------- news (Horizon) ----------
@@ -64,12 +76,12 @@ jobs:
           uv sync --frozen
           uv run --with googlenewsdecoder python ../digest/scripts/collect.py \
             --config ../digest/config/config.json \
-            --out ../digest/raw/${{ steps.plan.outputs.day }}.json \
+            --out ../digest/raw/${{ steps.plan.outputs.key }}.json \
             --hours ${{ steps.plan.outputs.hours }}
 
       # ---------- Telegram bot requests ----------
       - name: Read bot messages
-        if: steps.plan.outputs.done != 'true'
+        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         working-directory: digest
         continue-on-error: true
         env:
@@ -80,7 +92,7 @@ jobs:
 
       # ---------- last30days: Trends (Monday) + pending deep dives ----------
       - name: Check out last30days (pinned)
-        if: steps.plan.outputs.done != 'true'
+        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         uses: actions/checkout@v4
         with:
           repository: mvanhorn/last30days-skill
@@ -88,12 +100,12 @@ jobs:
           path: l30
 
       - uses: actions/setup-python@v5
-        if: steps.plan.outputs.done != 'true'
+        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         with:
           python-version: '3.12'
 
       - name: Trends and pending deep dives
-        if: steps.plan.outputs.done != 'true'
+        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         working-directory: digest
         continue-on-error: true
         env:
@@ -131,11 +143,11 @@ jobs:
         if: steps.plan.outputs.done != 'true'
         working-directory: digest
         run: |
-          date -u +%FT%TZ > raw/${{ steps.plan.outputs.day }}.done
+          date -u +%FT%TZ > raw/${{ steps.plan.outputs.key }}.done
           find raw -maxdepth 1 -name '*.json' -mtime +14 -delete || true
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
           git add -A raw requests state
           git diff --cached --quiet && exit 0
-          git commit -m "morning data: ${{ steps.plan.outputs.day }}"
+          git commit -m "${{ steps.plan.outputs.mode }} data: ${{ steps.plan.outputs.key }}"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

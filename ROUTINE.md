@@ -8,6 +8,27 @@ summarise it, then publish and deliver the digest.
 Work alone, do not ask questions. If something fails, still deliver what you
 can and say what failed at the top of the digest.
 
+## Intraday run (only when the message after the task prompt starts with "INTRADAY")
+
+Max asked for fresh news in the middle of the day. Do step 0 (setup), then this instead of steps
+0.5–8 (no Trends, no deep dives):
+
+1. KEY = `DAY-HHMM` with the current Budapest time, e.g. `2026-12-07-1530`.
+   Write the time to `triggers/KEY.txt`, commit and push. This starts
+   "Morning data" in intraday mode: it collects news since midnight into
+   `raw/KEY.json` and pushes `raw/KEY.done`. Wait for it (git pull every
+   60 s, up to 20 min).
+2. Leave out every item whose URL or story is already in today's
+   `docs/digests/DAY.md` or in an earlier intraday issue of today
+   (`docs/digests/DAY-*.md`). Only new news.
+3. Score and filter as in step 2, at most 15 items, same sections, same link
+   rules. If nothing new passes, say so in one line instead of padding.
+4. Write `docs/digests/KEY.md` titled `Horizon — DD.MM.YYYY, денний випуск HH:MM`,
+   `telegram/KEY.txt` in the same format as the morning one, and add
+   `- [DD.MM.YYYY HH:MM](digests/KEY.html)` at the top of `## Випуски`.
+5. Run the link check (step 6), commit, push, and email with subject
+   `Horizon — денний випуск DD.MM HH:MM`.
+
 ## 0. Setup
 
 - Today's date = the current date in **Europe/Budapest** (`TZ=Europe/Budapest date +%F`). Call it DAY.

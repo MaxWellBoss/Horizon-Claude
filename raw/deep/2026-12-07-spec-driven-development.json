@@ -1,0 +1,631 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 14,
+      "sources": [
+        "devto"
+      ],
+      "summary": "With AI tools, we tend to watch whether we are about to hit a usage limit for the last few hours, the...",
+      "title": "Where the AI development cost really goes: a step-by-step log from Kiro's spec-driven workflow"
+    },
+    {
+      "engagement_total": 16,
+      "sources": [
+        "devto"
+      ],
+      "summary": "It's been almost a year now since I stepped into the world of agentic coding and Spec-Driven...",
+      "title": "Spec-Driven Development: The New Waterfall, and It's a Good Thing"
+    },
+    {
+      "engagement_total": 10,
+      "sources": [
+        "devto"
+      ],
+      "summary": "A recap of the AWS Egypt Meetup held online on Tuesday, June 30, 2026 via Google Meet). The live...",
+      "title": "From Vibe Coding to Spec-Driven Development with Kiro IDE from AWS"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This",
+      "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers"
+    },
+    {
+      "engagement_total": 26,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "One thing I noticed when I first started with the harness and local LLM was that how I was writing the initial specification needed to change. By watching the thinking of the LLM I gradually honed the specification of what I wanted until the point where it was able to one shot it correctly. Then tha... My everyday work is with a very legacy framework, and I've noticed that for the best results, I end up smacking on so many skills, additional tools, and so on to the agent, that at this point it's a harness specifically designed for this project. While this was the result of necessity, I think it he... @dang, moderators - IMHO the linked repo is...",
+      "title": "I Use Development-Driven Specs, Not Spec-Driven Development"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Hi Folks! Are you all right? everything in peace? Everything calm? I hope you are well!  It's been a...",
+      "title": "AI-Native SDLC in Practice: Anthropic's Playbook, Spec-Driven Development and AWS AI-DLC"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Consolidate Spec-Driven Development \u2192 agentic workflows",
+      "title": "Consolidate Spec-Driven Development \u2192 agentic workflows"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "changed in the last, you know, year where, you know, we've moved to spec-driven design or specification-driven design",
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "Closes #343\n\nAdds `docs/process/spec-driven-development.md` and links it from `docs/process/README.md`.\n\n- Documents the four-step loop (spec, tests, plan review, verify) and links the reference course.\n- Cross-references Principles II and III and maps each step to an existing skill.\n- Says plainly",
+      "title": "[#343]: document the spec-driven development loop"
+    },
+    {
+      "engagement_total": 23,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Spec-Driven Development - Construindo com Inten\u00e7\u00e3o\n\n<img alt=\"original github octocat\" src=\"https://octodex.github.com/images/original.png\" align=\"left\" height=\"80px\" />\n\n\ud83d\udc4b Hey there @mapsouzah! Welcome to your Skills exercise!\n\nAprenda a metodologia SDD evoluindo um Weather App real da inten\u00e7\u00e3o",
+      "title": "Exercise: Spec-Driven Development - Construindo com Inten\u00e7\u00e3o"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Goal\n\nPilot spec-driven development (SDD) in Dify. A reviewer should be able to tell what behavior is promised without reading its implementation. For a bounded capability, a separate implementer should be able to reconstruct that behavior from the specs and verify it against observable outcomes.",
+      "title": "Towards spec-driven development: replayable specs and executable acceptance scenarios"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "I am not planning to fully embrace one of existing tools, but there should be some instructions worth inspiring\n\n- https://github.com/github/spec-kit\n- https://github.com/Fission-AI/OpenSpec/\n- https://github.com/obra/superpowers",
+      "title": "Inspiration from spec-driven development"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "github"
+      ],
+      "summary": "## User story\n\nAs a user my agent can lead a spec-driven development session using GitHub SpecKit.\n\n## Problem\n\nSiDD says it facilitates spec-driven development (SDD), but nothing gives a session its structure. When a user starts one there are no phases and nothing directs how SiDD leads it. The SDD",
+      "title": "SiDD leads a spec-driven development session"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Background\n\nSpec Kit checks a plan against a project constitution (`.specify/memory/constitution.md`). In `agent-sidd` it is still the blank template, and it was skipped for specs 001 and 002. #7 leaves the constitution out of SiDD's SDD session.\n\n## The problem\n\nThe software factory is meant to",
+      "title": "Project constitutions for spec-driven development"
+    },
+    {
+      "engagement_total": 44,
+      "sources": [
+        "github"
+      ],
+      "summary": "> This issue will be closed on Wed 25 Nov 2026 21:00 GMT+07\n\n+ Fill presence on [SIX](https://six.itb.ac.id/).\n+ Participate on [Edunex](https://edunex.itb.ac.id/courses/96385/preview/490189).\n+ Study the material on endap [26k31](https://endap.github.io/26k31/).\n+ Refer your previous answers relate",
+      "title": "Reviewing spec-driven development"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "\ufeffComplete the study path proposed to train and study AI best practices.\n\nSame study path as #595.",
+      "title": "Study path: Spec-Driven Development (SDD)"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds a Kiro-style spec-driven development guide for all repos:\n\n- `SPEC_DRIVEN_DEVELOPMENT.md`: when to write a spec, which repos use it (Full / Lite / Already covered / Skip), the workflow, and an EARS cheat sheet\n- `templates/spec/`: requirements.md, design.md, tasks.md\n- `templates/steering/CLAUD",
+      "title": "Add spec-driven development guide and templates"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "github"
+      ],
+      "summary": "> This issue will be closed on 25 Nov 2026 21:00 GMT+07\n\n+ Fill presence on [SIX](https://six.itb.ac.id/).\n+ Read following materials\n  - [26j30](https://endap.github.io/26j30/) spec-driven-dev info\n  - [26k31](https://endap.github.io/26k31/) sdd 1div-vanilla-js\n+ Participate on [Edunex](https://edu",
+      "title": "Spec driven development intro"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "https://www.youtube.com/watch?v=YFDp-smGYqQ \nDescri\u00e7\u00e3o: Nesse v\u00eddeo eu te mostro Spec-Driven Development na pr\u00e1tica: um padr\u00e3o para desenvolver com IA, otimizando o contexto, reduzindo retrabalho e escalando implementa\u00e7\u00f5es com seguran\u00e7a.\n\nSuggested by @nicoddemus",
+      "title": "Spec-Driven Development: A Habilidade #1 para Devs de 2026 (Guia Completo)"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Atmosphere Groups: An open spec for groups on ATProto",
+      "title": "Atmosphere Groups: An open spec for groups on ATProto"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "AI coding agents implement software from naturallanguage instructions, but the intent behind that work is lost when stated only in chat sessions. Spec-driven development (SDD) addresses this by having developers and agents write specifications that guide implementation, yet evidence on its use comes largely from tool vendors. We study SDD in practice through a thematic analysis of Reddit discussio",
+      "title": "Spec-Driven Development as Prescribed and as Practiced"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "In recent years, autonomous AI agents such as GitHub Copilot and Claude Code have been rapidly gaining popularity. This study reports on the practical implementation of Spec-Driven Development, a software development methodology premised on AI agents, within a Software Development Project-Based Learning (SDPBL) course for third-year undergraduate students. We defined a workflow consisting of four",
+      "title": "Practical Implementation Report on Introducing Spec-Driven Development Using AI Agents in Software Development PBL"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Context: Software engineering is moving from AI-assisted practices like vibe coding, in which assistants accelerate individual developers, towards Agentic Software Engineering (ASE), in which autonomous agents are delegated goal-level tasks. However, industry reports a productivity paradox: as individual productivity increases, team throughput, review capacity, and stability degrade because team-s",
+      "title": "Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The proliferation of AI-assisted \"vibe coding\" enables rapid software development but introduces significant security risks, as Large Language Models (LLMs) prioritize functional correctness over security. We present Constitutional Spec-Driven Development, a methodology that embeds non-negotiable security principles into the specification layer, ensuring AI-generated code adheres to security requi",
+      "title": "Constitutional Spec-Driven Development: Enforcing Security by Construction in AI-Assisted Code Generation"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Spec-driven development (SDD) with AI coding agents provides a structured workflow, but agents often remain \"context blind\" in large, evolving repositories, leading to hallucinated APIs and architectural violations. We present Spec Kit Agents, a multi-agent SDD pipeline (with PM and developer roles) that adds phase-level, context-grounding hooks. Read-only probing hooks ground each stage (Specify,",
+      "title": "Spec Kit Agents: Context-Grounded Agentic Workflows"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "One practitioner we interviewed said their team writes \"must\" instead of \"should\" when instructing a coding agent, because the agent may treat \"should\" as optional. Small wording choices matter because agents often fill gaps in their instructions with their own assumptions. Spec-driven development (SDD) asks developers to write a specification, plan, and tasks before the agent writes code. SDD fra",
+      "title": "The EPIC Framework for Spec-Driven Development"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Spec-Driven Development (SDD) frameworks guide Large Language Model (LLM)-powered code generation through formal specifications, yet they differ fundamentally in how they enforce traceability between requirements and generated code. This paper presents two controlled empirical studies comparing three SDD frameworks: $traceSDD$, which enforces mandatory per-line requirement citations using hierarch",
+      "title": "Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The rise of AI coding assistants has reignited interest in an old idea: what if specifications-not code-were the primary artifact of software development? Spec-driven development (SDD) inverts the traditional workflow by treating specifications as the source of truth and code as a generated or verified secondary artifact. This paper provides practitioners with a comprehensive guide to SDD, coverin",
+      "title": "Spec-Driven Development:From Code to Contract in the Age of AI Coding Assistants"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Test-driven development and mutation testing are both old ideas, and for a long time they were the...",
+      "title": "TDD and mutation testing when coding agents write the tests"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-07T16:49:37.420305Z",
+  "query": "spec-driven development",
+  "results": [
+    {
+      "candidate_id": "https://dev.to/aws-builders/where-the-ai-development-cost-really-goes-a-step-by-step-log-from-kiros-spec-driven-workflow-49ic",
+      "cluster": 0,
+      "engagement": {
+        "comments": 6,
+        "reactions": 14
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.4963,
+      "source": "devto",
+      "summary": "With AI tools, we tend to watch whether we are about to hit a usage limit for the last few hours, the...",
+      "title": "Where the AI development cost really goes: a step-by-step log from Kiro's spec-driven workflow",
+      "url": "https://dev.to/aws-builders/where-the-ai-development-cost-really-goes-a-step-by-step-log-from-kiros-spec-driven-workflow-49ic"
+    },
+    {
+      "candidate_id": "https://dev.to/zyxist/spec-driven-development-the-new-waterfall-and-its-a-good-thing-4fm5",
+      "cluster": 1,
+      "engagement": {
+        "comments": 16,
+        "reactions": 15
+      },
+      "published_at": "2026-11-19",
+      "relevance_score": 0.4613,
+      "source": "devto",
+      "summary": "It's been almost a year now since I stepped into the world of agentic coding and Spec-Driven...",
+      "title": "Spec-Driven Development: The New Waterfall, and It's a Good Thing",
+      "url": "https://dev.to/zyxist/spec-driven-development-the-new-waterfall-and-its-a-good-thing-4fm5"
+    },
+    {
+      "candidate_id": "https://dev.to/aws-builders/from-vibe-coding-to-spec-driven-development-with-kiro-ide-from-aws-jh3",
+      "cluster": 2,
+      "engagement": {
+        "comments": 0,
+        "reactions": 10
+      },
+      "published_at": "2026-11-11",
+      "relevance_score": 0.4062,
+      "source": "devto",
+      "summary": "A recap of the AWS Egypt Meetup held online on Tuesday, June 30, 2026 via Google Meet). The live...",
+      "title": "From Vibe Coding to Spec-Driven Development with Kiro IDE from AWS",
+      "url": "https://dev.to/aws-builders/from-vibe-coding-to-spec-driven-development-with-kiro-ide-from-aws-jh3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2612.03603v1",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3895,
+      "source": "arxiv",
+      "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This",
+      "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "url": "https://arxiv.org/abs/2612.03603v1"
+    },
+    {
+      "candidate_id": "https://github.com/waywardgeek/ensemble",
+      "cluster": 4,
+      "engagement": {
+        "comments": 26,
+        "points": 20
+      },
+      "published_at": "2026-11-08",
+      "relevance_score": 0.3776,
+      "source": "hackernews",
+      "summary": "One thing I noticed when I first started with the harness and local LLM was that how I was writing the initial specification needed to change. By watching the thinking of the LLM I gradually honed the specification of what I wanted until the point where it was able to one shot it correctly. Then tha... My everyday work is with a very legacy framework, and I've noticed that for the best results, I end up smacking on so many skills, additional tools, and so on to the agent, that at this point it's a harness specifically designed for this project. While this was the result of necessity, I think it he... @dang, moderators - IMHO the linked repo is...",
+      "title": "I Use Development-Driven Specs, Not Spec-Driven Development",
+      "url": "https://github.com/waywardgeek/ensemble"
+    },
+    {
+      "candidate_id": "https://dev.to/kevin-uehara/ai-native-sdlc-in-practice-anthropics-playbook-spec-driven-development-and-aws-ai-dlc-56po",
+      "cluster": 5,
+      "engagement": {
+        "comments": 2,
+        "reactions": 2
+      },
+      "published_at": "2026-11-13",
+      "relevance_score": 0.3642,
+      "source": "devto",
+      "summary": "Hi Folks! Are you all right? everything in peace? Everything calm? I hope you are well!  It's been a...",
+      "title": "AI-Native SDLC in Practice: Anthropic's Playbook, Spec-Driven Development and AWS AI-DLC",
+      "url": "https://dev.to/kevin-uehara/ai-native-sdlc-in-practice-anthropics-playbook-spec-driven-development-and-aws-ai-dlc-56po"
+    },
+    {
+      "candidate_id": "https://github.com/KamilNiestoj/bench-press-arcade-demo/issues/17",
+      "cluster": 6,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.3633,
+      "source": "github",
+      "summary": "Consolidate Spec-Driven Development \u2192 agentic workflows",
+      "title": "Consolidate Spec-Driven Development \u2192 agentic workflows",
+      "url": "https://github.com/KamilNiestoj/bench-press-arcade-demo/issues/17"
+    },
+    {
+      "candidate_id": "https://github.com/yokesh-ks/ingenious/pull/349",
+      "cluster": 8,
+      "engagement": {
+        "comments": 1,
+        "reactions": 2
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.353,
+      "source": "github",
+      "summary": "Closes #343\n\nAdds `docs/process/spec-driven-development.md` and links it from `docs/process/README.md`.\n\n- Documents the four-step loop (spec, tests, plan review, verify) and links the reference course.\n- Cross-references Principles II and III and maps each step to an existing skill.\n- Says plainly",
+      "title": "[#343]: document the spec-driven development loop",
+      "url": "https://github.com/yokesh-ks/ingenious/pull/349"
+    },
+    {
+      "candidate_id": "https://colossus.com/built-to-keep-changing",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-12-03",
+      "relevance_score": 0.3501,
+      "source": "dripstack",
+      "summary": "changed in the last, you know, year where, you know, we've moved to spec-driven design or specification-driven design",
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "url": "https://colossus.com/built-to-keep-changing"
+    },
+    {
+      "candidate_id": "https://github.com/treinamentos-sefaz/skills-start-with-spec-driven-development-maizasouza0212/issues/1",
+      "cluster": 9,
+      "engagement": {
+        "comments": 23,
+        "reactions": 0
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3479,
+      "source": "github",
+      "summary": "## Spec-Driven Development - Construindo com Inten\u00e7\u00e3o\n\n<img alt=\"original github octocat\" src=\"https://octodex.github.com/images/original.png\" align=\"left\" height=\"80px\" />\n\n\ud83d\udc4b Hey there @mapsouzah! Welcome to your Skills exercise!\n\nAprenda a metodologia SDD evoluindo um Weather App real da inten\u00e7\u00e3o",
+      "title": "Exercise: Spec-Driven Development - Construindo com Inten\u00e7\u00e3o",
+      "url": "https://github.com/treinamentos-sefaz/skills-start-with-spec-driven-development-maizasouza0212/issues/1"
+    },
+    {
+      "candidate_id": "https://github.com/langgenius/dify/issues/47602",
+      "cluster": 10,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3388,
+      "source": "github",
+      "summary": "## Goal\n\nPilot spec-driven development (SDD) in Dify. A reviewer should be able to tell what behavior is promised without reading its implementation. For a bounded capability, a separate implementer should be able to reconstruct that behavior from the specs and verify it against observable outcomes.",
+      "title": "Towards spec-driven development: replayable specs and executable acceptance scenarios",
+      "url": "https://github.com/langgenius/dify/issues/47602"
+    },
+    {
+      "candidate_id": "https://github.com/AloisSeckar/AgentCreed/issues/17",
+      "cluster": 11,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.338,
+      "source": "github",
+      "summary": "I am not planning to fully embrace one of existing tools, but there should be some instructions worth inspiring\n\n- https://github.com/github/spec-kit\n- https://github.com/Fission-AI/OpenSpec/\n- https://github.com/obra/superpowers",
+      "title": "Inspiration from spec-driven development",
+      "url": "https://github.com/AloisSeckar/AgentCreed/issues/17"
+    },
+    {
+      "candidate_id": "https://github.com/ServerlessOpsIO/agent-sidd/issues/7",
+      "cluster": 12,
+      "engagement": {
+        "comments": 4,
+        "reactions": 0
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3373,
+      "source": "github",
+      "summary": "## User story\n\nAs a user my agent can lead a spec-driven development session using GitHub SpecKit.\n\n## Problem\n\nSiDD says it facilitates spec-driven development (SDD), but nothing gives a session its structure. When a user starts one there are no phases and nothing directs how SiDD leads it. The SDD",
+      "title": "SiDD leads a spec-driven development session",
+      "url": "https://github.com/ServerlessOpsIO/agent-sidd/issues/7"
+    },
+    {
+      "candidate_id": "https://github.com/ServerlessOpsIO/agent-sidd/issues/9",
+      "cluster": 13,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-02",
+      "relevance_score": 0.3267,
+      "source": "github",
+      "summary": "## Background\n\nSpec Kit checks a plan against a project constitution (`.specify/memory/constitution.md`). In `agent-sidd` it is still the blank template, and it was skipped for specs 001 and 002. #7 leaves the constitution out of SiDD's SDD session.\n\n## The problem\n\nThe software factory is meant to",
+      "title": "Project constitutions for spec-driven development",
+      "url": "https://github.com/ServerlessOpsIO/agent-sidd/issues/9"
+    },
+    {
+      "candidate_id": "https://github.com/dudung/26h67/issues/88",
+      "cluster": 14,
+      "engagement": {
+        "comments": 44,
+        "reactions": 0
+      },
+      "published_at": "2026-11-18",
+      "relevance_score": 0.3241,
+      "source": "github",
+      "summary": "> This issue will be closed on Wed 25 Nov 2026 21:00 GMT+07\n\n+ Fill presence on [SIX](https://six.itb.ac.id/).\n+ Participate on [Edunex](https://edunex.itb.ac.id/courses/96385/preview/490189).\n+ Study the material on endap [26k31](https://endap.github.io/26k31/).\n+ Refer your previous answers relate",
+      "title": "Reviewing spec-driven development",
+      "url": "https://github.com/dudung/26h67/issues/88"
+    },
+    {
+      "candidate_id": "https://github.com/JU-DEV-Bootcamps/ERAS/issues/707",
+      "cluster": 15,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-11-26",
+      "relevance_score": 0.3147,
+      "source": "github",
+      "summary": "\ufeffComplete the study path proposed to train and study AI best practices.\n\nSame study path as #595.",
+      "title": "Study path: Spec-Driven Development (SDD)",
+      "url": "https://github.com/JU-DEV-Bootcamps/ERAS/issues/707"
+    },
+    {
+      "candidate_id": "https://github.com/cwarloe/lessons-learned/pull/3",
+      "cluster": 16,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-11-20",
+      "relevance_score": 0.3146,
+      "source": "github",
+      "summary": "Adds a Kiro-style spec-driven development guide for all repos:\n\n- `SPEC_DRIVEN_DEVELOPMENT.md`: when to write a spec, which repos use it (Full / Lite / Already covered / Skip), the workflow, and an EARS cheat sheet\n- `templates/spec/`: requirements.md, design.md, tasks.md\n- `templates/steering/CLAUD",
+      "title": "Add spec-driven development guide and templates",
+      "url": "https://github.com/cwarloe/lessons-learned/pull/3"
+    },
+    {
+      "candidate_id": "https://github.com/dudung/26h67/issues/87",
+      "cluster": 17,
+      "engagement": {
+        "comments": 7,
+        "reactions": 0
+      },
+      "published_at": "2026-11-17",
+      "relevance_score": 0.31,
+      "source": "github",
+      "summary": "> This issue will be closed on 25 Nov 2026 21:00 GMT+07\n\n+ Fill presence on [SIX](https://six.itb.ac.id/).\n+ Read following materials\n  - [26j30](https://endap.github.io/26j30/) spec-driven-dev info\n  - [26k31](https://endap.github.io/26k31/) sdd 1div-vanilla-js\n+ Participate on [Edunex](https://edu",
+      "title": "Spec driven development intro",
+      "url": "https://github.com/dudung/26h67/issues/87"
+    },
+    {
+      "candidate_id": "https://github.com/ESSS/talks/issues/98",
+      "cluster": 18,
+      "engagement": {
+        "comments": 0,
+        "reactions": 1
+      },
+      "published_at": "2026-11-19",
+      "relevance_score": 0.309,
+      "source": "github",
+      "summary": "https://www.youtube.com/watch?v=YFDp-smGYqQ \nDescri\u00e7\u00e3o: Nesse v\u00eddeo eu te mostro Spec-Driven Development na pr\u00e1tica: um padr\u00e3o para desenvolver com IA, otimizando o contexto, reduzindo retrabalho e escalando implementa\u00e7\u00f5es com seguran\u00e7a.\n\nSuggested by @nicoddemus",
+      "title": "Spec-Driven Development: A Habilidade #1 para Devs de 2026 (Guia Completo)",
+      "url": "https://github.com/ESSS/talks/issues/98"
+    },
+    {
+      "candidate_id": "https://atmospheregroups.org",
+      "cluster": 19,
+      "engagement": {
+        "comments": 0,
+        "points": 6
+      },
+      "published_at": "2026-12-01",
+      "relevance_score": 0.2685,
+      "source": "hackernews",
+      "summary": "Atmosphere Groups: An open spec for groups on ATProto",
+      "title": "Atmosphere Groups: An open spec for groups on ATProto",
+      "url": "https://www.atmospheregroups.org/"
+    },
+    {
+      "candidate_id": "https://dev.to/puritanic/tdd-and-mutation-testing-when-coding-agents-write-the-tests-2f12",
+      "cluster": 28,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-05",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Test-driven development and mutation testing are both old ideas, and for a long time they were the...",
+      "title": "TDD and mutation testing when coding agents write the tests",
+      "url": "https://dev.to/puritanic/tdd-and-mutation-testing-when-coding-agents-write-the-tests-2f12"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.25202v5",
+      "cluster": 20,
+      "engagement": {},
+      "published_at": "2026-08-25",
+      "relevance_score": 0.1192,
+      "source": "arxiv",
+      "summary": "AI coding agents implement software from naturallanguage instructions, but the intent behind that work is lost when stated only in chat sessions. Spec-driven development (SDD) addresses this by having developers and agents write specifications that guide implementation, yet evidence on its use comes largely from tool vendors. We study SDD in practice through a thematic analysis of Reddit discussio",
+      "title": "Spec-Driven Development as Prescribed and as Practiced",
+      "url": "https://arxiv.org/abs/2608.25202v5"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.30572v1",
+      "cluster": 21,
+      "engagement": {},
+      "published_at": "2026-08-31",
+      "relevance_score": 0.1191,
+      "source": "arxiv",
+      "summary": "In recent years, autonomous AI agents such as GitHub Copilot and Claude Code have been rapidly gaining popularity. This study reports on the practical implementation of Spec-Driven Development, a software development methodology premised on AI agents, within a Software Development Project-Based Learning (SDPBL) course for third-year undergraduate students. We defined a workflow consisting of four",
+      "title": "Practical Implementation Report on Introducing Spec-Driven Development Using AI Agents in Software Development PBL",
+      "url": "https://arxiv.org/abs/2608.30572v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.00252v1",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-08-31",
+      "relevance_score": 0.1191,
+      "source": "arxiv",
+      "summary": "Context: Software engineering is moving from AI-assisted practices like vibe coding, in which assistants accelerate individual developers, towards Agentic Software Engineering (ASE), in which autonomous agents are delegated goal-level tasks. However, industry reports a productivity paradox: as individual productivity increases, team throughput, review capacity, and stability degrade because team-s",
+      "title": "Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork",
+      "url": "https://arxiv.org/abs/2609.00252v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2602.02584v1",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-01-31",
+      "relevance_score": 0.1191,
+      "source": "arxiv",
+      "summary": "The proliferation of AI-assisted \"vibe coding\" enables rapid software development but introduces significant security risks, as Large Language Models (LLMs) prioritize functional correctness over security. We present Constitutional Spec-Driven Development, a methodology that embeds non-negotiable security principles into the specification layer, ensuring AI-generated code adheres to security requi",
+      "title": "Constitutional Spec-Driven Development: Enforcing Security by Construction in AI-Assisted Code Generation",
+      "url": "https://arxiv.org/abs/2602.02584v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2604.05278v1",
+      "cluster": 24,
+      "engagement": {},
+      "published_at": "2026-04-07",
+      "relevance_score": 0.1191,
+      "source": "arxiv",
+      "summary": "Spec-driven development (SDD) with AI coding agents provides a structured workflow, but agents often remain \"context blind\" in large, evolving repositories, leading to hallucinated APIs and architectural violations. We present Spec Kit Agents, a multi-agent SDD pipeline (with PM and developer roles) that adds phase-level, context-grounding hooks. Read-only probing hooks ground each stage (Specify,",
+      "title": "Spec Kit Agents: Context-Grounded Agentic Workflows",
+      "url": "https://arxiv.org/abs/2604.05278v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2610.07534v1",
+      "cluster": 25,
+      "engagement": {},
+      "published_at": "2026-10-06",
+      "relevance_score": 0.1087,
+      "source": "arxiv",
+      "summary": "One practitioner we interviewed said their team writes \"must\" instead of \"should\" when instructing a coding agent, because the agent may treat \"should\" as optional. Small wording choices matter because agents often fill gaps in their instructions with their own assumptions. Spec-driven development (SDD) asks developers to write a specification, plan, and tasks before the agent writes code. SDD fra",
+      "title": "The EPIC Framework for Spec-Driven Development",
+      "url": "https://arxiv.org/abs/2610.07534v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2606.30689v1",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-06-28",
+      "relevance_score": 0.1087,
+      "source": "arxiv",
+      "summary": "Spec-Driven Development (SDD) frameworks guide Large Language Model (LLM)-powered code generation through formal specifications, yet they differ fundamentally in how they enforce traceability between requirements and generated code. This paper presents two controlled empirical studies comparing three SDD frameworks: $traceSDD$, which enforces mandatory per-line requirement citations using hierarch",
+      "title": "Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code",
+      "url": "https://arxiv.org/abs/2606.30689v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2602.00180v1",
+      "cluster": 27,
+      "engagement": {},
+      "published_at": "2026-01-30",
+      "relevance_score": 0.1087,
+      "source": "arxiv",
+      "summary": "The rise of AI coding assistants has reignited interest in an old idea: what if specifications-not code-were the primary artifact of software development? Spec-driven development (SDD) inverts the traditional workflow by treating specifications as the source of truth and code as a generated or verified secondary artifact. This paper provides practitioners with a comprehensive guide to SDD, coverin",
+      "title": "Spec-Driven Development:From Code to Contract in the Age of AI Coding Assistants",
+      "url": "https://arxiv.org/abs/2602.00180v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "unreachable",
+    "hackernews": "ok",
+    "reddit": "unreachable",
+    "techmeme": "no-results",
+    "youtube": "error"
+  },
+  "usage": null,
+  "window_days": 30
+}

@@ -20,9 +20,12 @@ prediction markets).
   announcement, paper, repo or post. A discussion link is extra, not instead.
 - Hacker News results have `url` (the original article) and `hn_url` (the
   discussion). Give both: `https://article… (обговорення: https://news.ycombinator.com/item?id=…)`.
-- If a dev.to or blog post retells someone else's event, link the original
-  source named in it when the content shows one; otherwise say it is the
-  author's own report.
+- Every finding ALWAYS has at least one link that opens what you describe,
+  so Max can read the original. A finding without a link is not allowed.
+- If it is the author's own experience (a dev.to or blog post), link that post
+  and say it is the author's own report.
+- If the post retells someone else's event, link the post AND the original
+  source named in it, when the content shows one.
 - Write source names in full: "Hacker News", not "HN".
 
 ## How to write a brief (in Ukrainian)

@@ -5,17 +5,19 @@ The AI part runs on a Claude subscription instead of an API key.
 
 ## How it works
 
-1. **Weekdays 07:15 UTC — GitHub Actions** (`collect.yml`) runs Horizon's own scrapers
-   (Hacker News, RSS, Google News) without AI and saves `raw/<date>.json` (72 hours on Monday).
-2. **Weekdays ~10:10 Budapest — scheduled Claude task** follows [`ROUTINE.md`](ROUTINE.md):
-   scores and filters items with Horizon's profile rubrics (`profiles/`),
-   writes `docs/digests/<date>.md` and `telegram/<date>.txt`, pushes them,
-   and emails the digest.
-3. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram text.
+1. **Weekdays ~09:40 Budapest — scheduled Claude task** follows [`ROUTINE.md`](ROUTINE.md).
+   First it pushes `triggers/<date>.txt`, which starts **`morning.yml`** on GitHub:
+   Horizon's scrapers collect the news (72 hours on Monday), the Telegram bot
+   requests are read, last30days runs for pending deep dives and, on Monday,
+   for the weekly Trends. When `raw/<date>.done` appears, Claude scores and
+   writes the digest and briefs, pushes them and emails them.
+2. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram texts.
+3. GitHub's own schedules (`morning.yml` 07:15 UTC, bot every 5 min) are only a
+   best-effort extra: GitHub often delays or skips them.
 
 ## last30days: weekly Trends and deep dives
 
-- **Monday 06:30 UTC** `trends.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)
+- **Monday:** `morning.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)
   for each topic in `config/trends.json`; the Monday digest run turns it into
   a Trends brief (see `DEEP_DIVE.md`).
 - **Deep dive on request:** ask Claude "розбір: <topic>" (it runs the

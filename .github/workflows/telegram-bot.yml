@@ -69,7 +69,7 @@ jobs:
           git add -A state requests raw
           git diff --cached --quiet && exit 0
           git commit -m "bot: $(date -u +%FT%H:%M)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
 
       - name: Tell Max the data is ready
         if: steps.poll.outputs.has_new == 'true'

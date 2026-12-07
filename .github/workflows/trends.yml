@@ -1,13 +1,10 @@
 name: Trends and deep dives (last30days)
 
 on:
-  schedule:
-    # Monday 06:30 UTC: weekly Trends data, ready before the Monday digest.
-    - cron: '30 6 * * 1'
   workflow_dispatch:
     inputs:
       topic:
-        description: 'Deep dive topic. Leave empty to run the weekly Trends.'
+        description: 'Deep dive topic. Leave empty to re-run the weekly Trends (normally morning.yml does it on Monday).'
         required: false
       days:
         description: 'How many days back (deep dive only)'
@@ -92,5 +89,4 @@ jobs:
           git add -A raw requests
           git diff --cached --quiet && exit 0
           git commit -m "last30days: $(TZ=Europe/Budapest date +%F)"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

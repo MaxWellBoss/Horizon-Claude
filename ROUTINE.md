@@ -16,6 +16,27 @@ can and say what failed at the top of the digest.
 - Read `config/config.json` (section `processing.profile_settings` gives the
   score threshold for each profile).
 
+## 0.5 Start the data collection and wait for it
+
+GitHub's own schedule is not reliable, so you start the collection yourself.
+
+- If `raw/DAY.done` already exists, the data is ready: go to step 1.
+- Otherwise write the current time to `triggers/DAY.txt`, commit and push.
+  The push starts the GitHub workflow "Morning data", which collects the news,
+  reads Telegram bot requests, runs last30days for pending deep dives and, on
+  Monday, for the weekly Trends. At the end it pushes `raw/DAY.done`.
+- Wait: run `git pull` every 60 seconds until `raw/DAY.done` exists, for up to
+  35 minutes. If it never appears, go on with whatever exists (and the
+  WebSearch fallback in step 1), and say so at the top of the digest.
+
+## If something blocks you
+
+Never end silently. If you cannot finish (the repo cannot be attached or
+pushed, a tool fails, anything), still send Max an email with the Gmail tool:
+subject `Horizon — помилка DD.MM.YYYY`, body: which step failed and the exact
+error. If you can still push, also write the same text to `telegram/DAY.txt`
+and push it, so it reaches Telegram.
+
 ## 1. Load raw items
 
 - Open `raw/DAY.json`. Each item has `title`, `url`, `content`, `source_type`,

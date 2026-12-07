@@ -102,6 +102,8 @@ title: "Horizon — DD.MM.YYYY"
 ```
 
 - Keep product names, company names and technical terms in English.
+- Copy every URL exactly as it is in the raw data, character for character.
+  Never shorten or retype a link.
 - Every item ALWAYS has a link that opens the original (article, post,
   announcement), in the page, in Telegram and in the email. For Hacker News
   items give the article and the discussion link. Write "Hacker News", not "HN".

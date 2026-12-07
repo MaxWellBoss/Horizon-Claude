@@ -62,7 +62,7 @@ jobs:
         continue-on-error: true
         run: |
           uv sync --frozen
-          uv run python ../digest/scripts/collect.py \
+          uv run --with googlenewsdecoder python ../digest/scripts/collect.py \
             --config ../digest/config/config.json \
             --out ../digest/raw/${{ steps.plan.outputs.day }}.json \
             --hours ${{ steps.plan.outputs.hours }}

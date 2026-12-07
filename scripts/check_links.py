@@ -15,12 +15,22 @@ import sys
 from pathlib import Path
 
 LINK = re.compile(r"https?://")
+URL = re.compile(r"https?://[^\s)>\]]+")
+
+
+def check_urls(path, text):
+    """Catch shortened links: a Google News wrapper always ends with ?oc=5."""
+    problems = []
+    for u in URL.findall(text):
+        if "news.google.com/rss/articles/" in u and not u.endswith("?oc=5"):
+            problems.append(f"{path}: cut-off Google News link (copy the URL exactly): {u[:70]}…")
+    return problems
 NO_DATA = re.compile(r"(немає даних|майже немає даних|сильних сигналів немає|нічого суттєвого)", re.I)
 
 
 def check_md(path):
-    problems = []
     text = Path(path).read_text(encoding="utf-8")
+    problems = check_urls(path, text)
     blocks = re.split(r"\n(?=### )", text)
     for b in blocks[1:]:
         title = b.splitlines()[0]
@@ -36,8 +46,9 @@ def check_md(path):
 
 
 def check_tg(path):
-    problems = []
-    for line in Path(path).read_text(encoding="utf-8").splitlines():
+    text = Path(path).read_text(encoding="utf-8")
+    problems = check_urls(path, text)
+    for line in text.splitlines():
         s = line.strip()
         if s.startswith("•") and not LINK.search(s) and not NO_DATA.search(s):
             problems.append(f"{path}: line without link: {s[:80]}")

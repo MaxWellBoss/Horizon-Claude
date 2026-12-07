@@ -1,9 +1,8 @@
-name: Telegram bot (deep dive requests)
+name: Telegram bot (manual fallback)
 
+# The bot is read by Google Apps Script every minute (apps-script/Code.gs).
+# This workflow is only a manual fallback: Actions → Run workflow.
 on:
-  schedule:
-    # Every 5 minutes (GitHub may run it a few minutes late).
-    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:

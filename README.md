@@ -7,21 +7,20 @@ The AI part runs on a Claude subscription instead of an API key.
 
 1. **Weekdays ~09:40 Budapest — scheduled Claude task** follows [`ROUTINE.md`](ROUTINE.md).
    First it pushes `triggers/<date>.txt`, which starts **`morning.yml`** on GitHub:
-   Horizon's scrapers collect the news (72 hours on Monday), the Telegram bot
-   requests are read, last30days runs for pending deep dives and, on Monday,
+   Horizon's scrapers collect the news (72 hours on Monday), last30days runs for pending deep dives and, on Monday,
    for the weekly Trends. When `raw/<date>.done` appears, Claude scores and
    writes the digest and briefs, pushes them and emails them.
 2. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram texts.
-3. GitHub's own schedules (`morning.yml` 07:15 UTC, bot every 5 min) are only a
-   best-effort extra: GitHub often delays or skips them.
+3. GitHub's own schedule (`morning.yml` 07:15 UTC) is only a best-effort extra:
+   GitHub often delays or skips it.
 
-## Instant Telegram bot (Cloudflare Worker)
+## Telegram bot (Google Apps Script)
 
-`cloudflare/worker.js` receives Telegram messages via webhook and starts the
-Claude tasks through their API triggers: `/deep <topic>` (deep dive, ~20–30 min)
-and `/news` (intraday issue with news since midnight). Setup: `cloudflare/SETUP.md`.
-Without the Worker, GitHub polls the bot (`telegram-bot.yml`), which GitHub
-often delays by hours.
+`apps-script/Code.gs` runs every minute in Max's Google account, reads new bot
+messages and starts the Claude tasks through their API triggers:
+`/deep <topic>` (deep dive, ~20–30 min) and `/news` (intraday issue with news
+since midnight). Setup: `apps-script/SETUP.md`. GitHub no longer polls the bot
+(`telegram-bot.yml` is a manual fallback only).
 
 ## last30days: weekly Trends and deep dives
 
@@ -32,7 +31,6 @@ often delays by hours.
   *Horizon deep dive* scheduled task right away), or in GitHub run *Actions → Trends and
   deep dives → Run workflow* with a topic (then it comes with the next daily digest).
 - Extra free sources (DripStack, dev.to) are switched on in `scripts/run_l30.sh` (`INCLUDE_SOURCES`).
-- **Telegram bot:** send `/deep <topic>` to the bot. `telegram-bot.yml` checks it every 5 min, collects 30 days of data, and the next morning digest run writes the brief.
 - Optional keys as secrets: `BRAVE_API_KEY`, `SCRAPECREATORS_API_KEY`.
 
 ## Change things

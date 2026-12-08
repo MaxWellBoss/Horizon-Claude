@@ -9,6 +9,9 @@ This script runs in GitHub Actions just before sending:
   Повна версія: https://…                         -> <a href="…">Повна версія</a>
   any other URL                                    -> <a href="…">посилання</a>
 
+  Short lines without a bullet, link or final period (title, "Головне:",
+  section names) become <b>bold</b>.
+
 Usage: python3 scripts/tg_format.py telegram/DAY.txt  (prints HTML to stdout)
 """
 
@@ -23,10 +26,17 @@ def a(url, text):
     return f'<a href="{html.escape(url, quote=True)}">{html.escape(text)}</a>'
 
 
+def is_heading(line):
+    """Title, "Головне:" and section names: short lines with no bullet, link or final period."""
+    t = line.strip()
+    return (bool(t) and len(t) <= 70 and not t.startswith(("•", "-", "*"))
+            and not URL.search(t) and not t.endswith((".", "!", "?")))
+
+
 def convert_line(line):
     urls = URL.findall(line)
     if not urls:
-        return html.escape(line)
+        return f"<b>{html.escape(line.strip())}</b>" if is_heading(line) else html.escape(line)
 
     # "Повна версія: URL" and similar "Label: URL" lines
     m = re.match(r"^\s*([^•].{0,40}?):\s*(https?://\S+)\s*$", line)

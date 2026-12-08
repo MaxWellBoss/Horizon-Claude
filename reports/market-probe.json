@@ -1,290 +1,55 @@
 {
- "count": 27,
- "fields_first": [
-  "EventData",
-  "altName",
-  "altSymbol",
-  "change",
-  "change_pct",
-  "changetype",
-  "code",
-  "countryCode",
-  "curmktstatus",
-  "currencyCode",
-  "exchange",
-  "feedSymbol",
-  "high",
-  "issue_id",
-  "last",
-  "last_time",
-  "last_timedate",
-  "low",
-  "name",
-  "onAirName",
-  "open",
-  "portfolioindicator",
-  "previous_day_closing",
-  "provider",
-  "realTime",
-  "shortName",
-  "source",
-  "streamable",
-  "subType",
-  "symbol",
-  "symbolType",
-  "timeZone",
-  "type",
-  "yrhidate",
-  "yrhiprice",
-  "yrlodate",
-  "yrloprice"
- ],
- "sample": [
+ "futures": [
   {
-   "symbol": ".SPX",
-   "name": "S&P 500 Index",
-   "last": "7,222.54",
-   "change_pct": "-1.02%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "7,222.54",
-   "yrhiprice": "7,844.52"
+   "symbol": "@SP.1",
+   "name": "S&P 500 Fut (Dec'26)",
+   "last": "7,247.25",
+   "change_pct": "+0.22%",
+   "last_time": "2026-12-08T09:06:06.000-0500"
   },
   {
-   "symbol": ".IXIC",
-   "name": "NASDAQ Composite",
-   "last": "23,826.036",
-   "change_pct": "-1.49%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "23,826.036",
-   "yrhiprice": "27,722.75"
+   "symbol": "@ND.1",
+   "name": "NASDAQ 100 Fut (Dec'26)",
+   "last": "26,598.25",
+   "change_pct": "+0.41%",
+   "last_time": "2026-12-08T09:06:06.000-0500"
   },
   {
-   "symbol": ".DJI",
-   "name": "Dow Jones Industrial Average",
-   "last": "50,420.61",
-   "change_pct": "-0.67%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "50,420.61",
-   "yrhiprice": "54,744.33"
+   "symbol": "@DJ.1",
+   "name": "Dow Jones Fut (Dec'26)",
+   "last": "50,544.00",
+   "change_pct": "+0.12%",
+   "last_time": "2026-12-08T09:06:04.000-0500"
   },
   {
-   "symbol": ".RUT",
-   "name": "Russell 2000 Index",
-   "last": "2,725.256",
-   "change_pct": "-1.72%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "2,725.256",
-   "yrhiprice": "3,069.71"
+   "symbol": ".STOXX50E",
+   "name": "Euro STOXX 50 Index",
+   "last": "6,198.30",
+   "change_pct": "+0.16%",
+   "last_time": "2026-12-08T14:01:00.000+0000"
   },
   {
-   "symbol": ".STOXX",
-   "name": "STOXX Europe 600",
-   "last": "655.07",
-   "change_pct": "+0.01%",
-   "last_time": "2026-12-08T13:59:00.000+0000",
-   "previous_day_closing": "654.99",
-   "yrhiprice": "666.58"
-  },
-  {
-   "symbol": ".GDAXI",
-   "name": "Germany DAX",
-   "last": "25,761.12",
-   "change_pct": "-0.15%",
-   "last_time": "2026-12-08T14:59:00.000+0100",
-   "previous_day_closing": "25,799.36",
-   "yrhiprice": "27,001.67"
-  },
-  {
-   "symbol": ".N225",
-   "name": "Nikkei 225 Index",
-   "last": "60,012.33",
-   "change_pct": "+0.65%",
-   "last_time": "2026-12-08T15:45:03.000+0900",
-   "previous_day_closing": "59,623.36",
-   "yrhiprice": "72,831.73"
-  },
-  {
-   "symbol": ".HSI",
-   "name": "Hang Seng Index",
-   "last": "22,552.78",
-   "change_pct": "+0.90%",
-   "last_time": "2026-12-08T16:08:34.000+0800",
-   "previous_day_closing": "22,351.86",
-   "yrhiprice": "28,056.10"
+   "symbol": ".STOXX50",
+   "name": "STOXX 50 Index",
+   "last": "5,417.83",
+   "change_pct": "0.00%",
+   "last_time": "2026-12-08T14:01:00.000+0000"
   },
   {
    "symbol": "@ES.1",
    "name": null,
    "last": null,
    "change_pct": null,
-   "last_time": null,
-   "previous_day_closing": null,
-   "yrhiprice": null
+   "last_time": null
   },
   {
    "symbol": "@NQ.1",
    "name": null,
    "last": null,
    "change_pct": null,
-   "last_time": null,
-   "previous_day_closing": null,
-   "yrhiprice": null
-  },
-  {
-   "symbol": ".VIX",
-   "name": "CBOE Volatility Index",
-   "last": "22.58",
-   "change_pct": "-2.92%",
-   "last_time": "2026-12-08T09:14:31.000-0500",
-   "previous_day_closing": "23.26",
-   "yrhiprice": "40.03"
-  },
-  {
-   "symbol": "US10Y",
-   "name": "U.S. 10 Year Treasury",
-   "last": "4.996%",
-   "change_pct": "-0.1599%",
-   "last_time": "2026-12-08T09:14:10.000-0500",
-   "previous_day_closing": "5.004%",
-   "yrhiprice": "5.37"
-  },
-  {
-   "symbol": "US2Y",
-   "name": "U.S. 2 Year Treasury",
-   "last": "4.809%",
-   "change_pct": "-0.0273%",
-   "last_time": "2026-12-08T09:14:33.000-0500",
-   "previous_day_closing": "4.796%",
-   "yrhiprice": "5.03"
-  },
-  {
-   "symbol": ".DXY",
-   "name": "ICE U.S. Dollar Index",
-   "last": "104.804",
-   "change_pct": "+0.15%",
-   "last_time": "2026-12-08T09:14:41.000-0500",
-   "previous_day_closing": "104.644",
-   "yrhiprice": "105.31"
-  },
-  {
-   "symbol": "EUR=",
-   "name": "EUR/USD",
-   "last": "1.0856",
-   "change_pct": "-0.138%",
-   "last_time": "2026-12-08T09:14:00.000-0500",
-   "previous_day_closing": "1.0871",
-   "yrhiprice": "1.21"
-  },
-  {
-   "symbol": "@GC.1",
-   "name": "Gold COMEX (Feb'27)",
-   "last": "3,797.10",
-   "change_pct": "+0.32%",
-   "last_time": "2026-12-08T09:04:39.000-0500",
-   "previous_day_closing": "3,784.80",
-   "yrhiprice": "5,586.20"
-  },
-  {
-   "symbol": "@CL.1",
-   "name": "WTI Crude (Jan'27)",
-   "last": "81.95",
-   "change_pct": "+0.44%",
-   "last_time": "2026-12-08T09:04:38.000-0500",
-   "previous_day_closing": "81.59",
-   "yrhiprice": "119.48"
-  },
-  {
-   "symbol": "@LCO.1",
-   "name": "ICE Brent Crude (Feb'27)",
-   "last": "90.32",
-   "change_pct": "+0.48%",
-   "last_time": "2026-12-08T15:04:38.000+0100",
-   "previous_day_closing": "89.89",
-   "yrhiprice": "126.41"
-  },
-  {
-   "symbol": "BTC.CB=",
-   "name": "Bitcoin/USD Coinbase",
-   "last": "47,620.15",
-   "change_pct": "-0.10%",
-   "last_time": "2026-12-08T09:14:39.000-0500",
-   "previous_day_closing": "47,667.36",
-   "yrhiprice": "97,927.00"
-  },
-  {
-   "symbol": "RSP",
-   "name": "Invesco Exchange-Traded Fund Trust - Invesco S&P 500 Equal Weight ETF",
-   "last": "217.78",
-   "change_pct": "-0.91%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "217.78",
-   "yrhiprice": "224.20"
-  },
-  {
-   "symbol": "IWM",
-   "name": "iShares Russell 2000 ETF",
-   "last": "271.44",
-   "change_pct": "-1.58%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "271.44",
-   "yrhiprice": "305.18"
-  },
-  {
-   "symbol": "SPY",
-   "name": "SPDR S&P 500 ETF Trust",
-   "last": "721.14",
-   "change_pct": "-0.95%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "721.14",
-   "yrhiprice": "781.62"
-  },
-  {
-   "symbol": "DIA",
-   "name": "State Street SPDR Dow Jones Indust Avg ETF Trust",
-   "last": "504.42",
-   "change_pct": "-0.62%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "504.42",
-   "yrhiprice": "546.75"
-  },
-  {
-   "symbol": "QQQ",
-   "name": "Invesco QQQ Trust",
-   "last": "644.16",
-   "change_pct": "-1.57%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "644.16",
-   "yrhiprice": "762.86"
-  },
-  {
-   "symbol": "NVDA",
-   "name": "NVIDIA Corporation",
-   "last": "130.87",
-   "change_pct": "-5.72%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "130.87",
-   "yrhiprice": "243.37"
-  },
-  {
-   "symbol": "EPAM",
-   "name": "EPAM Systems, Inc.",
-   "last": "165.04",
-   "change_pct": "-0.29%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "165.04",
-   "yrhiprice": "222.53"
-  },
-  {
-   "symbol": "ACN",
-   "name": "Accenture PLC",
-   "last": "247.95",
-   "change_pct": "-3.38%",
-   "last_time": "2026-12-07",
-   "previous_day_closing": "247.95",
-   "yrhiprice": "291.09"
+   "last_time": null
   }
  ],
- "coingecko": "{\"bitcoin\":{\"usd\":47604,\"usd_24h_change\":2.019664519727665}}",
- "treasury": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\"\n12/07/2026,4.28,4.32,4.36,4.37,4.46,4.54,4.68,4.79,4.78,4.84,4.91,5.01,5.41,5.37\n12/04/2026,4.28,4.30,4.34,4.34,4.44,4.51,4.67,4.79,4.81,4.85,4.91,5.01,5.42,5.37\n12/03/2026,4.29,4.30,4.35,4",
- "fear_greed": "ERROR HTTPError: HTTP Error 418: Unknown Error"
+ "ytd_chart": "{\"barData\":{\"priceBars\":[{\"open\":\"683.1500\",\"high\":\"685.3850\",\"low\":\"682.5900\",\"close\":\"683.0400\",\"volume\":58310055,\"tradeTime\":\"20251209000000\",\"tradeTimeinMills\":1765256400000},{\"open\":\"682.5600\",\"high\":\"688.9700\",\"low\":\"681.3100\",\"close\":\"687.5700\",\"volume\":85671334,\"tradeTime\":\"20251210000000\",\"tradeTimeinMills\":1765342800000},{\"open\":\"685.1400\",\"high\":\"689.2500\",\"low\":\"682.1650\",\"close\":\"689.1700\",\"volume\":86173678,\"tradeTime\":\"20251211000000\",\"tradeTimeinMills\":1765429200000},{\"open\":\"688.1700\",\"high\":\"688.8800\",\"low\":\"679.1744\",\"close\":\"681.7600\",\"volume\":113160347,\"tradeTime\":\"20251212",
+ "ytd_chart_1y": "{\"barData\":{\"priceBars\":[{\"open\":\"607.6900\",\"high\":\"607.8600\",\"low\":\"604.0800\",\"close\":\"604.6800\",\"volume\":34742738,\"tradeTime\":\"20241209000000\",\"tradeTimeinMills\":1733720400000},{\"open\":\"605.3700\",\"high\":\"605.8000\",\"low\":\"602.1300\",\"close\":\"602.8000\",\"volume\":37234515,\"tradeTime\":\"20241210000000\",\"tradeTimeinMills\":1733806800000},{\"open\":\"605.7800\",\"high\":\"608.4350\",\"low\":\"605.5000\",\"close\":\"607.4600\",\"volume\":28677723,\"tradeTime\":\"20241211000000\",\"tradeTimeinMills\":1733893200000},{\"open\":\"606.5800\",\"high\":\"607.1600\",\"low\":\"604.3300\",\"close\":\"604.3300\",\"volume\":31543812,\"tradeTime\":\"202412120"
 }

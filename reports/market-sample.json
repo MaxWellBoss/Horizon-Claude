@@ -1,54 +1,386 @@
 {
- "generated_utc": "2026-12-08 14:15",
- "source": "Stooq (quotes, Yahoo Finance as fallback), CNN (Fear & Greed)",
- "errors": [
-  "S&P 500 (^GSPC): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Nasdaq Composite (^IXIC): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Dow Jones (^DJI): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Russell 2000 (^RUT): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Stoxx Europe 600 (^STOXX): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "DAX (^GDAXI): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Nikkei 225 (^N225): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Hang Seng (^HSI): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "S&P 500 futures (ES=F): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Nasdaq-100 futures (NQ=F): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Euro Stoxx 50 (^STOXX50E): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "RSP (RSP): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "IWM (IWM): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "SPY (SPY): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "DIA (DIA): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "QQQ (QQQ): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "VIX (^VIX): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "UST 10Y yield (^TNX): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "UST 5Y yield (^FVX): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "UST 13W yield (^IRX): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "USD Index (DX-Y.NYB): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "EUR/USD (EURUSD=X): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Gold (GC=F): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "WTI oil (CL=F): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Brent oil (BZ=F): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Bitcoin (BTC-USD): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Nvidia (NVDA): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Microsoft (MSFT): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Alphabet (GOOGL): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Meta (META): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Amazon (AMZN): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Apple (AAPL): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Tesla (TSLA): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Broadcom (AVGO): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "TSMC (TSM): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Accenture (ACN): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "EPAM (EPAM): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Globant (GLOB): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Endava (DAVA): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Cognizant (CTSH): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Infosys (INFY): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Palantir (PLTR): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Fear & Greed: HTTPError HTTP Error 418: Unknown Error"
- ],
- "indices": {},
- "futures": {},
- "etf_ytd": {},
- "rates_fx_commodities": {},
- "watchlist": {}
+ "generated_utc": "2026-12-08 14:22",
+ "source": "CNBC quotes (cnbc.com); YTD from CNBC charts; Fear & Greed from CNN",
+ "note": "change_pct: since the previous close; last_time: time of the last price; yields are in percent, their change_pct is the change of the yield itself",
+ "errors": [],
+ "indices": {
+  "S&P 500": {
+   "symbol": ".SPX",
+   "last": "7,222.54",
+   "change_pct": "-1.02%",
+   "previous_close": "7,222.54",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": 5.51
+  },
+  "Nasdaq Composite": {
+   "symbol": ".IXIC",
+   "last": "23,826.036",
+   "change_pct": "-1.49%",
+   "previous_close": "23,826.036",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": 2.51
+  },
+  "Dow Jones": {
+   "symbol": ".DJI",
+   "last": "50,420.61",
+   "change_pct": "-0.67%",
+   "previous_close": "50,420.61",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": 4.9
+  },
+  "Russell 2000": {
+   "symbol": ".RUT",
+   "last": "2,725.256",
+   "change_pct": "-1.72%",
+   "previous_close": "2,725.256",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": 9.8
+  },
+  "Stoxx Europe 600": {
+   "symbol": ".STOXX",
+   "last": "654.79",
+   "change_pct": "-0.03%",
+   "previous_close": "654.99",
+   "last_time": "2026-12-08T14:07:00.000+0000",
+   "market_status": "REG_MKT",
+   "ytd_pct": 10.57
+  },
+  "Euro Stoxx 50": {
+   "symbol": ".STOXX50E",
+   "last": "6,197.05",
+   "change_pct": "+0.14%",
+   "previous_close": "6,188.39",
+   "last_time": "2026-12-08T14:07:00.000+0000",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.0
+  },
+  "DAX": {
+   "symbol": ".GDAXI",
+   "last": "25,753.88",
+   "change_pct": "-0.18%",
+   "previous_close": "25,799.36",
+   "last_time": "2026-12-08T15:07:00.000+0100",
+   "market_status": "REG_MKT",
+   "ytd_pct": 5.16
+  },
+  "Nikkei 225": {
+   "symbol": ".N225",
+   "last": "60,012.33",
+   "change_pct": "+0.65%",
+   "previous_close": "59,623.36",
+   "last_time": "2026-12-08T15:45:03.000+0900",
+   "market_status": "REG_MKT",
+   "ytd_pct": 19.22
+  },
+  "Hang Seng": {
+   "symbol": ".HSI",
+   "last": "22,552.78",
+   "change_pct": "+0.90%",
+   "previous_close": "22,351.86",
+   "last_time": "2026-12-08T16:08:34.000+0800",
+   "market_status": "REG_MKT",
+   "ytd_pct": -12.01
+  }
+ },
+ "futures": {
+  "S&P 500 futures": {
+   "symbol": "@SP.1",
+   "last": "7,247.00",
+   "change_pct": "+0.22%",
+   "previous_close": "7,231.25",
+   "last_time": "2026-12-08T09:12:37.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Nasdaq-100 futures": {
+   "symbol": "@ND.1",
+   "last": "26,592.00",
+   "change_pct": "+0.38%",
+   "previous_close": "26,490.75",
+   "last_time": "2026-12-08T09:12:37.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Dow futures": {
+   "symbol": "@DJ.1",
+   "last": "50,537.00",
+   "change_pct": "+0.11%",
+   "previous_close": "50,481.00",
+   "last_time": "2026-12-08T09:12:40.000-0500",
+   "market_status": "REG_MKT"
+  }
+ },
+ "etf_ytd": {
+  "RSP": {
+   "symbol": "RSP",
+   "last": "217.78",
+   "change_pct": "-0.91%",
+   "previous_close": "217.78",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 13.69
+  },
+  "IWM": {
+   "symbol": "IWM",
+   "last": "271.44",
+   "change_pct": "-1.58%",
+   "previous_close": "271.44",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 10.27
+  },
+  "SPY": {
+   "symbol": "SPY",
+   "last": "721.14",
+   "change_pct": "-0.95%",
+   "previous_close": "721.14",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 5.75
+  },
+  "DIA": {
+   "symbol": "DIA",
+   "last": "504.42",
+   "change_pct": "-0.62%",
+   "previous_close": "504.42",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 4.96
+  },
+  "QQQ": {
+   "symbol": "QQQ",
+   "last": "644.16",
+   "change_pct": "-1.57%",
+   "previous_close": "644.16",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 4.86
+  }
+ },
+ "rates_fx_commodities": {
+  "VIX": {
+   "symbol": ".VIX",
+   "last": "22.51",
+   "change_pct": "-3.22%",
+   "previous_close": "23.26",
+   "last_time": "2026-12-08T09:22:31.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "UST 2Y yield": {
+   "symbol": "US2Y",
+   "last": "4.805%",
+   "change_pct": "-0.0195%",
+   "previous_close": "4.796%",
+   "last_time": "2026-12-08T09:20:21.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "UST 10Y yield": {
+   "symbol": "US10Y",
+   "last": "4.991%",
+   "change_pct": "-0.2598%",
+   "previous_close": "5.004%",
+   "last_time": "2026-12-08T09:22:39.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "USD Index": {
+   "symbol": ".DXY",
+   "last": "104.771",
+   "change_pct": "+0.12%",
+   "previous_close": "104.644",
+   "last_time": "2026-12-08T09:22:41.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "EUR/USD": {
+   "symbol": "EUR=",
+   "last": "1.086",
+   "change_pct": "-0.1012%",
+   "previous_close": "1.0871",
+   "last_time": "2026-12-08T09:22:00.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Gold": {
+   "symbol": "@GC.1",
+   "last": "3,796.60",
+   "change_pct": "+0.31%",
+   "previous_close": "3,784.80",
+   "last_time": "2026-12-08T09:12:27.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "WTI oil": {
+   "symbol": "@CL.1",
+   "last": "81.96",
+   "change_pct": "+0.45%",
+   "previous_close": "81.59",
+   "last_time": "2026-12-08T09:12:38.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Brent oil": {
+   "symbol": "@LCO.1",
+   "last": "90.34",
+   "change_pct": "+0.50%",
+   "previous_close": "89.89",
+   "last_time": "2026-12-08T15:12:37.000+0100",
+   "market_status": "REG_MKT"
+  },
+  "Bitcoin": {
+   "symbol": "BTC.CB=",
+   "last": "47,527.00",
+   "change_pct": "-0.29%",
+   "previous_close": "47,667.36",
+   "last_time": "2026-12-08T09:22:38.000-0500",
+   "market_status": "REG_MKT"
+  }
+ },
+ "watchlist": {
+  "Nvidia": {
+   "symbol": "NVDA",
+   "last": "130.87",
+   "change_pct": "-5.72%",
+   "previous_close": "130.87",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -29.83
+  },
+  "Microsoft": {
+   "symbol": "MSFT",
+   "last": "458.57",
+   "change_pct": "+1.90%",
+   "previous_close": "458.57",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -5.18
+  },
+  "Alphabet": {
+   "symbol": "GOOGL",
+   "last": "287.75",
+   "change_pct": "+0.90%",
+   "previous_close": "287.75",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -8.07
+  },
+  "Meta": {
+   "symbol": "META",
+   "last": "650.60",
+   "change_pct": "+3.98%",
+   "previous_close": "650.60",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -1.44
+  },
+  "Amazon": {
+   "symbol": "AMZN",
+   "last": "255.26",
+   "change_pct": "+0.29%",
+   "previous_close": "255.26",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 10.59
+  },
+  "Apple": {
+   "symbol": "AAPL",
+   "last": "349.46",
+   "change_pct": "+1.04%",
+   "previous_close": "349.46",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 28.54
+  },
+  "Tesla": {
+   "symbol": "TSLA",
+   "last": "368.12",
+   "change_pct": "-10.36%",
+   "previous_close": "368.12",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -18.14
+  },
+  "Broadcom": {
+   "symbol": "AVGO",
+   "last": "310.22",
+   "change_pct": "-2.19%",
+   "previous_close": "310.22",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -10.37
+  },
+  "TSMC": {
+   "symbol": "TSM",
+   "last": "340.80",
+   "change_pct": "-4.91%",
+   "previous_close": "340.80",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": 12.15
+  },
+  "Palantir": {
+   "symbol": "PLTR",
+   "last": "177.56",
+   "change_pct": "-0.20%",
+   "previous_close": "177.56",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -0.11
+  },
+  "Accenture": {
+   "symbol": "ACN",
+   "last": "247.95",
+   "change_pct": "-3.38%",
+   "previous_close": "247.95",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -7.58
+  },
+  "EPAM": {
+   "symbol": "EPAM",
+   "last": "165.04",
+   "change_pct": "-0.29%",
+   "previous_close": "165.04",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": -19.45
+  },
+  "Globant": {
+   "symbol": "GLOB",
+   "last": "46.14",
+   "change_pct": "-2.70%",
+   "previous_close": "46.14",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": -29.42
+  },
+  "Endava": {
+   "symbol": "DAVA",
+   "last": "1.41",
+   "change_pct": "-1.40%",
+   "previous_close": "1.41",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -77.69
+  },
+  "Cognizant": {
+   "symbol": "CTSH",
+   "last": "63.88",
+   "change_pct": "-3.24%",
+   "previous_close": "63.88",
+   "last_time": "2026-12-07",
+   "market_status": "REG_MKT",
+   "ytd_pct": -23.04
+  },
+  "Infosys": {
+   "symbol": "INFY",
+   "last": "13.18",
+   "change_pct": "+1.78%",
+   "previous_close": "13.18",
+   "last_time": "2026-12-07",
+   "market_status": "PRE_MKT",
+   "ytd_pct": -26.04
+  }
+ },
+ "fear_greed": {
+  "score": 32,
+  "rating": "fear"
+ }
 }

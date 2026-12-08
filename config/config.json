@@ -129,7 +129,7 @@
       },
       {
         "name": "Import AI (Jack Clark)",
-        "url": "https://importai.substack.com/feed",
+        "url": "https://jack-clark.net/feed/",
         "enabled": true,
         "category": "ai",
         "profile": "tech-blog",
@@ -162,7 +162,7 @@
       {
         "name": "Google DeepMind Blog",
         "url": "https://deepmind.google/blog/rss.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "ai",
         "profile": "tech-news",
         "content_extractor": "trafilatura"
@@ -209,7 +209,7 @@
       },
       {
         "name": "Start Data Engineering",
-        "url": "https://www.startdataengineering.com/index.xml",
+        "url": "https://www.startdataengineering.com/rss.xml",
         "enabled": true,
         "category": "data-engineering",
         "profile": "tech-blog",
@@ -242,7 +242,7 @@
       {
         "name": "HFS Research",
         "url": "https://www.hfsresearch.com/feed/",
-        "enabled": true,
+        "enabled": false,
         "category": "it-services",
         "profile": "tech-news",
         "content_extractor": "trafilatura"

@@ -3,11 +3,12 @@
 Run by .github/workflows/feed-check.yml whenever the config changes.
 """
 import json
+import os
 import re
 import urllib.request
 from datetime import datetime, timezone
 
-UA = "Mozilla/5.0 (compatible; HorizonFeedCheck/1.0)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 rows = []
 for f in json.load(open("config/config.json"))["sources"]["rss"]:
     if not f.get("enabled", True):
@@ -24,6 +25,7 @@ for f in json.load(open("config/config.json"))["sources"]["rss"]:
     rows.append(f"| {f['name']} | {status} | {code} | {n} | {f['url']} |")
     print(rows[-1])
 
+os.makedirs("reports", exist_ok=True)
 with open("reports/feeds.md", "w") as out:
     out.write(f"# RSS feed check — {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC\n\n")
     out.write("| Feed | Status | HTTP | Items | URL |\n|---|---|---|---|---|\n")

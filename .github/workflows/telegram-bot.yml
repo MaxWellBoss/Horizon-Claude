@@ -27,14 +27,15 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: digest
+          fetch-depth: 2
 
       - name: Which check is this
         id: key
         working-directory: digest
         env:
-          # Files added by the push that started this run (from GitHub's push event).
-          ADDED: ${{ join(github.event.head_commit.added, ' ') }}
         run: |
+          # Files added by the newest commit (two commits are fetched, see checkout).
+          ADDED=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- triggers/ 2>/dev/null || true)
           T=$(printf '%s\n' $ADDED | grep -E '^triggers/poll-.*\.txt$' | head -1)
           K=$(basename "${T:-poll-manual-$(date -u +%H%M)}" .txt); K=${K#poll-}
           echo "key=$K" >> "$GITHUB_OUTPUT"; echo "Check $K"

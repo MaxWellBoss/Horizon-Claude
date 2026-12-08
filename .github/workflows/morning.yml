@@ -30,19 +30,21 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: digest
+          fetch-depth: 2
 
       - name: What to do today
         id: plan
         working-directory: digest
         env:
           EVENT: ${{ github.event_name }}
-          ADDED: ${{ join(github.event.head_commit.added, ' ') }}
         run: |
           DAY=$(TZ=Europe/Budapest date +%F)
           KEY=$DAY; MODE=morning
           HOURS=24; [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && HOURS=72
           if [ "$EVENT" = "push" ]; then
             # A trigger named triggers/<DAY>-<HHMM>.txt asks for an intraday run.
+            # Files added by the newest commit (two commits are fetched, see checkout).
+            ADDED=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- triggers/ 2>/dev/null || true)
             T=$(printf '%s\n' $ADDED | grep -E '^triggers/[0-9-]+\.txt$' | head -1)
             K=$(basename "${T:-x}" .txt)
             if echo "$K" | grep -Eq "^${DAY}-[0-9]{4}$"; then

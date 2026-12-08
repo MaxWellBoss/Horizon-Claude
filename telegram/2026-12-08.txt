@@ -1,0 +1,47 @@
+Horizon — 08.12.2026
+
+Увага: GDELT не відповів (429 Too Many Requests), тож новин про IT-послуги менше. Сторінки оригіналів відкрити не вдалося (WebFetch чекав дозволу, якого нікому було дати), тому тексти написані за заголовками та уривками зі зібраних даних.
+
+Головне:
+• Атакувальники, ймовірно, викрали ключі підпису релізів HashiCorp; дослідники радять поки не оновлювати Terraform і Vault. https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969
+• Microsoft Exchange Server SE: критичну XSS-вразливість уже експлуатують, постійного патча ще немає. https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998
+• Google подвоїла API-ціни на Gemini 4 Carbon і Argon: $4 за мільйон input-токенів і $20 за мільйон output-токенів. https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
+• Accenture звільнила CEO Americas John Walsh через нерозкриті стосунки зі співробітницею; його замінює Manish Sharma. https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVMwX3k2UHhHcEJxdzNiOEJaSEw3enduVHRaTE1qLXJhQTlKaXZCNnFCeDhlSDVUZDc2NGNFcVFZWGJNYURPc0tPYjZNODNua1N5R3NpMVlNbGRNZmJiWFdHdUZ4YUphNXprb3JVUTlwZXh0azJvczdPeFNZbkgyTkpQWEZxb29lRXQ0RGNwYTBhSTdsWDJhbUt1ck9Rc3Bi?oc=5
+• Tesla і SpaceX припинили переговори про злиття, не зійшовшись в оцінці. https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html
+
+AI / LLM / агенти
+• OpenAI, Microsoft, Nvidia і Notion створюють групу Interoperable Context — стандарти переносимого контексту для агентів. https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144
+• Google подвоїла API-ціни на Gemini для кодингу — Carbon і Argon тепер $4/$20 за мільйон токенів. https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004
+• CrowdStrike: атакувальник з AI-інструментами зламав SSO трьох організацій — AI-атака на Apereo CAS «з машинною швидкістю». https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159
+• Заява про доведення ABC, Vojta та інших гіпотез теорії чисел — гучна заява, ще не перевірена. https://twitter.com/__alpoge__/status/2130080183470411888
+• Cohere Transcribe 2: оновлена open-weight модель розпізнавання мови — оновлення та nano-версія. https://cohere.com/blog/transcribe-2
+
+Tech
+• HashiCorp: нібито викрадено ключі підпису релізів — Terraform і Vault: оновлення краще відкласти. https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969
+• Exchange Server: вразливість уже експлуатують, патча немає — увімкніть emergency mitigation. https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998
+• TeamViewer: ланцюжок вразливостей з CVSS 10.0 — RCE, оновіть клієнти зараз. https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077
+• Дві вразливості Linux kernel: обхід firewall через IPv6 і перехоплення TCP-портів — перевірте оновлення ядра. https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+• DeepSeek і секретна угода Nvidia з регуляторами Китаю — нова деталь у справі про китайські AI-лаби. https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+• NHN Cloud у Південній Кореї зламали через незахищений драйвер Nvidia — оновіть драйвери на GPU-кластерах. https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179
+• DoorDash: витік даних понад 273 млн користувачів — імена, адреси, телефони. https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/
+
+Data engineering
+• Databricks: real-time аналітика на live-даних у Lakebase Postgres — аналітика на транзакційних даних (LTAP). https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data
+• Databricks: Vector Optimization для vector search у lakehouse, Beta — Beta з vector index. https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization
+
+IT services, outsourcing і consulting
+• Accenture звільнила CEO Americas John Walsh — Walsh вийшов, приходить Manish Sharma. https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVMwX3k2UHhHcEJxdzNiOEJaSEw3enduVHRaTE1qLXJhQTlKaXZCNnFCeDhlSDVUZDc2NGNFcVFZWGJNYURPc0tPYjZNODNua1N5R3NpMVlNbGRNZmJiWFdHdUZ4YUphNXprb3JVUTlwZXh0azJvczdPeFNZbkgyTkpQWEZxb29lRXQ0RGNwYTBhSTdsWDJhbUt1ck9Rc3Bi?oc=5
+• Cognizant завершила купівлю illumifin — страхове адміністрування. https://news.google.com/rss/articles/CBMiekFVX3lxTE9aaGxKclg1dVppaTVVdVZFZVJlXzZLWEFOTU9XNW5DQkw2Nm5GRXRBa1NyYXRBd3BpcTRhN3JqVENLc3Z6enBjbV94dHd0NUNHOUt3NU5kNUxwMFRLRmZ2bDBoUXpDQ09VdXRlLXNHVzdjd0lMWDMzaEtn?oc=5
+• Coforge створює AI-інженерний підрозділ на 1600 людей — окремий AI-напрям. https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWxCNENtc3ZiYWJIRGdqVGJaTW13WXZoTnpKbXUxMzUxR21nWWdnRUVKTGlyemVsSG9Yd2YyLUtUZUVDNVEzc2NXMjRLSlFkMTMzMUFrQmJSbWw5a1h1QUhVVUlvcXdTT3ZiOXB1T3lBVUppUzIzWlJYME1WNmVlS052Y0M4TWxURlg4ZHBpcVpTbFJDcTB0RkZfSHBWczk5U3VKOTNidw?oc=5
+• EPAM: засновник Arkadiy Dobkin залишає раду директорів — після 33+ років. https://news.google.com/rss/articles/CBMigwJBVV95cUxQRFlrS0drTnhFUHUwTzFaTDNRZkFMYlM4OENCdXJwRkdWNW5uN1ZEOXJxNTV5aTU0bjdoc092OXZSY0dwSG1SN3ZJOUQ2eERab0JsYVNvckdCOWxJOTJaM2lfSXlaUnVxOVNlWEZpaWlFYWFmSzFTRmZkMXp3SDlyTjNLdjR6NjRVMVdlbXU0OWRyakFEd0VSNVFuSlh2ekxjMEdCME5UTkt2OTZSTGZmMlJCSVUtLXo1eUxhVUljOGk1SUk5MUhiQzl2bV9mY3l4ZVZ0TDFENDdDRE9nd1kxMzh6RWh0eDgtSmpXUlI4bUVMNjRqU09tNTRaSzJtY2VfYjZF?oc=5
+
+Ринок акцій
+• Fed готує підвищення ставки; складніше буде після нього — головне питання: що далі. https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
+• Tesla і SpaceX припинили переговори про злиття — не зійшлися в оцінці. https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html
+• Nvidia: Конгрес розширює розслідування, увага переходить і на AMD — тиск щодо export controls. https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html
+• Blue Origin залучила $10B за оцінки близько $140B — перший зовнішній раунд. https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html
+• CoreWeave та інші neocloud-акції впали — випуск акцій і скепсис щодо доходів. https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories
+• Micron: «канарка в AI-шахті» перед звітом наступного тижня — звіт стане тестом для AI-буму. https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories
+• Binance перемістила $15B у bitcoin на нові гаманці через quantum-страхи — старі адреси під питанням. https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-08.html

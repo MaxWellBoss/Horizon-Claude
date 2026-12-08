@@ -118,19 +118,22 @@ title: "Horizon — DD.MM.YYYY"
 
 # Horizon — DD.MM.YYYY
 
-**Вердикт дня:** one sentence in plain words: the main thing today and whether
-it is good or bad news for an AI and data services business like NIX.
+**Вердикт дня:** one sentence in plain words: the main thing today and what it
+means (good or bad, for whom).
 
 **Головне за день:**
 - 🟢/🔴/🟠 One story per bullet, one or two sentences, ending with its link. (url)
-- (3–5 bullets. Mark tone at the start: 🟢 good for NIX / the market,
-  🔴 bad, 🟠 needs attention; no mark if neutral.)
+- (3–5 bullets. Mark tone at the start: 🟢 good news, 🔴 bad news,
+  🟠 needs attention; no mark if neutral. Judge the tone in the story's own
+  context: for the market, for the companies involved.)
 
 (Monday only, inside "Головне": add 2–4 bullets starting with "Тиждень:" —
 the most important things of the past week, each with a link to an earlier
 issue or the source.)
 
-**Сигнали для NIX:** (only if something today touches `config/theses.md`)
+**Сигнали для NIX:** (only if something today touches `config/theses.md`: AI
+services and how AI changes outsourcing and IT services. Nothing else —
+markets, macro, currencies and general tech never go here.)
 - 🔴/🟠/🔵 Thesis in 3–6 words — what happened and why it matters, one sentence. (url)
 - 🔴 критично: may break a thesis or needs action soon; 🟠 увага: worth
   checking this week; 🔵 інфо: good to know. At most 4. Skip the block if
@@ -171,16 +174,17 @@ Page (`docs/digests/DAY.md`):
 ```
 ## Ринок акцій
 
-*Знімок: США — закриття DD.MM, Європа й Азія — на HH:MM CET. Дані: CNBC, CNN Fear & Greed.*
+*Знімок: США — закриття DD.MM, Європа — на HH:MM CET. Дані: CNBC, CNN Fear & Greed, ЄЦБ, НБУ.*
 
 2–4 sentences in plain words: how the US market closed and why (the main
-drivers from the news), how Europe and Asia trade now, what futures show.
+drivers from the news), how Europe trades now, what futures show.
 
 | Показник | Значення | Зміна |
 |---|---|---|
 | S&P 500 | 7 222,54 | −1,02% |
-| Nasdaq Composite | … | … |
-| Dow Jones · Russell 2000 · Stoxx Europe 600 · DAX · Nikkei 225 · Hang Seng | … | … |
+| Nasdaq 100 | … | … |
+| Dow Jones · Russell 2000 | … | … |
+| Stoxx Europe 600 · Euro Stoxx 50 | … | … |
 | Ф'ючерси S&P 500 / Nasdaq-100 | … | … |
 | VIX | … | … |
 | UST 2Y / 10Y | 4,81% / 4,99% | … |
@@ -205,16 +209,17 @@ with S&P 500, Nasdaq, VIX, UST 10Y, Brent, Bitcoin — only values from that fie
 Take them from `fx_official` (date of the rate in brackets if it is not today).
 If a pair is missing there, use `fx_live` (CNBC, market rate) and mark it
 "ринковий". One sentence on why the main pairs moved, only if the news says.
-Main indices in the table also include FTSE 100, CAC 40, BUX (Budapest),
-Shanghai Composite and KOSPI. If the file has `fred_fallback` instead of
+Indices: US (S&P 500, Nasdaq 100, Dow Jones, Russell 2000) and broad Europe
+(Stoxx Europe 600, Euro Stoxx 50) only. If the file has `fred_fallback` instead of
 CNBC data, use it and say the numbers are one day old.
 
 ### Рухи акцій
 - **Nvidia (NVDA) −5,7%** — the reason in one or two sentences. [Джерело](url)
 - (3–8 movers: from the watchlist in the file, any |move| ≥ 2%, plus other
   tickers that are in today's news with a clear move. A mover without a news
-  reason gets "без окремої новини" and no link. Put IT services companies
-  (ACN, EPAM, GLOB, DAVA, CTSH, INFY) together when they move.)
+  reason gets "без окремої новини" and no link.)
+
+This section is for Max as a private investor: no NIX angle here.
 ```
 
 Use Ukrainian number style in this section (comma for decimals, space for
@@ -226,9 +231,11 @@ Telegram, in the "Ринок акцій" block of `telegram/KEY.txt`:
 ```
 Ринок акцій
 🔴 S&P 500: 7 222,54 −1,02%
-🔴 Nasdaq: 23 826,04 −1,49%
+🔴 Nasdaq 100: 25 640,10 −1,49%
+🔴 Dow Jones: 50 420,61 −0,67%
+🔴 Russell 2000: 2 725,26 −1,72%
 🟢 Stoxx 600: 655,87 +0,13%
-🟢 BUX: 142 881,77 +0,65%
+🟢 Euro Stoxx 50: 6 215,06 +0,43%
 🟢 VIX: 22,5 −3,2%
 🔻 UST 10Y: 4,99% (−1 б.п.)
 🟢 Brent: 90,32 +0,48%

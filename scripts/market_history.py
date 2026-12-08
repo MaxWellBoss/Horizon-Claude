@@ -16,10 +16,9 @@ from pathlib import Path
 
 CSV = Path("data/market.csv")
 COLS = {  # column -> (group, name in the snapshot)
-    "spx": ("indices", "S&P 500"), "nasdaq": ("indices", "Nasdaq Composite"),
+    "spx": ("indices", "S&P 500"), "nasdaq100": ("indices", "Nasdaq 100"),
     "dow": ("indices", "Dow Jones"), "russell2000": ("indices", "Russell 2000"),
-    "stoxx600": ("indices", "Stoxx Europe 600"), "dax": ("indices", "DAX"),
-    "bux": ("indices", "BUX (Budapest)"), "nikkei": ("indices", "Nikkei 225"),
+    "stoxx600": ("indices", "Stoxx Europe 600"), "eurostoxx50": ("indices", "Euro Stoxx 50"),
     "vix": ("rates_fx_commodities", "VIX"), "ust2y": ("rates_fx_commodities", "UST 2Y yield"),
     "ust10y": ("rates_fx_commodities", "UST 10Y yield"), "dxy": ("rates_fx_commodities", "USD Index"),
     "eurusd": ("rates_fx_commodities", "EUR/USD"), "gold": ("rates_fx_commodities", "Gold"),

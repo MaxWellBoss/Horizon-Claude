@@ -22,11 +22,8 @@ CHART_URL = "https://ts-api.cnbc.com/harmony/app/charts/YTD.json?symbol={}"
 
 # group -> ({name shown in the digest: CNBC symbol}, add change since 1 January)
 GROUPS = {
-    "indices": ({"S&P 500": ".SPX", "Nasdaq Composite": ".IXIC", "Dow Jones": ".DJI",
-                 "Russell 2000": ".RUT", "Stoxx Europe 600": ".STOXX", "Euro Stoxx 50": ".STOXX50E",
-                 "DAX": ".GDAXI", "FTSE 100": ".FTSE", "CAC 40": ".FCHI", "BUX (Budapest)": ".BUX",
-                 "Nikkei 225": ".N225", "Hang Seng": ".HSI", "Shanghai Composite": ".SSEC",
-                 "KOSPI": ".KS11"}, True),
+    "indices": ({"S&P 500": ".SPX", "Nasdaq 100": ".NDX", "Dow Jones": ".DJI",
+                 "Russell 2000": ".RUT", "Stoxx Europe 600": ".STOXX", "Euro Stoxx 50": ".STOXX50E"}, True),
     "futures": ({"S&P 500 futures": "@SP.1", "Nasdaq-100 futures": "@ND.1", "Dow futures": "@DJ.1"}, False),
     "etf_ytd": ({"RSP": "RSP", "IWM": "IWM", "SPY": "SPY", "DIA": "DIA", "QQQ": "QQQ"}, True),
     "rates_fx_commodities": ({"VIX": ".VIX", "UST 2Y yield": "US2Y", "UST 10Y yield": "US10Y",
@@ -35,8 +32,7 @@ GROUPS = {
     "fx_live": ({"EUR/HUF": "EURHUF=", "USD/HUF": "HUF=", "USD/UAH": "UAH=", "EUR/UAH": "EURUAH="}, False),
     "watchlist": ({"Nvidia": "NVDA", "Microsoft": "MSFT", "Alphabet": "GOOGL", "Meta": "META",
                    "Amazon": "AMZN", "Apple": "AAPL", "Tesla": "TSLA", "Broadcom": "AVGO", "TSMC": "TSM",
-                   "Palantir": "PLTR", "Accenture": "ACN", "EPAM": "EPAM", "Globant": "GLOB",
-                   "Endava": "DAVA", "Cognizant": "CTSH", "Infosys": "INFY"}, True),
+                   "Palantir": "PLTR"}, True),
 }
 
 

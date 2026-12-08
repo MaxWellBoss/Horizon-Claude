@@ -24,7 +24,7 @@
     },
     {
       "section": "Ринок акцій",
-      "query": "NVDA MSFT GOOGL META AMZN ACN EPAM GLOB stocks"
+      "query": "NVDA MSFT GOOGL META AMZN AAPL TSLA stocks"
     }
   ]
 }

@@ -1,7 +1,7 @@
 """Collect a market snapshot for the 'Ринок акцій' section (keyless, free).
 
-Quotes come from Yahoo Finance's public chart endpoint, the Fear & Greed index
-from CNN's public data endpoint, prediction-market odds are left to the news.
+Quotes come from Stooq's public CSV (Yahoo Finance's chart endpoint as a
+fallback), the Fear & Greed index from CNN's public data endpoint.
 Writes raw/market/<DAY>.json (or the path given as the first argument).
 
 Each quote: last price, change since the previous close, change since the start
@@ -69,6 +69,38 @@ def quote(symbol):
     }
 
 
+STOOQ = {
+    "^GSPC": "^spx", "^IXIC": "^ndq", "^DJI": "^dji", "^RUT": "^rut", "^STOXX": "^stoxx", "^GDAXI": "^dax",
+    "^N225": "^nkx", "^HSI": "^hsi", "ES=F": "es.f", "NQ=F": "nq.f", "^STOXX50E": "^sx5e",
+    "^VIX": "^vix", "^TNX": "10usy.b", "^FVX": "5usy.b", "^IRX": "3musy.b", "DX-Y.NYB": "dx.f",
+    "EURUSD=X": "eurusd", "GC=F": "gc.f", "CL=F": "cl.f", "BZ=F": "cb.f", "BTC-USD": "btcusd",
+}
+
+
+def stooq_symbol(sym):
+    return STOOQ.get(sym, sym.lower() + ".us")
+
+
+def quote_stooq(symbol):
+    """Daily history from Stooq (keyless CSV): last close, day change, change since the year start."""
+    s = stooq_symbol(symbol)
+    year = datetime.now(timezone.utc).year
+    url = f"https://stooq.com/q/d/l/?s={urllib.request.quote(s)}&d1={year - 1}1215&i=d"
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        rows = [l.split(",") for l in r.read().decode().strip().splitlines()[1:]]
+    rows = [x for x in rows if len(x) >= 5 and x[4] not in ("", "null")]
+    if len(rows) < 2:
+        raise ValueError("no data")
+    closes = [(x[0], float(x[4])) for x in rows]
+    last_d, last = closes[-1]
+    prev = closes[-2][1]
+    before_year = [c for d, c in closes if d < f"{year}-01-01"]
+    base = before_year[-1] if before_year else closes[0][1]
+    return {"symbol": symbol, "price": round(last, 4), "change_pct": round((last / prev - 1) * 100, 2),
+            "ytd_pct": round((last / base - 1) * 100, 2), "date": last_d, "source": "Stooq"}
+
+
 def fear_greed():
     d = get("https://production.dataviz.cnn.io/index/fearandgreed/graphdata")
     fg = d.get("fear_and_greed", {})
@@ -80,14 +112,18 @@ def main():
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     out_path = Path(sys.argv[1] if len(sys.argv) > 1 else f"raw/market/{day}.json")
     out = {"generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
-           "source": "Yahoo Finance (quotes), CNN (Fear & Greed)", "errors": []}
+           "source": "Stooq (quotes, Yahoo Finance as fallback), CNN (Fear & Greed)", "errors": []}
     for group, items in GROUPS.items():
         out[group] = {}
         for name, sym in items.items():
             try:
-                out[group][name] = quote(sym)
-            except Exception as e:
-                out["errors"].append(f"{name} ({sym}): {type(e).__name__} {str(e)[:80]}")
+                out[group][name] = quote_stooq(sym)
+            except Exception as e1:
+                try:
+                    out[group][name] = quote(sym)
+                except Exception as e2:
+                    out["errors"].append(f"{name} ({sym}): Stooq {type(e1).__name__} {str(e1)[:50]}; "
+                                         f"Yahoo {type(e2).__name__} {str(e2)[:40]}")
             time.sleep(0.3)
     # Yahoo gives yields x10 for ^TNX/^FVX/^IRX in some periods: keep as reported, note it.
     try:

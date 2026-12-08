@@ -19,8 +19,12 @@ L30="${L30:-../l30/skills/last30days/scripts/last30days.py}"
 QUERY="$1"; DAYS="$2"; OUT="$3"
 echo "== $QUERY ($DAYS days) -> $OUT"
 mkdir -p "$(dirname "$OUT")"
+# Web search: a keyed backend (Exa, Serper, Brave) when a key is set, otherwise
+# Parallel's free anonymous search (no account needed).
+WEB=auto
+if [ -z "${EXA_API_KEY:-}${SERPER_API_KEY:-}${BRAVE_API_KEY:-}" ]; then WEB=parallel-mcp; fi
 if timeout 900 python3 -I "$L30" "$QUERY" --research-only --emit=json --days "$DAYS" \
-     --no-browser-cookies --save-dir /tmp/l30 > "$OUT.tmp" 2> "$OUT.log"; then
+     --web-backend "$WEB" --no-browser-cookies --save-dir /tmp/l30 > "$OUT.tmp" 2> "$OUT.log"; then
   mv "$OUT.tmp" "$OUT"
 else
   echo "failed: $QUERY"; tail -20 "$OUT.log"; rm -f "$OUT.tmp"

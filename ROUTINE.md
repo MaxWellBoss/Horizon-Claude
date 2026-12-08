@@ -90,7 +90,8 @@ and push it, so it reaches Telegram.
      guidance, big deals and M&A, pricing and delivery models, nearshore and
      offshore shifts, hiring and layoffs, and how AI changes the services
      business (AI services lines, fewer billable hours, outcome-based pricing)
-  5. **Ринок акцій** (stock market, especially tech stocks)
+  5. **Ринок акцій**: a market review, not a list of news. Format: see
+     "Ринок акцій section" in step 4. It is always the last section.
 - Balance: at most 8 items per section, at most 25 in total. Order by score.
 
 ## 3. Enrich
@@ -133,8 +134,65 @@ title: "Horizon — DD.MM.YYYY"
   MUST also appear as a full `###` item in its section, with its link. If a
   fact (e.g. a Bitcoin price, an analyst warning) is worth a headline, give it
   its own `###` item with its own source link, or leave it out.
-- Skip empty sections.
+- Skip empty sections (but "Ринок акцій" is always there when the market file exists).
 - At the end: `*Зібрано N матеріалів, у дайджесті M.*`
+
+### Ринок акцій section
+
+Numbers come ONLY from `raw/market/KEY.json` (KEY = DAY, or DAY-HHMM in an
+intraday run). Never take prices or percentages from memory or from news
+text, and never compute numbers that are not in the file. If the file is
+missing, write the section from the news only, without a numbers block, and
+say so in one line. Reasons for moves come only from news items (raw data or
+WebSearch), each with its link.
+
+Page (`docs/digests/DAY.md`):
+
+```
+## Ринок акцій
+
+*Знімок: США — закриття DD.MM, Європа й Азія — на HH:MM CET. Дані: CNBC, CNN Fear & Greed.*
+
+2–4 sentences in plain words: how the US market closed and why (the main
+drivers from the news), how Europe and Asia trade now, what futures show.
+
+| Показник | Значення | Зміна |
+|---|---|---|
+| S&P 500 | 7 222,54 | −1,02% |
+| Nasdaq Composite | … | … |
+| Dow Jones · Russell 2000 · Stoxx Europe 600 · DAX · Nikkei 225 · Hang Seng | … | … |
+| Ф'ючерси S&P 500 / Nasdaq-100 | … | … |
+| VIX | … | … |
+| UST 2Y / 10Y | 4,81% / 4,99% | … |
+| USD Index · EUR/USD | … | … |
+| Золото · WTI · Brent | … | … |
+| Біткоїн | … | … |
+
+**З початку року:** RSP +13,7% · IWM +10,3% · SPY +5,8% · DIA +5,0% · QQQ +4,9% ·
+Fear & Greed 32 (fear)
+
+### Рухи акцій
+- **Nvidia (NVDA) −5,7%** — the reason in one or two sentences. [Джерело](url)
+- (3–8 movers: from the watchlist in the file, any |move| ≥ 2%, plus other
+  tickers that are in today's news with a clear move. A mover without a news
+  reason gets "без окремої новини" and no link. Put IT services companies
+  (ACN, EPAM, GLOB, DAVA, CTSH, INFY) together when they move.)
+```
+
+Use Ukrainian number style in this section (comma for decimals, space for
+thousands, real minus sign). Do NOT add prediction-market odds (Polymarket,
+Kalshi) or a calendar of the week's events.
+
+Telegram, in the "Ринок акцій" block of `telegram/KEY.txt`:
+
+```
+Ринок акцій
+З початку року: RSP +13,7% · IWM +10,3% · SPY +5,8% · DIA +5,0% · QQQ +4,9%
+VIX 22,5 · USD Index 104,8 · Fear & Greed 32
+Ф'ючерси: Nasdaq-100 +0,4%, S&P 500 +0,2%
+• Nvidia (NVDA) −5,7% — one short sentence. url
+▪️ Endava (DAVA) −1,4% — без окремої новини.
+```
 
 Update `docs/index.md`: add a line `- [DD.MM.YYYY](digests/DAY.html)` at the
 top of the `## Випуски` list (newest first). Do not remove older lines.

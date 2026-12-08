@@ -29,7 +29,9 @@ def a(url, text):
 def is_heading(line):
     """Title, "Головне:" and section names: short lines with no bullet, link or final period."""
     t = line.strip()
-    return (bool(t) and len(t) <= 70 and not t.startswith(("•", "-", "*"))
+    if re.search(r"[\d%)]$", t) and not t.startswith(("Horizon", "Розбір", "Тренди")):
+        return False  # a line of numbers (market block), not a heading
+    return (bool(t) and len(t) <= 70 and not t.startswith(("•", "-", "*", "▪"))
             and not URL.search(t) and not t.endswith((".", "!", "?")))
 
 

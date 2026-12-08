@@ -83,6 +83,13 @@ jobs:
             --out ../digest/raw/${{ steps.plan.outputs.key }}.json \
             --hours ${{ steps.plan.outputs.hours }}
 
+      # ---------- market snapshot (CNBC, keyless) ----------
+      - name: Market snapshot
+        if: steps.plan.outputs.done != 'true'
+        working-directory: digest
+        continue-on-error: true
+        run: python3 scripts/market.py raw/market/${{ steps.plan.outputs.key }}.json
+
       # ---------- Telegram bot commands ----------
       - name: Read bot messages
         if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
@@ -152,6 +159,7 @@ jobs:
         run: |
           date -u +%FT%TZ > raw/${{ steps.plan.outputs.key }}.done
           find raw -maxdepth 1 -name '*.json' -mtime +14 -delete || true
+          find raw/market -name '*.json' -mtime +14 -delete 2>/dev/null || true
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
           git add -A raw requests state

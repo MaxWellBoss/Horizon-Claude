@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08 14:08",
+ "generated_utc": "2026-12-08 14:11",
  "source": "Stooq (quotes, Yahoo Finance as fallback), CNN (Fear & Greed)",
  "errors": [
   "S&P 500 (^GSPC): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
@@ -39,11 +39,11 @@
   "TSMC (TSM): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
   "Accenture (ACN): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
   "EPAM (EPAM): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Globant (GLOB): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Endava (DAVA): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Cognizant (CTSH): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Infosys (INFY): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
-  "Palantir (PLTR): Stooq ValueError no data; Yahoo HTTPError HTTP Error 429: Too Many Requests",
+  "Globant (GLOB): Stooq URLError <urlopen error _ssl.c:1063: The handshake operatio; Yahoo HTTPError HTTP Error 429: Too Many Requests",
+  "Endava (DAVA): Stooq URLError <urlopen error timed out>; Yahoo HTTPError HTTP Error 429: Too Many Requests",
+  "Cognizant (CTSH): Stooq URLError <urlopen error timed out>; Yahoo HTTPError HTTP Error 429: Too Many Requests",
+  "Infosys (INFY): Stooq URLError <urlopen error timed out>; Yahoo HTTPError HTTP Error 429: Too Many Requests",
+  "Palantir (PLTR): Stooq URLError <urlopen error timed out>; Yahoo HTTPError HTTP Error 429: Too Many Requests",
   "Fear & Greed: HTTPError HTTP Error 418: Unknown Error"
  ],
  "indices": {},

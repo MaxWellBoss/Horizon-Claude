@@ -32,7 +32,6 @@ jobs:
       - name: Which check is this
         id: key
         working-directory: digest
-        env:
         run: |
           # Files added by the newest commit (two commits are fetched, see checkout).
           ADDED=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- triggers/ 2>/dev/null || true)

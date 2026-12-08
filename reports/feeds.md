@@ -21,10 +21,6 @@
 | Ahead of AI (Sebastian Raschka) | OK | 200 | 20 | https://magazine.sebastianraschka.com/feed |
 | Medium: LLM | OK | 200 | 10 | https://medium.com/feed/tag/llm |
 | Medium: AI Agents | OK | 200 | 10 | https://medium.com/feed/tag/ai-agents |
-| Seattle Data Guy | ERROR HTTPError: HTTP Error 403: Forbidden | 403 | 0 | https://seattledataguy.substack.com/feed |
-| benn.substack | ERROR HTTPError: HTTP Error 403: Forbidden | 403 | 0 | https://benn.substack.com/feed |
-| Joe Reis | ERROR HTTPError: HTTP Error 403: Forbidden | 403 | 0 | https://joereis.substack.com/feed |
-| Start Data Engineering | ERROR HTTPError: HTTP Error 404: Not Found | 404 | 0 | https://www.startdataengineering.com/rss.xml |
 | dbt Blog | OK | 200 | 25 | https://www.getdbt.com/blog/rss.xml |
 | Confluent Blog | OK | 200 | 10 | https://www.confluent.io/rss.xml |
 | Medium: Data Engineering | OK | 200 | 10 | https://medium.com/feed/tag/data-engineering |

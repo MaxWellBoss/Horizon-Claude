@@ -21,7 +21,7 @@ from rich.console import Console  # noqa: E402
 from src.orchestrator import HorizonOrchestrator  # noqa: E402
 from src.storage.manager import StorageManager  # noqa: E402
 
-MAX_CONTENT_CHARS = 1500
+MAX_CONTENT_CHARS = 3000  # full text from Medium/Substack feeds is cut here
 
 
 def resolve_google_news(items, console, limit=120):

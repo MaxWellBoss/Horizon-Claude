@@ -126,6 +126,150 @@
         "enabled": true,
         "category": "stocks",
         "profile": "finance-news"
+      },
+      {
+        "name": "Import AI (Jack Clark)",
+        "url": "https://importai.substack.com/feed",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Interconnects (Nathan Lambert)",
+        "url": "https://www.interconnects.ai/feed",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "One Useful Thing (Ethan Mollick)",
+        "url": "https://www.oneusefulthing.org/feed",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Ahead of AI (Sebastian Raschka)",
+        "url": "https://magazine.sebastianraschka.com/feed",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Google DeepMind Blog",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Medium: LLM",
+        "url": "https://medium.com/feed/tag/llm",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Medium: AI Agents",
+        "url": "https://medium.com/feed/tag/ai-agents",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Seattle Data Guy",
+        "url": "https://seattledataguy.substack.com/feed",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "benn.substack",
+        "url": "https://benn.substack.com/feed",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Joe Reis",
+        "url": "https://joereis.substack.com/feed",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Start Data Engineering",
+        "url": "https://www.startdataengineering.com/index.xml",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "dbt Blog",
+        "url": "https://www.getdbt.com/blog/rss.xml",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Confluent Blog",
+        "url": "https://www.confluent.io/rss.xml",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Medium: Data Engineering",
+        "url": "https://medium.com/feed/tag/data-engineering",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "HFS Research",
+        "url": "https://www.hfsresearch.com/feed/",
+        "enabled": true,
+        "category": "it-services",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Economic Times: IT",
+        "url": "https://economictimes.indiatimes.com/tech/information-tech/rssfeeds/78570530.cms",
+        "enabled": true,
+        "category": "it-services",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "DOU.ua",
+        "url": "https://dou.ua/feed/",
+        "enabled": true,
+        "category": "it-services",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "AIN.ua",
+        "url": "https://ain.ua/feed/",
+        "enabled": true,
+        "category": "it-services",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       }
     ],
     "reddit": {

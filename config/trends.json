@@ -24,7 +24,7 @@
     },
     {
       "section": "Ринок акцій",
-      "query": "tech stocks market"
+      "query": "NVDA MSFT GOOGL META AMZN ACN EPAM GLOB stocks"
     }
   ]
 }

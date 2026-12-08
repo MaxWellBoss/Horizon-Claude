@@ -123,7 +123,7 @@ jobs:
         run: |
           pip install -q yt-dlp
           # Free keyless CLIs that last30days uses when present (best effort).
-          for c in techmeme arxiv yahoo-finance; do
+          for c in techmeme arxiv yahoo-finance digg news-rss; do
             npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
               && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
           done

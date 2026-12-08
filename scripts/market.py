@@ -32,6 +32,7 @@ GROUPS = {
     "rates_fx_commodities": ({"VIX": ".VIX", "UST 2Y yield": "US2Y", "UST 10Y yield": "US10Y",
                               "USD Index": ".DXY", "EUR/USD": "EUR=", "Gold": "@GC.1",
                               "WTI oil": "@CL.1", "Brent oil": "@LCO.1", "Bitcoin": "BTC.CB="}, False),
+    "fx_live": ({"EUR/HUF": "EURHUF=", "USD/HUF": "HUF=", "USD/UAH": "UAH=", "EUR/UAH": "EURUAH="}, False),
     "watchlist": ({"Nvidia": "NVDA", "Microsoft": "MSFT", "Alphabet": "GOOGL", "Meta": "META",
                    "Amazon": "AMZN", "Apple": "AAPL", "Tesla": "TSLA", "Broadcom": "AVGO", "TSMC": "TSM",
                    "Palantir": "PLTR", "Accenture": "ACN", "EPAM": "EPAM", "Globant": "GLOB",
@@ -81,6 +82,29 @@ def fear_greed():
     return {"score": round(fg.get("score", 0)), "rating": fg.get("rating")}
 
 
+def crypto_fear_greed():
+    d = get("https://api.alternative.me/fng/?limit=8")["data"]
+    return {"score": int(d[0]["value"]), "rating": d[0]["value_classification"],
+            "yesterday": int(d[1]["value"]), "week_ago": int(d[7]["value"]) if len(d) > 7 else None}
+
+
+def fred_fallback():
+    """Backup when CNBC fails: FRED closes (one day late), keyless CSV."""
+    ids = "SP500,NASDAQCOM,VIXCLS,DGS2,DGS10,DCOILBRENTEU,DEXUSEU"
+    req = urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={ids}",
+                                 headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        rows = [l.split(",") for l in r.read().decode().strip().splitlines()]
+    head, data = rows[0], rows[1:]
+    out = {}
+    for j, name in enumerate(head[1:], start=1):
+        vals = [(x[0], x[j]) for x in data if len(x) > j and x[j] not in ("", ".")]
+        if len(vals) >= 2:
+            out[name] = {"date": vals[-1][0], "value": float(vals[-1][1]),
+                         "change_pct": round((float(vals[-1][1]) / float(vals[-2][1]) - 1) * 100, 2)}
+    return out
+
+
 def fx_rates():
     """Official rates: ECB (EUR/USD, EUR/HUF, USD/HUF) and NBU (USD/UAH, EUR/UAH, 100 HUF/UAH).
     For each pair: latest value, its date, change vs the previous publication and vs ~1 week before."""
@@ -102,12 +126,32 @@ def fx_rates():
                      "day_pct": round((v_last / v_prev - 1) * 100, 2),
                      "week_pct": round((v_last / v_week - 1) * 100, 2)}
 
-    # ECB: one CSV with USD and HUF against EUR
-    req = urllib.request.Request(
-        "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+HUF.EUR.SP00.A"
-        f"?startPeriod={start}&format=csvdata", headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        lines = r.read().decode().strip().splitlines()
+    def fetch(url, tries=3):
+        for i in range(tries):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    return r.read().decode()
+            except Exception:
+                if i == tries - 1:
+                    raise
+                time.sleep(5 * (i + 1))
+
+    errors = []
+    try:
+        ecb_rates(fetch, start, series_stats)
+    except Exception as e:
+        errors.append(f"ECB: {type(e).__name__} {str(e)[:60]}")
+    try:
+        nbu_rates(fetch, now, series_stats)
+    except Exception as e:
+        errors.append(f"NBU: {type(e).__name__} {str(e)[:60]}")
+    return out, errors
+
+
+def ecb_rates(fetch, start, series_stats):
+    lines = fetch("https://data-api.ecb.europa.eu/service/data/EXR/D.USD+HUF.EUR.SP00.A"
+                  f"?startPeriod={start}&format=csvdata").strip().splitlines()
     head = lines[0].split(",")
     i_cur, i_d, i_v = head.index("CURRENCY"), head.index("TIME_PERIOD"), head.index("OBS_VALUE")
     ecb = {"USD": {}, "HUF": {}}
@@ -120,28 +164,27 @@ def fx_rates():
     usdhuf = [(d, ecb["HUF"][d] / ecb["USD"][d]) for d in ecb["USD"] if d in ecb["HUF"]]
     series_stats("USD/HUF", "ECB (EUR/HUF ÷ EUR/USD)", usdhuf, 2)
 
-    # NBU: official hryvnia rates
+
+def nbu_rates(fetch, now, series_stats):
+    from datetime import timedelta
     s1, s2 = (now - timedelta(days=14)).strftime("%Y%m%d"), now.strftime("%Y%m%d")
     for code, name, mult, digits in (("usd", "USD/UAH", 1, 4), ("eur", "EUR/UAH", 1, 4), ("huf", "100 HUF/UAH", 100, 4)):
         url = (f"https://bank.gov.ua/NBU_Exchange/exchange_site?start={s1}&end={s2}"
                f"&valcode={code}&sort=exchangedate&order=asc&json")
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            rows = json.load(r)
+        rows = json.loads(fetch(url))
         pts = []
         for x in rows:
             d = datetime.strptime(x["exchangedate"], "%d.%m.%Y").strftime("%Y-%m-%d")
             rate = float(x.get("rate_per_unit") or x["rate"] / x.get("units", 1))
             pts.append((d, rate * mult))
         series_stats(name, "NBU", pts, digits)
-    return out
 
 
 def main():
     now = datetime.now(timezone.utc)
     out_path = Path(sys.argv[1] if len(sys.argv) > 1 else f"raw/market/{now:%Y-%m-%d}.json")
     out = {"generated_utc": now.strftime("%Y-%m-%d %H:%M"),
-           "source": "CNBC quotes (cnbc.com); YTD from CNBC charts; Fear & Greed from CNN; official FX from ECB and NBU",
+           "source": "CNBC quotes (cnbc.com); YTD from CNBC charts; Fear & Greed from CNN, crypto from alternative.me; official FX from ECB and NBU; FRED as a backup",
            "note": "change_pct: since the previous close; last_time: time of the last price; "
                    "yields are in percent, their change_pct is the change of the yield itself",
            "errors": []}
@@ -171,10 +214,21 @@ def main():
                 time.sleep(0.2)
             out[group][name] = row
     try:
-        out["fx_official"] = fx_rates()
+        out["fx_official"], fx_err = fx_rates()
+        out["errors"] += fx_err
     except Exception as e:
         out["fx_official"] = None
-        out["errors"].append(f"FX (ECB/NBU): {type(e).__name__} {str(e)[:80]}")
+        out["errors"].append(f"FX: {type(e).__name__} {str(e)[:80]}")
+    try:
+        out["fear_greed_crypto"] = crypto_fear_greed()
+    except Exception as e:
+        out["fear_greed_crypto"] = None
+        out["errors"].append(f"Crypto Fear & Greed: {type(e).__name__}")
+    if not any(out[g] for g in ("indices", "rates_fx_commodities")):
+        try:
+            out["fred_fallback"] = fred_fallback()
+        except Exception as e:
+            out["errors"].append(f"FRED fallback: {type(e).__name__}")
     try:
         out["fear_greed"] = fear_greed()
     except Exception as e:

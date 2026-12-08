@@ -77,6 +77,12 @@ and push it, so it reaches Telegram.
   score 0–10. Use `profiles/<profile>/match.md` if unsure whether it fits.
 - Keep items with score ≥ the profile threshold from the config. If fewer than
   10 items pass, lower the bar by 1 point.
+- **What counts (materiality).** Include: earnings and guidance, big deals and
+  contracts, M&A, funding, regulators and courts, leadership changes, layoffs
+  and hiring at scale, major product or model releases, a stock move over ±3%
+  with its reason, and anything that touches `config/theses.md`. Leave out:
+  analyst price-target changes (unless they move consensus), opinion columns,
+  "what to buy" lists, rehashes of old news, minor tutorials and listicles.
 - Merge duplicates: the same story from several sources becomes one item; keep
   the best link and mention the other sources.
 - Put every kept item in one section:
@@ -112,9 +118,23 @@ title: "Horizon — DD.MM.YYYY"
 
 # Horizon — DD.MM.YYYY
 
+**Вердикт дня:** one sentence in plain words: the main thing today and whether
+it is good or bad news for an AI and data services business like NIX.
+
 **Головне за день:**
-- One story per bullet, one or two sentences, ending with its link. (url)
-- (3–5 bullets)
+- 🟢/🔴/🟠 One story per bullet, one or two sentences, ending with its link. (url)
+- (3–5 bullets. Mark tone at the start: 🟢 good for NIX / the market,
+  🔴 bad, 🟠 needs attention; no mark if neutral.)
+
+(Monday only, inside "Головне": add 2–4 bullets starting with "Тиждень:" —
+the most important things of the past week, each with a link to an earlier
+issue or the source.)
+
+**Сигнали для NIX:** (only if something today touches `config/theses.md`)
+- 🔴/🟠/🔵 Thesis in 3–6 words — what happened and why it matters, one sentence. (url)
+- 🔴 критично: may break a thesis or needs action soon; 🟠 увага: worth
+  checking this week; 🔵 інфо: good to know. At most 4. Skip the block if
+  nothing fits; never invent a link to a thesis.
 
 ## AI / LLM / агенти
 ### [Short title](url)
@@ -169,7 +189,25 @@ drivers from the news), how Europe and Asia trade now, what futures show.
 | Біткоїн | … | … |
 
 **З початку року:** RSP +13,7% · IWM +10,3% · SPY +5,8% · DIA +5,0% · QQQ +4,9% ·
-Fear & Greed 32 (fear)
+Fear & Greed 32 (fear) · крипто Fear & Greed 25 (fear)
+
+(If `history_changes` in the file has data, add a line "**За тиждень / місяць:**"
+with S&P 500, Nasdaq, VIX, UST 10Y, Brent, Bitcoin — only values from that field.)
+
+**Валюти (офіційні курси):**
+
+| Пара | Курс | День | Тиждень |
+|---|---|---|---|
+| EUR/USD (ЄЦБ) | 1,0856 | … | … |
+| EUR/HUF · USD/HUF (ЄЦБ) | … | … | … |
+| USD/UAH · EUR/UAH · 100 HUF/UAH (НБУ) | … | … | … |
+
+Take them from `fx_official` (date of the rate in brackets if it is not today).
+If a pair is missing there, use `fx_live` (CNBC, market rate) and mark it
+"ринковий". One sentence on why the main pairs moved, only if the news says.
+Main indices in the table also include FTSE 100, CAC 40, BUX (Budapest),
+Shanghai Composite and KOSPI. If the file has `fred_fallback` instead of
+CNBC data, use it and say the numbers are one day old.
 
 ### Рухи акцій
 - **Nvidia (NVDA) −5,7%** — the reason in one or two sentences. [Джерело](url)
@@ -187,12 +225,29 @@ Telegram, in the "Ринок акцій" block of `telegram/KEY.txt`:
 
 ```
 Ринок акцій
+🔴 S&P 500: 7 222,54 −1,02%
+🔴 Nasdaq: 23 826,04 −1,49%
+🟢 Stoxx 600: 655,87 +0,13%
+🟢 BUX: 142 881,77 +0,65%
+🟢 VIX: 22,5 −3,2%
+🔻 UST 10Y: 4,99% (−1 б.п.)
+🟢 Brent: 90,32 +0,48%
+🔴 Біткоїн: 47 620 −0,10%
 З початку року: RSP +13,7% · IWM +10,3% · SPY +5,8% · DIA +5,0% · QQQ +4,9%
-VIX 22,5 · USD Index 104,8 · Fear & Greed 32
+🟠 Fear & Greed: 32 — страх · крипто 25 — страх
 Ф'ючерси: Nasdaq-100 +0,4%, S&P 500 +0,2%
 • Nvidia (NVDA) −5,7% — one short sentence. url
 ▪️ Endava (DAVA) −1,4% — без окремої новини.
+
+Валюти
+🟢 EUR/USD: 1,0856 −0,14%
+🔴 EUR/HUF: …   🔴 USD/UAH: …   🔴 EUR/UAH: …
 ```
+
+Icons: 🟢 up / 🔴 down / ⚪ unchanged, for VIX the other way (VIX down = 🟢);
+yields 🔺/🔻 with the change in basis points (б.п.); Fear & Greed zones:
+🔴 0–24 крайній страх, 🟠 25–44 страх, ⚪ 45–54 нейтрально, 🟢 55–74 жадібність,
+💚 75–100 крайня жадібність. One instrument per line.
 
 Update `docs/index.md`: add a line `- [DD.MM.YYYY](digests/DAY.html)` at the
 top of the `## Випуски` list (newest first). Do not remove older lines.
@@ -207,8 +262,13 @@ the workflow splits it into several messages, so never drop links to save space)
 ```
 Horizon — DD.MM.YYYY
 
+Вердикт дня: one sentence.
+
 Головне:
-• one line per top story, ending with its link (same stories as on the page)
+• 🟢/🔴/🟠 one line per top story, ending with its link (same stories as on the page)
+
+Сигнали для NIX (only if there are any)
+🔴/🟠/🔵 Thesis — one short sentence. url
 
 AI / LLM / агенти
 • Title — one short sentence. url

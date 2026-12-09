@@ -1,4 +1,4 @@
-# RSS feed check — 2026-12-09 11:34 UTC
+# RSS feed check — 2026-12-09 11:35 UTC
 
 | Feed | Status | HTTP | Items | URL |
 |---|---|---|---|---|
@@ -37,5 +37,3 @@
 | Dark Reading | OK | 200 | 50 | https://www.darkreading.com/rss.xml |
 | The Verge | OK | 200 | 10 | https://www.theverge.com/rss/index.xml |
 | Crunchbase News | OK | 200 | 10 | https://news.crunchbase.com/feed/ |
-| Mezha.media | ERROR HTTPError: HTTP Error 403: Forbidden | 403 | 0 | https://mezha.media/feed/ |
-| ITC.ua | ERROR HTTPError: HTTP Error 403: Forbidden | 403 | 0 | https://itc.ua/feed/ |

@@ -29,19 +29,34 @@ NO_DATA = re.compile(r"(немає даних|майже немає даних|�
 
 
 def check_md(path):
+    """Every news item must have a link: '### ' items (old format) and bullet
+    items ('- ' with the lines indented under it). Exceptions: table rows,
+    market movers marked 'без окремої новини', and lines saying there is no data."""
     text = Path(path).read_text(encoding="utf-8")
     problems = check_urls(path, text)
     blocks = re.split(r"\n(?=### )", text)
     for b in blocks[1:]:
         title = b.splitlines()[0]
         body = re.split(r"\n(?=## )", b)[0]
+        if re.search(r"^- ", body, re.M):
+            continue  # a sub-heading over a bullet list: the bullets are checked below
         if not LINK.search(body):
             problems.append(f"{path}: item without link: {title}")
-    m = re.search(r"\*\*Головне[^*]*\*\*(.*?)(\n## |\Z)", text, re.S)
-    if m:
-        for line in m.group(1).splitlines():
-            if line.strip().startswith(("-", "•", "*")) and not LINK.search(line):
-                problems.append(f"{path}: 'Головне' bullet without link: {line.strip()[:80]}")
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if re.match(r"^- \S", line):
+            block = [line]
+            j = i + 1
+            while j < len(lines) and lines[j].startswith(("  ", "\t")) and lines[j].strip():
+                block.append(lines[j]); j += 1
+            joined = " ".join(block)
+            if not LINK.search(joined) and not NO_DATA.search(joined) and "без окремої новини" not in joined:
+                problems.append(f"{path}: bullet without link: {line.strip()[:80]}")
+            i = j
+        else:
+            i += 1
     return problems
 
 

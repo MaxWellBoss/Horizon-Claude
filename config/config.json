@@ -259,7 +259,7 @@
         "name": "DOU.ua",
         "url": "https://dou.ua/feed/",
         "enabled": true,
-        "category": "it-services",
+        "category": "ukraine-it",
         "profile": "tech-news",
         "content_extractor": "trafilatura"
       },
@@ -267,9 +267,95 @@
         "name": "AIN.ua",
         "url": "https://ain.ua/feed/",
         "enabled": true,
-        "category": "it-services",
+        "category": "ukraine-it",
         "profile": "tech-news",
         "content_extractor": "trafilatura"
+      },
+      {
+        "name": "SemiAnalysis",
+        "url": "https://newsletter.semianalysis.com/feed",
+        "enabled": true,
+        "category": "chips",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "The Next Platform",
+        "url": "https://www.nextplatform.com/feed/",
+        "enabled": true,
+        "category": "chips",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/feeds/all",
+        "enabled": true,
+        "category": "chips",
+        "profile": "tech-news"
+      },
+      {
+        "name": "ServeTheHome",
+        "url": "https://www.servethehome.com/feed/",
+        "enabled": true,
+        "category": "chips",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/feed/",
+        "enabled": true,
+        "category": "security",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/feed/",
+        "enabled": true,
+        "category": "security",
+        "profile": "tech-news"
+      },
+      {
+        "name": "The Hacker News (security)",
+        "url": "https://feeds.feedburner.com/TheHackersNews",
+        "enabled": true,
+        "category": "security",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/rss.xml",
+        "enabled": true,
+        "category": "security",
+        "profile": "tech-news"
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "enabled": true,
+        "category": "bigtech",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Crunchbase News",
+        "url": "https://news.crunchbase.com/feed/",
+        "enabled": true,
+        "category": "startups",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Mezha.media",
+        "url": "https://mezha.media/feed/",
+        "enabled": true,
+        "category": "ukraine-it",
+        "profile": "tech-news"
+      },
+      {
+        "name": "ITC.ua",
+        "url": "https://itc.ua/feed/",
+        "enabled": true,
+        "category": "ukraine-it",
+        "profile": "tech-news"
       }
     ],
     "reddit": {

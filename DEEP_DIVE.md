@@ -55,7 +55,7 @@ everything it lists.
 If a JSON file is missing or has fewer than 5 results, run 2–3 WebSearch
 queries on the topic for the last 30 days instead, and say so in the brief.
 
-## Weekly Trends (Monday)
+## Weekly Trends (Monday) — replaced by "Tech за тиждень" in WEEKLY.md; kept for reference
 
 Input: all files in `raw/trends/<ISO week>/` (e.g. `raw/trends/2026-W50/`).
 Topics and sections are in `config/trends.json`.

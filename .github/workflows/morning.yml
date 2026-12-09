@@ -92,6 +92,10 @@ jobs:
           python3 scripts/market.py raw/market/${{ steps.plan.outputs.key }}.json
           # history (one row per US trading day) and week/month changes
           python3 scripts/market_history.py raw/market/${{ steps.plan.outputs.key }}.json
+          # Monday: weekly S&P 500 screen for "Ринок за тиждень"
+          if [ "${{ steps.plan.outputs.trends }}" = "true" ]; then
+            python3 scripts/market_weekly.py raw/market/week-${{ steps.plan.outputs.week }}.json || true
+          fi
 
       # ---------- Telegram bot commands ----------
       - name: Read bot messages

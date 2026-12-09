@@ -1,0 +1,66 @@
+Horizon — 09.12.2026, денний випуск 14:42
+
+Лише новини, яких не було вранці.
+
+Вердикт: головне після ранку — кібер-ризики для Microsoft-інфраструктури (NemesIIS, Exchange) та нові скорочення: Spotify і Luxoft Україна.
+
+Головне:
+• 🟠 NemesIIS (CVSS 9.8) в IIS експлуатують за години після розкриття — оновіться. https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+• 🟠 Exchange: активно експлуатують непропатчену вразливість Outlook Web Access. https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+• 🔴 Spotify скорочує близько 400 людей і не виключає нових скорочень у 2027. https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/
+• 🔴 Accenture звільнила CEO Americas Джона Волша через нерозкриті стосунки. https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNMT1E3M3dOZ1NEVVdTYjJrb2lhOVZFbVpkNUgweXd0OTU4SGw0S0JfNEppUmw0cW9qTm1RcUVCYk8yWGNtME81Y0pnT2ctOFdxTTF3S0hwbUpqRWpKMUgyY1BvLWlVaGVJUmNRTENhaUhjRmFZVnRVYUp4QVRtbUtoSFA?oc=5
+• 🟠 DXC Luxoft Україна скоротилася з 4000 до 2800 людей; «без джунів важко тримати маржу». https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+
+Сигнали для NIX
+🟠 Команди без джунів — Luxoft Україна: −30% людей, маржа тримається на джунах. https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+🔵 Зміни в топ-менеджменті інтегратора — Accenture звільнила CEO Americas. https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNMT1E3M3dOZ1NEVVdTYjJrb2lhOVZFbVpkNUgweXd0OTU4SGw0S0JfNEppUmw0cW9qTm1RcUVCYk8yWGNtME81Y0pnT2ctOFdxTTF3S0hwbUpqRWpKMUgyY1BvLWlVaGVJUmNRTENhaUhjRmFZVnRVYUp4QVRtbUtoSFA?oc=5
+🔵 Аутсорсинг під тиском клієнтів — IT-персонал Student Loans Company страйкує проти передачі 140 робіт Capgemini. https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc=5
+
+AI / LLM / агенти
+• Епоха «самоконтролю» AI-галузі закінчилася — Регуляторні перспективи AI-компаній за 10 тижнів помітно посилилися. https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html
+• Claude допоміг знайти кандидата в карликові планети — Claude Fable 5.2 знайшов на архівних знімках NASA кандидата в карликові планети. https://ain.ua/2026/12/09/claude-vid-dopomig-viiaviti-novu-karlikovu-planetu/
+• ChatGPT і справа Tumbler Ridge: матеріали суду — У суді заявили, що ChatGPT писав сценарії стрілянин для стрільця з Tumbler Ridge. https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html
+
+Чіпи й AI-інфраструктура
+• MiniMax відкрила MFlashKV: AI-чипи читають SSD напряму — MiniMax відкрила MFlashKV, що розвантажує HBM на SSD. https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost
+• Скандал з Nvidia б’є по Європі: Нідерланди проти MATCH Act — Нідерланди опираються MATCH Act на тлі скандалу з чипами Nvidia. https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories
+
+Big tech і стартапи
+• Spotify скорочує близько 400 людей, у 2027 — ще — Spotify скорочує ≈5% штату, у 2027 — ще. https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/
+• Mecka залучила $126M при оцінці $1,4 млрд — Mecka (дані для робототехніки) залучила $126M при оцінці $1,4 млрд. https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+
+Кібербезпека
+• NemesIIS (CVSS 9.8) експлуатують за лічені години після розкриття — NemesIIS (CVSS 9.8) в IIS експлуатують за години після розкриття. https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+• Ivanti, SAP і WatchGuard: три вади з CVSS 10.0 — Три вади CVSS 10.0 в Ivanti, SAP і WatchGuard. https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
+• Exchange: активно експлуатують непропатчену вразливість OWA — Непропатчена вада OWA в Exchange активно експлуатується. https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+• FBI: хакери можуть атакувати менш ніж за три години — FBI: AI скорочує час атаки до менш ніж трьох годин. https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html
+
+IT services, outsourcing і consulting
+• Accenture звільнила CEO Americas Джона Волша — Accenture звільнила CEO Americas Джона Волша через нерозкриті стосунки. https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNMT1E3M3dOZ1NEVVdTYjJrb2lhOVZFbVpkNUgweXd0OTU4SGw0S0JfNEppUmw0cW9qTm1RcUVCYk8yWGNtME81Y0pnT2ctOFdxTTF3S0hwbUpqRWpKMUgyY1BvLWlVaGVJUmNRTENhaUhjRmFZVnRVYUp4QVRtbUtoSFA?oc=5
+• DXC Luxoft в Україні: «без джунів важко тримати маржу» — У DXC Luxoft Україна команда скоротилася з 4000 до 2800. https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+• Співробітники Student Loans Company страйкують проти аутсорсингу в Capgemini — IT-персонал Student Loans Company страйкує проти передачі 140 робіт Capgemini. https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc=5
+• Витрати держсектору Британії на Capita впали на 62% — Держвитрати Британії на Capita впали на 62% з 2016 року. https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336
+
+Ринок акцій
+🟢 S&P 500: 7 257,08 +0,48%
+🟢 Nasdaq 100: 26 691,38 +0,90%
+🟢 Dow Jones: 50 738,80 +0,63%
+🔴 Russell 2000: 2 716,50 −0,32%
+🟢 Stoxx 600: 653,96 +0,11%
+🟢 Euro Stoxx 50: 6 182,64 +0,14%
+🔴 VIX: 21,98 +0,69%
+🔻 UST 10Y: 4,973% (−0,70%)
+🟢 Brent: 90,96 +0,23%
+🟢 Біткоїн: 49 769,25 +4,90%
+З початку року: RSP +13,7% · IWM +9,9% · SPY +6,2% · DIA +5,6% · QQQ +5,8%
+🟠 Fear & Greed: 30 — страх · крипто 5 — крайній страх
+Ф'ючерси: Nasdaq-100 −0,53%, S&P 500 −0,28%
+• Nvidia (NVDA) −0,77% — сьогодні має бути подана відкладена 10-Q. https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories
+▪️ Microsoft (MSFT) +3,99% — без окремої новини.
+▪️ Palantir (PLTR) +3,86% — без окремої новини.
+
+Валюти
+🔴 EUR/USD: 1,0846 −0,17%
+🔴 EUR/HUF: 368,80 −0,15%   🔴 USD/UAH: 45,0266 −0,02%   🔴 EUR/UAH: 48,8557 −0,11%
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-09-1442.html

@@ -8,8 +8,9 @@ deduplicated with the rest, and it must keep a real source link.
 ## Where
 
 `inbox/perplexity/<YYYY-MM-DD>-<HHMM>-<short-name>.json` on branch `main`
-of `MaxWellBoss/horizon-claude` (time in Europe/Budapest).
-Example: `inbox/perplexity/2026-12-10-0730-tech-24h.json`.
+of `MaxWellBoss/Horizon-Claude`.
+The daily automation writes `inbox/perplexity/<YYYY-MM-DD>-gaps.json`;
+the full prompt for it is in `inbox/PERPLEXITY_PROMPT.md`.
 
 ## Format
 
@@ -38,7 +39,7 @@ Data, IT services, Ukraine IT, Markets. Files older than 14 days may be deleted.
 ## Text to add at the end of a Perplexity prompt
 
 > Also save the result as a JSON file through the GitHub connector: repository
-> `MaxWellBoss/horizon-claude`, branch `main`, path
+> `MaxWellBoss/Horizon-Claude`, branch `main`, path
 > `inbox/perplexity/<today YYYY-MM-DD>-<time HHMM Europe/Budapest>-<short-name>.json`,
 > using exactly the format in `inbox/README.md` of that repository (one entry
 > per news item, each with a direct link to the original source). Commit

@@ -1,6 +1,8 @@
 """Read new messages sent to the Telegram bot and turn deep-dive commands into requests.
 
-Only messages from TELEGRAM_CHAT_ID are accepted. Commands:
+Messages are accepted from TELEGRAM_CHAT_ID and from the chats listed in
+TELEGRAM_EXTRA_CHAT_IDS (comma-separated). Anyone else who sends /start or /id
+only gets their own chat ID back, to pass to Max. Commands:
   /deep <topic>   (also: "deep: <topic>", "розбір: <topic>")
   /help, /start
 
@@ -22,6 +24,8 @@ from zoneinfo import ZoneInfo
 
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHAT_ID = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
+EXTRA = [c for c in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_EXTRA_CHAT_IDS", "")) if c]
+ALLOWED = {CHAT_ID, *EXTRA}
 API = f"https://api.telegram.org/bot{TOKEN}"
 STATE = Path("state/telegram_offset")
 REUSE_DAYS = 3
@@ -44,8 +48,11 @@ def call(method, **params):
         return json.load(r)
 
 
-def reply(text):
-    call("sendMessage", chat_id=CHAT_ID, text=text, disable_web_page_preview="true")
+def reply(text, chat=None):
+    try:
+        call("sendMessage", chat_id=chat or CHAT_ID, text=text, disable_web_page_preview="true")
+    except urllib.error.HTTPError as e:  # e.g. the person blocked the bot
+        print(f"reply failed: {e.code}")
 
 
 def slugify(text, fallback):
@@ -94,21 +101,28 @@ def main():
     for u in updates:
         offset = max(offset, u["update_id"] + 1)
         msg = u.get("message") or {}  # new messages only, no edits or service events
-        if str(msg.get("chat", {}).get("id")) != CHAT_ID:
-            continue  # ignore everyone except Max
+        chat = str(msg.get("chat", {}).get("id"))
         text = (msg.get("text") or "").strip()
+        if chat not in ALLOWED:
+            if text.lower().startswith(("/start", "/id")):
+                reply(f"Ваш chat ID: {chat}\nПередайте цей номер власнику бота, "
+                      "щоб отримувати дайджест.", chat)
+            continue  # nobody else can send commands
+        if text.lower().startswith("/id"):
+            reply(f"Ваш chat ID: {chat}", chat)
+            continue
         if text.lower().startswith(("/help", "/start")):
-            reply(HELP)
+            reply(HELP, chat)
             continue
         if re.match(r"^/news(@\w+)?\b", text, re.I):
             news = True
-            reply("Прийнято: свіжі новини за сьогодні. Денний випуск прийде за ~25 хв.")
+            reply("Прийнято: свіжі новини за сьогодні. Денний випуск прийде за ~25 хв.", chat)
             continue
         topic = parse_topic(text)
         if topic is None:
             continue  # not a command: stay silent
         if not topic:
-            reply("Напиши тему після команди, наприклад: /deep AI agents in banking")
+            reply("Напиши тему після команди, наприклад: /deep AI agents in banking", chat)
             continue
         topic = topic.splitlines()[0][:200]
         slug = slugify(topic, f"topic-{u['update_id']}")
@@ -117,19 +131,20 @@ def main():
             done = Path(f"docs/deep/{existing}.md").exists()
             reply(
                 f"Дані на цю тему вже є ({existing[:10]}), збирати ще раз не буду.\n"
-                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде після найближчої перевірки.")
+                + (f"Бриф: {PAGES}/deep/{existing}.html" if done else "Бриф прийде після найближчої перевірки."),
+                chat,
             )
             continue
         name = f"{today}-{slug}"
         if name in new:
             continue  # the same topic twice in one check: one request is enough
         if Path(f"requests/{name}.txt").exists():
-            reply(f"Ця тема вже в роботі сьогодні: {topic}. Бриф прийде, щойно буде готовий.")
+            reply(f"Ця тема вже в роботі сьогодні: {topic}. Бриф прийде, щойно буде готовий.", chat)
             continue
         Path("requests").mkdir(exist_ok=True)
         Path(f"requests/{name}.txt").write_text(topic + "\n", encoding="utf-8")
         new.append(name)
-        reply(f"Прийнято: {topic}\nДані за 30 днів уже збираю, бриф прийде за ~25 хв.")
+        reply(f"Прийнято: {topic}\nДані за 30 днів уже збираю, бриф прийде за ~25 хв.", chat)
         time.sleep(1)
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(str(offset))

@@ -24,6 +24,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_EXTRA_CHAT_IDS: ${{ secrets.TELEGRAM_EXTRA_CHAT_IDS }}
           DAY: ${{ inputs.day }}
           BEFORE: ${{ github.event.before }}
         run: |
@@ -54,12 +55,21 @@ jobs:
                   chunks.append(cur); cur = ""
               cur = (cur + "\n\n" + block) if cur else block
           if cur: chunks.append(cur)
+          import re
           url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage"
-          for c in chunks:
-              body = json.dumps({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": c, "parse_mode": "HTML",
-                                 "disable_web_page_preview": True}).encode()
-              req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
-              urllib.request.urlopen(req).read()
-          print(f"Sent {len(chunks)} message(s)")
+          main = os.environ["TELEGRAM_CHAT_ID"].strip()
+          extra = [c for c in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_EXTRA_CHAT_IDS", "")) if c and c != main]
+          for n, chat in enumerate([main] + extra):
+              try:
+                  for c in chunks:
+                      body = json.dumps({"chat_id": chat, "text": c, "parse_mode": "HTML",
+                                         "disable_web_page_preview": True}).encode()
+                      req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
+                      urllib.request.urlopen(req).read()
+                  print(f"Chat {n}: sent {len(chunks)} message(s)")
+              except Exception as e:
+                  if n == 0:
+                      raise  # Max's own chat must work
+                  print(f"Chat {n}: failed ({e}); the person may not have pressed Start")
           EOF
           done

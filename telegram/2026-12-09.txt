@@ -1,0 +1,67 @@
+Horizon — 09.12.2026
+
+Увага: сторінки оригіналів не відкривали, тексти написані за заголовками й уривками зі зібраних даних.
+
+Вердикт дня: Anthropic заборонила Claude для злому шифрування, Microsoft закликає до жорсткого регулювання AI, а ринок дивиться на нові звинувачення навколо перепродажу чипів Nvidia.
+
+Головне:
+• 🟠 Anthropic оновила Usage Policy: Claude не можна використовувати для злому широко вживаної криптографії. https://claude.com/changelog/cyber-safeguards-cryptanalysis
+• 🟠 Brad Smith (Microsoft): AI «вислизає з-під контролю», потрібен закон про безпеку AI у 2027 році. https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
+• 🔴 Перші відомі звинувачення США щодо перенаправлення GPU Nvidia до Китаю. https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+• 🟠 Єврокомісія визнала AWS і Azure гейткіперами за DMA, шість місяців на зміни. https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268
+• Samsung купує Modexus за $14,5 млрд, акції Samsung впали. https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+
+Сигнали для NIX
+🔵 AI-лаби і партнерські програми — SoftServe стала Preferred Partner в Anthropic: 1000+ сертифікованих інженерів. https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/
+🔵 Зміни в керівництві EPAM — Добкін 31 грудня залишає раду директорів. https://dou.ua/lenta/news/arkadiy-dobkin-leaves-epam-board/
+
+AI / LLM / агенти
+• Anthropic забороняє використовувати Claude для злому шифрування — нові обмеження Usage Policy. https://claude.com/changelog/cyber-safeguards-cryptanalysis
+• Microsoft: «AI вислизає з-під контролю», потрібен закон про безпеку — регулювання вдарить по frontier-лабораторіях. https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
+• GitHub Copilot Fusion: №1 серед кодувальних агентів за третину вартості — заява виробника. https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+• Google випустила Nano Banana 3: шари та прозорість — нова модель зображень. https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+• OpenRouter: State of AI 2026 — звіт про використання токенів і моделей. https://openrouter.ai/state-of-ai/2026
+• The New York Times судиться з SpaceXAI через навчання Grok — вже четвертий такий позов NYT. https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+• Fortra відкликала всі ліцензії Cobalt Strike після «AI-driven» інциденту — причина невідома. https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353
+• Formal залучив $35M від a16z і Thrive на захист AI-агентів. https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+
+Tech
+• США: перші відомі звинувачення за перенаправлення GPU Nvidia до Китаю — Megaspeed. https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+• Єврокомісія призначила AWS і Azure гейткіперами за DMA — шість місяців на відповідність. https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268
+• Samsung купує Modexus за $14,5 млрд — охолодження для дата-центрів. https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+• Patch Tuesday: 1 329 CVE та два zero-day — один без постійного виправлення. https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419
+• SQLite 3.55.0 — перший реліз не лише з людського коду — AI проти потоку AI-звітів про баги. https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367
+
+Data engineering
+• Databricks: Spark тепер підходить і для real-time — заява виробника. https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing
+
+IT services, outsourcing і consulting
+• SoftServe — Preferred Partner в Anthropic — 25 спільних впроваджень. https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/
+• EPAM: Добкін залишає раду директорів — з 1 січня раду очолить Chandra McMahon. https://dou.ua/lenta/news/arkadiy-dobkin-leaves-epam-board/
+• SAP-клієнти готові пропустити дедлайн 2027 для ECC — підтримка до 2030. https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236
+
+Ринок акцій
+🟢 S&P 500: 7 257,08 +0,48%
+🟢 Nasdaq 100: 26 691,38 +0,90%
+🟢 Dow Jones: 50 738,80 +0,63%
+🔴 Russell 2000: 2 716,50 −0,32%
+🟢 Stoxx 600: 655,53 +0,35%
+🟢 Euro Stoxx 50: 6 191,95 +0,29%
+🔴 VIX: 22,71 +4,03%
+🔻 UST 10Y: 4,987% (−0,42%)
+🟢 Brent: 91,10 +0,39%
+🟢 Біткоїн: 48 248,25 +1,69%
+З початку року: RSP +13,7% · IWM +9,9% · SPY +6,2% · DIA +5,6% · QQQ +5,8%
+🟠 Fear & Greed: 31 — страх · крипто 5 — крайній страх
+Ф'ючерси: Nasdaq-100 −0,94%, S&P 500 −0,50%
+• Nvidia (NVDA) −0,77% — на тлі звинувачень у перенаправленні її чипів до Китаю. https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
+• Tesla (TSLA) −0,93% — понад $180 млрд капіталізації втрачено після зриву переговорів зі SpaceX. https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories
+• Marvell — сильне падіння, CEO захищає угоду з Lumentum. https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html
+▪️ Microsoft (MSFT) +3,99% — без окремої новини.
+▪️ Palantir (PLTR) +3,86% — без окремої новини.
+
+Валюти
+🔴 EUR/USD: 1,0846 −0,17%
+🔴 EUR/HUF: 368,80 −0,15%   🔴 USD/UAH: 45,0266 −0,02%   🔴 EUR/UAH: 48,8557 −0,11%
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-09.html

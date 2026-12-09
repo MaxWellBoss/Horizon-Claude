@@ -3,21 +3,52 @@
 Personal daily news digest, modeled on [Thysrael/Horizon](https://github.com/Thysrael/Horizon).
 The AI part runs on a Claude subscription instead of an API key.
 
+Site: https://maxwellboss.github.io/Horizon-Claude/ · delivery: email, Telegram, GitHub Pages.
+
 ## How it works
 
 1. **Weekdays ~09:40 Budapest — scheduled Claude task** follows [`ROUTINE.md`](ROUTINE.md).
    First it pushes `triggers/<date>.txt`, which starts **`morning.yml`** on GitHub:
-   Horizon's scrapers collect the news (72 hours on Monday), last30days runs for pending deep dives and, on Monday,
-   for the weekly Trends. When `raw/<date>.done` appears, Claude scores and
-   writes the digest and briefs, pushes them and emails them.
-2. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram texts.
+   - Horizon's scrapers collect the news (72 hours on Monday);
+   - `scripts/market.py` takes the market snapshot (CNBC quotes, Fear & Greed,
+     ECB and NBU exchange rates) and `scripts/market_history.py` adds it to `data/market.csv`;
+   - on Monday, `scripts/market_weekly.py` screens the S&P 500 and last30days collects the weekly trends;
+   - last30days collects data for pending deep dives.
+
+   When `raw/<date>.done` appears, Claude scores the news, writes the digest
+   and briefs, checks every link (`scripts/check_links.py`), pushes and emails them.
+   If a step fails, Claude emails the error.
+2. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram texts
+   (links hidden under titles, bold headings via `scripts/tg_format.py`).
 3. GitHub's own schedule (`morning.yml` 07:15 UTC) is only a best-effort extra:
    GitHub often delays or skips it.
 
+## What is in the digest
+
+Daily, up to 25 items, each with its source and link:
+
+1. AI / LLM / агенти
+2. Чіпи й AI-інфраструктура
+3. Big tech і стартапи
+4. Кібербезпека
+5. Data engineering
+6. IT services, outsourcing і consulting
+7. Українське IT
+8. Ринок акцій (indices US + Europe, futures, VIX, rates, FX, commodities, BTC, Fear & Greed)
+
+Also: «Вердикт дня», «Головне за день» and «Сигнали для NIX» (only from the
+theses in `config/theses.md`).
+
+Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
+
+- **Tech за тиждень:** AI/ML breakthroughs, big tech moves, trends and their impact.
+- **Ринок за тиждень:** 5 value stocks near 52-week lows, 5 momentum stocks,
+  sectors, trends and risks. Not investment advice.
+
 ## Commands: Telegram bot or Claude chat
 
-- **Bot:** `/deep <topic>` (deep dive) and `/news` (intraday issue). The
-  *Horizon bot check* Claude task runs on weekdays at ~11:42, 14:42, 17:42 and
+- **Bot:** `/deep <topic>` (deep dive), `/news` (intraday issue), `/id` (your chat ID), `/help`.
+  The *Horizon bot check* Claude task runs on weekdays at ~11:42, 14:42, 17:42 and
   pushes `triggers/poll-<key>.txt`; the push starts `telegram-bot.yml`, which
   reads the bot, collects data and writes `raw/poll/<key>.json`; Claude then
   writes the brief or issue (`BOT_CHECK.md`). The morning run also reads the bot.
@@ -26,22 +57,45 @@ The AI part runs on a Claude subscription instead of an API key.
 - Why a push: GitHub cannot react to Telegram by itself, and GitHub's own
   schedules are often delayed or skipped. A push starts a workflow at once.
 
-## last30days: weekly Trends and deep dives
+## More people in the bot
+
+The digest can go to several Telegram chats. Everyone listed gets the same
+messages and can send commands.
+
+1. The person opens the bot and presses **Start**, then sends `/id`.
+   The bot answers with their chat ID at the next check.
+2. Add the number to the secret `TELEGRAM_EXTRA_CHAT_IDS` (several: comma-separated).
+
+If one extra chat fails, the others still get the messages.
+Extra email recipients are kept in the Claude task, not in this public repo.
+
+## last30days: weekly trends and deep dives
 
 - **Monday:** `morning.yml` runs [last30days](https://github.com/mvanhorn/last30days-skill)
-  for each topic in `config/trends.json`; the Monday digest run turns it into
-  a Trends brief (see `DEEP_DIVE.md`).
-- **Deep dive on request:** ask Claude "розбір: <topic>" in the chat (it runs the
-  *Horizon deep dive* task right away).
+  for each topic in `config/trends.json`; the results feed «Tech за тиждень».
+- **Deep dive on request:** bot `/deep <topic>` or chat "розбір: <topic>" (see `DEEP_DIVE.md`).
 - Extra free sources (DripStack, dev.to) are switched on in `scripts/run_l30.sh` (`INCLUDE_SOURCES`).
-- Optional keys as secrets: `BRAVE_API_KEY`, `SCRAPECREATORS_API_KEY`.
+- Web search: Exa, then Serper if their keys are set; without keys, Parallel.
+  Reddit and YouTube are off without a ScrapeCreators key.
+
+## Outside summaries (inbox)
+
+`inbox/perplexity/` takes JSON summaries from other tools (format in
+`inbox/README.md`, a ready Perplexity prompt in `inbox/PERPLEXITY_PROMPT.md`).
+The digest reads them as one more source. Not in use now: Perplexity's GitHub
+connector asks for too many permissions.
 
 ## Change things
 
-- Sources: `config/config.json` (`sources`).
-- Sections, limits, language, format: `ROUTINE.md`.
-- Collection time: cron in `.github/workflows/collect.yml`.
+- Sources: `config/config.json` (`sources`); `scripts/check_feeds.py` checks the feeds.
+- Weekly trend topics: `config/trends.json`.
+- NIX theses: `config/theses.md`.
+- Sections, limits, language, format: `ROUTINE.md`, `WEEKLY.md`, `DEEP_DIVE.md`.
+- Market tickers: `scripts/market.py` (`GROUPS`); weekly screen criteria: `scripts/market_weekly.py`.
 
 ## Secrets (Settings → Secrets and variables → Actions)
 
-- `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`
+- `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` — required.
+- `TELEGRAM_EXTRA_CHAT_IDS` — more people in the bot (optional).
+- `EXA_API_KEY`, `SERPER_API_KEY` — web search for last30days (optional).
+- `SCRAPECREATORS_API_KEY`, `BRAVE_API_KEY` — optional, not set.

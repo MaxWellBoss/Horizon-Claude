@@ -112,7 +112,7 @@ or drop them.
      offshore shifts, hiring and layoffs, and how AI changes the services
      business (AI services lines, fewer billable hours, outcome-based pricing)
   7. **Українське IT** — Ukrainian IT market and companies, export, hiring,
-     regulation, defense tech (sources: DOU, AIN, Mezha, ITC and news)
+     regulation, defense tech (sources: DOU, AIN and news)
   8. **Ринок акцій**: a market review, not a list of news. Format: see
      "Ринок акцій section" in step 4. It is always the last section.
 - Balance: at most 6 items per section, at most 25 in total (without the market

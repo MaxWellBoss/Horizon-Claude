@@ -346,14 +346,14 @@
       {
         "name": "Mezha.media",
         "url": "https://mezha.media/feed/",
-        "enabled": true,
+        "enabled": false,
         "category": "ukraine-it",
         "profile": "tech-news"
       },
       {
         "name": "ITC.ua",
         "url": "https://itc.ua/feed/",
-        "enabled": true,
+        "enabled": false,
         "category": "ukraine-it",
         "profile": "tech-news"
       }

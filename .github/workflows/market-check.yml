@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/market.py'
-      - 'scripts/probe_fields.py'
+      - 'scripts/market_weekly.py'
   workflow_dispatch:
 
 permissions:
@@ -15,13 +15,13 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Collect a sample
         run: |
           python3 scripts/market.py reports/market-sample.json
-          [ -f scripts/probe_fields.py ] && python3 scripts/probe_fields.py || true
+          python3 scripts/market_weekly.py reports/market-weekly-sample.json || true
       - name: Commit sample
         run: |
           git config user.name "horizon-bot"

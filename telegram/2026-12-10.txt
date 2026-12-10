@@ -1,0 +1,82 @@
+Horizon — 10.12.2026
+
+Вердикт дня: Nvidia визнала розслідування трьох відомств, а Фед підняла ставку, тож ринок очікує слабкого відкриття (ф'ючерси Nasdaq-100 −1,2%); добра новина дня — Broadcom, погана — зламані IIS-сервери і HashiCorp.
+
+Головне:
+• 🔴 Nvidia у запізнілому 10-Q визнала, що SEC, DOJ і Commerce розслідують питання, пов'язані з Megaspeed, і попередила про позови інвесторів. https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+• 🟢 Broadcom: продажі AI-чипів +245%, прогноз передбачає подвоєння виручки. https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+• 🔴 NemesIIS у IIS і .NET: понад 1 400 організацій зламано за 36 годин після розкриття. https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704
+• 🟠 Kimi K3.1 Pro (відкрита модель) порівнянна з Claude Mythos 5 за оцінкою UK AISI і приблизно в п'ять разів дешевша. https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+• 🔴 HashiCorp призупинила HCP Terraform після злому, клієнти не можуть запускати apply. https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+
+Сигнали для NIX
+🟠 Менше джуніорів, менші команди — DXC Luxoft скоротила українську команду з 4 000 до 2 800, а керівниця каже, що без джуніорів важко тримати маржу. https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+🟠 AI-engineering угоди інтеграторів — Accenture бере 70% IAV (пов'язана з Volkswagen) у AI-engineering угоді. https://news.google.com/rss/articles/CBMifEFVX3lxTFBmc29ObHE5V2FOOXlCNzY5YzhvM1cyR3RRcmNOeXpwRU5zMk5MbVJnQTlRVkd0STFULXRhQUx2SG16Z3pwNmF2UmtVb1JDaTVGV0Zub2hSNU92NHUwX25TYmpHLTcxUUhoQW9ReWFfWF9kRDJJME1oZDVQeHo?oc=5
+🟠 AI тисне на виручку IT-послуг — Infosys шукає зростання у кібербезпеці, бо AI загрожує виручці; індійські IT-акції впали до 3%. https://news.google.com/rss/articles/CBMimAFBVV95cUxNUDZVYzY4WnFOMmFCWTZEUy1tamdzUW5PLXhlTGd3XzdNSjNMdUdJLU1HdDFSSlkxbjZSOEc1MXp5M3RjQzdxMWtjSm9RbHBJVWhoTndrTV9mY2NFTXhzeFBPRlp5c1Q0MEdaZVVpTEw1ZVhaWjlGdnhSeU1GZHRnN1VjckJLYVI1eTZpaVpEUXNVbi1TTXNBQQ?oc=5
+🔵 AI-native сервіси інтеграторів — Globant розширила Glob.AI трьома сервісами application management для SAP, Oracle JD Edwards і Salesforce. https://news.google.com/rss/articles/CBMingJBVV95cUxNUjd4ZkkwMEppNnROWDdsbEVQTmxfTEx0WmYwcV9kTGxMUnliejBwUjJtYzYzbmliVjhUSTZLTTRwNWVPU1loOHhWbzN4OGUzbG5sX3RzQXZxb1lJNmZjTGpZbjRvTXo5RlZHNjNPMEwySjRkVHFVcFdVeE94UHVIQ1hUZkw0cGFMd1JBVXZJc1ZlOFdFZmZJcHAtWm5zRmVRX054RjNUOGU3QXhQMlFPZzNqNjI5Zm95amlMdEVVLWpBVFgtZi1tX2x6cmh5d0wzUzhxREhjWHNHSXlSeWVtbGM0dDVUeGpRT2g5UEtUcU5xcHZTWjEydG9MRlo5ZUlXTThqUGx2WWRaVmJxSnUwVzJGcXlFc25EQU1PcUhB?oc=5
+
+AI / LLM / агенти
+• Kimi K3.1 Pro наздогнала Claude Mythos 5 на кібер-полігонах UK AISI — Kimi K3.1 Pro (відкрита модель) порівнянна з Claude Mythos 5 на кібер-полігонах UK AISI, приблизно у 5 разів дешевша. https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+• Google запустила Gemini minis — агентів-«колег» для Microsoft 365 і Slack — Google запустила Gemini minis — агентів для Microsoft 365 і Slack з моделями OpenAI та Anthropic; Meta принесла Muse у Messenger. https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
+• Законопроєкт SAFE AI Act у Палаті представників може обмежити публікацію відкритих ваг — Чернетка SAFE AI Act у Палаті представників: розробник frontier-моделі відповідає за передбачувані збитки незалежно від обережності, що загрожує відкритим вагам. https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+• OpenRouter: відкриті моделі домінують за обсягом токенів, агенти — 79% трафіку — OpenRouter: відкриті моделі домінують за токенами, агенти дали 79% трафіку в листопаді проти 19% рік тому; у топ-10 Artificial Analysis китайських моделей немає. https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656
+• Anthropic запускає Explore — каталог артефактів Claude — Anthropic запустила Explore — каталог артефактів Claude, створених колегами. https://claude.com/resources/articles/explore-artifacts
+
+Чіпи й AI-інфраструктура
+• Broadcom: AI-чипи +245%, прогноз передбачає подвоєння виручки — Broadcom: продажі AI-чипів +245%, прогноз передбачає подвоєння виручки; Hock Tan радить кастомні чипи замість GPU. https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+• Nvidia у запізнілому 10-Q: розслідування SEC, DOJ і Commerce та нові ризики — Nvidia у 10-Q: SEC, DOJ і Commerce розслідують питання, пов'язані з Megaspeed; ризики позовів, Hugging Face і $1 зарплата Huang. https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+• Сенатор Hawley вніс законопроєкт про мораторій на дата-центри — Сенатор Hawley вніс перший від республіканця законопроєкт про мораторій на дата-центри. https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/
+• ASML попереджає про наслідки жорсткіших експортних правил США — ASML: жорсткіші експортні правила США загрожують 16% виручки від Китаю. https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china
+
+Big tech і стартапи
+• Microsoft: найгірший день від червня — Акції Microsoft найгірший день від червня: побоювання щодо кібербезпеки і нові правила для хмар у Європі. https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories
+• Spotify скорочує близько 5% штату і не виключає нових скорочень у 2027 — Spotify скорочує близько 5% штату, у 2027 можливі нові скорочення. https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html
+• Cloudflare піднімає ціни на сховище R2 на 23% — Cloudflare підвищує ціни на R2 Standard на 23% з 2027, egress лишається безкоштовним. https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545
+• Exa залучила $500M за оцінки $7B — Exa (пошук для AI-агентів) залучила $500M за оцінки $7B, у 3 рази більше за сім місяців. https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
+
+Кібербезпека
+• NemesIIS: критична діра в IIS і .NET, понад 1 400 організацій зламано за 36 годин — NemesIIS (CVE-2026-142748) в IIS і .NET: понад 1 400 організацій зламано за 36 годин після розкриття. https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704
+• HashiCorp призупинила HCP Terraform після злому — HashiCorp призупинила HCP Terraform після несанкціонованого доступу; клієнти не можуть запускати apply. https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+• Ivanti ITSM: CVSS 10.0, спроби експлуатації за добу після патча — Ivanti ITSM: CVSS 10.0 RCE, спроби експлуатації за добу після патча. https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+• Cisco, Fortinet і F5: активні експлуатації в периметрі — Cisco Secure Email Gateway (root RCE), FortiManager (CVSS 9.6) і F5 BIG-IP: усе експлуатується. https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
+
+Data engineering
+• Data Engineering Weekly: що сталося у data engineering у 2026 — Data Engineering Weekly: у 2026 AI-агенти стали «безжальним споживачем» стека даних і змінили роль data engineer. https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually
+
+IT services, outsourcing і consulting
+• Accenture купує 70% IAV, що належить Volkswagen, у AI-engineering угоді — Accenture купує 70% IAV (пов'язана з Volkswagen) у AI-engineering угоді. https://news.google.com/rss/articles/CBMifEFVX3lxTFBmc29ObHE5V2FOOXlCNzY5YzhvM1cyR3RRcmNOeXpwRU5zMk5MbVJnQTlRVkd0STFULXRhQUx2SG16Z3pwNmF2UmtVb1JDaTVGV0Zub2hSNU92NHUwX25TYmpHLTcxUUhoQW9ReWFfWF9kRDJJME1oZDVQeHo?oc=5
+• Accenture звільнила CEO Americas John Walsh — Accenture звільнила CEO Americas John Walsh через нерозкриті стосунки. https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVNMT1E3M3dOZ1NEVVdTYjJrb2lhOVZFbVpkNUgweXd0OTU4SGw0S0JfNEppUmw0cW9qTm1RcUVCYk8yWGNtME81Y0pnT2ctOFdxTTF3S0hwbUpqRWpKMUgyY1BvLWlVaGVJUmNRTENhaUhjRmFZVnRVYUp4QVRtbUtoSFA?oc=5
+• Infosys ставить на кібербезпеку, бо AI загрожує виручці IT-послуг — Infosys ставить на кібербезпеку, бо AI загрожує виручці; індійські IT-акції впали до 3%. https://news.google.com/rss/articles/CBMimAFBVV95cUxNUDZVYzY4WnFOMmFCWTZEUy1tamdzUW5PLXhlTGd3XzdNSjNMdUdJLU1HdDFSSlkxbjZSOEc1MXp5M3RjQzdxMWtjSm9RbHBJVWhoTndrTV9mY2NFTXhzeFBPRlp5c1Q0MEdaZVVpTEw1ZVhaWjlGdnhSeU1GZHRnN1VjckJLYVI1eTZpaVpEUXNVbi1TTXNBQQ?oc=5
+• Globant запустила три нові сервіси супроводу застосунків на платформі Glob.AI — Globant Glob.AI: три нові сервіси application management для SAP, Oracle JD Edwards і Salesforce. https://news.google.com/rss/articles/CBMingJBVV95cUxNUjd4ZkkwMEppNnROWDdsbEVQTmxfTEx0WmYwcV9kTGxMUnliejBwUjJtYzYzbmliVjhUSTZLTTRwNWVPU1loOHhWbzN4OGUzbG5sX3RzQXZxb1lJNmZjTGpZbjRvTXo5RlZHNjNPMEwySjRkVHFVcFdVeE94UHVIQ1hUZkw0cGFMd1JBVXZJc1ZlOFdFZmZJcHAtWm5zRmVRX054RjNUOGU3QXhQMlFPZzNqNjI5Zm95amlMdEVVLWpBVFgtZi1tX2x6cmh5d0wzUzhxREhjWHNHSXlSeWVtbGM0dDVUeGpRT2g5UEtUcU5xcHZTWjEydG9MRlo5ZUlXTThqUGx2WWRaVmJxSnUwVzJGcXlFc25EQU1PcUhB?oc=5
+
+Українське IT
+• У Nova Digital можливі скорочення — Nova Digital планує скорочення: канал пише про ~40% штату, DOU каже, що менше. https://dou.ua/lenta/news/nova-digital-layoffs/
+• DXC Luxoft в Україні: команда зменшилась з 4 000 до 2 800 — DXC Luxoft: українська команда зменшилась з 4 000 до 2 800; без джуніорів важко тримати маржу. https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+• MITS Capital інвестувала понад $2,7 млн у п'ять оборонних стартапів — MITS Capital інвестувала понад $2,7 млн у п'ять оборонних стартапів третього набору акселератора. https://ain.ua/2026/12/09/mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora/
+
+Ринок акцій
+🟢 S&P 500: 7 258,07 +0,01%
+🟢 Nasdaq 100: 26 852,44 +0,60%
+🔴 Dow Jones: 50 735,17 −0,01%
+🟢 Russell 2000: 2 734,86 +0,68%
+🔴 Stoxx 600: 652,97 −0,46%
+🔴 Euro Stoxx 50: 6 173,68 −0,59%
+🔴 VIX: 22,16 +6,90%
+⚪ UST 10Y: 4,947%
+🔴 Brent: 89,44 −0,29%
+🔴 Біткоїн: 47 930 −4,44%
+З початку року: RSP +13,9% · IWM +10,7% · QQQ +6,4% · SPY +6,3% · DIA +5,6%
+🟠 Fear & Greed: 29 — страх · крипто 5 — крайній страх
+Ф'ючерси: Nasdaq-100 −1,2%, S&P 500 −0,8%
+• Microsoft (MSFT) −4,0% — найгірший день від червня: кібербезпека і нові правила для хмар у Європі. https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories
+• Nvidia (NVDA) +2,3% — після закриття вийшов 10-Q із розслідуваннями. https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+• Broadcom (AVGO) +1,4% — до звіту, після звіту акції ростуть. https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories
+• Adobe (ADBE) — падає після слабкого прогнозу. https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories
+▪️ Tesla (TSLA) −4,3% — без окремої новини.
+▪️ Palantir (PLTR) +2,2% — без окремої новини.
+
+Валюти
+🟢 EUR/USD: 1,0880 +0,31%
+🔴 EUR/HUF: 368,08 −0,20%   🟢 USD/UAH: 45,153 +0,28%   🟢 EUR/UAH: 49,0733 +0,45%
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-10.html

@@ -25,23 +25,27 @@ Site: https://maxwellboss.github.io/Horizon-Claude/ · delivery: email, Telegram
 
 ## What is in the digest
 
-Daily, up to 25 items, each with its source and link:
+Daily, up to 30 items, each with its source and link (primary source first):
 
 1. AI / LLM / агенти
-2. Чіпи й AI-інфраструктура
-3. Big tech і стартапи
-4. Кібербезпека
-5. Data engineering
-6. IT services, outsourcing і consulting
-7. Українське IT
-8. Ринок акцій (indices US + Europe, futures, VIX, rates, FX, commodities, BTC, Fear & Greed)
+2. Інструменти й репозиторії
+3. Чіпи й AI-інфраструктура
+4. Big tech і стартапи
+5. AI: безпека, регулювання і суспільство
+6. Кібербезпека
+7. Роботи й фізичний AI
+8. Data engineering
+9. IT services, outsourcing і consulting
+10. Українське IT
+11. Ринок акцій (indices US + Europe, futures, VIX, rates, FX, commodities, BTC, Fear & Greed)
 
 Also: «Вердикт дня», «Головне за день» and «Сигнали для NIX» (only from the
 theses in `config/theses.md`).
 
 Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
 
-- **Tech за тиждень:** AI/ML breakthroughs, big tech moves, trends and their impact.
+- **Tech за тиждень:** a numbered weekly digest (25–35 items in groups chosen for the week):
+  AI/ML breakthroughs, big tech moves, trends and their impact, tools of the week.
 - **Ринок за тиждень:** 5 value stocks near 52-week lows, 5 momentum stocks,
   sectors, trends and risks. Not investment advice.
 
@@ -87,7 +91,10 @@ connector asks for too many permissions.
 
 ## Change things
 
-- Sources: `config/config.json` (`sources`); `scripts/check_feeds.py` checks the feeds.
+- Sources: `config/config.json` (`sources`): RSS feeds (incl. lab blogs via
+  [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds) and Google News searches),
+  GitHub releases of key repos, Hacker News, Google News, GDELT.
+  `scripts/check_feeds.py` checks the feeds.
 - Weekly trend topics: `config/trends.json`.
 - NIX theses: `config/theses.md`.
 - Sections, limits, language, format: `ROUTINE.md`, `WEEKLY.md`, `DEEP_DIVE.md`.

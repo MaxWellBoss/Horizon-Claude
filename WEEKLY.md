@@ -20,7 +20,10 @@ Input:
 - Perplexity summaries in `inbox/perplexity/` from the past week, if any;
 - 2–4 WebSearch queries only to fill a clear gap.
 
-Page `docs/weekly/tech-<ISO week>.md`:
+Page `docs/weekly/tech-<ISO week>.md`. Format: a numbered weekly digest in
+the style Max likes (the "AGI Digest" style): 25–35 numbered items in
+thematic groups, each item 1–3 concrete sentences with links hidden in the
+key words.
 
 ```
 ---
@@ -31,29 +34,50 @@ title: "Tech за тиждень — <ISO week>"
 
 **Тиждень одним реченням:** …
 
-## 1. Прориви в AI і ML
-- **Title** — what happened, why it matters (2–3 sentences). [Source title](url)
-(3–6 items: models, research results, capabilities, benchmarks — real
-breakthroughs, not every release)
+### <Group name chosen for this week>
 
-## 2. Стратегічні ходи великих компаній
-- **Company: move** — what they did and the likely reason. [Source title](url)
-(3–6 items: deals, M&A, partnerships, reorganizations, big investments,
-pricing and platform changes)
+1/ [Company](primary url) did X: concrete facts (price, numbers, who can use
+it, from when). Why it matters in one sentence. A second
+[link on another key word](url) where it helps.
 
-## 3. Нові тренди і їхній вплив
-- **Trend** — the evidence from this week (with links), and the possible
-  impact in 6–18 months: on the market, on companies, and on AI/IT services.
-(3–5 trends. Mark what is a forecast. Use last30days engagement as a signal
-of attention, e.g. "Hacker News 640 балів, GitHub 3,2k ⭐".)
+2/ …
+
+### <Next group>
+
+13/ …
+
+### Тренди тижня і їхній вплив
+
+N/ **Trend** — the evidence from this week (with links), and the possible
+impact in 6–18 months. Mark what is a forecast. Use last30days engagement as
+a signal of attention, e.g. "Hacker News 640 балів, GitHub 3,2k ⭐".
+
+### Інструменти тижня
+
+N/ [tool](GitHub url) — what it does and for whom, one sentence.
 
 **Що це означає для NIX:** 2–3 sentences, only about AI services and their
 impact on outsourcing and IT services (see `config/theses.md`).
+
+[Попередній огляд](tech-<previous ISO week>.html)
 ```
 
+Rules:
+- Groups are chosen each week from what happened, 4–6 groups, for example:
+  "Великі релізи та фронтир-моделі", "AI-інструменти, агенти та розробка",
+  "AI-гіганти, продукти та інфраструктура", "AI, суспільство та безпека",
+  "Роботи й фізичний світ", "IT services і outsourcing". Numbering runs
+  through the whole page (1/ … 35/).
+- Cover Max's request: AI/ML breakthroughs, strategic moves of big tech,
+  emerging trends and their impact. Real breakthroughs, not every release.
+- Primary source first (company post, release, paper); media as a second link.
+- One sober sentence when a claim is shaky: benchmarks, forecasts, leaks,
+  a company's own numbers. For incidents, the practical lesson.
+- Every number and fact comes from a linked source. Copy URLs exactly.
+
 Telegram `telegram/<DAY>-tech-week.txt`: title, the one-sentence summary, the
-best 2–3 items of each part (one line each, ending with its link), and the
-link `https://maxwellboss.github.io/Horizon-Claude/weekly/tech-<ISO week>.html`.
+best 2–3 items of each group ("N/ one line", ending with its primary link), and
+the link `https://maxwellboss.github.io/Horizon-Claude/weekly/tech-<ISO week>.html`.
 Email subject: `Horizon — tech за тиждень <ISO week>`.
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.
 

@@ -76,6 +76,8 @@ jobs:
         if: steps.plan.outputs.done != 'true'
         working-directory: horizon
         continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           uv sync --frozen
           uv run --with googlenewsdecoder python ../digest/scripts/collect.py \

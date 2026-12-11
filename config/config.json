@@ -28,7 +28,80 @@
     "icon_style": "emoji"
   },
   "sources": {
-    "github": [],
+    "github": [
+      {
+        "type": "repo_releases",
+        "owner": "anthropics",
+        "repo": "claude-code",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "openai",
+        "repo": "codex",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "google-gemini",
+        "repo": "gemini-cli",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "ollama",
+        "repo": "ollama",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "vllm-project",
+        "repo": "vllm",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "langchain-ai",
+        "repo": "langgraph",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "modelcontextprotocol",
+        "repo": "python-sdk",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "dbt-labs",
+        "repo": "dbt-core",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "duckdb",
+        "repo": "duckdb",
+        "enabled": true,
+        "category": "data-engineering",
+        "profile": "tech-blog"
+      }
+    ],
     "hackernews": {
       "enabled": true,
       "fetch_top_stories": 40,
@@ -355,6 +428,132 @@
         "url": "https://itc.ua/feed/",
         "enabled": false,
         "category": "ukraine-it",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Anthropic News",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Anthropic Engineering",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Claude Blog",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "OpenAI Developers",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Mistral News",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "xAI News",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Meta AI Blog",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Cursor Blog",
+        "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Google News: AI labs releases",
+        "url": "https://news.google.com/rss/search?q=%28DeepSeek+OR+Qwen+OR+Grok+OR+xAI+OR+Mistral+OR+Gemini+OR+%22Meta+AI%22+OR+Kimi+OR+GLM+OR+%22Google+DeepMind%22%29+%28model+OR+launches+OR+releases%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/rss/",
+        "enabled": true,
+        "category": "ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "a16z news",
+        "url": "https://www.a16z.news/feed",
+        "enabled": true,
+        "category": "bigtech",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Babel.ua",
+        "url": "https://babel.ua/rss",
+        "enabled": true,
+        "category": "ukraine-it",
+        "profile": "tech-news"
+      },
+      {
+        "name": "GitHub Trending (daily)",
+        "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Show HN (100+ points)",
+        "url": "https://hnrss.org/show?points=100",
+        "enabled": true,
+        "category": "tools",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/feed/",
+        "enabled": true,
+        "category": "robotics",
+        "profile": "tech-news"
+      },
+      {
+        "name": "IEEE Spectrum: Robotics",
+        "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+        "enabled": true,
+        "category": "robotics",
+        "profile": "tech-news"
+      },
+      {
+        "name": "MIT Technology Review: AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "enabled": true,
+        "category": "ai-policy",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Google News: AI policy and safety",
+        "url": "https://news.google.com/rss/search?q=%28%22AI+Act%22+OR+%22AI+regulation%22+OR+%22AI+safety%22+OR+%22frontier+AI%22+OR+%22AI+law%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
+        "enabled": true,
+        "category": "ai-policy",
         "profile": "tech-news"
       }
     ],

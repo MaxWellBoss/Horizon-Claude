@@ -96,27 +96,45 @@ or drop them.
 - Merge duplicates: the same story from several sources becomes one item; keep
   the best link and mention the other sources.
 - Put every kept item in one section:
-  1. **AI / LLM / агенти** — models, AI/ML breakthroughs, agents, tools
-  2. **Чіпи й AI-інфраструктура** — chips (Nvidia, AMD, TSMC, Intel, custom
+  1. **AI / LLM / агенти** — models and releases, AI/ML research results,
+     agents, AI products of the labs (OpenAI, Anthropic, Google, Meta, xAI,
+     Mistral, DeepSeek, Qwen and others)
+  2. **Інструменти й репозиторії** — useful tools for developers and agents:
+     new or notably updated GitHub projects, CLIs, SDKs, agent frameworks,
+     MCP servers, coding-agent features (sources: GitHub releases and
+     trending, Show HN, changelogs). Each item says what the tool does and
+     for whom, with the GitHub or product link. At most 4 items.
+  3. **Чіпи й AI-інфраструктура** — chips (Nvidia, AMD, TSMC, Intel, custom
      silicon), data centers, cloud capacity, energy for AI, export rules
-  3. **Big tech і стартапи** — strategic moves of big tech companies, funding
-     rounds, M&A, notable startups (was "Tech")
-  4. **Кібербезпека** — major breaches, vulnerabilities, ransomware, security
+  4. **Big tech і стартапи** — strategic moves of big tech companies, funding
+     rounds, M&A, notable startups
+  5. **AI: безпека, регулювання і суспільство** — AI safety incidents and
+     research, laws and regulators (AI Act, US rules), lawsuits, the effect of
+     AI on jobs, education and people, notable surveys
+  6. **Кібербезпека** — major breaches, vulnerabilities, ransomware, security
      of AI systems, security vendors
-  5. **Data engineering**
-  6. **IT services, outsourcing і consulting** — the market of outsourcing,
+  7. **Роботи й фізичний AI** — humanoids, robotics companies and funding,
+     world models for robots, self-driving, AI in hardware devices. At most 3 items.
+  8. **Data engineering**
+  9. **IT services, outsourcing і consulting** — the market of outsourcing,
      IT consulting, technology services and IT services: big integrators and
      consultancies (Accenture, Capgemini, Cognizant, Infosys, TCS, Wipro, EPAM,
      Globant, Endava, Deloitte, McKinsey/QuantumBlack and similar), earnings and
      guidance, big deals and M&A, pricing and delivery models, nearshore and
      offshore shifts, hiring and layoffs, and how AI changes the services
      business (AI services lines, fewer billable hours, outcome-based pricing)
-  7. **Українське IT** — Ukrainian IT market and companies, export, hiring,
-     regulation, defense tech (sources: DOU, AIN and news)
-  8. **Ринок акцій**: a market review, not a list of news. Format: see
+  10. **Українське IT** — Ukrainian IT market and companies, export, hiring,
+     regulation, defense tech, AI in Ukraine (sources: DOU, AIN, Babel and news)
+  11. **Ринок акцій**: a market review, not a list of news. Format: see
      "Ринок акцій section" in step 4. It is always the last section.
-- Balance: at most 6 items per section, at most 25 in total (without the market
-  block). Order by score. A section with nothing worth reading is skipped.
+- Balance: at most 6 items per section (less where stated), at most 30 in
+  total (without the market block). Order by score. A section with nothing
+  worth reading is skipped.
+- **Primary source first.** When a company, lab or project announced the news
+  itself (its blog, newsroom, changelog, GitHub release, paper, official
+  post), the main link goes there; a media article is the second link if it
+  adds facts or context. For media-only stories link the outlet that broke
+  the story, not a re-write.
 
 ## 3. Enrich
 
@@ -160,10 +178,20 @@ markets, macro, currencies and general tech never go here.)
 ## AI / LLM / агенти
 - **Short title** — 1–3 sentences: what happened and why it matters.
   *Джерело: [Source title](url) · оцінка 8/10*
+- **Short title** — … (a second link where it helps:)
+  *Джерела: [Anthropic](url) · [The Verge](url) · оцінка 7/10*
 ...
 ```
 
 - Keep product names, company names and technical terms in English.
+- Be concrete: prices, percentages, sizes, dates, availability (who can use it
+  and from when). No adjectives instead of facts.
+- Add one sober sentence when a claim is shaky: a benchmark (it measures a
+  test, not general ability), a forecast or personal estimate, a leak or
+  rumor ("за даними джерел", "судячи з коду"), a company's own unverified
+  numbers. For an incident, add the practical lesson in one sentence.
+- An item may have up to 3 links (primary source, coverage, the tool or
+  repo it mentions).
 - Copy every URL exactly as it is in the raw data, character for character.
   Never shorten or retype a link.
 - Every item ALWAYS has a link that opens the original (article, post,
@@ -300,6 +328,8 @@ AI / LLM / агенти
 
 Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/DAY.html
 ```
+
+In Telegram each line has one link: the primary source (see step 2).
 
 ## 6. Check links, then publish
 

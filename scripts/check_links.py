@@ -55,6 +55,14 @@ def check_md(path):
             if not LINK.search(joined) and not NO_DATA.search(joined) and "без окремої новини" not in joined:
                 problems.append(f"{path}: bullet without link: {line.strip()[:80]}")
             i = j
+        elif re.match(r"^\d+/ ", line):  # numbered weekly items ("12/ ..."), up to a blank line
+            block = [line]
+            j = i + 1
+            while j < len(lines) and lines[j].strip() and not re.match(r"^(\d+/ |#)", lines[j]):
+                block.append(lines[j]); j += 1
+            if not LINK.search(" ".join(block)):
+                problems.append(f"{path}: numbered item without link: {line.strip()[:80]}")
+            i = j
         else:
             i += 1
     return problems

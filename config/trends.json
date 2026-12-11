@@ -1,5 +1,5 @@
 {
-  "_note": "Weekly Trends topics. One last30days run per topic. Temporary list, to be revised together with the digest sections.",
+  "_note": "Weekly topics for last30days (Monday). The results feed «Tech за тиждень» (WEEKLY.md).",
   "days": 7,
   "topics": [
     {
@@ -7,8 +7,16 @@
       "query": "AI agents and LLMs"
     },
     {
-      "section": "Tech",
+      "section": "Big tech і стартапи",
       "query": "technology industry news"
+    },
+    {
+      "section": "Інструменти й репозиторії",
+      "query": "AI coding agents and developer tools"
+    },
+    {
+      "section": "Роботи й фізичний AI",
+      "query": "humanoid robots and physical AI"
     },
     {
       "section": "Data engineering",

@@ -91,10 +91,18 @@ connector asks for too many permissions.
 
 ## Change things
 
-- Sources: `config/config.json` (`sources`): RSS feeds (incl. lab blogs via
-  [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds) and Google News searches),
-  GitHub releases of key repos, Hacker News, Google News, GDELT.
-  `scripts/check_feeds.py` checks the feeds.
+- Sources: `config/config.json` (`sources`). About 50 active RSS feeds, among them:
+  - AI labs: OpenAI, Google AI, Hugging Face, and Anthropic, Claude, OpenAI Developers,
+    Mistral, xAI, Meta AI, Cursor via [Olshansk/rss-feeds](https://github.com/Olshansk/rss-feeds)
+    (these blogs have no RSS of their own);
+  - tools: GitHub releases of 9 repos (Claude Code, Codex, Gemini CLI, Ollama, vLLM,
+    LangGraph, MCP SDK, dbt, DuckDB), Show HN, GitHub Trending;
+  - media and blogs for every section (tech, chips, security, robotics, data, IT services,
+    Ukrainian IT, markets), TestingCatalog, a16z, MIT Technology Review.
+
+  Plus Hacker News, Google News and GDELT. Google News answers 429 when asked too
+  often: keep at most two Google News queries (now: IT services and AI labs/policy).
+  `scripts/check_feeds.py` checks the feeds after every change (`reports/feeds.md`).
 - Weekly trend topics: `config/trends.json`.
 - NIX theses: `config/theses.md`.
 - Sections, limits, language, format: `ROUTINE.md`, `WEEKLY.md`, `DEEP_DIVE.md`.

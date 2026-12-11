@@ -508,8 +508,8 @@
         "profile": "tech-news"
       },
       {
-        "name": "Babel.ua",
-        "url": "https://babel.ua/rss",
+        "name": "Google News: Babel.ua tech",
+        "url": "https://news.google.com/rss/search?q=site%3Ababel.ua+%28AI+OR+%D0%A8%D0%86+OR+OpenAI+OR+Anthropic+OR+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97%29+when%3A3d&hl=uk&gl=UA&ceid=UA%3Auk",
         "enabled": true,
         "category": "ukraine-it",
         "profile": "tech-news"

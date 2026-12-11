@@ -1,4 +1,4 @@
-# RSS feed check — 2026-12-11 12:43 UTC
+# RSS feed check — 2026-12-11 12:45 UTC
 
 | Feed | Status | HTTP | Items | URL |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@
 | Google News: AI labs releases | OK | 200 | 100 | https://news.google.com/rss/search?q=%28DeepSeek+OR+Qwen+OR+Grok+OR+xAI+OR+Mistral+OR+Gemini+OR+%22Meta+AI%22+OR+Kimi+OR+GLM+OR+%22Google+DeepMind%22%29+%28model+OR+launches+OR+releases%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen |
 | TestingCatalog | OK | 200 | 100 | https://www.testingcatalog.com/rss/ |
 | a16z news | OK | 200 | 20 | https://www.a16z.news/feed |
-| Babel.ua | ERROR HTTPError: HTTP Error 404: Not Found | 404 | 0 | https://babel.ua/rss |
+| Google News: Babel.ua tech | OK | 200 | 11 | https://news.google.com/rss/search?q=site%3Ababel.ua+%28AI+OR+%D0%A8%D0%86+OR+OpenAI+OR+Anthropic+OR+%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%97%29+when%3A3d&hl=uk&gl=UA&ceid=UA%3Auk |
 | GitHub Trending (daily) | OK | 200 | 12 | https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml |
 | Show HN (100+ points) | OK | 200 | 20 | https://hnrss.org/show?points=100 |
 | The Robot Report | OK | 200 | 15 | https://www.therobotreport.com/feed/ |

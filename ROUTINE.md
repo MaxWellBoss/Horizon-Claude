@@ -354,13 +354,24 @@ the Telegram workflow and updates GitHub Pages.
 
 ## 7. Email
 
-Send the digest with the Gmail tool (`send_message`):
+Build the HTML letter from the page and send it with the Gmail tool
+(`send_message`):
+
+```
+python3 scripts/email_html.py docs/digests/DAY.md > /tmp/email.html
+```
+
 - To: maxxwellboss@gmail.com
 - Subject: `Horizon — DD.MM.YYYY`
-- Body: the digest (the content of `docs/digests/DAY.md` without the front
-  matter), plus the link to the full version on Pages. If the Gmail tool can
-  send an HTML body, send HTML with each title as a link (like the page);
-  otherwise plain text with the full URLs.
+- `htmlBody`: the content of `/tmp/email.html`, exactly as the script wrote it
+  (do not retype or shorten it: links must stay exact).
+- `body` (plain-text alternative): the content of `telegram/DAY.txt`.
+
+The same for other letters (weekly reports, deep dives, intraday issues): run
+the script on that page (`docs/weekly/…md`, `docs/deep/…md`,
+`docs/digests/DAY-HHMM.md`) and send its output as `htmlBody`.
+If the script fails, send the page text as plain `body` with full URLs and
+say so in your final message.
 
 If the Gmail tool is not available, skip this step and write that in your
 final message.

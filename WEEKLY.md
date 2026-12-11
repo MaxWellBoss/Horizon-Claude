@@ -78,7 +78,7 @@ Rules:
 Telegram `telegram/<DAY>-tech-week.txt`: title, the one-sentence summary, the
 best 2–3 items of each group ("N/ one line", ending with its primary link), and
 the link `https://maxwellboss.github.io/Horizon-Claude/weekly/tech-<ISO week>.html`.
-Email subject: `Horizon — tech за тиждень <ISO week>`.
+Email subject: `Horizon — tech за тиждень <ISO week>` (HTML letter: `scripts/email_html.py`, see ROUTINE step 7).
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.
 
 This report replaces the old "Тренди тижня" brief: the last30days data now
@@ -141,7 +141,7 @@ Telegram `telegram/<DAY>-market-week.txt`: title, one-sentence summary, the
 5 value and 5 momentum tickers (one line each: ticker, one key number, a few
 words why), 2–3 risks, and the link
 `https://maxwellboss.github.io/Horizon-Claude/weekly/market-<ISO week>.html`.
-Email subject: `Horizon — ринок за тиждень <ISO week>`.
+Email subject: `Horizon — ринок за тиждень <ISO week>` (HTML letter: `scripts/email_html.py`).
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.
 
 If `raw/market/week-<ISO week>.json` is missing, write parts "Як пройшов

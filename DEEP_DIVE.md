@@ -111,6 +111,6 @@ title: "Розбір: <topic>"
 Telegram: `telegram/<name>.txt` — "Розбір: <topic>", the short bullets
 (each ending with its link, see "Links"), and the link `https://maxwellboss.github.io/Horizon-Claude/deep/<name>.html`.
 
-Email subject: `Horizon — розбір: <topic>`.
+Email subject: `Horizon — розбір: <topic>` (HTML letter: `scripts/email_html.py docs/deep/<name>.md`, see ROUTINE step 7).
 
 Add a line at the top of the `## Розбори` list in `docs/index.md`.

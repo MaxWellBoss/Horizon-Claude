@@ -25,7 +25,7 @@ Max asked for fresh news in the middle of the day. Do step 0 (setup), then this 
    rules. If nothing new passes, say so in one line instead of padding.
 4. Write `docs/digests/KEY.md` titled `Horizon — DD.MM.YYYY, денний випуск HH:MM`,
    `telegram/KEY.txt` in the same format as the morning one (with a new
-   "Жарт дня" and "Передбачення", different from the morning ones), and add
+   "Жарт дня", "Прогноз" and "Передбачення дня", different from the morning ones), and add
    `- [DD.MM.YYYY HH:MM](digests/KEY.html)` at the top of `## Випуски`.
 5. Run the link check (step 6), commit, push, and email with subject
    `Horizon — денний випуск DD.MM HH:MM`.
@@ -212,21 +212,28 @@ markets, macro, currencies and general tech never go here.)
 
   **Жарт дня:** one or two sentences.
 
-  **Передбачення:** one concrete forecast. *Горизонт: до DD.MM.YYYY ·
+  **Прогноз:** one concrete forecast. *Горизонт: до DD.MM.YYYY ·
   впевненість ~NN% · прогноз Claude, не факт.*
+
+  **Передбачення дня:** one or two playful sentences, like the "what the day
+  holds" corner of a newspaper.
   ```
 
-  - **Жарт дня:** an original, light joke about today's tech or AI news
-    (something from this issue). Kind, not about tragedies, victims of
-    layoffs or attacks, nationality, religion or anyone's private life. Never
-    copied from the internet. Ukrainian, short.
-  - **Передбачення:** one specific forecast that can be checked later, tied
-    to today's news (AI, tech, IT services, or the market in general). Give a
-    horizon (from a few days to 3 months) and a rough confidence. Not
+  - **Жарт дня:** an original, light joke on any topic (it does not have to
+    be about the news). Kind and clean: not about tragedies, illness, victims,
+    nationality, religion, politics or anyone's private life. Never copied
+    from the internet. Ukrainian, short, a different one every issue.
+  - **Прогноз** (formal): one specific forecast that can be checked later,
+    tied to today's news (AI, tech, IT services, or the market in general).
+    Give a horizon (from a few days to 3 months) and a rough confidence. Not
     investment advice: no buy/sell calls and no price targets for single
-    stocks. Then append it to `data/predictions.csv` (create the file with the
+    stocks. Append it to `data/predictions.csv` (create the file with the
     header `date,prediction,horizon,confidence,result` if it is missing;
     `result` stays empty).
+  - **Передбачення дня** (informal): a light, warm newspaper-style prediction
+    for the reader's day, e.g. "Сьогодні перший мітинг закінчиться раніше, ніж
+    ви встигнете допити каву". Not about health, money decisions or other
+    people. Not logged.
 - At the end: `*Зібрано N матеріалів, у дайджесті M.*`
 
 ### Ринок акцій section
@@ -351,7 +358,8 @@ AI / LLM / агенти
 ...
 
 Жарт дня: the same joke.
-Передбачення: the same forecast (до DD.MM, ~NN%).
+Прогноз: the same forecast (до DD.MM, ~NN%).
+Передбачення дня: the same playful line.
 
 Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/DAY.html
 ```

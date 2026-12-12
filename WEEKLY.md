@@ -56,7 +56,7 @@ a signal of attention, e.g. "Hacker News 640 балів, GitHub 3,2k ⭐".
 
 N/ [tool](GitHub url) — what it does and for whom, one sentence.
 
-### Як справдилися передбачення
+### Як справдилися прогнози
 
 For each row of `data/predictions.csv` whose horizon has passed and whose
 `result` is empty: one line "передбачення → справдилось / ні / частково",

@@ -56,6 +56,13 @@ a signal of attention, e.g. "Hacker News 640 балів, GitHub 3,2k ⭐".
 
 N/ [tool](GitHub url) — what it does and for whom, one sentence.
 
+### Як справдилися передбачення
+
+For each row of `data/predictions.csv` whose horizon has passed and whose
+`result` is empty: one line "передбачення → справдилось / ні / частково",
+with a link to the evidence. Fill `result` in the file. Skip the block if
+there is nothing to check.
+
 **Що це означає для NIX:** 2–3 sentences, only about AI services and their
 impact on outsourcing and IT services (see `config/theses.md`).
 

@@ -41,6 +41,8 @@ Daily, up to 30 items, each with its source and link (primary source first):
 
 Also: «Вердикт дня», «Головне за день» and «Сигнали для NIX» (only from the
 theses in `config/theses.md`).
+Every issue ends with «На завершення»: a joke of the day and a forecast. Forecasts
+are logged in `data/predictions.csv`; «Tech за тиждень» checks the ones that are due.
 
 Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
 

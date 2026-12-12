@@ -37,6 +37,8 @@ BOX = {  # blocks that open with a bold label: colored cards
     "Головне за день": "#ffffff",
     "Сигнали для NIX": "#fff8e6",
     "Що це означає для NIX": "#fff8e6",
+    "Жарт дня": "#f0fdf4",
+    "Передбачення": "#f5f3ff",
 }
 
 

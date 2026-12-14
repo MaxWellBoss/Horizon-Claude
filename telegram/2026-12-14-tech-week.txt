@@ -1,0 +1,29 @@
+Tech за тиждень — 07.12–13.12.2026
+
+Моделі дешевшають і сильнішають, а довіра навколо безпеки, доходів лабораторій і чипів тріщить.
+
+Релізи
+1/ GPT-6.3 Astra — https://openai.com/index/introducing-gpt-6-3-astra
+2/ Kimi K3.1 Pro порівнянна з Mythos 5 на кібер-тестах AISI — https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+
+Агенти та розробка
+7/ OpenRouter: агенти дають 79% трафіку — https://openrouter.ai/state-of-ai/2026
+8/ Google запустила Gemini minis — https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
+
+Інфраструктура та гіганти
+12/ Broadcom: AI-чипи +245% — https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+14/ Nscale зупинила дата-центр для Anthropic — https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+17/ OpenAI не виконала цілі з виручки (за повідомленнями) — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+
+Безпека та суспільство
+19/ Слабкості в криптографії — https://openai.com/index/joint-statement-recent-advances-cryptography
+22/ Через Vite крадуть токени AI-інструментів — https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+
+Роботи
+25/ Український AI-перехоплювач збив реактивний «Шахед» — https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
+
+IT services
+28/ SoftServe — Preferred Partner в Anthropic — https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/
+29/ DXC Luxoft Україна: з 4 000 до 2 800 людей — https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/weekly/tech-2026-W51.html

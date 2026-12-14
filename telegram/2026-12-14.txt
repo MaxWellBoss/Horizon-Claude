@@ -1,0 +1,97 @@
+Horizon — 14.12.2026 (з вихідними)
+
+Вердикт дня: OpenAI випустила GPT-6.3 Astra, але за повідомленнями не виконує цілі з виручки, а токени AI-інструментів розробки крадуть через діру у Vite.
+
+Головне:
+• 🟢 GPT-6.3 Astra: $8 / $40 за мільйон токенів — https://openai.com/index/introducing-gpt-6-3-astra
+• 🔴 Бекдор через Vite краде токени Claude Code, Codex, Gemini CLI — https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+• 🔴 OpenAI, за повідомленнями, не виконала цілі з виручки в листопаді — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+• 🟠 Microsoft і Anthropic жорсткіше говорять про ризики AI — https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html
+• 🟠 HashiCorp: злам HCP Terraform зачепив клієнтів — https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+• Тиждень: Фед підняла ставку, найгірший день Wall Street за понад місяць — https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-11.html
+• Тиждень: Nvidia визнала розслідування трьох відомств — https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-10.html
+• Тиждень: NemesIIS зламали понад 1 400 організацій — https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-10.html
+
+Сигнали для NIX
+🟠 CEO Cognition: Citi скоротила 30% витрат на аутсорсинг (слова постачальника) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjFoUUhzdG9VVDZzVU5XRWlRRTc2bUY5MW1tLUdJMVdMWm56ZjJrRDQ1dzlzQTVZZVozZWRUZS1tVEExcHotSEp4TnBFaEd5MGZEaWltU2hNS29GbTNsMnFSTmpjVG1xbTItZ0NnNW81Y2xGMEszcl9LTU96cDdiVlplaENQdUxDODJiaTAwSWsxOElNSnFtZWl3UXRsdDg0SENPUUVQYTVsa2FPbndTVHlDZzZzUjNzZUhXWXpmczU5ZFU?oc=5
+🔵 Accenture звітує 17.12 — https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results
+🔵 Материнські компанії придивляються до GCC в Індії — https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWG9sMUVZUUw1NGNGTzBZMjAzcHNDUFZ6VmlITm5rd3JlQmVHQnRKaWp2STFhQ2VCUWhfVzFhMFlnZG1abWY4Zk43aEJQLThCVERuY0Y4TjA3MHBVaWVmMkJTc2wwd1FqQmhLaDZqamtCaXU1ZTBZNlRfOEFfVnB2MFcwZVRNbl9ua1JKSDJ4U05MTFRRQ1hpSXVzZnNkejFUbE9iNXNaTHNkaVhadEd5SU13bmFCanNBYlpEVTUwWFlkaDJFdWpkbkJlMjY2UTV6QzVaTEhQOG95NXlRdS0ySE4zWm1LZGvSAewBQVVfeXFMTXh6c3VXeUNhSXRFWkE3Y2JPYWwwb0JjZ3l3azRoajhQT2xucndNaHFZUjFtNEo1TWFCbVctZmRhXzJlYVZIR0g5aTh6Ml9mT0dNYVF6eV9OV0x5S3hhWkIxTHJNWUV0ZGw5MG9tZzItejVLQ3VQd3lIbWV2anpqVmJaUlAxZklfY1A4aGN6NmI5Mk9fTS1YTURQczllcFdjZzN5OFFiVldRejBkSlVUdEM3R1pGTEVCS0ZUQ004a3VPLWRGdG5yTEdBM083ckdzRXp2dE1yNUF5ak82UFM1ZTUzUzhtbERZNWRmYVc?oc=5
+
+AI / LLM / агенти
+• OpenAI випустила GPT-6.3 Astra — https://openai.com/index/introducing-gpt-6-3-astra
+• Опитування 490 074 користувачів Claude: головне — безпека AI — https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+• Як китайські й американські LLM будуються одна на одній — https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
+
+Інструменти й репозиторії
+• Claude Code 2.1.346: OpenTelemetry та виправлення — https://github.com/anthropics/claude-code/releases/tag/v2.1.346
+• shot-scraper video: агенти знімають відео своєї роботи — https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+
+Чіпи й AI-інфраструктура
+• 286 з 429 заявок дата-центрів у Техасі без клієнта — https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher
+• Baidu, ймовірно, навчала на 6 144 заборонених B300 — https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3
+• Чи вистачить людей будувати дата-центри в США — https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to
+
+Big tech і стартапи
+• OpenAI не виконала цілі з виручки (за повідомленнями) — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+• Збій в Instagram, Facebook і WhatsApp — https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+• Google, можливо, призупинила роботу з Mercor — https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+
+AI: безпека, регулювання і суспільство
+• Brad Smith: брак довіри може загальмувати AI — https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html
+• Amodei: AI «непередбачувана» — https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html
+• TRACE Act: посвідчення особи для завантаження частини відкритих ваг — https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
+
+Кібербезпека
+• Через Vite крадуть токени AI-інструментів — https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+• HashiCorp: злам зачепив клієнтів — https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+• F5: zero-day у BIG-IP APM та AI-продуктах — https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
+• Чехія вимкнула IT-системи МВС після атаки — https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+
+Роботи й фізичний AI
+• Український AI-перехоплювач збив реактивний «Шахед» лобовим ударом — https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
+• Гуманоїдам Amazon Fauna ще далеко — https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html
+
+Data engineering
+• Databricks Instructed-Retriever-2 — https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data
+
+IT services, outsourcing і consulting
+• Vance радить компаніям наслідувати IBM щодо H-1B — https://news.google.com/rss/articles/CBMitAJBVV95cUxPMDd0WVVqYTFfcmVDczlrWTU5NWdKT2ozZFhleml1NGlSMFNvb2hZMy1jMmFoNWZsdU1WVXN0NlBpN0g2UHZXLXBwZVZpSlMzNWY2a1Y0VnZwT0w3WlVWYzgzbnpORUlyZ0xsVDIzQlJGNWFOdF9Odk82M01LUWFNU1JVWG5Oa0k5a3lhZ2hWRm5vWV9mVkxiUkdmMDNBYUxibWhWTG80LTN0VTNpVFV0M2FBSWZ3ZkhkTUhaUGJiZVgybUREN1dsMnV6WTRfZUljT2tYSXRoS3hiUVVkRDl0SmZ1T0dRT0JLd2tkczRrVm81N2czZFNrejlJa0FGTy11bzF6NU9lQ21HWmhIdC03b0p5bGdpeFNYVDJrMVVwZDNpNU5kUUVfX2REbXhmd190Mmg2cdIBrgJBVV95cUxQV25YdmRoeG9YS2lVejlqSjA0WVhvVTE5QXZPaXdkY2FLc0ltN2hPSlRGMDlzbDVMck9nVkdTWWtkMXlqZzlpc3R3eDEwc2EwRXJ1dDk0WV9fTFlhdmlZc213NE9lbnB6TTFnNHhjYmluckUtRGNBMUR5eDJVejktRXNSVXJiSGJBTHV6VWJoSmlwU3p1RHQzbmZOekJ2Q0pUbzdvZ0d4N3NHMVZ5T2xVc0xQMVV3T2I2RHRIZ1o4ZTBBeUVhTHI2SU16S2xPaVR1RVk5dkQtRE9JcjhzdjFWcVNpSERJaWtxemhoc2xxUC1JRWhUVmc2dGFWSk9NTkNGOXpyay1QbmVDNWVRNzJic19EMWRwR1lSZVV6aUpGTzNVX2RPc3pQR1NKSHN3Zw?oc=5
+• Cognition: Citi скоротила 30% аутсорсингу — https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjFoUUhzdG9VVDZzVU5XRWlRRTc2bUY5MW1tLUdJMVdMWm56ZjJrRDQ1dzlzQTVZZVozZWRUZS1tVEExcHotSEp4TnBFaEd5MGZEaWltU2hNS29GbTNsMnFSTmpjVG1xbTItZ0NnNW81Y2xGMEszcl9LTU96cDdiVlplaENQdUxDODJiaTAwSWsxOElNSnFtZWl3UXRsdDg0SENPUUVQYTVsa2FPbndTVHlDZzZzUjNzZUhXWXpmczU5ZFU?oc=5
+• Accenture: результати 17.12 — https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results
+• GCC в Індії під пильнішим поглядом головних офісів — https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWG9sMUVZUUw1NGNGTzBZMjAzcHNDUFZ6VmlITm5rd3JlQmVHQnRKaWp2STFhQ2VCUWhfVzFhMFlnZG1abWY4Zk43aEJQLThCVERuY0Y4TjA3MHBVaWVmMkJTc2wwd1FqQmhLaDZqamtCaXU1ZTBZNlRfOEFfVnB2MFcwZVRNbl9ua1JKSDJ4U05MTFRRQ1hpSXVzZnNkejFUbE9iNXNaTHNkaVhadEd5SU13bmFCanNBYlpEVTUwWFlkaDJFdWpkbkJlMjY2UTV6QzVaTEhQOG95NXlRdS0ySE4zWm1LZGvSAewBQVVfeXFMTXh6c3VXeUNhSXRFWkE3Y2JPYWwwb0JjZ3l3azRoajhQT2xucndNaHFZUjFtNEo1TWFCbVctZmRhXzJlYVZIR0g5aTh6Ml9mT0dNYVF6eV9OV0x5S3hhWkIxTHJNWUV0ZGw5MG9tZzItejVLQ3VQd3lIbWV2anpqVmJaUlAxZklfY1A4aGN6NmI5Mk9fTS1YTURQczllcFdjZzN5OFFiVldRejBkSlVUdEM3R1pGTEVCS0ZUQ004a3VPLWRGdG5yTEdBM083ckdzRXp2dE1yNUF5ak82UFM1ZTUzUzhtbERZNWRmYVc?oc=5
+
+Українське IT
+• Уряд готує бронювання 100% штату за мобілізаційні зобов'язання — https://dou.ua/lenta/news/reserving-but-with-mobilisation/
+• Топ роботодавців DOU: NVIDIA, mono, MacPaw, Superhuman, Ajax — https://dou.ua/lenta/articles/tech-employer-brand-research-2026/
+• Fire Point зросла до 11 тисяч людей — https://dou.ua/lenta/news/fire-point-team-growth/
+
+Ринок акцій
+🟢 S&P 500: 7 066,17 +0,28%
+🟢 Nasdaq 100: 26 312,85 +1,28%
+🔴 Dow Jones: 48 993,88 −0,31%
+🔴 Russell 2000: 2 646,16 −0,26%
+🟢 Stoxx 600: 644,11 +0,07%
+🟢 Euro Stoxx 50: 6 081,71 +0,10%
+🟢 VIX: 22,91 −1,46%
+🔺 UST 10Y: 4,899% (+2 б.п.)
+🟢 Brent: 85,41 +0,75%
+🔴 Біткоїн: 46 961,50 −2,01%
+З початку року: RSP +10,6% · IWM +6,9% · SPY +3,4% · DIA +2,0% · QQQ +4,3%
+🔴 Fear & Greed: 24 — крайній страх · крипто 6 — крайній страх
+Ф'ючерси: Nasdaq-100 +0,55%, S&P 500 +0,62%
+• Broadcom (AVGO) +8,72% — результати Q4 і вищий AI-прогноз. https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/
+• Meta (META) +5,77% — попит на рекламу та AI-інструменти, за оглядами. https://www.tradingkey.com/news/market-movers/262346046-market-movers-meta-20261211
+• TSMC (TSM) +2,07% — відскок чипмейкерів. https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
+• Nvidia (NVDA) +1,56% — той самий відскок. https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
+
+Валюти
+🔴 EUR/USD: 1,0820 −0,32%
+🟢 EUR/HUF: 368,43 +0,22%
+🔴 USD/UAH: 45,2412 −0,03%
+🔴 EUR/UAH: 48,9931 −0,34%
+
+Жарт дня: Понеділок — це коли навіть хмарний сервіс каже: «Дайте мені ще п’ять хвилин, я тільки прокидаюся».
+Прогноз: HashiCorp відновить HCP Terraform (до 21.12, ~85%).
+Передбачення дня: Сьогодні знайдеться файл, який ви вважали втраченим, і він виявиться саме останньою версією.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-14.html

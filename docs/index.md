@@ -8,6 +8,7 @@ title: Horizon Digest
 
 ## Випуски
 
+- [14.12.2026](digests/2026-12-14.html)
 - [11.12.2026](digests/2026-12-11.html)
 - [10.12.2026](digests/2026-12-10.html)
 - [09.12.2026 14:42](digests/2026-12-09-1442.html)
@@ -17,6 +18,9 @@ title: Horizon Digest
 - [06.12.2026](digests/2026-12-06.html)
 
 ## Тижневі огляди
+
+- [Ринок за тиждень 2026-W51](weekly/market-2026-W51.html)
+- [Tech за тиждень 2026-W51](weekly/tech-2026-W51.html)
 
 ## Тренди тижня
 

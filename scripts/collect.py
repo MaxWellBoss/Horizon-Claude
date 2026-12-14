@@ -24,7 +24,7 @@ from src.storage.manager import StorageManager  # noqa: E402
 MAX_CONTENT_CHARS = 3000  # full text from Medium/Substack feeds is cut here
 
 
-def resolve_google_news(items, console, limit=120):
+def resolve_google_news(items, console, limit=160):
     """Replace news.google.com wrapper links with the real article URL (best effort)."""
     try:
         from googlenewsdecoder import gnewsdecoder
@@ -32,7 +32,9 @@ def resolve_google_news(items, console, limit=120):
         console.print("googlenewsdecoder not installed: keeping Google News links")
         return items
     done = 0
-    for item in items:
+    # The IT-services Google News query matters most: decode its links first.
+    ordered = sorted(items, key=lambda it: 0 if it.source_type.value == "google_news" else 1)
+    for item in ordered:
         url = str(item.url)
         if "news.google.com" not in url or done >= limit:
             continue
@@ -46,6 +48,44 @@ def resolve_google_news(items, console, limit=120):
             console.print(f"decode failed: {e}")
     console.print(f"Google News links resolved: {done} tried")
     return items
+
+
+# Feeds that give only a date (00:00) for each post. A post dated today at 00:00
+# that shows up in the feed later in the day falls out of the next morning's
+# window, so these feeds are read with a longer window and de-duplicated
+# against the previous raw file.
+DATE_ONLY_FEEDS = ("Olshansk/rss-feeds",)
+EXTRA_HOURS = 30
+
+
+def previous_urls(out_path: Path) -> set:
+    files = sorted(f for f in out_path.parent.glob("20*.json") if f.name < out_path.name)
+    if not files:
+        return set()
+    try:
+        data = json.loads(files[-1].read_text(encoding="utf-8"))
+        return {i.get("url") for i in data.get("items", [])}
+    except Exception:
+        return set()
+
+
+async def fetch_date_only(config, storage, console, since):
+    from src.models import Config
+    d = config.model_dump(mode="json")
+    rss = [f for f in d["sources"].get("rss", [])
+           if f.get("enabled", True) and any(k in f["url"] for k in DATE_ONLY_FEEDS)]
+    if not rss:
+        return []
+    for key, val in d["sources"].items():
+        if isinstance(val, dict) and "enabled" in val:
+            val["enabled"] = False
+        elif isinstance(val, list) and key != "rss":
+            for v in val:
+                if isinstance(v, dict):
+                    v["enabled"] = False
+    d["sources"]["rss"] = rss
+    orch = HorizonOrchestrator(Config(**d), storage, console=console)
+    return await orch.fetch_all_sources(since)
 
 
 def main() -> None:
@@ -62,6 +102,15 @@ def main() -> None:
 
     since = datetime.now(timezone.utc) - timedelta(hours=args.hours)
     items = asyncio.run(orchestrator.fetch_all_sources(since))
+    try:
+        extra = asyncio.run(fetch_date_only(config, storage, console,
+                                            since - timedelta(hours=EXTRA_HOURS)))
+        seen = {str(i.url) for i in items} | previous_urls(Path(args.out))
+        new = [i for i in extra if str(i.url) not in seen]
+        console.print(f"Date-only feeds: {len(extra)} in the longer window, {len(new)} new")
+        items += new
+    except Exception as e:  # never break the main collection
+        console.print(f"Date-only feeds skipped: {e}")
     items = orchestrator.merge_cross_source_duplicates(items)
 
     items = resolve_google_news(items, console)

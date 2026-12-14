@@ -121,21 +121,24 @@
         "url": "https://openai.com/news/rss.xml",
         "enabled": true,
         "category": "ai",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Google AI Blog",
         "url": "https://blog.google/technology/ai/rss/",
         "enabled": true,
         "category": "ai",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Hugging Face Blog",
         "url": "https://huggingface.co/blog/feed.xml",
         "enabled": true,
         "category": "ai",
-        "profile": "tech-blog"
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Latent Space",
@@ -149,7 +152,8 @@
         "url": "https://techcrunch.com/feed/",
         "enabled": true,
         "category": "tech",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Ars Technica",
@@ -177,28 +181,32 @@
         "url": "https://www.databricks.com/feed",
         "enabled": true,
         "category": "data-engineering",
-        "profile": "tech-blog"
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "CNBC Finance",
         "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
         "enabled": true,
         "category": "stocks",
-        "profile": "finance-news"
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "CNBC Technology",
         "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
         "enabled": true,
         "category": "stocks",
-        "profile": "finance-news"
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "MarketWatch Top Stories",
         "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
         "enabled": true,
         "category": "stocks",
-        "profile": "finance-news"
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Import AI (Jack Clark)",
@@ -386,7 +394,8 @@
         "url": "https://www.bleepingcomputer.com/feed/",
         "enabled": true,
         "category": "security",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "The Hacker News (security)",
@@ -400,7 +409,8 @@
         "url": "https://www.darkreading.com/rss.xml",
         "enabled": true,
         "category": "security",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "The Verge",
@@ -498,7 +508,8 @@
         "url": "https://www.testingcatalog.com/rss/",
         "enabled": true,
         "category": "ai",
-        "profile": "tech-news"
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "a16z news",
@@ -616,7 +627,7 @@
       "channels": []
     },
     "gdelt": {
-      "enabled": true,
+      "enabled": false,
       "query": "(outsourcing OR \"IT consulting\" OR \"technology services\" OR \"IT services\") (AI OR deal OR contract OR earnings OR layoffs)",
       "mode": "ArtList",
       "max_records": 50,

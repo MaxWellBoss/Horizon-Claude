@@ -59,6 +59,7 @@ def convert_line(line):
         line = line.replace(u, "\x01" if u == main else f"\x02{u}\x02", 1)
     # drop the main URL marker and trailing punctuation around it
     line = re.sub(r"\s*\x01\s*", " ", line).rstrip()
+    line = re.sub(r"\s+[—–-]$", "", line)  # "Title — URL": no dangling dash
     text = html.escape(line)
     # other plain URLs -> "посилання"
     text = re.sub(r"\x02(.+?)\x02", lambda mm: a(html.unescape(mm.group(1)), "посилання"), text)
@@ -71,7 +72,7 @@ def convert_line(line):
         if mm:
             bullet, text = mm.group(1), mm.group(2)
         # link the title: text before " — " (or before the first ". "), else the whole line
-        for sep in (" — ", " – ", ": "):
+        for sep in (" — ", " – "):
             if sep in text:
                 title, rest = text.split(sep, 1)
                 return f'{bullet}<a href="{html.escape(main, quote=True)}">{title.rstrip(".")}</a>{sep}{rest}'

@@ -96,6 +96,15 @@ or drop them.
   "what to buy" lists, rehashes of old news, minor tutorials and listicles.
 - Merge duplicates: the same story from several sources becomes one item; keep
   the best link and mention the other sources.
+- Leave out stories already covered in the previous issue
+  (`docs/digests/<previous day>.md`), unless there is real new information
+  (then say what is new). Some lab blogs are read with a longer window, so
+  older posts can appear in the raw data.
+- **Thin items.** Many feeds give only a title and a short summary. For each
+  item you keep whose raw `content` is shorter than ~300 characters, open the
+  link with WebFetch and take 2–3 facts from the article. If the page can't be
+  opened, write only what the title and summary say, and say so ("деталей у
+  джерелі немає"). Never fill gaps with guesses.
 - Put every kept item in one section:
   1. **AI / LLM / агенти** — models and releases, AI/ML research results,
      agents, AI products of the labs (OpenAI, Anthropic, Google, Meta, xAI,
@@ -139,8 +148,9 @@ or drop them.
 
 ## 3. Enrich
 
-- For the top 6–8 items only, open the link with WebFetch if the `content` is
-  too short to write a good summary. Do not fetch more than 10 pages in total.
+- Open the link with WebFetch for every kept item whose `content` is too
+  short to write 2–3 concrete sentences (see "Thin items" in step 2), top
+  scores first, at most 20 pages in total. Fetch them in parallel.
 - Follow the writing rules in `profiles/<profile>/enrichment.md`: what changed,
   for whom, concrete names and numbers, no hype, no invented details.
 
@@ -337,7 +347,7 @@ top of the `## Випуски` list (newest first). Do not remove older lines.
 
 ## 5. Telegram text
 
-Create `telegram/DAY.txt` (plain text, no Markdown, no HTML, up to ~7000 characters;
+Create `telegram/DAY.txt` (plain text, no Markdown, no HTML, up to ~10000 characters;
 write full URLs at the end of each line: the sending workflow hides them under
 the title automatically, so the title is the part before " — ";
 the workflow splits it into several messages, so never drop links to save space):
@@ -365,6 +375,9 @@ AI / LLM / агенти
 ```
 
 In Telegram each line has one link: the primary source (see step 2).
+Every news line is "• Title — one short sentence with the key fact (a number,
+who, what changed). url". Never a title alone before the URL: the title
+becomes the link, and the sentence is what the reader reads.
 
 ## 6. Check links, then publish
 

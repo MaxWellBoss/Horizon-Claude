@@ -48,9 +48,19 @@ it, from when). Why it matters in one sentence. A second
 
 ### Тренди тижня і їхній вплив
 
-N/ **Trend** — the evidence from this week (with links), and the possible
-impact in 6–18 months. Mark what is a forecast. Use last30days engagement as
-a signal of attention, e.g. "Hacker News 640 балів, GitHub 3,2k ⭐".
+N/ **Trend in plain words: what is changing, in which direction.**
+*Що відбувається:* 2–3 sentences that explain the shift itself, so a
+reader who saw none of the news understands it.
+*Докази:* 3+ facts from different companies or sources, at least one from
+an earlier week or month (earlier issues, last30days, `data/market.csv`),
+each with its link. One event is news, not a trend: a trend is the same
+direction seen several times.
+*Що це змінює:* who wins, who loses, the possible impact in 6–18 months
+(marked as a forecast).
+*На що дивитися далі:* 1–2 concrete signals or dates that would confirm or
+break the trend.
+Use last30days engagement as a signal of attention, e.g. "Hacker News 640
+балів, GitHub 3,2k ⭐". 3–4 trends; a trend title is never a news headline.
 
 ### Інструменти тижня
 
@@ -81,6 +91,8 @@ Rules:
 - One sober sentence when a claim is shaky: benchmarks, forecasts, leaks,
   a company's own numbers. For incidents, the practical lesson.
 - Every number and fact comes from a linked source. Copy URLs exactly.
+- Each numbered item is 2–3 full sentences: what happened, the key number,
+  why it matters. Never just a headline or a fragment.
 
 Telegram `telegram/<DAY>-tech-week.txt`: title, the one-sentence summary, the
 best 2–3 items of each group ("N/ one line", ending with its primary link), and
@@ -138,8 +150,18 @@ and say why in a few words.
 link) and what could stop it.
 
 ## 3. Тренди і ризики
-- 3–5 key trends and risks to watch next week, each grounded in this week's
-  data or news, with links. Mark forecasts as forecasts.
+3–4 market trends, each written so it is clear what the trend is:
+- **Trend in plain words: what moves, in which direction, for how long**
+  (e.g. "Гроші виходять з AI-апаратного сектору в захисні сектори вже
+  4 тижні").
+  - *Дані:* numbers that show the direction over time, not one day: week,
+    month and 3-month changes from the sector table, `history_changes`, or
+    `data/market.csv` (only numbers from these files).
+  - *Чому:* the cause, from news with links.
+  - *Ризик / що зламає тренд:* one sentence, plus the next date to watch
+    (earnings, CPI, Fed meeting).
+Then **Ризики тижня**: 2–3 short bullets (events next week with dates and
+links). Mark forecasts as forecasts.
 
 *Критерії скринінгу:* the two `rules` lines from the file.
 ```

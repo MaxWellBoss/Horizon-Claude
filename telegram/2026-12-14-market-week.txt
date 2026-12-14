@@ -1,24 +1,28 @@
-Ринок за тиждень — 07.12–13.12.2026 (не інвестиційна порада)
+Ринок за тиждень — 07.12–13.12.2026 (оновлена версія, не інвестиційна порада)
 
 Фед підняла ставку: Dow −3,5%, S&P 500 −3,1%, Nasdaq −2,5% за тиждень. https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
 
-Вартість
-• PNC — fwd P/E 9,47, банки під тиском ставок — https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html
-• FIS — fwd P/E 4,16, ризик value trap — https://www.marketbeat.com/instant-alerts/price-fidelity-national-information-services-nyse-fis-hits-new-1-year-low-heres-what-happened-2026-12-08/
-• NOW — fwd P/E 16,66, серія падінь — https://www.trefis.com/stock/now/articles/632038/6-red-days-in-a-row-servicenow-stock-is-down-10/2026-12-08
-• CEG — fwd P/E 17,99, впала з AI-акціями — https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up
-• GOOGL — ROE 45%, тиск на big tech — https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
+Тренди
+• Гроші виходять з AI-мегакапів у ширший ринок — з початку року S&P 500 з рівною вагою +10,6% проти +3,4% у звичайного, Nvidia −31,6%, техсектор −16,8% за 3 місяці, охорона здоров’я +8,5%. https://stockanalysis.com/news/openai-trails-q4-revenue-targets/
+• Страх тримається весь тиждень — Fear & Greed щодня нижче: 30 → 29 → 25 → 24, крайній страх. https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
+• Долар міцнішає, сировина дешевшає — DXY з 104,6 до 105,7, Brent з 91 до 85,4 долара, золото нижче. https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
+
+Вартість (біля 52-тижневих мінімумів)
+• PNC — fwd P/E 9,47, банки під тиском ставок. https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html
+• FIS — fwd P/E 4,16, ризик value trap через борг. https://www.marketbeat.com/instant-alerts/price-fidelity-national-information-services-nyse-fis-hits-new-1-year-low-heres-what-happened-2026-12-08/
+• NOW — fwd P/E 16,66, шість червоних днів поспіль. https://www.trefis.com/stock/now/articles/632038/6-red-days-in-a-row-servicenow-stock-is-down-10/2026-12-08
+• CEG — fwd P/E 17,99, впала разом з AI-акціями. https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up
+• GOOGL — ROE 45%, під тиском разом з big tech. https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html
 
 Моментум
-• BIIB — +39% за 3 міс., новий максимум — https://www.zacks.com/stock/news/3040259/biogen-stock-hits-52-week-high-despite-mixed-lupus-drug-results
-• IDXX — +41% за 3 міс., вищий прогноз — https://finviz.com/news/413386/idexx-raises-its-growth-outlook-a-third-time-as-diagnostics-volumes-outrun-falling-vet-visits-while-covet-trims-the-margin-guide
-• CBOE — +33% за 3 міс., обсяги торгів — https://finviz.com/news/430042/cboe-global-markets-reports-trading-volume-for-november-2026
-• REGN — +33% за 3 міс., сильний Q3 — https://www.marketbeat.com/instant-alerts/price-regeneron-pharmaceuticals-nasdaq-regn-hits-new-1-year-high-heres-why-2026-12-08/
-• DIS — +24% за 3 міс., парки й прогноз — https://www.tikr.com/blog/disney-is-up-16-in-a-month-and-just-hit-a-new-high-is-there-room-to-run
+• BIIB — +39% за 3 місяці, новий максимум. https://www.zacks.com/stock/news/3040259/biogen-stock-hits-52-week-high-despite-mixed-lupus-drug-results
+• IDXX — +41% за 3 місяці, втретє підняла прогноз. https://finviz.com/news/413386/idexx-raises-its-growth-outlook-a-third-time-as-diagnostics-volumes-outrun-falling-vet-visits-while-covet-trims-the-margin-guide
+• CBOE — +33% за 3 місяці, виграє від волатильності. https://finviz.com/news/430042/cboe-global-markets-reports-trading-volume-for-november-2026
+• REGN — +33% за 3 місяці, сильний Q3. https://www.marketbeat.com/instant-alerts/price-regeneron-pharmaceuticals-nasdaq-regn-hits-new-1-year-high-heres-why-2026-12-08/
+• DIS — +24% за 3 місяці, парки і прогноз. https://www.tikr.com/blog/disney-is-up-16-in-a-month-and-just-hit-a-new-high-is-there-room-to-run
 
-Ризики
-• Ставки та інфляція — https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
-• Фінансування AI — https://stockanalysis.com/news/openai-trails-q4-revenue-targets/
-• Micron і Accenture звітують цього тижня — https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
+Ризики тижня
+• Micron звітує в четвер — тест попиту на AI-пам’ять. https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories
+• Accenture звітує 17.12 — сигнал для IT-послуг. https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results
 
 Повна версія: https://maxwellboss.github.io/Horizon-Claude/weekly/market-2026-W51.html

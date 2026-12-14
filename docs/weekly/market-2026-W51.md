@@ -60,10 +60,25 @@ title: "Ринок за тиждень — 2026-W51"
 - **Disney:** перевищення прогнозів і сильні парки ([TIKR](https://www.tikr.com/blog/disney-is-up-16-in-a-month-and-just-hit-a-new-high-is-there-room-to-run)). Ризик: реклама в стримінгу й парки в Азії.
 
 ## 3. Тренди і ризики
-- **Ставки.** Чиновники Фед далі [говорять про інфляцію](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html). Прогноз: волатильність лишиться підвищеною.
-- **Банки.** Банківський індекс KBW [опустився більш ніж на 20% від максимуму](https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html).
-- **AI-фінансування.** [Виручка OpenAI](https://stockanalysis.com/news/openai-trails-q4-revenue-targets/) і [фінансування Nscale](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) під питанням. Аналітик вважає, що [Nvidia варто знизити прогноз](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html); це думка, не факт.
-- **Звіти тижня.** [Micron у четвер](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories) і [Accenture 17.12](https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results).
-- **Нафта.** У п’ятницю вона [різко впала](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html) на надіях на деескалацію на Близькому Сході; цей рух може швидко розвернутися.
+
+- **Гроші виходять з AI-мегакапів у ширший ринок і захисні сектори, і це триває вже кілька місяців.**
+  - *Дані:* з початку року S&P 500 з рівною вагою (RSP) +10,6%, а звичайний S&P 500 (SPY) лише +3,4%, тобто «середня» компанія росте втричі швидше за індекс, який тягнуть гіганти. Nvidia −31,6% з початку року, Alphabet −14,1%, Microsoft −9,0%. За 3 місяці технологічний сектор (XLK) −16,84%, а охорона здоров’я (XLV) +8,53% і споживчі стаплз (XLP) +7,08%. Європа теж обганяє: Stoxx 600 +8,77% з початку року проти +3,22% у S&P 500.
+  - *Чому:* інвестори сумніваються, що вкладення в AI окупляться: [виручка OpenAI нижче плану](https://stockanalysis.com/news/openai-trails-q4-revenue-targets/), [Nscale шукає фінансування](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html), а Nvidia [визнала розслідування трьох відомств](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html).
+  - *Ризик / що зламає тренд:* сильний звіт [Micron у четвер](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories) може повернути гроші в чипи.
+
+- **Страх на ринку тримається весь тиждень, а не один день.**
+  - *Дані:* індекс Fear & Greed щодня знижувався: 30 (08.12) → 29 → 25 → 24 (11.12), це зона «крайнього страху». VIX підскочив з 21,98 до 26,15 у день рішення Фед і закінчив тиждень на 22,91. S&P 500 опустився з 7 257 (08.12) до 7 066 (11.12).
+  - *Чому:* Фед [підняла ставку на чверть пункту](https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html), а її чиновники [далі говорять про інфляцію](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html), тобто ринок чекає нових підвищень.
+  - *Ризик / що зламає тренд:* м’якші дані з інфляції або сигнал Фед про паузу. Крайній страх історично часто буває близько до локального дна, але це не гарантія.
+
+- **Долар міцнішає, а сировина й золото дешевшають.**
+  - *Дані:* індекс долара (DXY) виріс з 104,59 до 105,65, EUR/USD знизився з 1,0885 до 1,0769. Нафта Brent подешевшала з 90,96 до 85,41 долара, золото — з 3 799,9 до 3 713,6 (08.12 → 11.12). Енергетичний сектор (XLE) −6,50% за тиждень і −9,70% за 3 місяці.
+  - *Чому:* вища ставка в США робить долар привабливішим, а нафта [різко впала в п’ятницю](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html) на надіях на деескалацію на Близькому Сході.
+  - *Ризик / що зламає тренд:* новини з Близького Сходу можуть швидко розвернути нафту вгору.
+
+**Ризики тижня:**
+- [Micron звітує в четвер](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories) — головний тест попиту на AI-пам’ять.
+- [Accenture звітує 17.12](https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results) — сигнал для IT-послуг і корпоративних витрат на AI.
+- Банки: індекс KBW [більш ніж на 20% нижче максимуму](https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html), тож наступні новини про якість кредитів важливі для всього ринку.
 
 *Критерії скринінгу:* вартість — не більше 12% над 52-тижневим мінімумом, forward P/E 0–20, EPS > 0, ROE ≥ 10%, борг/капітал ≤ 150%, капіталізація ≥ $10 млрд. Моментум — не нижче 5% від 52-тижневого максимуму, капіталізація ≥ $10 млрд, сортування за 3-місячною дохідністю.

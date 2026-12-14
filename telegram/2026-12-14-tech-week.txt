@@ -1,29 +1,24 @@
-Tech за тиждень — 07.12–13.12.2026
+Tech за тиждень — 07.12–13.12.2026 (оновлена версія)
 
-Моделі дешевшають і сильнішають, а довіра навколо безпеки, доходів лабораторій і чипів тріщить.
+Базовий AI дешевшає і стає відкритим, а гроші, безпека й IT-послуги навколо нього переживають перевірку на міцність.
 
-Релізи
-1/ GPT-6.3 Astra — https://openai.com/index/introducing-gpt-6-3-astra
-2/ Kimi K3.1 Pro порівнянна з Mythos 5 на кібер-тестах AISI — https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+Тренди тижня
+• Базовий AI стає дешевим товаром, а найкращий дорожчає — відкриті моделі вперше обігнали закриті за токенами на OpenRouter, Kimi K3.1 Pro наздогнала Mythos 5 за п’яту частину ціни, а Google подвоїла ціни на кодинг у Gemini. https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656
+• Гроші в AI-інфраструктурі стають вибагливішими — OpenAI нижче плану з виручки, Nscale зупинила дата-центр для Anthropic, у Техасі 286 з 429 заявок без клієнта, а Broadcom росте на кастомних чипах (+245%). https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories
+• AI скоротив час від розкриття вразливості до масової атаки до годин — NemesIIS зламав понад 1 400 організацій за 36 годин, а через Vite крадуть токени Claude Code і Codex. https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704
+• IT-послуги переходять від людино-годин до AI-платформ — HSBC чекає «AI deflation», Luxoft в Україні мінус 30% людей, а Coforge, Globant і SoftServe перебудовуються під AI і партнерства з лабами. https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZFVBc2pVSXlDcDhReVhjcWQwaUtHR1dmR01zdXJsNG0zeG9VemRlTUw4MTRMRkllSmJpZjN1a3ZtcC1FdDdRNzB2R3lJSjQ3YkhSeDhNWkg3bDZEWWwwcUljYklkUUh2Y1Jaam03MDE3c0VNN3VyU01meUJOY0d1eG9MSEo1VUx0XzNMRTJfMDBTU3NoTHZHaWRRNGpsUEdHNEdNTDUxdkluS291eHdPcTZ5Z1AxcUVEV2tnV1E0Ym1Lcm92SVFIa2dqLVhzYllsSk1sVjRQT3BxTHJBWThtMmRfY1VadktKbWdkdHBpTjBISE3SAbwBQVVfeXFMUHZSTE9jTE9CU29COHRrMUl5dlptejNtN3J6VzRYRmJjdlNGQTVickhkNnR2LXRvTU1yMmZSYkFSckx6RmxkZE4weWIyM3NucnVfWUpRTDBhNWhxNnd5QWhyYmxQdEI2bVdkd0EwcVZLUGtjUVhnRnNfcmdqTjBBdHh0cnJVV1pDNkNvd3E0anp2S2V2eExhRmphQkFxX05NREN1RmtsTmJlSVNrSWIyVHk4WlBKVmk5TWVXV2U?oc=5
 
-Агенти та розробка
-7/ OpenRouter: агенти дають 79% трафіку — https://openrouter.ai/state-of-ai/2026
-8/ Google запустила Gemini minis — https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
+Головні новини
+1/ OpenAI випустила GPT-6.3 Astra — контекст 1,05 млн токенів, $8 / $40 за мільйон токенів. https://openai.com/index/introducing-gpt-6-3-astra
+2/ Kimi K3.1 Pro — відкрита модель, у кібертестах AISI на рівні Mythos 5, приблизно вп’ятеро дешевша. https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+11/ Broadcom — продажі AI-чипів +245%, прогноз подвоєння виручки. https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+13/ Nscale призупинила дата-центр для Anthropic — угода на $44,6 млрд під питанням. https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories
+15/ OpenAI не виконала цілі з виручки — за повідомленнями, річна виручка близько $50 млрд, на 20% нижче плану. https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+18/ Через Vite крадуть токени AI-інструментів — оновіть Vite і перевипустіть токени, якщо dev-сервер був відкритий. https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+23/ Український AI-перехоплювач — уперше збив реактивний «Шахед» лобовим ударом. https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
+25/ SoftServe — Preferred Partner в Anthropic, понад 1 000 сертифікованих інженерів. https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/
+29/ DXC Luxoft Україна — команда скоротилася з 4 000 до 2 800 людей. https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
 
-Інфраструктура та гіганти
-12/ Broadcom: AI-чипи +245% — https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
-14/ Nscale зупинила дата-центр для Anthropic — https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
-17/ OpenAI не виконала цілі з виручки (за повідомленнями) — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
-
-Безпека та суспільство
-19/ Слабкості в криптографії — https://openai.com/index/joint-statement-recent-advances-cryptography
-22/ Через Vite крадуть токени AI-інструментів — https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
-
-Роботи
-25/ Український AI-перехоплювач збив реактивний «Шахед» — https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav
-
-IT services
-28/ SoftServe — Preferred Partner в Anthropic — https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/
-29/ DXC Luxoft Україна: з 4 000 до 2 800 людей — https://dou.ua/lenta/interviews/luxoft-olena-hryhorko-interview-2026/
+Що це означає для NIX: ціну на послуги тиснуть і клієнти, що чекають «AI-знижки», і AI-native конкуренти; захищають власні AI-платформи, ціна за результат і партнерства з лабами.
 
 Повна версія: https://maxwellboss.github.io/Horizon-Claude/weekly/tech-2026-W51.html

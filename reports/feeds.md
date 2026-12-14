@@ -1,4 +1,4 @@
-# RSS feed check — 2026-12-14 09:11 UTC
+# RSS feed check — 2026-12-14 09:14 UTC
 
 | Feed | Status | HTTP | Items | Newest item | URL |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | One Useful Thing (Ethan Mollick) | OK | 200 | 20 | 2026-11-30 22:03 | https://www.oneusefulthing.org/feed |
 | Ahead of AI (Sebastian Raschka) | OK | 200 | 20 | 2026-12-12 12:21 | https://magazine.sebastianraschka.com/feed |
 | Medium: LLM | OK | 200 | 10 | 2026-12-14 08:57 | https://medium.com/feed/tag/llm |
-| Medium: AI Agents | OK | 200 | 10 | 2026-12-14 08:55 | https://medium.com/feed/tag/ai-agents |
+| Medium: AI Agents | OK | 200 | 10 | 2026-12-14 09:10 | https://medium.com/feed/tag/ai-agents |
 | dbt Blog | OK | 200 | 25 | 2026-12-14 08:59 | https://www.getdbt.com/blog/rss.xml |
 | Confluent Blog | OK | 200 | 10 | 2026-12-02 14:49 | https://www.confluent.io/rss.xml |
 | Medium: Data Engineering | OK | 200 | 10 | 2026-12-14 09:05 | https://medium.com/feed/tag/data-engineering |
@@ -42,13 +42,10 @@
 | Claude Blog | OK | 200 | 351 | 2026-12-11 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml |
 | OpenAI Developers | OK | 200 | 41 | 2026-12-11 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml |
 | Mistral News | OK | 200 | 100 | 2026-12-03 12:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml |
-| xAI News | OK | 200 | 85 | 2026-09-28 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml |
-| Meta AI Blog | OK | 200 | 88 | 2026-07-27 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml |
 | Cursor Blog | OK | 200 | 30 | 2026-11-13 12:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml |
 | Google News: AI labs, policy and safety | OK | 200 | 100 | 2026-12-14 09:05 | https://news.google.com/rss/search?q=%28DeepSeek+OR+Qwen+OR+Grok+OR+Mistral+OR+Gemini+OR+%22Meta+AI%22+OR+Kimi+OR+GLM+OR+%22Google+DeepMind%22+OR+%22AI+Act%22+OR+%22AI+regulation%22+OR+%22AI+safety%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen |
 | TestingCatalog | OK | 200 | 100 | 2026-12-12 23:41 | https://www.testingcatalog.com/rss/ |
 | a16z news | OK | 200 | 20 | 2026-12-11 15:08 | https://www.a16z.news/feed |
-| GitHub Trending (daily) | OK | 200 | 12 | 2026-12-13 14:04 | https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml |
 | Show HN (100+ points) | OK | 200 | 20 | 2026-12-12 18:35 | https://hnrss.org/show?points=100 |
 | The Robot Report | OK | 200 | 15 | 2026-12-11 22:37 | https://www.therobotreport.com/feed/ |
 | IEEE Spectrum: Robotics | OK | 200 | 30 | 2026-12-08 13:00 | https://spectrum.ieee.org/feeds/topic/robotics.rss |

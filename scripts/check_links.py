@@ -58,7 +58,8 @@ def check_md(path):
         elif re.match(r"^\d+/ ", line):  # numbered weekly items ("12/ ..."), up to a blank line
             block = [line]
             j = i + 1
-            while j < len(lines) and lines[j].strip() and not re.match(r"^(\d+/ |#)", lines[j]):
+            # a numbered item runs until the next numbered item, heading or bold label
+            while j < len(lines) and not re.match(r"^(\d+/ |#|\*\*[^*]+:\*\*)", lines[j]):
                 block.append(lines[j]); j += 1
             if not LINK.search(" ".join(block)):
                 problems.append(f"{path}: numbered item without link: {line.strip()[:80]}")

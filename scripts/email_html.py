@@ -137,7 +137,20 @@ def render(md, day_title=""):
             lis = []
             for it in items:
                 main = inline(it[0])
-                rest = "".join(f'<div style="{S["src"]}">{inline(x.strip("*") if x.startswith("*Джерел") else x)}</div>' for x in it[1:])
+                rest, sub = "", []
+                for x in it[1:]:
+                    if x.startswith("- "):
+                        sub.append(x[2:])
+                    elif x.startswith("*Джерел"):
+                        rest += f'<div style="{S["src"]}">{inline(x.strip("*"))}</div>'
+                    elif sub:
+                        sub[-1] += " " + x
+                    else:
+                        rest += f'<div style="margin-top:4px">{inline(x)}</div>'
+                if sub:
+                    rest += (f'<ul style="margin:6px 0 0;padding:0 0 0 18px">' + "".join(
+                        f'<li style="margin:0 0 6px;font-size:14px;line-height:1.5;color:{C_TEXT}">{inline(x)}</li>'
+                        for x in sub) + "</ul>")
                 lis.append(f'<li style="{S["li"]}">{main}{rest}</li>')
             out.append(f'<ul style="{S["ul"]}">' + "".join(lis) + "</ul>")
             continue

@@ -478,14 +478,14 @@
       {
         "name": "xAI News",
         "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "ai",
         "profile": "tech-news"
       },
       {
         "name": "Meta AI Blog",
         "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "ai",
         "profile": "tech-news"
       },
@@ -528,7 +528,7 @@
       {
         "name": "GitHub Trending (daily)",
         "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "tools",
         "profile": "tech-blog"
       },

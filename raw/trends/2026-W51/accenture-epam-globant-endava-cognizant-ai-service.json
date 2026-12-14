@@ -1,0 +1,162 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "| Buying situation | Firms to compare | What to request in the first proposal |\n| --- | --- | --- |\n\n...\n\n| A build team for a specific product | Slalom, Thoughtworks, EPAM | A working integration with your systems, an evaluation set, and a handoff your engineers can rehearse |\n\n...\n\n### 1. Accenture for a rollout across business units\n\nAccenture offers generative AI services and its AI Refinery platform. It fits a buyer that needs several workstreams coordinated, such as integrating internal kn",
+      "title": "Top 10 Generative AI Consulting Services in the USA for 2027 | What the tech"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "2. Cognizant: Best for large-scale enterprise AI implementation and data modernization.\n3. Accenture: Best for enterprise-wide AI adoption and data transformation.\n4. EPAM Systems: Best for complex software engineering, data platforms, and enterprise AI solutions.\n\n...\n\nThe comparison highlights providers\u2019 areas of specialization and practical delivery fit rather than presenting an independently measured performance ranking.\n\n## Comparison Table: Best AI Services for Data Prep and Custom AI\n\n| P",
+      "title": "7 Best AI Services for Data Prep and Custom AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "The RadarView assesses 29 providers: Accenture, Atos, AWS, Capgemini, Coforge, Cognizant, Deloitte, EXL, Firstsource, Genpact, HCLTech, IBM, Infosys, ITC Infotech, LTM, Mphasis, NTT DATA, Orion Innovation, Palantir Technologies, Persistent Systems,",
+      "title": "Avasant Recognizes Top Service Providers Enabling AI-led Enterprise Transformation through its Applied AI Services 2026 RadarView\u2122 - Avasant"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "### Accenture\n\nAccenture is a global professional services firm whose AI work covers strategy, data foundations, and large-scale delivery. Its AI pages describe services for data readiness, generative AI, AI strategy and value, responsible AI, and workforce readiness, plus AI Refinery, a platform for scaling AI across the enterprise. That breadth matters because most enterprise AI programs stall between a successful pilot and a system that runs every day across functions and countries.\n\nThe firm",
+      "title": "Best AI Consulting Firms 2026: 8 Firms That Deliver Results"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Haven't they been paying attention?  This is not how it's done any more.",
+      "title": "Accenture Terminates Americas CEO over Personal Relationship"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "devto"
+      ],
+      "summary": "An AI engineering partner asks for read-only access to a private repository to scope a project. The...",
+      "title": "5 AI Product Engineering Companies to Evaluate Before Sharing Your Repo"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "### 5. EPAM Systems\n\nEPAM is an engineering firm first and an AI firm second, which in this market is an advantage rather than a gap. In 2026 it became an Anthropic services partner under a chief executive mandated programme, reporting more than 20,000 staff trained on Claude and a practice scaling toward 10,000 certified architects, including 250 specialized forward deployed engineers it calls Black Belts.\n\nThe strength is the last mile. EPAM's own framing, that enterprise AI is won inside the",
+      "title": "Generative AI Development Firms Ranked and Compared 2027"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-14T08:46:42.827217Z",
+  "query": "Accenture EPAM Globant Endava Cognizant AI services",
+  "results": [
+    {
+      "candidate_id": "https://whathetech.net/generative-ai-consulting-services-usa",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3035,
+      "source": "grounding",
+      "summary": "| Buying situation | Firms to compare | What to request in the first proposal |\n| --- | --- | --- |\n\n...\n\n| A build team for a specific product | Slalom, Thoughtworks, EPAM | A working integration with your systems, an evaluation set, and a handoff your engineers can rehearse |\n\n...\n\n### 1. Accenture for a rollout across business units\n\nAccenture offers generative AI services and its AI Refinery platform. It fits a buyer that needs several workstreams coordinated, such as integrating internal kn",
+      "title": "Top 10 Generative AI Consulting Services in the USA for 2027 | What the tech",
+      "url": "https://whathetech.net/generative-ai-consulting-services-usa"
+    },
+    {
+      "candidate_id": "https://distillery.com/blog/best-ai-services-for-data-prep-and-custom-ai",
+      "cluster": 1,
+      "engagement": {},
+      "published_at": "2026-12-08",
+      "relevance_score": 0.2988,
+      "source": "grounding",
+      "summary": "2. Cognizant: Best for large-scale enterprise AI implementation and data modernization.\n3. Accenture: Best for enterprise-wide AI adoption and data transformation.\n4. EPAM Systems: Best for complex software engineering, data platforms, and enterprise AI solutions.\n\n...\n\nThe comparison highlights providers\u2019 areas of specialization and practical delivery fit rather than presenting an independently measured performance ranking.\n\n## Comparison Table: Best AI Services for Data Prep and Custom AI\n\n| P",
+      "title": "7 Best AI Services for Data Prep and Custom AI",
+      "url": "https://distillery.com/blog/best-ai-services-for-data-prep-and-custom-ai/"
+    },
+    {
+      "candidate_id": "https://avasant.com/avasant-recognizes-top-service-providers-enabling-ai-led-enterprise-transformation-through-its-applied-ai-services-2026-radarview",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-09",
+      "relevance_score": 0.2774,
+      "source": "grounding",
+      "summary": "The RadarView assesses 29 providers: Accenture, Atos, AWS, Capgemini, Coforge, Cognizant, Deloitte, EXL, Firstsource, Genpact, HCLTech, IBM, Infosys, ITC Infotech, LTM, Mphasis, NTT DATA, Orion Innovation, Palantir Technologies, Persistent Systems,",
+      "title": "Avasant Recognizes Top Service Providers Enabling AI-led Enterprise Transformation through its Applied AI Services 2026 RadarView\u2122 - Avasant",
+      "url": "https://avasant.com/avasant-recognizes-top-service-providers-enabling-ai-led-enterprise-transformation-through-its-applied-ai-services-2026-radarview/"
+    },
+    {
+      "candidate_id": "https://umberlake.com/guides/ai/best-ai-consulting-firms",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-08",
+      "relevance_score": 0.2566,
+      "source": "grounding",
+      "summary": "### Accenture\n\nAccenture is a global professional services firm whose AI work covers strategy, data foundations, and large-scale delivery. Its AI pages describe services for data readiness, generative AI, AI strategy and value, responsible AI, and workforce readiness, plus AI Refinery, a platform for scaling AI across the enterprise. That breadth matters because most enterprise AI programs stall between a successful pilot and a system that runs every day across functions and countries.\n\nThe firm",
+      "title": "Best AI Consulting Firms 2026: 8 Firms That Deliver Results",
+      "url": "https://umberlake.com/guides/ai/best-ai-consulting-firms/"
+    },
+    {
+      "candidate_id": "https://bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship",
+      "cluster": 4,
+      "engagement": {
+        "comments": 2,
+        "points": 4
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.1863,
+      "source": "hackernews",
+      "summary": "Haven't they been paying attention?  This is not how it's done any more.",
+      "title": "Accenture Terminates Americas CEO over Personal Relationship",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship"
+    },
+    {
+      "candidate_id": "https://dev.to/arjun_07/5-ai-product-engineering-companies-to-evaluate-before-sharing-your-repo-io0",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "reactions": 1
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "An AI engineering partner asks for read-only access to a private repository to scope a project. The...",
+      "title": "5 AI Product Engineering Companies to Evaluate Before Sharing Your Repo",
+      "url": "https://dev.to/arjun_07/5-ai-product-engineering-companies-to-evaluate-before-sharing-your-repo-io0"
+    },
+    {
+      "candidate_id": "https://jamtechtechnologies.com/insights/blog/generative-ai-development-companies",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-12-09",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "### 5. EPAM Systems\n\nEPAM is an engineering firm first and an AI firm second, which in this market is an advantage rather than a gap. In 2026 it became an Anthropic services partner under a chief executive mandated programme, reporting more than 20,000 staff trained on Claude and a practice scaling toward 10,000 certified architects, including 250 specialized forward deployed engineers it calls Black Belts.\n\nThe strength is the last mile. EPAM's own framing, that enterprise AI is won inside the",
+      "title": "Generative AI Development Firms Ranked and Compared 2027",
+      "url": "https://www.jamtechtechnologies.com/insights/blog/generative-ai-development-companies"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "no-results",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "no-results",
+    "github": "rate-limited",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "no-results",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

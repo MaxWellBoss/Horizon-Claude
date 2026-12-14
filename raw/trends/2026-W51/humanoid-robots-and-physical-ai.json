@@ -1,0 +1,705 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data",
+      "title": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "That has changed. A few days ago, Google DeepMind reported that a humanoid robot was able to group parts into kits, a process known as kitting, in an industrial setting with a 96% success rate. It worked from its camera feeds and an instruction in natural language. Nobody programmed it to handle each part individually. The robot reasons about what it\u2019s doing.\n\nThe motors and sensors are still there. What has changed is where decisions are made. Where an engineer once had to write those decisions",
+      "title": "Physical AI: robots that learn to adapt"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology",
+      "title": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever ...",
+      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "ROKAE Robotics and TermiTech have jointly demonstrated an embodied AI system for hazardous chemical sample handling, combining a wheeled humanoid robot with an AI model designed to coordinate decision-making and physical actions. Powered by the ROKAE Helios Series Wheeled Humanoid Robot and TermiTech\u2019s Goal-Conditioned Causal World Model (GCWM1), the solution has successfully completed hazardous chemical sample-handling tests at the PetroChina (Beijing) Digital Intelligence Research Institute. I",
+      "title": "ROKAE and TermiTech Demonstrate Physical AI for Industry"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "I still can't suss out if they realistically/economically matter just yet, given their quality and capability.",
+      "title": "Humanoid robots are coming\u2013sooner than you think"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "A humanoid robot is a battery-powered machine with roughly human proportions. Electric motors with gearboxes or screws turn each joint, sensors and a control loop keep the robot balanced many times a second, and a learned model turns camera images and instructions into joint commands. Walking is widely demonstrated. Useful work is not, because the models that drive hands need far more examples of physical tasks than exist.\n\n...\n\n## The hard constraint: hands need data that does not exist\n\nWalkin",
+      "title": "How humanoids works | Frontier Files"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "###### Abstract\n\nRecent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task. To enable humanoids to manipulate heavy objects, we present MuscleMan, a general constraint-aware framework for",
+      "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## Abstract\n\nHumanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To a",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Humanoid robots are becoming an important part of embodied artificial intelligence, driven by advances in reinforcement learning for locomotion, world models for prediction, and vision-language-action models for general control. However, most of these systems remain static after deployment. A policy is trained offline for a fixed objective and then frozen, even though the tasks, environments, and",
+      "title": "Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The scalability of humanoid robots will depend not only on models and hardware, but also on whether physical experience can accumulate across robots, tasks, organizations, and time. Drawing on the authors' work in developing ISO/WD 26264-1, Humanoid robot datasets -- Part 1: General requirements, within ISO/TC 299/WG 16, this article argues that data standards are becoming foundational infrastruct",
+      "title": "Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Human factors research has long focused on optimizing environments, tools, and systems to account for human performance. Yet, as humanoid robots begin to share our workplaces, homes, and public spaces, the design challenge expands. We must now consider not only factors for humans but also factors for humanoids, since both will coexist and interact within the same environments. Unlike conventional",
+      "title": "Humanoid Factors: Design Principles for AI Humanoids in Human Worlds"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The rapid commercialization of humanoid robots and generative AI agents is outpacing legal frameworks built on a binary distinction between ``tools'' and ``persons.'' Current regulations, including the EU AI Act, classify systems by risk level but lack a foundational ontology for determining \\emph{what kind of entity} an autonomous system is -- and what governance follows from that determination.",
+      "title": "Beyond Tools and Persons: Who Are They? Classifying Robots and AI Agents for Proportional Governance"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Developing humanoid robots capable of leveraging human behavioral data is essential for general-purpose embodiment, yet conventional development remains bottlenecked by a decoupled paradigm that isolates hardware design from whole-body control. This approach leads to suboptimal systems that compromise human-like fluidity and agility. To bridge this gap, we introduce a data-driven morphology-contro",
+      "title": "BRIDGE: An Open-Source Humanoid Platform via Morphology-Control Co-Design for Physical AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Embodied AI systems, particularly humanoid robots deployed in real world scenarios require whole-body control policies that are both task-responsive and physically smooth. However, smoothness is not uniform across the body: lower body must remain sufficiently reactive, while the upper body must be tightly regulated to preserve stability. Existing reinforcement learning approaches typically impose",
+      "title": "Smoothness as a Constraint for Stable Humanoid Locomotion"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Operating rooms (ORs) increasingly contain ambient sensing infrastructure to enable AI-based optimization of workflows and utilization. We pursue an alternative path: using ambient AI to guide robot action and optimize utilization. Deploying humanoids in the OR without ambient AI is severely limited by cumbersome de novo orientation and planning due to partial onboard observations. We posit that t",
+      "title": "ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Occupancy prediction at voxel-level granularity is essential for safe robotic navigation and interaction in complex environments. Existing occupancy datasets, however, are predominantly designed for autonomous driving with vehicle-centric biases -- forward-facing cameras, far-field geometry, and static road priors -- limiting their applicability to embodied humanoid perception. We present Humanoid",
+      "title": "Humanoid-OmniOcc: Stereo-Based Full-View Occupancy Dataset for Embodied AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Pedestrians increasingly encounter robots in urban public spaces without interacting with them, but how robots change the perceived safety of a street remains unclear. We examine how robot presence and type affect perceived safety across urban contexts. We generate 18 images of Seoul streets that vary in time of day, road class, and robot condition (no robot, a delivery robot, or a humanoid). Two",
+      "title": "Robots in the City: Persona-Based Perceptions of Street Safety with Robots across Place, Time, and Function"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "@gbrulte @ZMGreenb @RoadToAutonomy @aseonlabs Insane  People really don\u2019t understand how much progress is being made in physical AI\njason",
+      "title": "@gbrulte @ZMGreenb @RoadToAutonomy @aseonlabs Insane  People really don\u2019t understand how much progress is being made in physical AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "The global Physical AI market is entering a high-growth phase as advances in artificial intelligence, machine learning, computer vision and robotics enable machines to perceive their surroundings, interpret instructions and perform increasingly complex physical tasks. Businesses are adopting intelli",
+      "title": "Physical AI Market to Reach USD 39.63 Billion by 2034 at 20.0% CAGR as Intelligent Robotics and Adaptive Automation Transform Industrial Operations"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Vietnam AI &amp; LLM Daily Briefing (Dec 14, 2026)   A curated briefing covering the Data...",
+      "title": "Vietnam AI & LLM Daily Briefing (Dec 14, 2026)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Seven stories from official sources: SpaceX wins the land-use approval for its $50 billion,...",
+      "title": "AI Daily Digest December 13, 2026: Colossus 3 Gets Its Permit, the GPT-5 Era Ends, and Agents Learn to Fight"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "NVIDIA, Samsung and LG Vie for Leadership in Physical AI",
+      "title": "NVIDIA, Samsung and LG Vie for Leadership in Physical AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "inside a tight circle, which Nadim says everyone hates and Tarun compares to hardware export restrictions and Bernstein v. United States. Plus Justin Drake's cryptographic war mode, Ethereum's leanSPHINCS and its 2 to the 30 signature budget, what Bitcoin does with Satoshi's coins, and whether AI is pushing cryptography toward a singularity.</p> <p>Listen to the episode on <a href=\"https://bit.ly/3w9HQ7J\"><u>Apple Podcasts</u></a>, <a href=\"https://bit.ly/3wiIOyy\"><u>Spotify</u></a>, <a href=\"https://pods.media/the-chopping-block\"><u>Pods</u></a>, <a href=\"https://fountain.fm/\"><u>Fountain</u></a>, <a href=\"https://podcastaddict.com/\"><u>Podcast Addict</u></a>, <a href=\"https://pocketcasts.com/\"><u>Pocket Casts</u></a>, <a href=\"https://music.amazon.com/\"><u>Amazon Music</u></a>, or on your favorite podcast platform.</p> <p><br></p> <p><strong>Show highlights</strong></p> <p>\ud83d\udd39 Anthropic's structured lattice attack was a galactic algorithm. Days later, the NSA advised an immediate transition to post-quantum cryptography.</p> <p>\ud83d\udd39 Asked if RSA-2048 was cracked,",
+      "title": "The Chopping Block: Cryptographer Nadim Kobeissi on the Post-Quantum Panic, the NSA's Clampdown on AI Cryptography Research, and Crypto's Race to Migrate"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "# \ud83d\udcca AI Tech Catchup Weekly Report\n\n- \u30ec\u30dd\u30fc\u30c8\u65e5\u6642: `2026-12-10 19:07 (UTC)`\n- \u8abf\u67fb\u671f\u9593: `2026-12-03 ~ 2026-12-09`\n- \u4f7f\u7528\u30e2\u30c7\u30eb: `claude-opus-5-5`\n- thinking / effort level: `adaptive thinking / low`\n- \u8abf\u67fb\u65b9\u6cd5: `WebSearch, WebFetch, arXiv MCP`\n\n---\n\n### \ud83d\udd25 2026\u5e7412\u670803\u65e5\u304b\u30892026\u5e7412\u670809\u65e5\u307e\u3067\u306e\u904e\u53bb1\u9031\u9593\u306e\u91cd\u8981\u30cb\u30e5\u30fc\u30b9\uff08\u4e0a\u4f4d10\u4ef6\uff09\n\n1. **Anthropic",
+      "title": "\ud83d\udcca AI Tech Catchup Weekly Report - 2026\u5e7412\u6708\u7b2c2\u9031"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Beyond industrial automation  Throughout history, industry has utilised industrial automation in...",
+      "title": "Physical AI Is Not Just Industrial Automation: What Is Actually Changing?"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+      "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Ask ten people who build AI when it will be smarter than humans and you'll get ten dates. Some say...",
+      "title": "Will AI Be Smarter Than Humans by 2027? What the Forecasts Actually Say"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Designing State-Sensitive AI, Part 1 of 5, by LOGIHEART.  AI generated the initial draft and was used...",
+      "title": "Will AI Be a Partner or a Threat? What Doraemon and HAL 9000 Can Teach Us"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "STATERA Library \u00b7 Series 00 \u00b7 Volume 01 \u00b7 Chapter 25 \u00b7 EN Parent Index: PAI-SG Library \u2014 00 Intro AI...",
+      "title": "AI Foundations \u2014 Ch.25: Future Directions [EN]"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Amazon's Frontier AI & Robotics group says its 62-billion-parameter FAR-1 model already runs about 500 production robots and could reach roughly 5,000 machines in 2027, though outside developers cannot access it.",
+      "title": "Amazon FAR-1 Robotics Model Powers 500 Warehouse Robots, With a Tenfold Expansion Planned for 2027"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Most of the work in my company now goes through AI. Emails get drafted by it, code gets written by...",
+      "title": "AI in 2027: 12 Predictions, and How Sure I Am About Each"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Field guide to 7 post-LLM AI architectures moving into production in 2027: Neuro-Symbolic AI, INT8 span encoders, TabPFN, FLUX flow matching, tactile",
+      "title": "7 New AI Approaches Beyond LLMs to Watch in 2027 (And the European Builders Behind Them)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Agentic AI frameworks interpret open-ended task goals and decompose them into multi-step plans. Richer information about embodiment-specific capabilities, physical preconditions, and cross-robot coordination improves grounding, but does not eliminate infeasible, mistimed, or unsafe physical actions. Physical robot crews therefore require an explicit architectural interface between semantic plannin",
+      "title": "Physical Agentic AI: An Architecture for Orchestrating a Robot Crew with LLMs"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-14T08:46:11.618413Z",
+  "query": "humanoid robots and physical AI",
+  "results": [
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEllME5GZHUzVU1wSTJQV2VyR1paRkNNNExMLTJKYnZZM3RRdjFXZTZyZlBqdGJSSE1qTzdjYzNlU2hwdFJ5RTAxUTVDcEVtME1Icml2TDBtOWlMRDVQeU12OHowcEI3a2JYMFZPY19XeTJuV1E?oc=5",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3729,
+      "source": "news_rss",
+      "summary": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data",
+      "title": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEllME5GZHUzVU1wSTJQV2VyR1paRkNNNExMLTJKYnZZM3RRdjFXZTZyZlBqdGJSSE1qTzdjYzNlU2hwdFJ5RTAxUTVDcEVtME1Icml2TDBtOWlMRDVQeU12OHowcEI3a2JYMFZPY19XeTJuV1E?oc=5"
+    },
+    {
+      "candidate_id": "https://telefonicatech.com/en/blog/physical-ai-robots-that-learn",
+      "cluster": 1,
+      "engagement": {},
+      "published_at": "2026-12-08",
+      "relevance_score": 0.3451,
+      "source": "grounding",
+      "summary": "That has changed. A few days ago, Google DeepMind reported that a humanoid robot was able to group parts into kits, a process known as kitting, in an industrial setting with a 96% success rate. It worked from its camera feeds and an instruction in natural language. Nobody programmed it to handle each part individually. The robot reasons about what it\u2019s doing.\n\nThe motors and sensors are still there. What has changed is where decisions are made. Where an engineer once had to write those decisions",
+      "title": "Physical AI: robots that learn to adapt",
+      "url": "https://telefonicatech.com/en/blog/physical-ai-robots-that-learn"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdVk2VDg1Qm44Zk1oV25obWZndVc1bHFnVDRpRjBjZmNmR2g0aGFURHhOQ3M2bE5YbXRyVWZDaUl6RVRyUjdja2cydzRSek5FLWtB?oc=5",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3013,
+      "source": "news_rss",
+      "summary": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology",
+      "title": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdVk2VDg1Qm44Zk1oV25obWZndVc1bHFnVDRpRjBjZmNmR2g0aGFURHhOQ3M2bE5YbXRyVWZDaUl6RVRyUjdja2cydzRSek5FLWtB?oc=5"
+    },
+    {
+      "candidate_id": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-08",
+      "relevance_score": 0.2787,
+      "source": "news_rss",
+      "summary": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever ...",
+      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/"
+    },
+    {
+      "candidate_id": "https://automationinsider.in/rokae-and-termitech-demonstrate-physical-ai-for-industry",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.2782,
+      "source": "grounding",
+      "summary": "ROKAE Robotics and TermiTech have jointly demonstrated an embodied AI system for hazardous chemical sample handling, combining a wheeled humanoid robot with an AI model designed to coordinate decision-making and physical actions. Powered by the ROKAE Helios Series Wheeled Humanoid Robot and TermiTech\u2019s Goal-Conditioned Causal World Model (GCWM1), the solution has successfully completed hazardous chemical sample-handling tests at the PetroChina (Beijing) Digital Intelligence Research Institute. I",
+      "title": "ROKAE and TermiTech Demonstrate Physical AI for Industry",
+      "url": "https://www.automationinsider.in/rokae-and-termitech-demonstrate-physical-ai-for-industry/"
+    },
+    {
+      "candidate_id": "https://economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "cluster": 5,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.2658,
+      "source": "hackernews",
+      "summary": "I still can't suss out if they realistically/economically matter just yet, given their quality and capability.",
+      "title": "Humanoid robots are coming\u2013sooner than you think",
+      "url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think"
+    },
+    {
+      "candidate_id": "https://thefrontierfiles.com/atlas/how/robotics-humanoids",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-12-11",
+      "relevance_score": 0.2072,
+      "source": "grounding",
+      "summary": "A humanoid robot is a battery-powered machine with roughly human proportions. Electric motors with gearboxes or screws turn each joint, sensors and a control loop keep the robot balanced many times a second, and a learned model turns camera images and instructions into joint commands. Walking is widely demonstrated. Useful work is not, because the models that drive hands need far more examples of physical tasks than exist.\n\n...\n\n## The hard constraint: hands need data that does not exist\n\nWalkin",
+      "title": "How humanoids works | Frontier Files",
+      "url": "https://thefrontierfiles.com/atlas/how/robotics-humanoids"
+    },
+    {
+      "candidate_id": "https://arxiv.org/html/2612.10181v1",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.1899,
+      "source": "grounding",
+      "summary": "###### Abstract\n\nRecent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task. To enable humanoids to manipulate heavy objects, we present MuscleMan, a general constraint-aware framework for",
+      "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+      "url": "https://arxiv.org/html/2612.10181v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/html/2612.11498",
+      "cluster": 8,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.173,
+      "source": "grounding",
+      "summary": "## Abstract\n\nHumanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To a",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "url": "https://arxiv.org/html/2612.11498"
+    },
+    {
+      "candidate_id": "https://twitter-jason/2132116229297242214",
+      "cluster": 18,
+      "engagement": {},
+      "published_at": "2026-12-13",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "@gbrulte @ZMGreenb @RoadToAutonomy @aseonlabs Insane  People really don\u2019t understand how much progress is being made in physical AI\njason",
+      "title": "@gbrulte @ZMGreenb @RoadToAutonomy @aseonlabs Insane  People really don\u2019t understand how much progress is being made in physical AI",
+      "url": "https://twitter-jason/2132116229297242214"
+    },
+    {
+      "candidate_id": "https://github.com/harshx1o/intelmarketresearch/issues/138",
+      "cluster": 19,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.0,
+      "source": "github",
+      "summary": "The global Physical AI market is entering a high-growth phase as advances in artificial intelligence, machine learning, computer vision and robotics enable machines to perceive their surroundings, interpret instructions and perform increasingly complex physical tasks. Businesses are adopting intelli",
+      "title": "Physical AI Market to Reach USD 39.63 Billion by 2034 at 20.0% CAGR as Intelligent Robotics and Adaptive Automation Transform Industrial Operations",
+      "url": "https://github.com/harshx1o/intelmarketresearch/issues/138"
+    },
+    {
+      "candidate_id": "https://dev.to/vuhung16au/vietnam-ai-llm-daily-briefing-dec-14-2026-1h76",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Vietnam AI &amp; LLM Daily Briefing (Dec 14, 2026)   A curated briefing covering the Data...",
+      "title": "Vietnam AI & LLM Daily Briefing (Dec 14, 2026)",
+      "url": "https://dev.to/vuhung16au/vietnam-ai-llm-daily-briefing-dec-14-2026-1h76"
+    },
+    {
+      "candidate_id": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-13-2026-colossus-3-gets-its-permit-the-gpt-5-era-ends-and-agents-learn-3hj4",
+      "cluster": 21,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Seven stories from official sources: SpaceX wins the land-use approval for its $50 billion,...",
+      "title": "AI Daily Digest December 13, 2026: Colossus 3 Gets Its Permit, the GPT-5 Era Ends, and Agents Learn to Fight",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-13-2026-colossus-3-gets-its-permit-the-gpt-5-era-ends-and-agents-learn-3hj4"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OTBsVjMwVDFWUWdOQnpNTktVRmh3d2dadUZxREN0MTRjbUNabGJMZl9rY0s1Q21hYzVrTVdsUGJ1UWhrRHpZVHJKelpST2tUUlBlSzFKNDYwQzNSd3M3MHR1RTAwZ1hTNHJoQVFOYkpxcUgy?oc=5",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.0,
+      "source": "news_rss",
+      "summary": "NVIDIA, Samsung and LG Vie for Leadership in Physical AI",
+      "title": "NVIDIA, Samsung and LG Vie for Leadership in Physical AI",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83OTBsVjMwVDFWUWdOQnpNTktVRmh3d2dadUZxREN0MTRjbUNabGJMZl9rY0s1Q21hYzVrTVdsUGJ1UWhrRHpZVHJKelpST2tUUlBlSzFKNDYwQzNSd3M3MHR1RTAwZ1hTNHJoQVFOYkpxcUgy?oc=5"
+    },
+    {
+      "candidate_id": "https://unchainedcrypto.com/the-chopping-block-cryptographer-nadim-kobeissi-on-the-post-quantum-panic-the-nsas-clampdown-on-ai-cryptography-research-and-cryptos-race-to-migrate-eb737156f36511f18cc677da62f0534d",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-12-09",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "inside a tight circle, which Nadim says everyone hates and Tarun compares to hardware export restrictions and Bernstein v. United States. Plus Justin Drake's cryptographic war mode, Ethereum's leanSPHINCS and its 2 to the 30 signature budget, what Bitcoin does with Satoshi's coins, and whether AI is pushing cryptography toward a singularity.</p> <p>Listen to the episode on <a href=\"https://bit.ly/3w9HQ7J\"><u>Apple Podcasts</u></a>, <a href=\"https://bit.ly/3wiIOyy\"><u>Spotify</u></a>, <a href=\"https://pods.media/the-chopping-block\"><u>Pods</u></a>, <a href=\"https://fountain.fm/\"><u>Fountain</u></a>, <a href=\"https://podcastaddict.com/\"><u>Podcast Addict</u></a>, <a href=\"https://pocketcasts.com/\"><u>Pocket Casts</u></a>, <a href=\"https://music.amazon.com/\"><u>Amazon Music</u></a>, or on your favorite podcast platform.</p> <p><br></p> <p><strong>Show highlights</strong></p> <p>\ud83d\udd39 Anthropic's structured lattice attack was a galactic algorithm. Days later, the NSA advised an immediate transition to post-quantum cryptography.</p> <p>\ud83d\udd39 Asked if RSA-2048 was cracked,",
+      "title": "The Chopping Block: Cryptographer Nadim Kobeissi on the Post-Quantum Panic, the NSA's Clampdown on AI Cryptography Research, and Crypto's Race to Migrate",
+      "url": "https://unchainedcrypto.com/the-chopping-block-cryptographer-nadim-kobeissi-on-the-post-quantum-panic-the-nsas-clampdown-on-ai-cryptography-research-and-cryptos-race-to-migrate-eb737156f36511f18cc677da62f0534d"
+    },
+    {
+      "candidate_id": "https://github.com/Yagami360/ai-product-dev-tips/issues/77",
+      "cluster": 24,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.0,
+      "source": "github",
+      "summary": "# \ud83d\udcca AI Tech Catchup Weekly Report\n\n- \u30ec\u30dd\u30fc\u30c8\u65e5\u6642: `2026-12-10 19:07 (UTC)`\n- \u8abf\u67fb\u671f\u9593: `2026-12-03 ~ 2026-12-09`\n- \u4f7f\u7528\u30e2\u30c7\u30eb: `claude-opus-5-5`\n- thinking / effort level: `adaptive thinking / low`\n- \u8abf\u67fb\u65b9\u6cd5: `WebSearch, WebFetch, arXiv MCP`\n\n---\n\n### \ud83d\udd25 2026\u5e7412\u670803\u65e5\u304b\u30892026\u5e7412\u670809\u65e5\u307e\u3067\u306e\u904e\u53bb1\u9031\u9593\u306e\u91cd\u8981\u30cb\u30e5\u30fc\u30b9\uff08\u4e0a\u4f4d10\u4ef6\uff09\n\n1. **Anthropic",
+      "title": "\ud83d\udcca AI Tech Catchup Weekly Report - 2026\u5e7412\u6708\u7b2c2\u9031",
+      "url": "https://github.com/Yagami360/ai-product-dev-tips/issues/77"
+    },
+    {
+      "candidate_id": "https://dev.to/ans_lakkal_f4983a720913f7/physical-ai-is-not-just-industrial-automation-what-is-actually-changing-3lj8",
+      "cluster": 25,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-09",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Beyond industrial automation  Throughout history, industry has utilised industrial automation in...",
+      "title": "Physical AI Is Not Just Industrial Automation: What Is Actually Changing?",
+      "url": "https://dev.to/ans_lakkal_f4983a720913f7/physical-ai-is-not-just-industrial-automation-what-is-actually-changing-3lj8"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnRYa3ZsX0hrMWwyVFE5cW9hWGp0VnhOelNheDRjVkpoZEhVSUJFQm9xM0d2dHJsQjVCUmp0UjZfeGNkQVhRN21PQ3hueDhhdHRVQXM2NWVpb2JJQmhTNHlyTk5PMVMxVVZRN0RWakIzUHFIdFY1bUJMX3IyTnBCSg?oc=5",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.0,
+      "source": "news_rss",
+      "summary": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+      "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnRYa3ZsX0hrMWwyVFE5cW9hWGp0VnhOelNheDRjVkpoZEhVSUJFQm9xM0d2dHJsQjVCUmp0UjZfeGNkQVhRN21PQ3hueDhhdHRVQXM2NWVpb2JJQmhTNHlyTk5PMVMxVVZRN0RWakIzUHFIdFY1bUJMX3IyTnBCSg?oc=5"
+    },
+    {
+      "candidate_id": "https://dev.to/saurabh_bhayana/will-ai-be-smarter-than-humans-by-2027-what-the-forecasts-actually-say-5b5k",
+      "cluster": 27,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Ask ten people who build AI when it will be smarter than humans and you'll get ten dates. Some say...",
+      "title": "Will AI Be Smarter Than Humans by 2027? What the Forecasts Actually Say",
+      "url": "https://dev.to/saurabh_bhayana/will-ai-be-smarter-than-humans-by-2027-what-the-forecasts-actually-say-5b5k"
+    },
+    {
+      "candidate_id": "https://dev.to/logiheart/doraemon-hal-9000-and-the-difference-between-advice-and-authority-iga",
+      "cluster": 28,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Designing State-Sensitive AI, Part 1 of 5, by LOGIHEART.  AI generated the initial draft and was used...",
+      "title": "Will AI Be a Partner or a Threat? What Doraemon and HAL 9000 Can Teach Us",
+      "url": "https://dev.to/logiheart/doraemon-hal-9000-and-the-difference-between-advice-and-authority-iga"
+    },
+    {
+      "candidate_id": "https://dev.to/richard_minsoogo/ai-foundations-ch25-future-directions-en-3k93",
+      "cluster": 29,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "STATERA Library \u00b7 Series 00 \u00b7 Volume 01 \u00b7 Chapter 25 \u00b7 EN Parent Index: PAI-SG Library \u2014 00 Intro AI...",
+      "title": "AI Foundations \u2014 Ch.25: Future Directions [EN]",
+      "url": "https://dev.to/richard_minsoogo/ai-foundations-ch25-future-directions-en-3k93"
+    },
+    {
+      "candidate_id": "https://dev.to/yanming_liu_e0e17dd6bf1be/amazon-far-1-robotics-model-powers-500-warehouse-robots-with-a-tenfold-expansion-planned-for-2027-3ogf",
+      "cluster": 30,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Amazon's Frontier AI & Robotics group says its 62-billion-parameter FAR-1 model already runs about 500 production robots and could reach roughly 5,000 machines in 2027, though outside developers cannot access it.",
+      "title": "Amazon FAR-1 Robotics Model Powers 500 Warehouse Robots, With a Tenfold Expansion Planned for 2027",
+      "url": "https://dev.to/yanming_liu_e0e17dd6bf1be/amazon-far-1-robotics-model-powers-500-warehouse-robots-with-a-tenfold-expansion-planned-for-2027-3ogf"
+    },
+    {
+      "candidate_id": "https://dev.to/saurabh_bhayana/ai-in-2027-12-predictions-and-how-sure-i-am-about-each-2la9",
+      "cluster": 31,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-08",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Most of the work in my company now goes through AI. Emails get drafted by it, code gets written by...",
+      "title": "AI in 2027: 12 Predictions, and How Sure I Am About Each",
+      "url": "https://dev.to/saurabh_bhayana/ai-in-2027-12-predictions-and-how-sure-i-am-about-each-2la9"
+    },
+    {
+      "candidate_id": "https://dev.to/kallileiser/7-new-ai-approaches-beyond-llms-to-watch-in-2027-and-the-european-builders-behind-them-9g9",
+      "cluster": 32,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Field guide to 7 post-LLM AI architectures moving into production in 2027: Neuro-Symbolic AI, INT8 span encoders, TabPFN, FLUX flow matching, tactile",
+      "title": "7 New AI Approaches Beyond LLMs to Watch in 2027 (And the European Builders Behind Them)",
+      "url": "https://dev.to/kallileiser/7-new-ai-approaches-beyond-llms-to-watch-in-2027-and-the-european-builders-behind-them-9g9"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.13236v1",
+      "cluster": 9,
+      "engagement": {},
+      "published_at": "2026-09-02",
+      "relevance_score": 0.1295,
+      "source": "arxiv",
+      "summary": "Humanoid robots are becoming an important part of embodied artificial intelligence, driven by advances in reinforcement learning for locomotion, world models for prediction, and vision-language-action models for general control. However, most of these systems remain static after deployment. A policy is trained offline for a fixed objective and then frozen, even though the tasks, environments, and",
+      "title": "Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement",
+      "url": "https://arxiv.org/abs/2609.13236v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2606.19769v1",
+      "cluster": 10,
+      "engagement": {},
+      "published_at": "2026-06-18",
+      "relevance_score": 0.1222,
+      "source": "arxiv",
+      "summary": "The scalability of humanoid robots will depend not only on models and hardware, but also on whether physical experience can accumulate across robots, tasks, organizations, and time. Drawing on the authors' work in developing ISO/WD 26264-1, Humanoid robot datasets -- Part 1: General requirements, within ISO/TC 299/WG 16, this article argues that data standards are becoming foundational infrastruct",
+      "title": "Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI",
+      "url": "https://arxiv.org/abs/2606.19769v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2602.10069v2",
+      "cluster": 11,
+      "engagement": {},
+      "published_at": "2026-02-10",
+      "relevance_score": 0.1221,
+      "source": "arxiv",
+      "summary": "Human factors research has long focused on optimizing environments, tools, and systems to account for human performance. Yet, as humanoid robots begin to share our workplaces, homes, and public spaces, the design challenge expands. We must now consider not only factors for humans but also factors for humanoids, since both will coexist and interact within the same environments. Unlike conventional",
+      "title": "Humanoid Factors: Design Principles for AI Humanoids in Human Worlds",
+      "url": "https://arxiv.org/abs/2602.10069v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2604.05568v1",
+      "cluster": 12,
+      "engagement": {},
+      "published_at": "2026-04-07",
+      "relevance_score": 0.1221,
+      "source": "arxiv",
+      "summary": "The rapid commercialization of humanoid robots and generative AI agents is outpacing legal frameworks built on a binary distinction between ``tools'' and ``persons.'' Current regulations, including the EU AI Act, classify systems by risk level but lack a foundational ontology for determining \\emph{what kind of entity} an autonomous system is -- and what governance follows from that determination.",
+      "title": "Beyond Tools and Persons: Who Are They? Classifying Robots and AI Agents for Proportional Governance",
+      "url": "https://arxiv.org/abs/2604.05568v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.03497v1",
+      "cluster": 13,
+      "engagement": {},
+      "published_at": "2026-09-03",
+      "relevance_score": 0.1221,
+      "source": "arxiv",
+      "summary": "Developing humanoid robots capable of leveraging human behavioral data is essential for general-purpose embodiment, yet conventional development remains bottlenecked by a decoupled paradigm that isolates hardware design from whole-body control. This approach leads to suboptimal systems that compromise human-like fluidity and agility. To bridge this gap, we introduce a data-driven morphology-contro",
+      "title": "BRIDGE: An Open-Source Humanoid Platform via Morphology-Control Co-Design for Physical AI",
+      "url": "https://arxiv.org/abs/2609.03497v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.24552v1",
+      "cluster": 14,
+      "engagement": {},
+      "published_at": "2026-09-21",
+      "relevance_score": 0.1221,
+      "source": "arxiv",
+      "summary": "Embodied AI systems, particularly humanoid robots deployed in real world scenarios require whole-body control policies that are both task-responsive and physically smooth. However, smoothness is not uniform across the body: lower body must remain sufficiently reactive, while the upper body must be tightly regulated to preserve stability. Existing reinforcement learning approaches typically impose",
+      "title": "Smoothness as a Constraint for Stable Humanoid Locomotion",
+      "url": "https://arxiv.org/abs/2609.24552v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2611.04255v1",
+      "cluster": 15,
+      "engagement": {},
+      "published_at": "2026-11-03",
+      "relevance_score": 0.1088,
+      "source": "arxiv",
+      "summary": "Operating rooms (ORs) increasingly contain ambient sensing infrastructure to enable AI-based optimization of workflows and utilization. We pursue an alternative path: using ambient AI to guide robot action and optimize utilization. Deploying humanoids in the OR without ambient AI is severely limited by cumbersome de novo orientation and planning due to partial onboard observations. We posit that t",
+      "title": "ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms",
+      "url": "https://arxiv.org/abs/2611.04255v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2606.22971v1",
+      "cluster": 16,
+      "engagement": {},
+      "published_at": "2026-06-22",
+      "relevance_score": 0.1088,
+      "source": "arxiv",
+      "summary": "Occupancy prediction at voxel-level granularity is essential for safe robotic navigation and interaction in complex environments. Existing occupancy datasets, however, are predominantly designed for autonomous driving with vehicle-centric biases -- forward-facing cameras, far-field geometry, and static road priors -- limiting their applicability to embodied humanoid perception. We present Humanoid",
+      "title": "Humanoid-OmniOcc: Stereo-Based Full-View Occupancy Dataset for Embodied AI",
+      "url": "https://arxiv.org/abs/2606.22971v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2611.05954v2",
+      "cluster": 17,
+      "engagement": {},
+      "published_at": "2026-11-04",
+      "relevance_score": 0.0838,
+      "source": "arxiv",
+      "summary": "Pedestrians increasingly encounter robots in urban public spaces without interacting with them, but how robots change the perceived safety of a street remains unclear. We examine how robot presence and type affect perceived safety across urban contexts. We generate 18 images of Seoul streets that vary in time of day, road class, and robot condition (no robot, a delivery robot, or a humanoid). Two",
+      "title": "Robots in the City: Persona-Based Perceptions of Street Safety with Robots across Place, Time, and Function",
+      "url": "https://arxiv.org/abs/2611.05954v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.22657v1",
+      "cluster": 33,
+      "engagement": {},
+      "published_at": "2026-08-23",
+      "relevance_score": 0.0,
+      "source": "arxiv",
+      "summary": "Agentic AI frameworks interpret open-ended task goals and decompose them into multi-step plans. Richer information about embodiment-specific capabilities, physical preconditions, and cross-robot coordination improves grounding, but does not eliminate infeasible, mistimed, or unsafe physical actions. Physical robot crews therefore require an explicit architectural interface between semantic plannin",
+      "title": "Physical Agentic AI: An Architecture for Orchestrating a Robot Crew with LLMs",
+      "url": "https://arxiv.org/abs/2608.22657v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

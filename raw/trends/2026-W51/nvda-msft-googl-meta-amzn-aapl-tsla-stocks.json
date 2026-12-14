@@ -1,0 +1,185 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Codex Cloud \ub300\ud589 \uc870\ub9bd \u2014 `data/debate_reports.json` \uac31\uc2e0 (2026-12-09)\n\n\uc6d0\uaca9 \uae30\uc874 \ub9ac\ud3ec\ud2b8\ub97c \ubcf4\uc874\ud55c \ubcd1\ud569 \uacb0\uacfc \u2014 \ud30c\uc77c \uc804\uccb4 73\uac74.\n\n| report_id | ticker | status | news_state | skills_kept | late |\n| --- | --- | --- | --- | --- | --- |\n| 2026-11-20-GOOGL-debate-01 | GOOGL | complete | insufficient_evidence | 6 | False |\n| 2026-11-2",
+      "title": "debate: NVDA, GOOGL, MSFT @ 2026-12-09"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "devto"
+      ],
+      "summary": "AAPL, NVDA, TSLA and 44 more stock tokens are on the XRP Ledger. List them, check who issues them and see where the supply sits, with curl and no API key.",
+      "title": "Tokenized stocks on the XRP Ledger: list all 47 with curl (no API key)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Yorkville Ives senior managing director Dan Ives said the AI trade is caught in a \"Category 5 hurricane,\" with a combination of Nvidia (NVDA)-related controversy, tighter financing conditions, export ...",
+      "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "# NVDA \u2014 NVIDIA CORP\n\nNVIDIA CORP (NVDA) closed at $127.53, up +$1.96 (+1.56%) on Fri, Dec 11.\n\n## Trading Session\n\n- Open: $125.35\n- High: $128.92\n- Low: $123.88\n- Close: $127.53\n- Volume: 270.00M\n\n## Previous Close\n\n- Close: $125.57",
+      "title": "NVIDIA CORP (NVDA) | Closed at $127.53 (+1.56%) | Dec 11, 2026"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor",
+      "title": "Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-14T08:46:50.957717Z",
+  "query": "NVDA MSFT GOOGL META AMZN AAPL TSLA stocks",
+  "results": [
+    {
+      "candidate_id": "https://github.com/top03071188-debug/us-stock-advisor/pull/21",
+      "cluster": 0,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.2861,
+      "source": "github",
+      "summary": "Codex Cloud \ub300\ud589 \uc870\ub9bd \u2014 `data/debate_reports.json` \uac31\uc2e0 (2026-12-09)\n\n\uc6d0\uaca9 \uae30\uc874 \ub9ac\ud3ec\ud2b8\ub97c \ubcf4\uc874\ud55c \ubcd1\ud569 \uacb0\uacfc \u2014 \ud30c\uc77c \uc804\uccb4 73\uac74.\n\n| report_id | ticker | status | news_state | skills_kept | late |\n| --- | --- | --- | --- | --- | --- |\n| 2026-11-20-GOOGL-debate-01 | GOOGL | complete | insufficient_evidence | 6 | False |\n| 2026-11-2",
+      "title": "debate: NVDA, GOOGL, MSFT @ 2026-12-09",
+      "url": "https://github.com/top03071188-debug/us-stock-advisor/pull/21"
+    },
+    {
+      "candidate_id": "https://dev.to/xrplto/tokenized-stocks-on-the-xrp-ledger-list-all-47-with-curl-no-api-key-17mi",
+      "cluster": 1,
+      "engagement": {
+        "comments": 0,
+        "reactions": 2
+      },
+      "published_at": "2026-12-08",
+      "relevance_score": 0.2757,
+      "source": "devto",
+      "summary": "AAPL, NVDA, TSLA and 44 more stock tokens are on the XRP Ledger. List them, check who issues them and see where the supply sits, with curl and no API key.",
+      "title": "Tokenized stocks on the XRP Ledger: list all 47 with curl (no API key)",
+      "url": "https://dev.to/xrplto/tokenized-stocks-on-the-xrp-ledger-list-all-47-with-curl-no-api-key-17mi"
+    },
+    {
+      "candidate_id": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-bears-will-rule-in-nvidia-led-category-5-hurricane-of-ai-trade-flags-msft-amzn-meta-googl-stock-as-winners/cN58av9R9yk",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-11",
+      "relevance_score": 0.271,
+      "source": "news_rss",
+      "summary": "Yorkville Ives senior managing director Dan Ives said the AI trade is caught in a \"Category 5 hurricane,\" with a combination of Nvidia (NVDA)-related controversy, tighter financing conditions, export ...",
+      "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-bears-will-rule-in-nvidia-led-category-5-hurricane-of-ai-trade-flags-msft-amzn-meta-googl-stock-as-winners/cN58av9R9yk"
+    },
+    {
+      "candidate_id": "https://exa.ai/library/markets/stocks/NVDA",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.1909,
+      "source": "grounding",
+      "summary": "# NVDA \u2014 NVIDIA CORP\n\nNVIDIA CORP (NVDA) closed at $127.53, up +$1.96 (+1.56%) on Fri, Dec 11.\n\n## Trading Session\n\n- Open: $125.35\n- High: $128.92\n- Low: $123.88\n- Close: $127.53\n- Volume: 270.00M\n\n## Previous Close\n\n- Close: $125.57",
+      "title": "NVIDIA CORP (NVDA) | Closed at $127.53 (+1.56%) | Dec 11, 2026",
+      "url": "https://exa.ai/library/markets/stocks/NVDA"
+    },
+    {
+      "candidate_id": "https://twitter.com/tenet_research/status/2130385383204794651",
+      "cluster": 4,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-08",
+      "relevance_score": 0.1873,
+      "source": "hackernews",
+      "summary": "Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor",
+      "title": "Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor",
+      "url": "https://twitter.com/tenet_research/status/2130385383204794651"
+    },
+    {
+      "candidate_id": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
+      "cluster": 5,
+      "engagement": {},
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0,
+      "source": "news_rss",
+      "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.08825v1",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-08-09",
+      "relevance_score": 0.0084,
+      "source": "arxiv",
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction",
+      "url": "https://arxiv.org/abs/2608.08825v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.19526v1",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-08-20",
+      "relevance_score": 0.0025,
+      "source": "arxiv",
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)",
+      "url": "https://arxiv.org/abs/2608.19526v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "no-results",
+    "dripstack": "no-results",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "stocktwits": "error",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

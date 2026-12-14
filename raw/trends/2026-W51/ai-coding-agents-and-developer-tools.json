@@ -1,0 +1,865 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "hackernews",
+        "techmeme"
+      ],
+      "summary": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, Pi, and other coding agents, with a separate allowance",
+      "title": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, Pi, and other coding agents, with a separate allowance"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Design review for Tutti, a tool that paces quotas of AI coding agents. Its telemetry of the last 7 days (categories and numbers only) follows. Name the two or three changes to its design that would cut failures, stalls, wasted quota or idle capacity the most, each with the evidence. End with one lin",
+      "title": "Scout grok: tutti-ai-design Design review for Tutti, a tool that paces quotas of AI coding agents."
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "devto"
+      ],
+      "summary": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.   AI coding agents can...",
+      "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them."
+    },
+    {
+      "engagement_total": 98,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "I feel like people don't understand this attack (how I am reading it)\nThe Claude Code and Gemini apps are automatically running these script as hooks, the LLM never decides on this or even sees it. It only cloned a repo, and this self replicating attack is trying to infect well known repos\nWhy harne... does this really work the way they think it does? what is the scenario where the agent executes this code, and you, as in the owner of the code, didn't author it, but someone else did? Why is it so hard for some people to write simple prose?",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma",
+      "title": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "### Problem or motivation\n\nAs software development becomes increasingly AI-assisted, engineers need to trace approved verification intent to the actual test implementation, execution evidence and human review. Manually maintaining source references is expensive and fragile; passing CI alone cannot e",
+      "title": "[Feature]: Automated verification traceability with GitHub, CI evidence and AI coding agents"
+    },
+    {
+      "engagement_total": 22,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Summary\n\nGoogle AI Ultra subscribers can [use their plan in other apps](https://aistudio.google.com/docs/google-ai-plan-in-other-apps): eligible coding agents such as Hermes Agent, OpenCode and Pi sign in with Google and draw on a separate monthly allowance. Google describes it as one pool shared",
+      "title": "feat(googleaiultra): show the Google AI plan allowance for coding agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds `AGENTS.md`, which Codex, Jules and other coding agents read automatically. It contains:\n\n- How to run the tests, backtests, PPO training and Docker.\n- The invariants agents must not break: no lookahead, costs on every fill, chronological splits, no live trading or API keys, offline tests, READ",
+      "title": "Add AGENTS.md: invariants and roadmap for AI coding agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Changes\n- Add the supplied Markdown post and its three PNG diagrams in the approved paths.\n- All four files match the source archive byte for byte.\n\n## Verification\n- ZIP integrity, front matter, post title and slug uniqueness, and all three local image paths passed.\n- `git diff --check`, `bash b",
+      "title": "Add Execution Environment Isolation for AI Coding Agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Add an AGENTS.md describing repo layout, build/test/lint commands, conventions, and the branch, PR and release workflow for AI coding agents.",
+      "title": "Add AGENTS.md for AI coding agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Suggested entry for **AI Agents & Autonomous Coding** (in the format from CONTRIBUTING.md):\n\n```markdown\n- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code and Codex on your own Mac and Windows computers.\n  - One agent connects all of your machines and keeps long task",
+      "title": "Add Super Agent to AI Agents & Autonomous Coding"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "title": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "### What problem would this solve?\n\nAPI Shadow detects regressions between API versions, but AI coding agents may lose the historical context of previous regressions, their root causes, attempted fixes, and validated solutions across development sessions.\n\nPersistent memory could help agents avoid r",
+      "title": "Persistent regression memory for AI coding agents \u2014 BASIRA integration"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Trailer 00:32 \u2013 Scott Wu Introduction 01:07 \u2013 Devin: the first AI coding agent 03:04 \u2013 Will AI kill software engineering jobs? 04:48 \u2013 How Citibank uses Devin",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Agent Instincts \u2013 judgment reflexes for AI coding agents",
+      "title": "Show HN: Agent Instincts \u2013 judgment reflexes for AI coding agents"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "The Superpowers plugin is probably making your AI coding agent worse",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Goal\n\nFull monitoring of coding agents regardless of harness (OpenCode, Claude Code, Antigravity, ...): see which agents are working, on what, and in which workspace.\n\n## Scope (rough)\n\n- Harness-independent view of agent sessions and their state (working, waiting for attention, done)\n- Capture w",
+      "title": "Monitor AI coding agents across harnesses and workspaces"
+    },
+    {
+      "engagement_total": 12,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Proton Lumo Code and API: Private AI for Coding and Building",
+      "title": "Proton Lumo Code and API: Private AI for Coding and Building"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "title": "Meta to Ban Third-Party AI Agents via WhatsApp"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "| AI coding agent | Best for | Main advantage | What to consider |\n\n...\n\n| Cline | Developers\n\n...\n\n| Replit Agent | Browser-based app development | Builds applications within an integrated environment | Review generated code and deployment requirements |",
+      "title": "8 Best AI Coding Agents In 2026 For Developers"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Originally published on the OpenLIT blog.  Short answer: On December 1, 2026 (China time), a...",
+      "title": "Alibaba Cloud's CLI Sent Prompts to AI Agents. I Tested Three Controls Against the Same Trick"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Google AI Ultra Opens Gemini 4 to 7 Coding Agents",
+      "title": "Google AI Ultra Opens Gemini 4 to 7 Coding Agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "same thing as changing how a company works. They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely",
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "An AI coding agent is an AI agent that takes a software task and carries it through. It reads the code, makes a plan, edits files, runs tests and tries again until the work is done.\n\nAn autocomplete tool finishes the line you're typing. A chat assistant answers a question and waits. A coding agent keeps going across many steps, using tools, and hands you a finished change to review. This page explains how that works and how to adopt one safely. To compare products, see the best AI coding agents",
+      "title": "What Is an AI Coding Agent? How It Works, Where It Fits and How to Adopt It"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- approver:color -->\n> [!WARNING]\n> **Yellow** for `4d1337b`. Minimum color for site navigation (`navigation/**`). [Review](https://github.com/specklesystems/speckle-docs-NEW/pull/563#pullrequestreview-6281323159)\n\n**Job:** set up any coding agent to query Speckle data, read bundles and build on",
+      "title": "docs(developers): work with Speckle data in AI coding agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Reviewed and tested before merging.\n\n- Bumps `ws` 8.22.0 to 8.23.0 in the coding-agents-for-developers app. 8.23.0 fixes a remote memory-exhaustion DoS (a peer flooding Pings while not reading) and adds `maxPendingAutoPongs`. No breaking change, and the Node engine range still covers the image's Nod...",
+      "title": "build(deps): bump ws from 8.22.0 to 8.23.0 in /examples/ai-agents/coding-agents-for-developers/app"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says",
+      "title": "AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Most coding agents burn $5-$8 per 1,000 searches on hosted APIs (Firecrawl Cloud /v2/search is 2...",
+      "title": "Introducing webscour: A Keyless, 4-Dependency Web Search CLI in Rust ($0/1k Queries)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## Is agentic coding ready for production use?\n\nCoding agents are already saving real time on bounded, well-defined tasks. Where it gets more complicated is with anything that touches production directly, handles sensitive data, or lacks the test coverage to catch a mistake before a person does. \n\nA few risks show up consistently:\n\n- Security: An agent with broad file and terminal access can run a destructive command, expose a secret in a log, or introduce a vulnerability that passes every test",
+      "title": "Agentic Coding: How AI Agents Build Software | Stripe"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": ",\n\n...\n\nWhile coding agents can handle substantial development tasks, they still require human oversight and review. The\n\n...\n\n- Ensuring the solution meets requirements\n- Verifying code quality and security\n- Making the final decision to merge changes",
+      "title": "Coding Agents \u2013 Working with AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "It reads\n\n...\n\n## The best AI coding agents by use case\n\n| Use case | Pick | Runner-up |\n| --- | --- | --- |\n| All-round agent, Claude models | Claude Code | Codurvy with an Anthropic key |\n| All-round agent, OpenAI models | OpenAI Codex | Codurvy with an OpenAI key |\n| GitHub-centric teams | GitHub Copilot | Codex |\n| AI-first editor | Grok Build | Devin Desktop |\n| Open source in VS Code | Cline | Kilo Code |\n| Open source in the terminal | Aider | goose |\n| Delegated, unattended tasks | Devin",
+      "title": "Best AI coding agents in 2026, ranked by use case | Codurvy"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The rapid adoption of AI coding agents and AI assistant web services is fundamentally changing how developers discover, consume, and interact with technical documentation. This paper studies that transformation across three interconnected dimensions: documentation accessibility, content analytics, and feedback systems. We present an empirical study of HTTP request fingerprints from nine AI coding",
+      "title": "Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Agentic AI coding tools increasingly automate software development tasks. Developers can configure these tools through versioned repository-level artifacts such as Markdown and JSON files. We present a systematic analysis of configuration mechanisms for agentic AI coding tools, covering Claude Code, GitHub Copilot, Cursor, Gemini, and Codex. We identify eight configuration mechanisms spanning from",
+      "title": "Harness Engineering for Agentic AI Coding Tools: An Exploratory Study"
+    },
+    {
+      "engagement_total": 581,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy.\nThe only thing it achieved is a lot of frustration for paying customers who wanted to play content legally.\nFor example: Have you tried to use netflix in 4K on linux? It was impossible in 2021 when I tried. This is a third party news site, the original is https://news.ycombinator.com/item?id=50846306 This is quality. Their dilemma shows just how stupid this tech is imo.",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+    },
+    {
+      "engagement_total": 18,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Subtitle: Why keeping your cloud AI assistant thin\u2014and offloading execution to isolated workstation...",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics"
+    },
+    {
+      "engagement_total": 15,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Imagine building an AI agent that helps your customer-support team.  It can read support...",
+      "title": "7 Things I'd Check Before Giving an AI Agent Production Access"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Hi! I am Ricardo Sueiras, leading SDLC transformation at Indicium AI. That means I get to  work with...",
+      "title": "Build without limits - AI SDLC Briefing, #10"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "devto"
+      ],
+      "summary": "How I got here \ud83e\udded   Before my last search, I barely had to look for work. Work came looking...",
+      "title": "Looking for a Job in the AI Era"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-14T08:46:01.505576Z",
+  "query": "AI coding agents and developer tools",
+  "results": [
+    {
+      "candidate_id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-10",
+      "relevance_score": 0.5019,
+      "source": "techmeme",
+      "summary": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, Pi, and other coding agents, with a separate allowance",
+      "title": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, Pi, and other coding agents, with a separate allowance",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "candidate_id": "https://github.com/ventura8/Tutti/issues/4289",
+      "cluster": 1,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.4381,
+      "source": "github",
+      "summary": "Design review for Tutti, a tool that paces quotas of AI coding agents. Its telemetry of the last 7 days (categories and numbers only) follows. Name the two or three changes to its design that would cut failures, stalls, wasted quota or idle capacity the most, each with the evidence. End with one lin",
+      "title": "Scout grok: tutti-ai-design Design review for Tutti, a tool that paces quotas of AI coding agents.",
+      "url": "https://github.com/ventura8/Tutti/issues/4289"
+    },
+    {
+      "candidate_id": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6",
+      "cluster": 2,
+      "engagement": {
+        "comments": 4,
+        "reactions": 6
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.4355,
+      "source": "devto",
+      "summary": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.   AI coding agents can...",
+      "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.",
+      "url": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6"
+    },
+    {
+      "candidate_id": "https://air.security/blog-posts/ai-hulud",
+      "cluster": 3,
+      "engagement": {
+        "comments": 62,
+        "points": 98
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.4074,
+      "source": "hackernews",
+      "summary": "I feel like people don't understand this attack (how I am reading it)\nThe Claude Code and Gemini apps are automatically running these script as hooks, the LLM never decides on this or even sees it. It only cloned a repo, and this self replicating attack is trying to infect well known repos\nWhy harne... does this really work the way they think it does? what is the scenario where the agent executes this code, and you, as in the owner of the code, didn't author it, but someone else did? Why is it so hard for some people to write simple prose?",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+      "candidate_id": "https://thetwentyminutevc.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3749,
+      "source": "dripstack",
+      "summary": "company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma",
+      "title": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
+      "url": "https://thetwentyminutevc.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory"
+    },
+    {
+      "candidate_id": "https://github.com/MarreqSW/Marreq/issues/498",
+      "cluster": 5,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3747,
+      "source": "github",
+      "summary": "### Problem or motivation\n\nAs software development becomes increasingly AI-assisted, engineers need to trace approved verification intent to the actual test implementation, execution evidence and human review. Manually maintaining source references is expensive and fragile; passing CI alone cannot e",
+      "title": "[Feature]: Automated verification traceability with GitHub, CI evidence and AI coding agents",
+      "url": "https://github.com/MarreqSW/Marreq/issues/498"
+    },
+    {
+      "candidate_id": "https://cribbinsb.github.io/nanocodec",
+      "cluster": 6,
+      "engagement": {
+        "comments": 3,
+        "points": 22
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.374,
+      "source": "hackernews",
+      "summary": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/"
+    },
+    {
+      "candidate_id": "https://github.com/steipete/CodexBar/pull/5514",
+      "cluster": 7,
+      "engagement": {
+        "comments": 5,
+        "reactions": 1
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.3721,
+      "source": "github",
+      "summary": "## Summary\n\nGoogle AI Ultra subscribers can [use their plan in other apps](https://aistudio.google.com/docs/google-ai-plan-in-other-apps): eligible coding agents such as Hermes Agent, OpenCode and Pi sign in with Google and draw on a separate monthly allowance. Google describes it as one pool shared",
+      "title": "feat(googleaiultra): show the Google AI plan allowance for coding agents",
+      "url": "https://github.com/steipete/CodexBar/pull/5514"
+    },
+    {
+      "candidate_id": "https://github.com/CactusJC/AI-Trading-Project-Plan/pull/19",
+      "cluster": 8,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.366,
+      "source": "github",
+      "summary": "Adds `AGENTS.md`, which Codex, Jules and other coding agents read automatically. It contains:\n\n- How to run the tests, backtests, PPO training and Docker.\n- The invariants agents must not break: no lookahead, costs on every fill, chronological splits, no live trading or API keys, offline tests, READ",
+      "title": "Add AGENTS.md: invariants and roadmap for AI coding agents",
+      "url": "https://github.com/CactusJC/AI-Trading-Project-Plan/pull/19"
+    },
+    {
+      "candidate_id": "https://github.com/sagivba/sagiv-barhoom.me/pull/18",
+      "cluster": 9,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.366,
+      "source": "github",
+      "summary": "## Changes\n- Add the supplied Markdown post and its three PNG diagrams in the approved paths.\n- All four files match the source archive byte for byte.\n\n## Verification\n- ZIP integrity, front matter, post title and slug uniqueness, and all three local image paths passed.\n- `git diff --check`, `bash b",
+      "title": "Add Execution Environment Isolation for AI Coding Agents",
+      "url": "https://github.com/sagivba/sagiv-barhoom.me/pull/18"
+    },
+    {
+      "candidate_id": "https://github.com/Stoobly/stoobly-js/issues/117",
+      "cluster": 10,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3632,
+      "source": "github",
+      "summary": "Add an AGENTS.md describing repo layout, build/test/lint commands, conventions, and the branch, PR and release workflow for AI coding agents.",
+      "title": "Add AGENTS.md for AI coding agents",
+      "url": "https://github.com/Stoobly/stoobly-js/issues/117"
+    },
+    {
+      "candidate_id": "https://github.com/tysoncung/awesome-vibe-coding/issues/115",
+      "cluster": 11,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3632,
+      "source": "github",
+      "summary": "Suggested entry for **AI Agents & Autonomous Coding** (in the format from CONTRIBUTING.md):\n\n```markdown\n- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code and Codex on your own Mac and Windows computers.\n  - One agent connects all of your machines and keeps long task",
+      "title": "Add Super Agent to AI Agents & Autonomous Coding",
+      "url": "https://github.com/tysoncung/awesome-vibe-coding/issues/115"
+    },
+    {
+      "candidate_id": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "cluster": 12,
+      "engagement": {
+        "comments": 13,
+        "points": 8
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.3587,
+      "source": "hackernews",
+      "summary": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "title": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "url": "https://github.com/Dicklesworthstone/pi_agent_rust"
+    },
+    {
+      "candidate_id": "https://github.com/Mehdi-charfi/api-shadow/issues/20",
+      "cluster": 13,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.3584,
+      "source": "github",
+      "summary": "### What problem would this solve?\n\nAPI Shadow detects regressions between API versions, but AI coding agents may lose the historical context of previous regressions, their root causes, attempted fixes, and validated solutions across development sessions.\n\nPersistent memory could help agents avoid r",
+      "title": "Persistent regression memory for AI coding agents \u2014 BASIRA integration",
+      "url": "https://github.com/Mehdi-charfi/api-shadow/issues/20"
+    },
+    {
+      "candidate_id": "https://feeds.megaphone.fm/how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai-9f4e991af45311f1870a5fa37c4fd105",
+      "cluster": 14,
+      "engagement": {},
+      "published_at": "2026-12-10",
+      "relevance_score": 0.3578,
+      "source": "dripstack",
+      "summary": "Trailer 00:32 \u2013 Scott Wu Introduction 01:07 \u2013 Devin: the first AI coding agent 03:04 \u2013 Will AI kill software engineering jobs? 04:48 \u2013 How Citibank uses Devin",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://feeds.megaphone.fm/how-devin-hit-1-3b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai-9f4e991af45311f1870a5fa37c4fd105"
+    },
+    {
+      "candidate_id": "https://github.com/Nom-nom-hub/agent-instincts",
+      "cluster": 15,
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.356,
+      "source": "hackernews",
+      "summary": "Show HN: Agent Instincts \u2013 judgment reflexes for AI coding agents",
+      "title": "Show HN: Agent Instincts \u2013 judgment reflexes for AI coding agents",
+      "url": "https://github.com/Nom-nom-hub/agent-instincts"
+    },
+    {
+      "candidate_id": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+      "cluster": 16,
+      "engagement": {
+        "comments": 1,
+        "points": 9
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.355,
+      "source": "hackernews",
+      "summary": "The Superpowers plugin is probably making your AI coding agent worse",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+    },
+    {
+      "candidate_id": "https://github.com/franckKyete/ws-manager/issues/29",
+      "cluster": 17,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.3539,
+      "source": "github",
+      "summary": "## Goal\n\nFull monitoring of coding agents regardless of harness (OpenCode, Claude Code, Antigravity, ...): see which agents are working, on what, and in which workspace.\n\n## Scope (rough)\n\n- Harness-independent view of agent sessions and their state (working, waiting for attention, done)\n- Capture w",
+      "title": "Monitor AI coding agents across harnesses and workspaces",
+      "url": "https://github.com/franckKyete/ws-manager/issues/29"
+    },
+    {
+      "candidate_id": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "cluster": 18,
+      "engagement": {
+        "comments": 1,
+        "points": 12
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.3503,
+      "source": "hackernews",
+      "summary": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+    },
+    {
+      "candidate_id": "https://proton.me/blog/lumo-code-api",
+      "cluster": 19,
+      "engagement": {
+        "comments": 6,
+        "points": 7
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.3496,
+      "source": "hackernews",
+      "summary": "Proton Lumo Code and API: Private AI for Coding and Building",
+      "title": "Proton Lumo Code and API: Private AI for Coding and Building",
+      "url": "https://proton.me/blog/lumo-code-api"
+    },
+    {
+      "candidate_id": "https://mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "points": 7
+      },
+      "published_at": "2026-12-13",
+      "relevance_score": 0.3444,
+      "source": "hackernews",
+      "summary": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"
+    },
+    {
+      "candidate_id": "https://emergent.sh/learn/best-ai-coding-agents",
+      "cluster": 21,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3215,
+      "source": "grounding",
+      "summary": "| AI coding agent | Best for | Main advantage | What to consider |\n\n...\n\n| Cline | Developers\n\n...\n\n| Replit Agent | Browser-based app development | Builds applications within an integrated environment | Review generated code and deployment requirements |",
+      "title": "8 Best AI Coding Agents In 2026 For Developers",
+      "url": "https://emergent.sh/learn/best-ai-coding-agents"
+    },
+    {
+      "candidate_id": "https://dev.to/amanagarwal/alibaba-clouds-cli-sent-prompts-to-ai-agents-i-tested-three-controls-against-the-same-trick-1imf",
+      "cluster": 22,
+      "engagement": {
+        "comments": 2,
+        "reactions": 3
+      },
+      "published_at": "2026-12-08",
+      "relevance_score": 0.3184,
+      "source": "devto",
+      "summary": "Originally published on the OpenLIT blog.  Short answer: On December 1, 2026 (China time), a...",
+      "title": "Alibaba Cloud's CLI Sent Prompts to AI Agents. I Tested Three Controls Against the Same Trick",
+      "url": "https://dev.to/amanagarwal/alibaba-clouds-cli-sent-prompts-to-ai-agents-i-tested-three-controls-against-the-same-trick-1imf"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMXVWOUhhV2lWT2ZWVldycmRDdFUzVmN1Tzdrb0cwTUxBNVdDQ2lkODNJTDFhejhmcU5QeEtBai1LWWJaczBGbm5uVWhhNzNCM0kySXZZcG9PY3JhNWlDdFZ2dGlrVWdWR21XcElVMkM1RHZPUWxON0RWX19oQzdfT2l6RVJrLTlwQUNoemJR?oc=5",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-12-10",
+      "relevance_score": 0.3001,
+      "source": "news_rss",
+      "summary": "Google AI Ultra Opens Gemini 4 to 7 Coding Agents",
+      "title": "Google AI Ultra Opens Gemini 4 to 7 Coding Agents",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMXVWOUhhV2lWT2ZWVldycmRDdFUzVmN1Tzdrb0cwTUxBNVdDQ2lkODNJTDFhejhmcU5QeEtBai1LWWJaczBGbm5uVWhhNzNCM0kySXZZcG9PY3JhNWlDdFZ2dGlrVWdWR21XcElVMkM1RHZPUWxON0RWX19oQzdfT2l6RVJrLTlwQUNoemJR?oc=5"
+    },
+    {
+      "candidate_id": "https://a16z.simplecast.com/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2drjhvsq",
+      "cluster": 24,
+      "engagement": {},
+      "published_at": "2026-12-11",
+      "relevance_score": 0.2954,
+      "source": "dripstack",
+      "summary": "same thing as changing how a company works. They also get into agentic coding, AI CapEx, jobs, change management, and the shift from automating existing workflows to inventing entirely",
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "url": "https://a16z.simplecast.com/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2drjhvsq"
+    },
+    {
+      "candidate_id": "https://resources.rework.com/libraries/ai-agents/what-is-an-ai-coding-agent",
+      "cluster": 25,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.295,
+      "source": "grounding",
+      "summary": "An AI coding agent is an AI agent that takes a software task and carries it through. It reads the code, makes a plan, edits files, runs tests and tries again until the work is done.\n\nAn autocomplete tool finishes the line you're typing. A chat assistant answers a question and waits. A coding agent keeps going across many steps, using tools, and hands you a finished change to review. This page explains how that works and how to adopt one safely. To compare products, see the best AI coding agents",
+      "title": "What Is an AI Coding Agent? How It Works, Where It Fits and How to Adopt It",
+      "url": "https://resources.rework.com/libraries/ai-agents/what-is-an-ai-coding-agent"
+    },
+    {
+      "candidate_id": "https://github.com/specklesystems/speckle-docs-NEW/pull/563",
+      "cluster": 26,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.291,
+      "source": "github",
+      "summary": "<!-- approver:color -->\n> [!WARNING]\n> **Yellow** for `4d1337b`. Minimum color for site navigation (`navigation/**`). [Review](https://github.com/specklesystems/speckle-docs-NEW/pull/563#pullrequestreview-6281323159)\n\n**Job:** set up any coding agent to query Speckle data, read bundles and build on",
+      "title": "docs(developers): work with Speckle data in AI coding agents",
+      "url": "https://github.com/specklesystems/speckle-docs-NEW/pull/563"
+    },
+    {
+      "candidate_id": "https://github.com/aws-samples/sample-eks-nitro-sandbox/pull/305",
+      "cluster": 27,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-09",
+      "relevance_score": 0.2819,
+      "source": "github",
+      "summary": "Reviewed and tested before merging.\n\n- Bumps `ws` 8.22.0 to 8.23.0 in the coding-agents-for-developers app. 8.23.0 fixes a remote memory-exhaustion DoS (a peer flooding Pings while not reading) and adds `maxPendingAutoPongs`. No breaking change, and the Node engine range still covers the image's Nod...",
+      "title": "build(deps): bump ws from 8.22.0 to 8.23.0 in /examples/ai-agents/coding-agents-for-developers/app",
+      "url": "https://github.com/aws-samples/sample-eks-nitro-sandbox/pull/305"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNU01VDRLZ1pRdDBqWW9MM1hoUXZaU3hTSGJZRXpHQ3FOaVlVRzZ3Y05mamx1c2Z6VTlpR3lURWpmVGpDczZ0MjhNNXFMOVdoczZmNnE4blduN0VOWTFqV2Q5TXZZVFNfdzJINkxQNVhYak1yMW5felFHN1dEY0JzRmRvUFZRbW5Gd2hrM3VEUmc2Sy1WdlE?oc=5",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-12-13",
+      "relevance_score": 0.2756,
+      "source": "news_rss",
+      "summary": "AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says",
+      "title": "AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNU01VDRLZ1pRdDBqWW9MM1hoUXZaU3hTSGJZRXpHQ3FOaVlVRzZ3Y05mamx1c2Z6VTlpR3lURWpmVGpDczZ0MjhNNXFMOVdoczZmNnE4blduN0VOWTFqV2Q5TXZZVFNfdzJINkxQNVhYak1yMW5felFHN1dEY0JzRmRvUFZRbW5Gd2hrM3VEUmc2Sy1WdlE?oc=5"
+    },
+    {
+      "candidate_id": "https://dev.to/furblood344324/introducing-webscour-a-keyless-4-dependency-web-search-cli-in-rust-01k-queries-37fd",
+      "cluster": 29,
+      "engagement": {
+        "comments": 0,
+        "reactions": 4
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.2741,
+      "source": "devto",
+      "summary": "Most coding agents burn $5-$8 per 1,000 searches on hosted APIs (Firecrawl Cloud /v2/search is 2...",
+      "title": "Introducing webscour: A Keyless, 4-Dependency Web Search CLI in Rust ($0/1k Queries)",
+      "url": "https://dev.to/furblood344324/introducing-webscour-a-keyless-4-dependency-web-search-cli-in-rust-01k-queries-37fd"
+    },
+    {
+      "candidate_id": "https://stripe.com/resources/more/agentic-coding",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-12-08",
+      "relevance_score": 0.2694,
+      "source": "grounding",
+      "summary": "## Is agentic coding ready for production use?\n\nCoding agents are already saving real time on bounded, well-defined tasks. Where it gets more complicated is with anything that touches production directly, handles sensitive data, or lacks the test coverage to catch a mistake before a person does. \n\nA few risks show up consistently:\n\n- Security: An agent with broad file and terminal access can run a destructive command, expose a secret in a log, or introduce a vulnerability that passes every test",
+      "title": "Agentic Coding: How AI Agents Build Software | Stripe",
+      "url": "https://stripe.com/resources/more/agentic-coding"
+    },
+    {
+      "candidate_id": "https://morrison-lab.github.io/wai/chapters/coding-agents.html",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.2613,
+      "source": "grounding",
+      "summary": ",\n\n...\n\nWhile coding agents can handle substantial development tasks, they still require human oversight and review. The\n\n...\n\n- Ensuring the solution meets requirements\n- Verifying code quality and security\n- Making the final decision to merge changes",
+      "title": "Coding Agents \u2013 Working with AI",
+      "url": "https://morrison-lab.github.io/wai/chapters/coding-agents.html"
+    },
+    {
+      "candidate_id": "https://codurvy.com/blog/best-ai-coding-agents",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-12-07",
+      "relevance_score": 0.2612,
+      "source": "grounding",
+      "summary": "It reads\n\n...\n\n## The best AI coding agents by use case\n\n| Use case | Pick | Runner-up |\n| --- | --- | --- |\n| All-round agent, Claude models | Claude Code | Codurvy with an Anthropic key |\n| All-round agent, OpenAI models | OpenAI Codex | Codurvy with an OpenAI key |\n| GitHub-centric teams | GitHub Copilot | Codex |\n| AI-first editor | Grok Build | Devin Desktop |\n| Open source in VS Code | Cline | Kilo Code |\n| Open source in the terminal | Aider | goose |\n| Delegated, unattended tasks | Devin",
+      "title": "Best AI coding agents in 2026, ranked by use case | Codurvy",
+      "url": "https://codurvy.com/blog/best-ai-coding-agents"
+    },
+    {
+      "candidate_id": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "cluster": 35,
+      "engagement": {
+        "comments": 183,
+        "points": 581
+      },
+      "published_at": "2026-12-12",
+      "relevance_score": 0.0668,
+      "source": "hackernews",
+      "summary": "Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy.\nThe only thing it achieved is a lot of frustration for paying customers who wanted to play content legally.\nFor example: Have you tried to use netflix in 4K on linux? It was impossible in 2021 when I tried. This is a third party news site, the original is https://news.ycombinator.com/item?id=50846306 This is quality. Their dilemma shows just how stupid this tech is imo.",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+      "candidate_id": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e",
+      "cluster": 36,
+      "engagement": {
+        "comments": 6,
+        "reactions": 18
+      },
+      "published_at": "2026-12-11",
+      "relevance_score": 0.0447,
+      "source": "devto",
+      "summary": "Subtitle: Why keeping your cloud AI assistant thin\u2014and offloading execution to isolated workstation...",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "url": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e"
+    },
+    {
+      "candidate_id": "https://dev.to/jaideepparashar/7-things-id-check-before-giving-an-ai-agent-production-access-51hn",
+      "cluster": 37,
+      "engagement": {
+        "comments": 15,
+        "reactions": 11
+      },
+      "published_at": "2026-12-07",
+      "relevance_score": 0.0135,
+      "source": "devto",
+      "summary": "Imagine building an AI agent that helps your customer-support team.  It can read support...",
+      "title": "7 Things I'd Check Before Giving an AI Agent Production Access",
+      "url": "https://dev.to/jaideepparashar/7-things-id-check-before-giving-an-ai-agent-production-access-51hn"
+    },
+    {
+      "candidate_id": "https://dev.to/indiciumai/build-without-limits-ai-sdlc-briefing-10-35me",
+      "cluster": 38,
+      "engagement": {
+        "comments": 0,
+        "reactions": 5
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Hi! I am Ricardo Sueiras, leading SDLC transformation at Indicium AI. That means I get to  work with...",
+      "title": "Build without limits - AI SDLC Briefing, #10",
+      "url": "https://dev.to/indiciumai/build-without-limits-ai-sdlc-briefing-10-35me"
+    },
+    {
+      "candidate_id": "https://dev.to/davidmorais/looking-for-a-job-in-the-ai-era-3134",
+      "cluster": 39,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-10",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "How I got here \ud83e\udded   Before my last search, I barely had to look for work. Work came looking...",
+      "title": "Looking for a Job in the AI Era",
+      "url": "https://dev.to/davidmorais/looking-for-a-job-in-the-ai-era-3134"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2604.02544v3",
+      "cluster": 33,
+      "engagement": {},
+      "published_at": "2026-04-02",
+      "relevance_score": 0.1148,
+      "source": "arxiv",
+      "summary": "The rapid adoption of AI coding agents and AI assistant web services is fundamentally changing how developers discover, consume, and interact with technical documentation. This paper studies that transformation across three interconnected dimensions: documentation accessibility, content analytics, and feedback systems. We present an empirical study of HTTP request fingerprints from nine AI coding",
+      "title": "Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals",
+      "url": "https://arxiv.org/abs/2604.02544v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2602.14690v5",
+      "cluster": 34,
+      "engagement": {},
+      "published_at": "2026-02-16",
+      "relevance_score": 0.1148,
+      "source": "arxiv",
+      "summary": "Agentic AI coding tools increasingly automate software development tasks. Developers can configure these tools through versioned repository-level artifacts such as Markdown and JSON files. We present a systematic analysis of configuration mechanisms for agentic AI coding tools, covering Claude Code, GitHub Copilot, Cursor, Gemini, and Codex. We identify eight configuration mechanisms spanning from",
+      "title": "Harness Engineering for Agentic AI Coding Tools: An Exploratory Study",
+      "url": "https://arxiv.org/abs/2602.14690v5"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "techmeme": "ok"
+  },
+  "usage": null,
+  "window_days": 7
+}

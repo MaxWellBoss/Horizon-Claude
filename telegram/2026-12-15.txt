@@ -1,0 +1,96 @@
+Horizon — 15.12.2026
+
+Вердикт дня: Wall Street впала (S&P 500 −1,15%), а нова хвиля AI-атак на сервери Windows IIS і нові обмеження США на чипи додали тривоги; Oracle і DeepSeek показали, що попит на AI-обчислення поки зростає.
+
+Головне:
+• 🔴 Хакери з AI-інструментом Artex зламали щонайменше 80 урядових систем США через NemesIIS. https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+• 🟢 OpenAI запустила Skydive: голосове керування комп'ютером на Mac, понад удесятеро швидше. https://openai.com/index/meet-skydive
+• 🟢 DeepSeek V4.1-Flash-1214: MIT-ліцензія, навчена на Nvidia і Huawei Ascend. https://api-docs.deepseek.com/zh-cn/updates/
+• 🟢 Oracle: виручка $22,1 млрд (+38%), RPO $638 млрд. https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+• 🔴 США ввели світові експортні обмеження на чипи з backside power delivery з 15.12. https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers
+
+Сигнали для NIX
+🟠 Канал партнерів — Anthropic відкрила reseller-програму Claude Partner Network; умов у джерелі немає. https://claude.com/resources/articles/introducing-reseller-program
+🟠 Forward-deployed engineering — Perplexity: enterprise 48% виручки, 52 компанії з F100. https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+🔵 TCS і Legion Technologies — AI-партнерство в управлінні персоналом; деталей немає. https://news.google.com/rss/articles/CBMigwJBVV95cUxOckV5eEtoM05GeHlzZTVwQTRrdTlUbFh1V00xcHNzMGMzU19MZk9BWjlfTF9TaG9JeTlIanhBdUtLLTA1dEhSUXdubzh5djREZlZCQW01V01pU2U4bmxEcm5saGRBSWJnTGJJLUFHeEJCeUZxWWRXZFdRTk80azhiNjc5cjhmajdsVVVpRVB2RzdkcVNsRk9kdzhybTJleWZJZENHN0tKLVFLT2NvNHFXdU51bUhQUHNwak9DR19vbGRlT2lpMVFDZDZPNk4ybnpTRmZ4N0NqdWk5WHFGaEZqVVgtNXY4UnIydlB6TkxCa2lwb2FQbTd5ZnZDNU43ZVRzdG9R?oc=5
+
+AI / LLM / агенти
+• OpenAI Skydive — голосове керування Mac понад у 10 разів швидше за попередній computer use; Pro поза ЄЕЗ/UK/Швейцарією. https://openai.com/index/meet-skydive
+• Gemini Agent — Google запустила безкоштовного агента в США, Канаді, Австралії та Кореї; працює з Gmail, Calendar, Drive. https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+• DeepSeek V4.1-Flash-1214 — OSWorld V2.1 83,3 за даними компанії, ваги під MIT. https://api-docs.deepseek.com/zh-cn/updates/
+• Claude Partner Network — Anthropic оголосила reseller-програму; деталей у джерелі немає. https://claude.com/resources/articles/introducing-reseller-program
+
+Інструменти й репозиторії
+• Claude Code 2.1.347 — /eval-builder, захист від rm домашньої папки, вхід через IdP. https://github.com/anthropics/claude-code/releases/tag/v2.1.347
+• Grad — відкритий стек post-training малих моделей на трасах з продакшену. https://github.com/gradiated/grad
+
+Чіпи й AI-інфраструктура
+• Oracle — виручка $22,1 млрд проти прогнозу $21,3 млрд; перепродала GPU Microsoft з премією 12%. https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+• Експортні обмеження США — BSPDN-EDA й техпроцеси, чинні з 15.12, зачіпають і Intel за кордоном. https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers
+• ASML і MATCH Act — Нідерланди несуть суперечку на G20. https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html
+• JPMorgan — витрати на AI-інфраструктуру можуть досягти стелі в 2027; капвитрати гіперскейлерів $780 млрд. https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html
+• Antares Nuclear — $465 млн Series D при оцінці $4 млрд. https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/
+
+Big tech і стартапи
+• Perplexity — раунд при оцінці $35 млрд за участі Nvidia. https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+• Azure — 11-годинний збій, сотні скасованих рейсів в Індії; ознак кібератаки немає. https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/
+
+AI: безпека, регулювання і суспільство
+• SAFE AI і TRACE — двопартійні законопроєкти про нагляд за frontier-моделями й KYC для відкритих моделей. https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
+• G20 — лідери обговорюють глобальне регулювання AI, Трамп опирається; деталей немає. https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjFiZEdKZ2d5Q0U5MmJQVmFXUmp6ajFCd0I1SDVwbXptMzVTX3ZYNEhOVnFZcUVXWDN4eWdVMER6WnktSFJURm1ZR3E2UnM2LXZGTFZOWkdwNXFDMjdnZ0kwSmFnbzhLVWowYnFnTUFsVmVTaWdQNzZCalluM0Rsc1BfamZ3bE9aa3ZpV0FRN1NyWllhR0pDN2x4OU50U3p1UkFsN1dn?oc=5
+
+Кібербезпека
+• NemesIIS — Artex і щонайменше 80 урядових систем США; понад 3 000 серверів за даними Huntress. https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+• Akira — поліція вилучила близько $3 млн і зупинила понад 300 серверів. https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
+• Shai-Hulud — новий варіант атакує конфігурації AI-агентів, понад 400 репозиторіїв. https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents
+• zotero-mcp-server — зламаний пакет доставляв шкідливий завантажувач. https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+• Deloitte — витік payroll-даних працівників, деталей немає. https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
+
+Роботи й фізичний AI
+• Kodiak — щоденні безпілотні рейси для Ikea на I-45 у Техасі без людини в кабіні. https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
+
+Data engineering
+• ClickHouse — $500 млн Series E при оцінці $25 млрд. https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/
+• Databricks Lakehouse//RT — вендор заявляє до 20× менша затримка. https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert
+
+IT services, outsourcing і consulting
+• TCS і Legion — AI-партнерство в управлінні персоналом; деталей немає. https://news.google.com/rss/articles/CBMigwJBVV95cUxOckV5eEtoM05GeHlzZTVwQTRrdTlUbFh1V00xcHNzMGMzU19MZk9BWjlfTF9TaG9JeTlIanhBdUtLLTA1dEhSUXdubzh5djREZlZCQW01V01pU2U4bmxEcm5saGRBSWJnTGJJLUFHeEJCeUZxWWRXZFdRTk80azhiNjc5cjhmajdsVVVpRVB2RzdkcVNsRk9kdzhybTJleWZJZENHN0tKLVFLT2NvNHFXdU51bUhQUHNwak9DR19vbGRlT2lpMVFDZDZPNk4ybnpTRmZ4N0NqdWk5WHFGaEZqVVgtNXY4UnIydlB6TkxCa2lwb2FQbTd5ZnZDNU43ZVRzdG9R?oc=5
+• TCS — десятий Gemini Experience Center у Лондоні; деталей немає. https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUFDUDRwNU9zdWdKeVlUY2Q5dHBDYTJ6NXZLeTlUbTliMDN3aWdoMzhhMVRuR2VtOHhxQlNGRk9YUm9qLUp0NzlzaHRma0w1WVFiY3B2V1U0Z3lPVFJ3dzlpYTA2UzVwa0RJYXFSaG1yakh2bFNTc3h4c0FtOUdISnFlcTJVZVJhZXh0OGJ5LWRsUUI5WE96M0U1QnRCQjliMHo4ODlzVjN6RlJ2TUwwTw?oc=5
+
+Українське IT
+• ПДВ для ФОП — IT-ФОПи понад €85 тис. мають платити ПДВ з 2028, якщо закон ухвалять. https://dou.ua/lenta/news/tax-for-it-businesses/
+• Дія — бета-тест європейського цифрового гаманця EUDI Wallet. https://dou.ua/lenta/news/digital-wallet-and-verification-in-diia/
+• Зарплати — IT лідирує: 105,7 тис. грн на місяць. https://ain.ua/2026/12/14/vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami/
+• Lockheed Martin — рій з понад 30 дронів із технологіями Swarmer. https://ain.ua/2026/12/14/lockheed-martin-viprobuvala-avtonomnii-rii-droniv-iz-texnologiiami-amerikansko-ukrayinskoyi-swarmer/
+
+Ринок акцій
+🔴 S&P 500: 6 984,58 −1,15%
+🔴 Nasdaq 100: 25 951,63 −1,37%
+🔴 Dow Jones: 48 499,55 −1,01%
+🔴 Russell 2000: 2 620,58 −0,97%
+🔴 Stoxx 600: 642,16 −0,23%
+⚪ Euro Stoxx 50: 6 075,15 0,00%
+🔴 VIX: 24,61 +5,85%
+🔴 Біткоїн: 45 181,50 −5,73%
+🟢 Золото: 3 718,50 +0,78%
+🟢 Brent: 84,56 −0,26%
+З початку року: RSP +9,75% · IWM +6,0% · SPY +2,27% · DIA +0,99% · QQQ +2,85%
+🔴 Fear & Greed: 24 — крайній страх · крипто 5 — крайній страх
+Ф'ючерси: Nasdaq-100 +0,55%, S&P 500 +0,64%
+• Meta (META) −4,03% — без окремої новини; у понеділок збій у сервісах Meta. https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+• Nvidia (NVDA) −3,07% — тиск на чипи через ризики фінансування неохмар. https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories
+• Microsoft (MSFT) −2,66% — без окремої новини; Azure мав 11-годинний збій. https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/
+▪️ Palantir (PLTR) −2,19% — без окремої новини.
+▪️ Tesla (TSLA) +3,84% — без окремої новини.
+
+Валюти
+🔴 EUR/USD: 1,0754 −0,61%
+🔴 EUR/HUF: 368,15 −0,08%
+🟢 USD/UAH: 45,3354 +0,21%
+🔴 EUR/UAH: 48,7850 −0,42%
+
+Жарт дня: Мій календар так любить мітинги, що вже призначив зустріч, щоб обговорити, чому в мене забагато зустрічей.
+Прогноз: Accenture 17.12 покаже EPS не нижче консенсусу $3,94 (до 17.12, ~65%).
+Передбачення дня: Сьогодні перше ж «ще одне швидке питання» виявиться справді швидким, і ви побачите, як це виглядає.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-15.html

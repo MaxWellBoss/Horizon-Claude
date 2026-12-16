@@ -1,0 +1,96 @@
+Horizon — 16.12.2026
+
+Вердикт дня: ринки різко впали на страху нових підвищень ставки й проблемах Nvidia, а Allstate пов'язала свій збій з AI-атаками.
+
+Головне:
+• 🔴 Wall Street впала — S&P 500 −1,30%, Dow −1,62% і в мінусі з початку року. https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html
+• 🔴 Nvidia і Китай — за даними Reuters, поставки дозволених AI-чипів призупинено. https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business
+• 🔴 Allstate — збій з 18 листопада спричинили, як вважає компанія, AI-атаки. https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm
+• 🟠 Anthropic — близько 43 000 агентів на 5 300 співробітників. https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+• 🟢 Cognizant — купила Ohpen і запустила AI-сервіс іпотеки для банків Європи. https://prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html
+
+Сигнали для NIX
+🟠 Сервіс на платформі — Cognizant продає банкам керовану послугу з AI, Rabobank інвестує в неї. https://prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html
+🟠 Менші команди — Anthropic: успішність агентів у складних задачах зросла з 5% до 41% за пів року. https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+🔵 AI enablement — OpenAI: розрив між лідерами й типовими компаніями зріс з 4,9× до 8,1×. https://openai.com/index/enterprise-ai-in-2027
+
+AI / LLM / агенти
+• Агенти Anthropic — 43 000 агентів, понад 99% повідомлень за їх участю. https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+• OpenAI enterprise — використання агентів у браузері в лідерів у 7 разів частіше. https://openai.com/index/enterprise-ai-in-2027
+• Decision-моделі — Nvidia випустила відкриту Nemotron 3.5 Decision на 8 млрд параметрів. https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+• Gemini на Mac — computer use став безкоштовним, але не в Європі. https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+
+Інструменти й репозиторії
+• Claude Code 2.1.348 — вкладення в хуках і виправлення auto mode. https://github.com/anthropics/claude-code/releases/tag/v2.1.348
+• Codex 0.178.0 — GPT-6.3 Astra за замовчуванням, контроль місячних витрат. https://github.com/openai/codex/releases/tag/rust-v0.178.0
+• Sprites 2 — пісочниці Fly для coding-агентів. https://docs.fly.io/sprites/sprites-2/overview
+
+Чіпи й AI-інфраструктура
+• Nvidia — зупинено L20, RTX Pro 5000 і 6000D для Китаю. https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business
+• Трамп і Сі — обговорили справу Хуанга, Трамп його захищає. https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html
+• Oracle — контрактний портфель −$26 млрд, частково через обмеження США. https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690
+
+Big tech і стартапи
+• NYT і Google — багаторічна угода про навчання AI на статтях. https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
+• WhatsApp — CMA зобов'язала Meta пустити чужих AI-агентів. https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+• Mistral — держгарантія Франції на кредит €229 млн. https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFNpdEdiaUstOUVhemJEeUlXd0luT01lTWNQZDczQXFZTF9yMUlldjNWOWplSHkwX3FkSnRmR0I0bm96bFNFQW9BSXFob2pQWWE1WDBjZ09kRVk4UlQ2VVBzSXBLRTMtUTl6TFhJVm55OHZFcjVobG93UU1iS2lERTdzeW51T2FOaFFN?oc=5
+
+AI: безпека, регулювання і суспільство
+• OpenAI у Вашингтоні — Альтман пропонує федеральне AI-агентство. https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html
+• Claude і Росія — Anthropic зупинила операцію обманного вербування на війну. https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+• Незалежні перевіряльники — Anthropic пропонує сім принципів для законів. https://www.anthropic.com/news/policy-principles-embedded-evaluators
+• Goodfire — $200 млн при оцінці $2,1 млрд. https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+
+Кібербезпека
+• Allstate — AI-атаки вимкнули частину систем; MetLife також підтвердила витік. https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm
+• DEUTZ SerDia — заражені оновлення крадуть паролі й ключі, сотні організацій. https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
+• VMware vCenter — CVSS 9,8 вже експлуатують, треба оновити. https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
+• NemesIIS — тепер черв'як сам заражає сервери IIS. https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807
+• Citrix NetScaler SVM — критичний обхід автентифікації атакують, патч є. https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+
+Роботи й фізичний AI
+• Tesla FSD — ЄС проголосував за, чекають публікацію Єврокомісії. https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/
+• Ash — керує реальною роборукою з Jetson на 8 ГБ. https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+
+Data engineering
+• Databricks Issue Detection — сам групує збої агентів у production. https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow
+
+IT services, outsourcing і consulting
+• Cognizant — Ohpen куплено, іпотечний AI-сервіс стартує в Нідерландах. https://prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html
+• Accenture — звіт 17.12, консенсус EPS близько $3,94. https://finance.yahoo.com/markets/stocks/articles/accenture-stock-next-catalyst-acn-162312831.html
+
+Українське IT
+• Пошук роботи — DOU про таблиці відгуків і AI-автоматизацію. https://dou.ua/lenta/articles/tech-job-search-2026/
+• Дрони — 10 000 «Лінза 3.0» з Німеччини за десять місяців. https://ain.ua/2026/12/15/spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini/
+• Київстар — тестує месенджери й мапи через Starlink на iPhone. https://ain.ua/2026/12/15/kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje/
+
+Ринок акцій
+🔴 S&P 500: 6 893,46 −1,30%
+🔴 Nasdaq 100: 25 728,48 −0,86%
+🔴 Dow Jones: 47 713,51 −1,62%
+🔴 Russell 2000: 2 585,55 −1,34%
+🔴 Stoxx 600: 634,71 −1,16%
+🔴 Euro Stoxx 50: 6 008,30 −1,10%
+🔴 VIX: 25,40 +3,21%
+🔺 UST 10Y: 4,851% (+1 б.п.)
+🟢 Brent: 83,67 +0,60%
+🔴 Біткоїн: 44 795,50 −3,66%
+З початку року: RSP +8,29% · IWM +4,23% · SPY +0,98% · DIA −0,63% · QQQ +1,99%
+🔴 Fear & Greed: 22 — крайній страх · крипто 6 — крайній страх
+Ф'ючерси: Nasdaq-100 +0,31%, S&P 500 +0,17%
+• Nvidia (NVDA) −3,56% — найнижче закриття з травня 2025. https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html
+• Oracle (ORCL) — близько +10% після звіту. https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html
+• Tesla (TSLA) +1,00% — ЄС схвалив FSD. https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/
+
+Валюти
+🔴 EUR/USD: 1,0733 −0,20%
+🟢 EUR/HUF: 368,45 +0,08%
+🟢 USD/HUF: 343,29 +0,28%
+🔴 USD/UAH: 45,3259 −0,02%
+🔴 EUR/UAH: 48,6681 −0,24%
+
+Жарт дня: Попросив агента прибрати зайві мітинги з календаря. Тепер агенти мають власний мітинг про те, які з них зайві.
+Прогноз: ЄК опублікує схвалення Tesla FSD, і почнеться розгортання в ЄС (до 31.01.2027, ~80%).
+Передбачення дня: Сьогодні потрібна вкладка знайдеться з першої спроби, навіть якщо їх відкрито сорок.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-16.html

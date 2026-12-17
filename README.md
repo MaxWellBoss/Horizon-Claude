@@ -43,7 +43,9 @@ Also: «Вердикт дня», «Головне за день» and «Сигн
 theses in `config/theses.md`).
 Every issue ends with «На завершення»: a joke of the day (any topic), a formal forecast
 (logged in `data/predictions.csv`; «Tech за тиждень» checks the ones that are due) and a
-playful newspaper-style prediction for the day.
+playful newspaper-style prediction for the day. The joke and the playful prediction are
+not about the news or work: format and theme rotate by date (ROUTINE.md) and are logged
+in `data/fun.csv` to avoid repeats.
 
 Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
 

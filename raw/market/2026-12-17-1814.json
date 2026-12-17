@@ -1,0 +1,436 @@
+{
+ "generated_utc": "2026-12-17 17:15",
+ "source": "CNBC quotes (cnbc.com); YTD from CNBC charts; Fear & Greed from CNN, crypto from alternative.me; official FX from ECB and NBU; FRED as a backup",
+ "note": "change_pct: since the previous close; last_time: time of the last price; yields are in percent, their change_pct is the change of the yield itself",
+ "errors": [],
+ "indices": {
+  "S&P 500": {
+   "symbol": ".SPX",
+   "last": "7,160.34",
+   "change_pct": "+2.67%",
+   "previous_close": "6,974.08",
+   "last_time": "2026-12-17T12:15:45.000-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 4.6
+  },
+  "Nasdaq 100": {
+   "symbol": ".NDX",
+   "last": "27,223.932",
+   "change_pct": "+3.70%",
+   "previous_close": "26,252.682",
+   "last_time": "2026-12-17T12:15:45.000-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.82
+  },
+  "Dow Jones": {
+   "symbol": ".DJI",
+   "last": "48,783.70",
+   "change_pct": "+1.81%",
+   "previous_close": "47,916.42",
+   "last_time": "2026-12-17T12:15:45.000-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 1.5
+  },
+  "Russell 2000": {
+   "symbol": ".RUT",
+   "last": "2,662.169",
+   "change_pct": "+2.13%",
+   "previous_close": "2,606.771",
+   "last_time": "2026-12-17T12:00:00.000-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.26
+  },
+  "Stoxx Europe 600": {
+   "symbol": ".STOXX",
+   "last": "636.55",
+   "change_pct": "+1.20%",
+   "previous_close": "629.03",
+   "last_time": "2026-12-17T17:00:00.000+0000",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.49
+  },
+  "Euro Stoxx 50": {
+   "symbol": ".STOXX50E",
+   "last": "6,051.28",
+   "change_pct": "+1.72%",
+   "previous_close": "5,948.72",
+   "last_time": "2026-12-17T17:00:00.000+0000",
+   "market_status": "REG_MKT",
+   "ytd_pct": 4.49
+  }
+ },
+ "futures": {
+  "S&P 500 futures": {
+   "symbol": "@SP.1",
+   "last": "7,238.50",
+   "change_pct": "+2.93%",
+   "previous_close": "7,032.75",
+   "last_time": "2026-12-17T12:05:43.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Nasdaq-100 futures": {
+   "symbol": "@ND.1",
+   "last": "27,566.00",
+   "change_pct": "+3.94%",
+   "previous_close": "26,520.25",
+   "last_time": "2026-12-17T12:05:45.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Dow futures": {
+   "symbol": "@DJ.1",
+   "last": "49,266.00",
+   "change_pct": "+1.96%",
+   "previous_close": "48,319.00",
+   "last_time": "2026-12-17T12:05:42.000-0500",
+   "market_status": "REG_MKT"
+  }
+ },
+ "etf_ytd": {
+  "RSP": {
+   "symbol": "RSP",
+   "last": "211.89",
+   "change_pct": "+1.40%",
+   "previous_close": "208.96",
+   "last_time": "2026-12-17T12:15:42.329-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 10.61
+  },
+  "IWM": {
+   "symbol": "IWM",
+   "last": "263.87",
+   "change_pct": "+2.06%",
+   "previous_close": "258.54",
+   "last_time": "2026-12-17T12:15:42.759-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.19
+  },
+  "SPY": {
+   "symbol": "SPY",
+   "last": "715.16",
+   "change_pct": "+2.73%",
+   "previous_close": "696.15",
+   "last_time": "2026-12-17T12:15:45.203-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 4.87
+  },
+  "DIA": {
+   "symbol": "DIA",
+   "last": "488.32",
+   "change_pct": "+1.85%",
+   "previous_close": "479.43",
+   "last_time": "2026-12-17T12:15:36.175-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 1.61
+  },
+  "QQQ": {
+   "symbol": "QQQ",
+   "last": "662.92",
+   "change_pct": "+3.75%",
+   "previous_close": "638.94",
+   "last_time": "2026-12-17T12:15:43.906-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.91
+  }
+ },
+ "rates_fx_commodities": {
+  "VIX": {
+   "symbol": ".VIX",
+   "last": "20.91",
+   "change_pct": "-12.03%",
+   "previous_close": "23.77",
+   "last_time": "2026-12-17T12:15:31.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "UST 2Y yield": {
+   "symbol": "US2Y",
+   "last": "4.802%",
+   "change_pct": "-0.168%",
+   "previous_close": "4.713%",
+   "last_time": "2026-12-17T12:14:47.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "UST 10Y yield": {
+   "symbol": "US10Y",
+   "last": "4.977%",
+   "change_pct": "+1.6752%",
+   "previous_close": "4.895%",
+   "last_time": "2026-12-17T12:15:37.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "USD Index": {
+   "symbol": ".DXY",
+   "last": "106.173",
+   "change_pct": "-0.42%",
+   "previous_close": "106.618",
+   "last_time": "2026-12-17T12:15:44.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "EUR/USD": {
+   "symbol": "EUR=",
+   "last": "1.0712",
+   "change_pct": "+0.4313%",
+   "previous_close": "1.0666",
+   "last_time": "2026-12-17T12:15:00.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Gold": {
+   "symbol": "@GC.1",
+   "last": "3,706.90",
+   "change_pct": "+1.87%",
+   "previous_close": "3,638.80",
+   "last_time": "2026-12-17T12:05:44.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "WTI oil": {
+   "symbol": "@CL.1",
+   "last": "81.70",
+   "change_pct": "+4.29%",
+   "previous_close": "78.34",
+   "last_time": "2026-12-17T12:05:44.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "Brent oil": {
+   "symbol": "@LCO.1",
+   "last": "89.42",
+   "change_pct": "+3.76%",
+   "previous_close": "86.18",
+   "last_time": "2026-12-17T18:05:43.000+0100",
+   "market_status": "REG_MKT"
+  },
+  "Bitcoin": {
+   "symbol": "BTC.CB=",
+   "last": "46,071.50",
+   "change_pct": "+5.25%",
+   "previous_close": "43,773.00",
+   "last_time": "2026-12-17T12:15:38.000-0500",
+   "market_status": "REG_MKT"
+  }
+ },
+ "fx_live": {
+  "EUR/HUF": {
+   "symbol": "EURHUF=",
+   "last": "365.88",
+   "change_pct": "-0.1446%",
+   "previous_close": "366.41",
+   "last_time": "2026-12-17T12:15:00.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "USD/HUF": {
+   "symbol": "HUF=",
+   "last": "341.56",
+   "change_pct": "-0.5706%",
+   "previous_close": "343.52",
+   "last_time": "2026-12-17T12:15:00.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "USD/UAH": {
+   "symbol": "UAH=",
+   "last": "45.2522",
+   "change_pct": "-0.2104%",
+   "previous_close": "45.3476",
+   "last_time": "2026-12-17T12:15:00.000-0500",
+   "market_status": "REG_MKT"
+  },
+  "EUR/UAH": {
+   "symbol": "EURUAH=",
+   "last": "48.4742",
+   "change_pct": "+0.22%",
+   "previous_close": "48.3678",
+   "last_time": "2026-12-17T12:15:00.000-0500",
+   "market_status": "REG_MKT"
+  }
+ },
+ "watchlist": {
+  "Nvidia": {
+   "symbol": "NVDA",
+   "last": "135.57",
+   "change_pct": "+9.97%",
+   "previous_close": "123.28",
+   "last_time": "2026-12-17T12:15:44.831-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": -27.31
+  },
+  "Microsoft": {
+   "symbol": "MSFT",
+   "last": "440.42",
+   "change_pct": "+4.29%",
+   "previous_close": "422.29",
+   "last_time": "2026-12-17T12:15:43.806-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": -8.93
+  },
+  "Alphabet": {
+   "symbol": "GOOGL",
+   "last": "277.89",
+   "change_pct": "+4.47%",
+   "previous_close": "266.00",
+   "last_time": "2026-12-17T12:15:44.916-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": -11.22
+  },
+  "Meta": {
+   "symbol": "META",
+   "last": "706.78",
+   "change_pct": "+4.26%",
+   "previous_close": "677.91",
+   "last_time": "2026-12-17T12:15:43.941-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.07
+  },
+  "Amazon": {
+   "symbol": "AMZN",
+   "last": "258.71",
+   "change_pct": "+3.36%",
+   "previous_close": "250.29",
+   "last_time": "2026-12-17T12:15:45.442-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 12.08
+  },
+  "Apple": {
+   "symbol": "AAPL",
+   "last": "329.03",
+   "change_pct": "+0.75%",
+   "previous_close": "326.57",
+   "last_time": "2026-12-17T12:15:43.599-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 21.03
+  },
+  "Tesla": {
+   "symbol": "TSLA",
+   "last": "375.95",
+   "change_pct": "+3.41%",
+   "previous_close": "363.56",
+   "last_time": "2026-12-17T12:15:44.479-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": -16.4
+  },
+  "Broadcom": {
+   "symbol": "AVGO",
+   "last": "381.26",
+   "change_pct": "+5.71%",
+   "previous_close": "360.68",
+   "last_time": "2026-12-17T12:15:44.804-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 10.16
+  },
+  "TSMC": {
+   "symbol": "TSM",
+   "last": "352.48",
+   "change_pct": "+5.72%",
+   "previous_close": "333.40",
+   "last_time": "2026-12-17T12:15:43.093-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 15.99
+  },
+  "Palantir": {
+   "symbol": "PLTR",
+   "last": "191.34",
+   "change_pct": "+4.58%",
+   "previous_close": "182.96",
+   "last_time": "2026-12-17T12:15:34.212-0500",
+   "market_status": "REG_MKT",
+   "ytd_pct": 7.65
+  }
+ },
+ "fx_official": {
+  "EUR/USD": {
+   "value": 1.0711,
+   "date": "2026-12-17",
+   "source": "ECB",
+   "day_pct": 0.07,
+   "week_pct": -1.33
+  },
+  "EUR/HUF": {
+   "value": 365.68,
+   "date": "2026-12-17",
+   "source": "ECB",
+   "day_pct": -0.49,
+   "week_pct": -0.53
+  },
+  "USD/HUF": {
+   "value": 341.41,
+   "date": "2026-12-17",
+   "source": "ECB (EUR/HUF ÷ EUR/USD)",
+   "day_pct": -0.55,
+   "week_pct": 0.81
+  },
+  "USD/UAH": {
+   "value": 45.3275,
+   "date": "2026-12-17",
+   "source": "NBU",
+   "day_pct": 0.0,
+   "week_pct": 0.39
+  },
+  "EUR/UAH": {
+   "value": 48.5583,
+   "date": "2026-12-17",
+   "source": "NBU",
+   "day_pct": -0.23,
+   "week_pct": -1.05
+  },
+  "100 HUF/UAH": {
+   "value": 13.2,
+   "date": "2026-12-17",
+   "source": "NBU",
+   "day_pct": -0.14,
+   "week_pct": -0.93
+  }
+ },
+ "fear_greed_crypto": {
+  "score": 8,
+  "rating": "Extreme Fear",
+  "yesterday": 6,
+  "week_ago": 5
+ },
+ "fear_greed": {
+  "score": 32,
+  "rating": "fear"
+ },
+ "history_changes": {
+  "spx": {
+   "week_pct": 1.61
+  },
+  "nasdaq100": {
+   "week_pct": 4.79
+  },
+  "dow": {
+   "week_pct": -0.74
+  },
+  "russell2000": {
+   "week_pct": 0.34
+  },
+  "stoxx600": {
+   "week_pct": -0.56
+  },
+  "eurostoxx50": {
+   "week_pct": 0.51
+  },
+  "vix": {
+   "week_pct": -20.04
+  },
+  "ust2y": {
+   "week_pct": 1.54
+  },
+  "ust10y": {
+   "week_pct": 1.59
+  },
+  "dxy": {
+   "week_pct": 0.97
+  },
+  "eurusd": {
+   "week_pct": -1.03
+  },
+  "gold": {
+   "week_pct": -0.93
+  },
+  "brent": {
+   "week_pct": 4.78
+  },
+  "btc": {
+   "week_pct": -1.19
+  },
+  "fear_greed": {
+   "week_pct": 28.0
+  }
+ }
+}

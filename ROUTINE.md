@@ -229,10 +229,43 @@ markets, macro, currencies and general tech never go here.)
   holds" corner of a newspaper.
   ```
 
-  - **Жарт дня:** an original, light joke on any topic (it does not have to
-    be about the news). Kind and clean: not about tragedies, illness, victims,
-    nationality, religion, politics or anyone's private life. Never copied
-    from the internet. Ukrainian, short, a different one every issue.
+  - **Жарт дня** and **Передбачення дня** are NOT about the news, work, IT,
+    AI, computers, gadgets, meetings, offices, email or productivity. They are
+    a break from the digest. Pick them like this:
+    1. `N` = day of the year (`date +%j`, for an intraday issue add 1).
+    2. Joke format = item number (N mod 10) + 1 of JOKE_FORMATS; joke theme =
+       item (N × 3 mod 16) + 1 of THEMES. Prediction format = item
+       (N mod 8) + 1 of PRED_FORMATS; prediction theme = item
+       ((N × 7 + 5) mod 16) + 1 of THEMES. Example: N = 352 → joke format 3,
+       joke theme 1, prediction format 1, prediction theme 6.
+    3. Read the last 10 rows of `data/fun.csv`. If the theme or the format was
+       used there, take the next one in the list. Never reuse a punchline,
+       a character or an image from those rows.
+    4. Append a row to `data/fun.csv` (create it with the header
+       `date,joke_format,joke_theme,pred_format,pred_theme,joke,prediction`).
+
+    JOKE_FORMATS: 1) каламбур, гра слів, яка працює саме українською;
+    2) абсурдний one-liner; 3) діалог із двох реплік; 4) «Чому…? — Бо…»;
+    5) антижарт з несподівано буквальним фіналом; 6) коротке оголошення або
+    вивіска; 7) двовірш із римою; 8) «історичний факт» з кумедним поворотом
+    (явно вигаданий); 9) спостереження про звичайне життя; 10) розмова
+    тварин або предметів.
+
+    THEMES: кухня і їжа, тварини, подорожі й транспорт, погода і пори року
+    (зараз зима і свята), спорт, музика, кіно і книжки, історія, космос і
+    наука, мови і слова, сад і рослини, дім і побут, кава і чай, діти й
+    батьки, мистецтво і музеї, міста світу.
+
+    PRED_FORMATS: 1) печиво з передбаченням; 2) гороскоп в одному рядку
+    (для всіх знаків одразу); 3) народна прикмета; 4) прогноз погоди для
+    настрою; 5) коментар спортивного коментатора про ваш день; 6) лист із
+    майбутнього; 7) пророцтво старовинним стилем; 8) підказка навігатора.
+
+    Rules for both: original (never copied from the internet), kind, clean,
+    1–2 short sentences, Ukrainian. Not about tragedies, illness, health,
+    money decisions, politics, nationality, religion, appearance or real
+    people. Surprise is the goal: if the first idea feels obvious, write a
+    second one and use that.
   - **Прогноз** (formal): one specific forecast that can be checked later,
     tied to today's news (AI, tech, IT services, or the market in general).
     Give a horizon (from a few days to 3 months) and a rough confidence. Not
@@ -240,10 +273,8 @@ markets, macro, currencies and general tech never go here.)
     stocks. Append it to `data/predictions.csv` (create the file with the
     header `date,prediction,horizon,confidence,result` if it is missing;
     `result` stays empty).
-  - **Передбачення дня** (informal): a light, warm newspaper-style prediction
-    for the reader's day, e.g. "Сьогодні перший мітинг закінчиться раніше, ніж
-    ви встигнете допити каву". Not about health, money decisions or other
-    people. Not logged.
+  - **Передбачення дня** (informal): picked by the rules above. Not logged
+    in `data/predictions.csv` (only in `data/fun.csv`).
 - At the end: `*Зібрано N матеріалів, у дайджесті M.*`
 
 ### Ринок акцій section

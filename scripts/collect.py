@@ -88,6 +88,46 @@ async def fetch_date_only(config, storage, console, since):
     return await orch.fetch_all_sources(since)
 
 
+THIN = 300          # characters: below this an item has no real text
+ENRICH_LIMIT = 150  # pages per run
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
+async def enrich_thin(items, console):
+    """Fetch the article text for items that came with only a title.
+
+    Done here, on GitHub, so the Claude task does not need to open pages.
+    """
+    import httpx
+    import trafilatura
+
+    todo = [i for i in items
+            if len(i.content or "") < THIN and "news.google.com" not in str(i.url)][:ENRICH_LIMIT]
+    sem = asyncio.Semaphore(12)
+    ok = 0
+
+    async def one(client, item):
+        nonlocal ok
+        async with sem:
+            try:
+                r = await client.get(str(item.url))
+                if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+                    return
+                text = await asyncio.to_thread(trafilatura.extract, r.text,
+                                               include_comments=False, include_tables=False)
+                if text and len(text) > len(item.content or ""):
+                    item.content = text[:MAX_CONTENT_CHARS]
+                    ok += 1
+            except Exception:
+                pass
+
+    async with httpx.AsyncClient(timeout=15, follow_redirects=True,
+                                 headers={"User-Agent": UA}) as client:
+        await asyncio.gather(*(one(client, i) for i in todo))
+    console.print(f"Thin items: {len(todo)} tried, {ok} filled with article text")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True)
@@ -112,8 +152,11 @@ def main() -> None:
     except Exception as e:  # never break the main collection
         console.print(f"Date-only feeds skipped: {e}")
     items = orchestrator.merge_cross_source_duplicates(items)
-
     items = resolve_google_news(items, console)
+    try:
+        asyncio.run(enrich_thin(items, console))
+    except Exception as e:
+        console.print(f"Thin items skipped: {e}")
 
     out = []
     for item in items:

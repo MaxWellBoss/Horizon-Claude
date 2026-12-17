@@ -100,11 +100,11 @@ or drop them.
   (`docs/digests/<previous day>.md`), unless there is real new information
   (then say what is new). Some lab blogs are read with a longer window, so
   older posts can appear in the raw data.
-- **Thin items.** Many feeds give only a title and a short summary. For each
-  item you keep whose raw `content` is shorter than ~300 characters, open the
-  link with WebFetch and take 2–3 facts from the article. If the page can't be
-  opened, write only what the title and summary say, and say so ("деталей у
-  джерелі немає"). Never fill gaps with guesses.
+- **Thin items.** The GitHub collection already fetches the article text for
+  items that came with only a title (see `scripts/collect.py`). If a kept item
+  is still thin (`content` under ~300 characters), you may try WebFetch; if it
+  is not allowed or fails, write only what the title and summary say. Never
+  fill gaps with guesses, and do not mention failed WebFetch in the issue.
 - Put every kept item in one section:
   1. **AI / LLM / агенти** — models and releases, AI/ML research results,
      agents, AI products of the labs (OpenAI, Anthropic, Google, Meta, xAI,
@@ -148,9 +148,8 @@ or drop them.
 
 ## 3. Enrich
 
-- Open the link with WebFetch for every kept item whose `content` is too
-  short to write 2–3 concrete sentences (see "Thin items" in step 2), top
-  scores first, at most 20 pages in total. Fetch them in parallel.
+- Optional: WebFetch for kept items that are still thin (see "Thin items" in
+  step 2), at most 10 pages. Skip this step if WebFetch is not allowed.
 - Follow the writing rules in `profiles/<profile>/enrichment.md`: what changed,
   for whom, concrete names and numbers, no hype, no invented details.
 
@@ -438,22 +437,20 @@ Build the HTML letter from the page and send it with the Gmail tool
 
 ```
 python3 scripts/email_html.py docs/digests/DAY.md > /tmp/email.html
+wc -c /tmp/email.html
 ```
 
-- To: maxxwellboss@gmail.com
-- Subject: `Horizon — DD.MM.YYYY`
-- `htmlBody`: the content of `/tmp/email.html`, exactly as the script wrote it
-  (do not retype or shorten it: links must stay exact).
+- To: maxxwellboss@gmail.com · Subject: `Horizon — DD.MM.YYYY`
+- `htmlBody`: the WHOLE content of `/tmp/email.html`, exactly as the script
+  wrote it (about 30–45 KB). This is required: no attachment instead of the
+  body, no "simplified" letter, no shortened or retyped HTML, no notes about
+  the format in the letter.
 - `body` (plain-text alternative): the content of `telegram/DAY.txt`.
 
 The same for other letters (weekly reports, deep dives, intraday issues): run
-the script on that page (`docs/weekly/…md`, `docs/deep/…md`,
-`docs/digests/DAY-HHMM.md`) and send its output as `htmlBody`.
-If the script fails, send the page text as plain `body` with full URLs and
-say so in your final message.
-
-If the Gmail tool is not available, skip this step and write that in your
-final message.
+the script on that page and send its output as `htmlBody`.
+Only if the Gmail tool itself returns an error, send the page text as plain
+`body` and say so in your final message.
 
 ## 8. Weekly reports and deep dives (only if there is input)
 

@@ -16,21 +16,25 @@ PAGES = "https://maxwellboss.github.io/Horizon-Claude"
 
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 C_TEXT, C_MUTED, C_LINK, C_LINE = "#1f2328", "#6b7280", "#0b57d0", "#e5e7eb"
-S = {
-    "p": f"margin:0 0 12px;font-size:15px;line-height:1.55;color:{C_TEXT}",
-    "h2": (f"margin:28px 0 12px;padding:0 0 6px;font-size:13px;letter-spacing:.06em;"
-           f"text-transform:uppercase;color:#111827;border-bottom:2px solid #111827"),
-    "h3": "margin:18px 0 4px;font-size:16px;line-height:1.35;font-weight:700",
-    "h4": f"margin:16px 0 6px;font-size:14px;font-weight:700;color:{C_TEXT}",
-    "a": f"color:{C_LINK};text-decoration:none",
-    "h3a": "color:#111827;text-decoration:none",
-    "ul": "margin:0 0 14px;padding:0 0 0 20px",
-    "li": f"margin:0 0 8px;font-size:15px;line-height:1.5;color:{C_TEXT}",
-    "src": f"margin:2px 0 0;font-size:12px;line-height:1.5;color:{C_MUTED}",
-    "table": f"border-collapse:collapse;width:100%;margin:0 0 14px;font-size:13px",
-    "th": f"text-align:left;padding:6px 8px;border-bottom:2px solid {C_LINE};color:{C_MUTED};font-weight:600",
-    "td": f"padding:6px 8px;border-bottom:1px solid {C_LINE};color:{C_TEXT};vertical-align:top",
-}
+CSS = f"""
+body{{margin:0;padding:0;background:#f3f4f6}}
+.w{{max-width:680px;background:#fff;border-radius:10px;font-family:{FONT};color:{C_TEXT}}}
+p{{margin:0 0 12px;font-size:15px;line-height:1.55}}
+h2{{margin:28px 0 12px;padding:0 0 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#111827;border-bottom:2px solid #111827}}
+h3{{margin:18px 0 4px;font-size:16px;line-height:1.35}}
+h3 a{{color:#111827;text-decoration:none}}
+h4{{margin:16px 0 6px;font-size:14px}}
+a{{color:{C_LINK};text-decoration:none}}
+ul{{margin:0 0 14px;padding:0 0 0 20px}}
+li{{margin:0 0 8px;font-size:15px;line-height:1.5}}
+li li{{margin:0 0 6px;font-size:14px}}
+.s{{margin:2px 0 12px;font-size:12px;line-height:1.5;color:{C_MUTED}}}
+table.t{{border-collapse:collapse;width:100%;margin:0 0 14px;font-size:13px}}
+.t th{{text-align:left;padding:6px 8px;border-bottom:2px solid {C_LINE};color:{C_MUTED};font-weight:600}}
+.t td{{padding:6px 8px;border-bottom:1px solid {C_LINE};vertical-align:top}}
+.n{{color:#b42318}} .g{{color:#067647}}
+.box{{border-radius:8px;padding:14px 16px}}
+"""
 BOX = {  # blocks that open with a bold label: colored cards
     "Вердикт дня": "#eef4ff",
     "Тиждень одним реченням": "#eef4ff",
@@ -43,18 +47,18 @@ BOX = {  # blocks that open with a bold label: colored cards
 }
 
 
-def inline(text, link_style=S["a"]):
+def inline(text):
     """Markdown inline -> HTML (escape first, then links, bold, italics)."""
     out, pos = [], 0
     for m in re.finditer(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", text):
         out.append(_fmt(html.escape(text[pos:m.start()], quote=False)))
-        out.append(f'<a href="{html.escape(m.group(2))}" style="{link_style}">'
+        out.append(f'<a href="{html.escape(m.group(2))}">'
                    f"{_fmt(html.escape(m.group(1), quote=False))}</a>")
         pos = m.end()
     out.append(_fmt(html.escape(text[pos:], quote=False)))
     s = "".join(out)
     # bare URLs left in text
-    s = re.sub(r'(?<!["=>])(https?://[^\s<]+)', lambda m: f'<a href="{m.group(1)}" style="{S["a"]}">посилання</a>', s)
+    s = re.sub(r'(?<!["=>])(https?://[^\s<]+)', lambda m: f'<a href="{m.group(1)}">посилання</a>', s)
     return s
 
 
@@ -68,8 +72,8 @@ def color_changes(cell):
     """Paint signed changes in market tables: − red, + green."""
     def paint(m):
         sign = m.group(0)[0]
-        col = "#b42318" if sign in "−-" else "#067647"
-        return f'<span style="color:{col}">{m.group(0)}</span>'
+        cls = "n" if sign in "−-" else "g"
+        return f'<span class="{cls}">{m.group(0)}</span>'
     return re.sub(r"[−+][0-9][0-9  ,.]*(?:%|\s?б\.п\.)", paint, cell)
 
 
@@ -96,7 +100,7 @@ def render(md, day_title=""):
             continue
         if line.startswith("## "):
             close_box()
-            out.append(f'<h2 style="{S["h2"]}">{inline(line[3:].strip())}</h2>')
+            out.append(f'<h2>{inline(line[3:].strip())}</h2>')
             i += 1
             continue
         if line.startswith("### "):
@@ -104,10 +108,9 @@ def render(md, day_title=""):
             text = line[4:].strip()
             m = re.fullmatch(r"\[([^\]]+)\]\((https?://\S+)\)", text)
             if m:  # a news item: the title is the link
-                out.append(f'<h3 style="{S["h3"]}"><a href="{html.escape(m.group(2))}" '
-                           f'style="{S["h3a"]}">{html.escape(m.group(1))}</a></h3>')
+                out.append(f'<h3><a href="{html.escape(m.group(2))}">{html.escape(m.group(1))}</a></h3>')
             else:  # a sub-heading
-                out.append(f'<h4 style="{S["h4"]}">{inline(text)}</h4>')
+                out.append(f'<h4>{inline(text)}</h4>')
             i += 1
             continue
         if line.startswith("|"):
@@ -117,11 +120,11 @@ def render(md, day_title=""):
                 if not all(re.fullmatch(r":?-+:?", c) for c in cells):
                     rows.append(cells)
                 i += 1
-            t = [f'<table role="presentation" style="{S["table"]}">']
+            t = ['<table role="presentation" class="t">']
             for r, cells in enumerate(rows):
-                tag, st = ("th", S["th"]) if r == 0 else ("td", S["td"])
+                tag = "th" if r == 0 else "td"
                 t.append("<tr>" + "".join(
-                    f'<{tag} style="{st}">{color_changes(inline(c)) if r else inline(c)}</{tag}>'
+                    f'<{tag}>{color_changes(inline(c)) if r else inline(c)}</{tag}>'
                     for c in cells) + "</tr>")
             out.append("".join(t) + "</table>")
             continue
@@ -142,17 +145,17 @@ def render(md, day_title=""):
                     if x.startswith("- "):
                         sub.append(x[2:])
                     elif x.startswith("*Джерел"):
-                        rest += f'<div style="{S["src"]}">{inline(x.strip("*"))}</div>'
+                        rest += f'<div class="s">{inline(x.strip("*"))}</div>'
                     elif sub:
                         sub[-1] += " " + x
                     else:
-                        rest += f'<div style="margin-top:4px">{inline(x)}</div>'
+                        rest += f'<div>{inline(x)}</div>'
                 if sub:
-                    rest += (f'<ul style="margin:6px 0 0;padding:0 0 0 18px">' + "".join(
-                        f'<li style="margin:0 0 6px;font-size:14px;line-height:1.5;color:{C_TEXT}">{inline(x)}</li>'
+                    rest += ('<ul style="margin:6px 0 0">' + "".join(
+                        f'<li>{inline(x)}</li>'
                         for x in sub) + "</ul>")
-                lis.append(f'<li style="{S["li"]}">{main}{rest}</li>')
-            out.append(f'<ul style="{S["ul"]}">' + "".join(lis) + "</ul>")
+                lis.append(f'<li>{main}{rest}</li>')
+            out.append("<ul>" + "".join(lis) + "</ul>")
             continue
         # paragraph (until a blank line or a block start)
         para = [line.strip()]
@@ -166,23 +169,22 @@ def render(md, day_title=""):
             close_box()
             bg = BOX[label.group(1).rstrip(":")]
             border = "" if bg != "#ffffff" else f"border:1px solid {C_LINE};"
-            out.append(f'<table role="presentation" width="100%" style="border-collapse:collapse;'
-                       f'margin:0 0 14px"><tr><td style="background:{bg};{border}border-radius:8px;'
-                       f'padding:14px 16px">')
+            out.append(f'<table role="presentation" width="100%" style="margin:0 0 14px">'
+                       f'<tr><td class="box" style="background:{bg};{border}">')
             box_open = True
-            out.append(f'<p style="{S["p"]}">{inline(text)}</p>')
+            out.append(f'<p>{inline(text)}</p>')
             # a box keeps the bullets that follow it
             continue
         m = re.search(r"\s\*(Джерел.*)\*\s*$", text)
         if m:  # a source line glued to the end of the paragraph
-            out.append(f'<p style="{S["p"]}">{inline(text[:m.start()])}</p>')
+            out.append(f'<p>{inline(text[:m.start()])}</p>')
             text = "*" + m.group(1) + "*"
         if text.startswith("*Джерел") or text.startswith("*Зібрано"):
-            out.append(f'<p style="{S["src"]};margin-bottom:12px">{inline(text.strip("*"))}</p>')
+            out.append(f'<p class="s">{inline(text.strip("*"))}</p>')
         else:
             if re.match(r"^\d+/ ", text):  # numbered weekly items
                 text = re.sub(r"^(\d+/)", r"**\1**", text)
-            out.append(f'<p style="{S["p"]}">{inline(text)}</p>')
+            out.append(f'<p>{inline(text)}</p>')
     close_box()
     return title, "\n".join(out)
 
@@ -199,10 +201,10 @@ def main():
     link = page_link(path)
     print(f"""<!DOCTYPE html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>{html.escape(title)}</title></head>
+<title>{html.escape(title)}</title><style>{CSS}</style></head>
 <body style="margin:0;padding:0;background:#f3f4f6">
 <table role="presentation" width="100%" style="border-collapse:collapse;background:#f3f4f6"><tr><td align="center" style="padding:20px 10px">
-<table role="presentation" width="100%" style="max-width:680px;border-collapse:collapse;background:#ffffff;border-radius:10px;font-family:{FONT}">
+<table role="presentation" width="100%" class="w" style="max-width:680px;background:#ffffff;font-family:{FONT}">
 <tr><td style="background:#111827;border-radius:10px 10px 0 0;padding:18px 24px">
 <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9ca3af">Horizon</div>
 <div style="font-size:22px;font-weight:700;color:#ffffff;margin-top:2px">{html.escape(title.replace('Horizon — ', ''))}</div>
@@ -211,7 +213,7 @@ def main():
 {body}
 </td></tr>
 <tr><td style="padding:8px 24px 22px;font-size:12px;color:{C_MUTED};border-top:1px solid {C_LINE}">
-<a href="{link}" style="{S['a']}">Відкрити на сайті</a> · <a href="{PAGES}/" style="{S['a']}">Усі випуски</a>
+<a href="{link}">Відкрити на сайті</a> · <a href="{PAGES}/">Усі випуски</a>
 </td></tr>
 </table></td></tr></table>
 </body></html>""")

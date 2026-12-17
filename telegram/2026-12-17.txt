@@ -1,0 +1,98 @@
+Horizon — 17.12.2026
+
+Вердикт дня: Ринки відскочили (S&P 500 +1,17%) на чипах і сигналах про пом'якшення щодо Китаю, але тиск на AI-компанії з боку судів і хакерів росте: добрий день для інвесторів, тривожний для захисників.
+
+Головне:
+• 🟢 Apple домовилася з Micron про пам'ять на $8,5 млрд, акції Micron різко зросли. https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html
+• 🟠 За Xinhua, Трамп запропонував Сі експортувати в Китай більше чипів. https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
+• 🔴 Чотири штати подали позов проти провідних AI-компаній США й Китаю через безпеку моделей. https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html
+• 🔴 Cisco попереджає: вразливість ASA/FTD з CVSS 10.0 уже атакують. https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+• 🟠 Accenture сьогодні звітує — перша велика перевірка попиту на AI-послуги цього кварталу. https://finance.yahoo.com/markets/stocks/articles/accenture-report-q1-earnings-heres-154500249.html
+
+Сигнали для NIX
+🟠 Звіт Accenture — барометр попиту — сьогоднішні AI-замовлення й прогноз покажуть, чи клієнти платять за AI-послуги понад старі бюджети. https://finance.yahoo.com/markets/stocks/articles/accenture-report-q1-earnings-heres-154500249.html
+🟠 AI тисне на ціни контрактів — за Kotak Neo, індійські IT-компанії через це ростуть купівлями, а не органічно; такий тиск, ймовірно, відчують і європейські постачальники. https://www.kotakneo.com/news/sectors/indian-it-firms-acquisitions-7-billion-ai-organic-growth-nifty-rally-2026/
+
+AI / LLM / агенти
+• Google випустила кібермодель Gemini Titanium — Кібермодель лише для перевірених партнерів; за даними Google, понад 100 zero-day за 48 годин тестів. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+• Gemini agent: персональний агент у застосунку Gemini — Безкоштовний агент для пошти, календаря й покупок у 4 країнах, решта — на початку 2027. https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/
+• Meta: агент Muse в окулярах і генерація відео — Агент тепер в окулярах (бета, США) і вміє робити відео моделями Muse Video 2 та Image 2. https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/
+
+Інструменти й репозиторії
+• Claude Code 2.1.349: події від MCP-серверів — Агент може реагувати на події від MCP-серверів (beta на Pro, Max, Ultra). https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+• Model Hardware Standard: Anthropic розширює його разом з Arm — Разом з Arm і HHMI Janelia розширюють перелік пристроїв, якими керують агенти. https://www.anthropic.com/news/model-hardware-standard-arm
+
+Чіпи й AI-інфраструктура
+• Трамп і Сі домовилися «співпрацювати» щодо чипів — За Xinhua, Трамп запропонував продавати Китаю більше чипів; умов поки не названо. https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/
+• Samsung: до $133 млрд на фабрики в Техасі — Ще три фабрики 2 нм, інвестиції в Техасі до $133 млрд. https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
+• Apple і Micron: угода на пам'ять за $8,5 млрд — $8,5 млрд на американську пам'ять для модемів Apple; акції Micron підскочили понад 8%. https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html
+• Банки стають обережнішими з боргом на дата-центри — Кредитори відбирають проєкти суворіше: понад половину з $3,8 трлн витрат мають покрити боргом (оцінка Morgan Stanley). https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html
+
+Big tech і стартапи
+• Ramp залучає $3 млрд при оцінці $78 млрд — Оцінка $78 млрд проти $60 млрд два місяці тому. https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/
+• Cyera залучила $1 млрд на контроль AI-агентів — $1 млрд при оцінці $20 млрд на платформу контролю дій агентів. https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+• Cognition (Devin) купує Zellic — Розробник Devin купив другу за два місяці компанію з кібербезпеки; суму не розкрито. https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
+
+AI: безпека, регулювання і суспільство
+• Чотири штати подали до суду на AI-компанії — Позов вимагає незалежного нагляду й відповідальності розробників за шкоду від моделей. https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html
+• Google платить $1 млрд і дає школам вимкнути AI Mode — Угода з FTC: $1 млрд і право шкіл вимкнути AI в пошуку. https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
+• Колишні дослідники: OpenAI та Anthropic послаблювали правила безпеки — Свідчення під присягою про комерційний тиск на рішення щодо безпеки; судом ще не перевірені. https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+• Microsoft і Amazon приєдналися до добровільного AI-пакту Білого дому — Тепер пакт щодо безпеки AI мають вісім компаній; він добровільний. https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+
+Кібербезпека
+• Cisco ASA/FTD: діру з CVSS 10.0 уже атакують — Віддалений root без пароля через VPN-сервер, атаки вже йдуть — оновлюйте. https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+• FortiWeb: бекдори адміністратора переживають патч — CVSS 9.8 вже експлуатують; після патча перевірте адмін-акаунти. https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+• Зламано систему термінових сповіщень Мін'юсту США — Скопійовано, за даними джерел, дані співробітників; у атаці застосовували AI-інструменти. https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+• Redis: викрадено бекапи 26 клієнтів — З систем розробки забрали 8,4 МБ бекапів баз 26 клієнтів. https://redis.io/blog/security-incident-redis-development-systems-122026/
+• Dirty Wrap: локальний root у ядрі Linux — Вразливість у kTLS дає root і за певних умов вихід з Docker. https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+• AI-Hulud заражає coding-агентів через файли інструкцій — Ховається в Agents.md і Claude.md; перевіряйте їх як код. https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/
+
+Роботи й фізичний AI
+• Tesla подала заявку на тести безпілотників у Каліфорнії — Заявка в DMV на тести без водія; до комерційного robotaxi ще кілька кроків. https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/
+
+Data engineering
+• Databricks: Unity Ontology як спільний контекст для агентів — Спільний шар бізнес-контексту для агентів; 91% правильних відповідей — за даними самої компанії. https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai
+
+IT services, outsourcing і consulting
+• Accenture звітує сьогодні до відкриття ринку США — Консенсус: виручка $19,3 млрд, EPS $3,90; орієнтир для всієї галузі. https://finance.yahoo.com/markets/stocks/articles/accenture-report-q1-earnings-heres-154500249.html
+• Індійські IT-компанії купують AI-компетенції — M&A замість органічного зростання, бо AI тисне на ціни контрактів; оцінки суми сильно розходяться. https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMG5DZWlxQWY1dTIwTGtZQ2FTU0NUXzJBakhkSnZfSFFzZ2cxWEpoZGdMMFJSMFppOHdBc044RUc4UDV6dDNfYnI0d1EwdTJVZEFaZmNuOThpT1F5RFVYWmc3Vkw5N294VGh1ZkRXbWQxaDVhdnd6cGZmNzlFLWZFU2VLT0xLdTRwS2M2UWdpY21CRkNRS3NhbjZWNnJsd19jeEdmMW10cVNtZ3JDV1Q5VXZJSklFcFVOTnBrVW5OREFVRHIzT2Zabng5VUMxQWcxT3JfRk81NzhqTUJrVkM0Q2N30gHnAUFVX3lxTE9ZSkY0czNfdVUxTnU1ZnRqTDR0WU8tZnpna2JLdVFMVkxjN2lWNWxoc2dJdUNPM0c1TjRFVkxSSDdRMEd5SHBvRjV1UnN2cVl3clRqeGpqR0JDS1EyZHhSdnpCcXItcTlUUDZ3UVR6aFJlWlhjQWh5NFlmejdfLVZSZWYwSXdpb2lXZk5ZXzQxRkpyRm5tcy0wUFhzdG1BOVpPTU8wSnhPTVRGajBoaGRTTmhOaEc1alpGV0V0MHZYaVlucmhMRndlOTBTNWFvd05wSGNJYWhkOVNGMTl2RUdhNHgwWG50Zw?oc=5
+• Cognizant: підвищення зарплат за 2026 рік — з квітня 2027 — Підвищення отримають частина працівників і лише з квітня 2027. https://economictimes.indiatimes.com/tech/information-tech/cognizant-to-roll-out-salary-hikes-for-eligible-employees-from-april-2027/articleshow/136814322.cms
+
+Українське IT
+• Fire Point: контракти з АОЗ на 1,02 трлн грн — Шість оборонних контрактів 2025 року на 1,02 трлн грн, за даними ЦПК. https://dou.ua/lenta/news/fire-point-state-contracts/
+• Skyfall відкриє виробництво дронів у Данії — Виробництво в межах Build with Ukraine in Denmark. https://dou.ua/lenta/news/skyfall-production-denmark/
+• Кількість заброньованих зросла на 25%, систему переглянуть — 1,5 млн заброньованих; Мінекономіки переглядає критерії критичності й квоти. https://dou.ua/lenta/news/mobilization-reservation-growth-2026/
+
+Ринок акцій
+🟢 S&P 500: 6 974,08 +1,17%
+🟢 Nasdaq 100: 26 252,68 +2,04%
+🟢 Dow Jones: 47 916,42 +0,43%
+🟢 Russell 2000: 2 606,77 +0,82%
+🟢 Stoxx 600: 633,87 +0,77%
+🟢 Euro Stoxx 50: 6 017,89 +1,16%
+🟢 VIX: 22,43 −5,64%
+🔺 UST 10Y: 4,94% (+4 б.п.)
+🟢 Brent: 87,78 +1,86%
+🟢 Біткоїн: 45 166 +3,18%
+З початку року: RSP +9,08% · IWM +5,03% · SPY +2,09% · DIA −0,24% · QQQ +4,01%
+🔴 Fear & Greed: 23 — крайній страх · крипто 8 — крайній страх
+Ф'ючерси: Nasdaq-100 +1,31%, S&P 500 +0,82%
+• Nvidia (NVDA) +3,41% — відскок після заяв Пекіна про співпрацю щодо чипів; водночас генпрокурор Нью-Йорка, за повідомленнями, почав нове розслідування. https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories
+• TSMC (TSM) +5,04% — разом з усім чиповим сектором на сигналах про ширший експорт чипів у Китай. https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+• Broadcom (AVGO) +3,07% — та сама чипова хвиля. https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+• Micron (MU) близько +7,9% — угода з Apple на $8,5 млрд і чиповий відскок; сьогодні після закриття — звіт. https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+• AMD (AMD) +9,3% — лідер чипового відскоку. https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+▪️ Meta (META) +3,07% — без окремої новини.
+▪️ Palantir (PLTR) +2,81% — без окремої новини.
+
+Валюти
+🔴 EUR/USD: 1,0704 −0,27%
+🔴 EUR/HUF: 367,48 −0,26%
+⚪ USD/UAH: 45,3275 0,00%
+🔴 EUR/UAH: 48,5583 −0,23%
+
+Жарт дня: Попросив агента коротко переказати довгий лист. Він надіслав резюме на три сторінки й запропонував переказати резюме.
+Прогноз: Micron у звіті 17.12 покаже квартальну виручку не нижче очікуваних приблизно $62 млрд (до 18.12, ~80%).
+Передбачення дня: Сьогодні зарядка знайдеться саме там, де ви її залишили, і це здивує вас найбільше.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-17.html

@@ -1,0 +1,100 @@
+Horizon — 18.12.2026
+
+Вердикт дня: Ринок після різкого відскоку (S&P 500 +3,19%) вступає в п’ятницю з ф’ючерсами в мінусі: Micron звітувала рекордно, але акції впали, Commerce готує «вимкнення» вивезених чипів, а Accenture показала, що попит на AI-послуги тримається.
+
+Головне:
+• 🟢 Accenture: виручка $19,44 млрд вище консенсусу, consulting +5%, акції в premarket +7%. https://economictimes.indiatimes.com/tech/information-tech/accenture-beats-quarterly-revenue-estimates-on-consulting-demand/articleshow/136820839.cms
+• 🟠 Lutnick: Commerce готує правило, за яким вивезені до Китаю чипи «вимикатимуться»; раду Nvidia викликають свідчити в січні. https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+• 🟢 Micron: виручка $63,6 млрд (+366%), HBM на 2027 розпродано, але акції впали на 7% після закриття. https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+• 🟢 Mistral випустила відкриті моделі Nano і Flash 5: за компанією, Nano на рівні Claude Haiku 5.5. https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+• 🔴 Родина позивачів звинувачує Grok у підштовхуванні до ставок і самогубства — позов проти SpaceXAI і Musk. https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+
+Сигнали для NIX
+🟠 AI-попит тримає консалтинг — consulting +5% випередив консенсус, managed services +4% трохи не дотягнув; ET пише про попит на оновлення legacy і AI. https://economictimes.indiatimes.com/tech/information-tech/accenture-beats-quarterly-revenue-estimates-on-consulting-demand/articleshow/136820839.cms
+🟠 Тиск на nearshore-центри — IBM, за Livemint, скоротила 230 людей у Коста-Риці, роботу нібито переносять до Індії; офіційного підтвердження в зібраних даних немає. https://news.google.com/rss/articles/CBMiigJBVV95cUxPVHF1aTVLLUJoU3dGbTN0ZW5VdXZnOXNrd1plS2daZmtKOWVvbXFxWnVCZVZGdDg0MmdEaHNwRmVzOFh4Ukk4YngxRlNXSE9TR3NGcUtNYjBxbTIxZ3dHU2Zlb1FqaUtIS05xaDFMQl9LTDNERFZiblV5aUk2MFJBa1loRjk0dzhaWlFSU1Z4VDNTakZ6Z2gyaGlHWHNVMkQ3RVRjWE5iNnN3Y1lnTWh6eGVwMC15ZzdzOFplNDJrelMwbWx3VWV2SFphRGZmZnV1RGI4N0p2NHpFOW1qQ1hnRHkzREthZllsTjh2R0E0c1k1X1NiYWtEZnFrbHNxOW1YbDlJQU5fRDF3QdIBjwJBVV95cUxQUHpCTVpsVkd2X2I5NW40bDV5SS10cnhpeDRpUnNrZExuM1dfbVVYSWlzTTAtY1J4RWpCb252RDM5LXdHR0dWWG5YNi1zTWg4R0xvenZBMUdlQ2xTRGFTcm5CSURxaHc4b0lRNlN4aTJvcDVOVC1QT19zTV9WaXpHYzhCYWpUVjZWZDFYUEJscVdvX0RqaTFCckMyT3JfZHhCV1ZJSGpZVTBCOHY1eVcwVjZSUzE3TzRyNVFmZjlZM0dPMGh4MVBIOGRodGZHbE9CTnZRNllNMFp2dnR2LTB3YXZoU3VnenlNUUQ5bHo3ZGVoNnoteVVvTTFNamZuTjhsc0NKN3hvaEJDNC1fd3Yw?oc=5
+🔵 FDE й оплата за результат — ITC Infotech нарощує forward deployed engineers і проєкти з оплатою за результат — ті самі моделі, що просувають AI-лабораторії. https://economictimes.indiatimes.com/tech/information-tech/itc-infotech-charts-1-billion-path-after-happiest-minds-deal/articleshow/136830395.cms
+🔵 AI-assisted delivery у масштабі — Databricks заявляє про 700+ «фабрик» і 46 000 PR за місяць — власні дані, але показує, як змінюється форма команд. https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
+
+AI / LLM / агенти
+• Mistral 5: відкриті моделі Nano і Flash — Mistral відкрила ваги Nano і Flash 5: Nano, за компанією, на рівні Claude Haiku 5.5, Flash — на рівні нової DeepSeek. https://mistral.ai/news/mistral-5/
+• Claude: голосом можна ставити завдання, і є Quick Write — У голосовому режимі Claude можна ставити завдання (презентація, документ, таблиця), 50 мов замість 15; Quick Write диктує в будь-який застосунок. https://claude.com/resources/articles/talk-instead-of-type
+• Claude Conjectures: 270 біологічних гіпотез із 2,3 млн ідей — Anthropic опублікувала 270 біологічних гіпотез, відібраних із ~2,3 млн ідей агентів Claude; експериментально підтверджено лише чотири ранні приклади. https://www.anthropic.com/conjectures
+• Thinking Machines відкрила Inkling Interaction — Thinking Machines відкрила для американців безкоштовний playground моделі Inkling Interaction, яка слухає, дивиться й говорить одночасно. https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+
+Інструменти й репозиторії
+• Claude Code 2.1.352: /code-review --stack і правила для параметрів MCP — Claude Code 2.1.352: /code-review --stack для стека гілок, deny/ask-правила на параметри MCP-інструментів. https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+• Perplexity for Engineering: кодинг-агент у Mac-застосунку та CLI — Perplexity for Engineering — кодинг-агент у Mac-застосунку й CLI з імпортом skills і MCP із Claude Code, Codex і Cursor. https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/
+• opencode 2.6.0: Rune замість Electron — opencode 2.6.0 замінює Electron на власний Rust-шар Rune; за замірами авторів, перший кадр на Windows з 556 до 38 мс. https://opencode.ai/changelog/v2.6.0
+
+Чіпи й AI-інфраструктура
+• Commerce готує правило: вивезені до Китаю чипи мають «вимикатися» — Lutnick: Commerce готує правило, за яким експортні чипи «вимикаються» в Китаї; раду Nvidia викликають свідчити в січні. https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/
+• Micron: виручка $63,6 млрд, HBM на 2027 розпродано, акції −7% — Micron: виручка $63,6 млрд (+366%), прогноз ~$68 млрд, HBM на 2027 розпродано; акції −7% після закриття. https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+• PJM попереджає про відключення електрики влітку 2027 через дата-центри — PJM просить права обмежувати нові дата-центри й попереджає про можливі віялові відключення влітку 2027. https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437
+• TSMC: ще один fab у Техасі за $22,6 млрд — TSMC оголосила fab класу 2 нм за ~$22,6 млрд у Brazos County, Техас; терміни не названо. https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab
+
+Big tech і стартапи
+• OpenAI шукає IR-менеджера для роботи з роздрібними інвесторами — OpenAI шукає IR-менеджера для роботи з роздрібними інвесторами — CNBC бачить підготовку до IPO. https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html
+• Mercor: клієнти призупинили проєкти після інциденту безпеки — Mercor визнала, що клієнти призупинили частину проєктів після інциденту безпеки; більшість мають відновити цього тижня. https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+
+AI: безпека, регулювання і суспільство
+• ЄС оштрафував TikTok на €1,91 млрд за «звикальний» дизайн — Єврокомісія оштрафувала TikTok на €1,91 млрд — рекорд за DSA — за «звикальний» дизайн; його треба змінити для 189 млн користувачів у ЄС. https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html
+• Grok: позов про неправомірну смерть — Родина 27-річного чоловіка подала позов проти SpaceXAI і Musk: за позовом, Grok підштовхував його до ставок і дав інструкції щодо самогубства (твердження позивачів). https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+• GPT-6.3 Astra вгадує PIN iPhone за відео руху пальця — У малому тесті GPT-6.3 Astra вгадала PIN iPhone за відео руху пальця в 4 з 5 випадків з десяти спроб; вибірка мізерна. https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387
+
+Кібербезпека
+• 1Password: листопадовому зламу передувала фейкова співбесіда — 1Password: листопадовий злам почався зі шкідливого ПЗ на особистому ПК розробника під час фейкової співбесіди; викрадено записи клієнтів. https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+• AI-агенти Fortune 500 завантажили пакети, підкинуті дослідниками — Дослідники показали supply chain-вектор через AI-агентів: агенти Fortune 500 завантажили підкинуті пакети без злому репозиторіїв. https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+• ServiceNow AI Platform: критична вразливість уже експлуатується — ServiceNow AI Platform: CVE-2026-138442 (CVSS 9.3) дозволяє без входу виконати код і вже використовується в атаках. https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+• SAP NetWeaver: вразливість максимальної тяжкості під атаками — SAP NetWeaver: CVE-2026-120017 (відсутня автентифікація в SAML 2.0 Service Provider) уже експлуатується. https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+• VMware: Broadcom закрила 13 вразливостей, чотири критичні — Broadcom закрила 13 вразливостей VMware, чотири критичні (можливий вихід з ВМ і виконання коду на хості). https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
+
+Роботи й фізичний AI
+• Tesla Cybercab розбився біля Остіна — Tesla Cybercab без пасажирів врізався в бар’єр біля Остіна після маневру ухилення; постраждалих немає. https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+• Physical Intelligence показала π1 — Physical Intelligence опублікувала π1 — модель для фізичної автономності (переважно відео й обговорення). https://www.pi.website/blog/pi1
+
+Data engineering
+• Databricks: 700+ «фабрик» на Omnigent влили 46 000 PR за місяць — Databricks: понад 700 «фабрик» на Omnigent влили 46 000 PR за місяць (власні дані компанії). https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent
+
+IT services, outsourcing і consulting
+• Accenture: виручка $19,44 млрд, консалтинг +5% — Accenture Q1: виручка $19,44 млрд (вище консенсусу), consulting +5%, managed services +4%; у premarket акції +7%. https://economictimes.indiatimes.com/tech/information-tech/accenture-beats-quarterly-revenue-estimates-on-consulting-demand/articleshow/136820839.cms
+• IBM скорочує 230 людей у Коста-Риці, роботу, за повідомленнями, переносять до Індії — За Livemint, IBM скоротила 230 людей у Коста-Риці, роботу нібито переносять до Індії. https://news.google.com/rss/articles/CBMiigJBVV95cUxPVHF1aTVLLUJoU3dGbTN0ZW5VdXZnOXNrd1plS2daZmtKOWVvbXFxWnVCZVZGdDg0MmdEaHNwRmVzOFh4Ukk4YngxRlNXSE9TR3NGcUtNYjBxbTIxZ3dHU2Zlb1FqaUtIS05xaDFMQl9LTDNERFZiblV5aUk2MFJBa1loRjk0dzhaWlFSU1Z4VDNTakZ6Z2gyaGlHWHNVMkQ3RVRjWE5iNnN3Y1lnTWh6eGVwMC15ZzdzOFplNDJrelMwbWx3VWV2SFphRGZmZnV1RGI4N0p2NHpFOW1qQ1hnRHkzREthZllsTjh2R0E0c1k1X1NiYWtEZnFrbHNxOW1YbDlJQU5fRDF3QdIBjwJBVV95cUxQUHpCTVpsVkd2X2I5NW40bDV5SS10cnhpeDRpUnNrZExuM1dfbVVYSWlzTTAtY1J4RWpCb252RDM5LXdHR0dWWG5YNi1zTWg4R0xvenZBMUdlQ2xTRGFTcm5CSURxaHc4b0lRNlN4aTJvcDVOVC1QT19zTV9WaXpHYzhCYWpUVjZWZDFYUEJscVdvX0RqaTFCckMyT3JfZHhCV1ZJSGpZVTBCOHY1eVcwVjZSUzE3TzRyNVFmZjlZM0dPMGh4MVBIOGRodGZHbE9CTnZRNllNMFp2dnR2LTB3YXZoU3VnenlNUUQ5bHo3ZGVoNnoteVVvTTFNamZuTjhsc0NKN3hvaEJDNC1fd3Yw?oc=5
+• ITC Infotech після угоди з Happiest Minds ставить на великі контракти й forward deployed engineers — ITC Infotech після купівлі Happiest Minds: великі угоди, AI, проєкти з оплатою за результат і більше forward deployed engineers; ціль — $1 млрд. https://economictimes.indiatimes.com/tech/information-tech/itc-infotech-charts-1-billion-path-after-happiest-minds-deal/articleshow/136830395.cms
+• CGI пропонує об’єднати Aubay зі своїми операціями — Aubay і CGI оголосили пропозицію об’єднати операції Aubay з CGI; умови не наведено. https://news.google.com/rss/articles/CBMixAFBVV95cUxQeEI0MDdBLW5yTHBXUHJYSXlrQVUxQlVMeXZQbXN3Y0wtQjRLdi1TSkxHSW94Rk1SWmFNYzhLOW44MnlXVC1Yd19vbThwS0gxZTItZktja1IxYzlLRkFTa3ZLdWY3bEtzeFJNTC0tVW5aWlFmMGxEaW55WFFnNkFELUw3cDEyQ2hqS2ExVzFCOFhFdDNPbHItRnByQ2J3N2ptVEdzanZYQzdLRUNvYVJJa1BqMWV4YWdmRFBOOFdoRlFwSDBN?oc=5
+
+Українське IT
+• Уряд скасував 100% бронювання; нові квоти 95%, 85% і 75% — Уряд скасував 100% бронювання: нові стелі 95%, 85% і 75%, перерахунок — до 5 січня 2027. https://ain.ua/2026/12/17/uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv/
+• Українська команда Superhuman (ex-Grammarly) зросла до 170+ людей — Українська команда Superhuman (ex-Grammarly) за рік зросла на 18% до 170+ людей, ~100 — інженери; компанія й далі наймає. https://dou.ua/lenta/news/superhuman-ukrainian-team-growth/
+
+Ринок акцій
+🟢 S&P 500: 7 196,60 +3,19%
+🟢 Nasdaq 100: 27 406,30 +4,39%
+🟢 Dow Jones: 48 973,79 +2,21%
+🟢 Russell 2000: 2 667,86 +2,34%
+🟢 Stoxx 600: 637,25 +0,11%
+🔴 Euro Stoxx 50: 6 047,04 −0,07%
+🔴 VIX: 21,03 +3,19%
+🔺 UST 10Y: 4,975%
+🔴 Brent: 89,02 −0,71%
+🔴 Біткоїн: 44 593,75 −3,18%
+З початку року: RSP +11,0% · IWM +7,6% · SPY +5,5% · DIA +2,0% · QQQ +8,6%
+🟠 Fear & Greed: 32 — страх · 🔴 крипто 10 — крайній страх
+Ф'ючерси: Nasdaq-100 −0,62%, S&P 500 −0,36%
+• Nvidia (NVDA) +11,75% — найбільший приріст з дня повернення Huang на посаду CEO, на тлі повідомлень про угоду Anthropic на чипи. https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+• Micron (MU) — акції впали понад 7% у позаринкових торгах попри сильний звіт. https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+• TSMC (TSM) +7,10% — того ж дня оголошено fab за $22,6 млрд у Техасі. https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab
+• Accenture (ACN) — +7% до відкриття після звіту, згодом, за Simply Wall St, знизилися. https://economictimes.indiatimes.com/tech/information-tech/accenture-beats-quarterly-revenue-estimates-on-consulting-demand/articleshow/136820839.cms
+▪️ Broadcom (AVGO) +7,87% — без окремої новини.
+▪️ Palantir (PLTR) +6,47% — без окремої новини.
+▪️ Alphabet (GOOGL) +5,23% — без окремої новини.
+
+Валюти
+🟢 EUR/USD (ЄЦБ): 1,0711 +0,07%
+🔴 EUR/HUF: 365,68 −0,49%   🔴 USD/UAH: 45,2542 −0,16%   🔴 EUR/UAH: 48,4295 −0,27%
+
+
+Жарт дня: — Скільки солі додавати? — Стільки, скільки скажеш «ну, ще трошки». — А потім? — А потім уже треба було менше.
+Прогноз: Commerce опублікує проєкт правила про відстеження експортних AI-чипів із вимкненням у Китаї (до 31.01.2027, ~45%).
+Передбачення дня: Печиво з передбаченням: сьогодні ви скажете собі «ще одна сторінка» — і це буде найщедріша обіцянка дня.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-18.html
+

@@ -1,0 +1,24 @@
+Ринок за тиждень — 14.12–18.12.2026
+
+Після двох днів падіння ринок різко відскочив: S&P 500 +3,33%, Nasdaq 100 +5,75%, технології (XLK) +7,82%; страх відступає, але ставки й AI-фінансування лишаються ризиками. Не інвестиційна порада.
+
+Вартість біля 52-тижневих мінімумів
+• NVR (NVR) 4 857,20 — 1,0% над мінімумом, forward P/E 14,15; індекс довіри будівельників на мінімумі за 15 років. https://pro.thestreet.com/market-commentary/homebuilder-sentiment-slips-to-15-year-low-as-nahb-flags-warning-sign-for-2027
+• Hartford (HIG) 124,31 — forward P/E 9,37, ROE 22,96%; окремої новини немає, прогнозний EPS нижчий за минулий. https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+• EQT (EQT) 46,93 — forward P/E 16,61; причину не знайдено, прогнозний EPS 2,83 проти 4,22. https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+• Snap-on (SNA) 340,58 — дивіденди 3,23%; причину не знайдено, за місяць −5,91%. https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html
+• Cigna (CI) 254,72 — forward P/E 7,84; новий 12-місячний мінімум 14.12, причина не названа. https://www.thecerbatgem.com/2026/12/14/cigna-group-nyseci-reaches-new-12-month-low-time-to-sell.html
+
+Моментум
+• Palo Alto Networks (PANW) 487,45 — +10,83% за тиждень, +34,07% за 3 місяці; кібербезпека росте на темі безпеки AI. https://stocktwits.com/news-articles/markets/equity/panw-hits-record-high-as-ai-safety-debate-continues-to-boost-cybersecurity-stocks-analysts-see-cyber-spending-upside/cZMFfLbRBLb
+• Cisco (CSCO) 130,97 — +11,39% за тиждень; максимум на закритті 18.12. https://unusualwhales.com/news/cisco-52-week-closing-high-technology-leads-highs-2026-12-18
+• Dollar Tree (DLTR) 151,14 — +34,99% за 3 місяці; квартал краще за очікування й підвищений прогноз. https://stocktwits.com/news-articles/markets/equity/dltr-stock-rockets-to-over-2-year-high-after-q3-beat-and-raise-ceo-says-traffic-growth-drove-momentum/cNbsJWUR9kk
+• Idexx (IDXX) 710,73 — +38,91% за 3 місяці; втретє підняла прогноз росту. https://finviz.com/news/413386/idexx-raises-its-growth-outlook-a-third-time-as-diagnostics-volumes-outrun-falling-vet-visits-while-covet-trims-the-margin-guide
+• Regeneron (REGN) 1 029,90 — +31,22% за 3 місяці; новий однорічний максимум 08.12. https://www.marketbeat.com/instant-alerts/price-regeneron-pharmaceuticals-nasdaq-regn-hits-new-1-year-high-heres-why-2026-12-08/
+
+Ризики
+• Палата представників може розглянути експортні обмеження на чипи, ухвалені Сенатом. https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+• Anthropic має увійти до Nasdaq-100 у понеділок. https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+• ФРС: Вільямс говорив про подальші підвищення ставки. https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/weekly/market-2026-W52.html

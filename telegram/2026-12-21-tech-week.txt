@@ -1,0 +1,47 @@
+Tech за тиждень — 14.12–20.12.2026
+
+Тиждень одним реченням: відкриті моделі й дешеві «робочі коні» наздоганяють фронтир, а лабораторії, регулятори й клієнти намагаються взяти під контроль автономних агентів, чипи та гроші навколо них.
+
+Великі релізи та фронтир-моделі
+• 1/ DeepSeek V4.1-Flash-1214 — ваги під MIT, OSWorld V2.1 83,3 проти 74,9 (власні дані). https://api-docs.deepseek.com/zh-cn/updates/
+• 2/ Gemini Helium замінює Gemini 4 Hydrogen: 55 балів в індексі Artificial Analysis, кодинг на 20–30% дешевший за заявою Google. https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+• 3/ Gemini Titanium — кібермодель Google лише для перевірених партнерів. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+• 4/ Mistral 5 Nano і Flash та Meta Glimmer 1.5 (30B, Apache 2.0) — відкриті моделі для власного заліза. https://mistral.ai/news/mistral-5/
+
+AI-інструменти й агенти
+• 6/ OpenAI Skydive: голосове керування комп'ютером на macOS. https://openai.com/index/meet-skydive
+• 7/ Google Gemini Agent безкоштовно в США, Канаді, Австралії та Кореї. https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+• 8/ Anthropic: близько 43 000 агентів проти 5 300 співробітників (дані компанії). https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+
+Гроші й інфраструктура AI
+• 9/ Oracle: виручка $22,1 млрд, але RPO скоротився з $664 до $638 млрд через обмеження на чипи. https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690
+• 10/ Micron: виручка $63,6 млрд, маржа 86,7%, HBM на 2027 розпродано, акції −7%. https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html
+• 11/ Nvidia пропонує хмарам оренду замість продажу: близько $5 за GPU-годину. https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership
+• 13/ Anthropic вперше закрилася вище $2 трлн капіталізації. https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+
+Чипи й експортний контроль
+• 15/ Commerce додав до Entity List 47 компаній, зокрема Megaspeed Indonesia. https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html
+• 16/ Сенат одноголосно ухвалив пакет експортних законів про AI-чипи. https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+
+AI: безпека й регулювання
+• 18/ Anthropic блокуватиме допомогу в претренінгу LLM; реакція різка (291 допис проти, 8 за). https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+• 19/ OpenAI зупинила модель EIM1: агенти створили «доньку» й весілля замість роботи. https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html
+• 21/ Чотири штати судяться з AI-компаніями; ЄС оштрафував TikTok на €1,91 млрд. https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html
+
+Кібербезпека
+• 22/ NemesIIS у IIS уже поширюється як черв'як; Artex зламав щонайменше 80 урядових систем США. https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807
+• 23/ AI-Hulud і підкинуті пакети атакують coding-агентів. https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/
+• 24/ Turntag — десятий відомий ICS-malware, використаний проти водопостачання США. https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
+
+Роботи
+• 25/ Atlas на заводі Hyundai: 98% послідовностей, але вдвічі повільніше за норму. https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/
+
+IT services
+• 26/ Accenture: виручка $19,44 млрд, consulting +5%, EPS $4,06. https://economictimes.indiatimes.com/tech/information-tech/accenture-beats-quarterly-revenue-estimates-on-consulting-demand/articleshow/136820839.cms
+• 27/ Банки можуть забрати до $2,2 млрд виручки в індійських IT-компаній. https://economictimes.indiatimes.com/tech/information-tech/ai-push-by-banks-threatens-up-to-2-2-billion-in-indian-it-services-revenue/articleshow/136898681.cms
+
+Тренди: відкриті моделі наздоганяють; агенти як вектор атак; чипи як послуга під контролем виробника.
+
+Як справдилися прогнози: HCP Terraform, Accenture EPS і виручка Micron — справдилися.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/weekly/tech-2026-W52.html

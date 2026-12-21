@@ -1,0 +1,80 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "The top AI-native software development companies for 2027 are Globant, EPAM, Thoughtworks and Endava, followed by Netguru, STX Next, 10Clouds, Vention, Monterail and Tooploox. Globant leads with its AI Pods subscription model, EPAM with deep engineering and AI platform work, Thoughtworks with engineering practices for AI-assisted delivery, and Endava with product and platform modernization.\n\nAn AI-native software development company does two things differently. First, it builds products where AI",
+      "title": "Top AI-Native Software Development Companies In 2027 | REVERB"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## Globant and EPAM strengthen partnerships with global AI developers\n\nGlobant and EPAM Systems have expanded their relationships with major artificial intelligence developers during 2026.\n\nOn June 30, Globant announced a multiyear strategic partnership with Anthropic, incorporating its Claude AI models into specialised technology delivery services.\n\nThe agreement provides approximately 28,500 Globant employees worldwide with access to Claude while supporting professional certification programme",
+      "title": "Mexico\u2019s AI Nearshoring Race Accelerates as Seven Tech Firms Compete for Global Technology Business - WWC One Media"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "So, when Migoya takes the time to explain the new services model for the AI era, it may be worth listening. As he explains it the formula is simple - service companies traditionally deliver output based on people and hours, but this is hard to scale or repeat or improve quickly. Now they must deliver output based on human expertise and AI agents, as this approach scales, is repeatable and improves over time.\n\n...\n\nWhat is Globant\u2019s strategy? In August 2026 it launched its services as software Gl",
+      "title": "RIP the RFP? Globant re-imagines services for the AI era at Converge 2026"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-21T08:46:04.256971Z",
+  "query": "Accenture EPAM Globant Endava Cognizant AI services",
+  "results": [
+    {
+      "candidate_id": "https://reverbico.com/blog/top-ai-native-software-development-companies",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-19",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "The top AI-native software development companies for 2027 are Globant, EPAM, Thoughtworks and Endava, followed by Netguru, STX Next, 10Clouds, Vention, Monterail and Tooploox. Globant leads with its AI Pods subscription model, EPAM with deep engineering and AI platform work, Thoughtworks with engineering practices for AI-assisted delivery, and Endava with product and platform modernization.\n\nAn AI-native software development company does two things differently. First, it builds products where AI",
+      "title": "Top AI-Native Software Development Companies In 2027 | REVERB",
+      "url": "https://reverbico.com/blog/top-ai-native-software-development-companies/"
+    },
+    {
+      "candidate_id": "https://wwconemedia.com/mexicos-ai-nearshoring-race-accelerates-as-seven-tech-firms-compete-for-global-technology-business",
+      "cluster": 1,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "## Globant and EPAM strengthen partnerships with global AI developers\n\nGlobant and EPAM Systems have expanded their relationships with major artificial intelligence developers during 2026.\n\nOn June 30, Globant announced a multiyear strategic partnership with Anthropic, incorporating its Claude AI models into specialised technology delivery services.\n\nThe agreement provides approximately 28,500 Globant employees worldwide with access to Claude while supporting professional certification programme",
+      "title": "Mexico\u2019s AI Nearshoring Race Accelerates as Seven Tech Firms Compete for Global Technology Business - WWC One Media",
+      "url": "https://wwconemedia.com/mexicos-ai-nearshoring-race-accelerates-as-seven-tech-firms-compete-for-global-technology-business/"
+    },
+    {
+      "candidate_id": "https://diginomica.com/rip-rfp-globant-re-imagines-services-ai-era-converge-2026",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "So, when Migoya takes the time to explain the new services model for the AI era, it may be worth listening. As he explains it the formula is simple - service companies traditionally deliver output based on people and hours, but this is hard to scale or repeat or improve quickly. Now they must deliver output based on human expertise and AI agents, as this approach scales, is repeatable and improves over time.\n\n...\n\nWhat is Globant\u2019s strategy? In August 2026 it launched its services as software Gl",
+      "title": "RIP the RFP? Globant re-imagines services for the AI era at Converge 2026",
+      "url": "https://diginomica.com/rip-rfp-globant-re-imagines-services-ai-era-converge-2026"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "no-results",
+    "devto": "no-results",
+    "digg": "error",
+    "dripstack": "no-results",
+    "github": "no-results",
+    "grounding": "ok",
+    "hackernews": "no-results",
+    "news_rss": "no-results",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

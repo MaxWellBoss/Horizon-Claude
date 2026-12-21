@@ -1,0 +1,717 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 14329,
+      "sources": [
+        "github"
+      ],
+      "summary": "Project: dbt-labs/dbt (14K stars, 2114 open issues/PRs, Rust)\n  dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.\n  README: <p align=\"center\">\n  <img width=\"750\" alt=\"dbt logo\" src=\"assets/dbt-logo-full.png\" />\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/dbt-labs/dbt/actions/workflows/ci.yml?query=b",
+      "title": "dbt-labs/dbt (14K stars) - 2114 open issues/PRs"
+    },
+    {
+      "engagement_total": 20,
+      "sources": [
+        "github"
+      ],
+      "summary": "Project: maltzsama/baleia (1 stars, 20 open issues/PRs, Go)\n  Write SQL, browse Iceberg catalogs, keep your lakehouse healthy. Self-hosted and Trino-native.\n  README: <h1 align=\"center\">\n  <img src=\"web/static/baleia.svg\" alt=\"\" width=\"120\"><br>\n  Baleia\n</h1>\n\n<p align=\"center\"><strong>A self-hosted SQL workspace for your data platform.</strong></p>\n\n<p align=\"center\"><strong>Baleia is in beta</s",
+      "title": "maltzsama/baleia (1 stars) - 20 open issues/PRs"
+    },
+    {
+      "engagement_total": 32,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
+      "title": "Prompt Injection Evals \u2014 Six Models, One Boundary, Nothing Left the Company"
+    },
+    {
+      "engagement_total": 536,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "\"[C]allers\u2019 names, addresses and the dates and times they contacted the agency\" do not seem like \"low sensitivity\" data. Instead, they seem like great metadata to use for scams impersonating HMRC, or for illegal targeted advertising. It feels a bit like HMRC are thinking about data that is valuabl... Heads up that FCA dev portal has been down for days now in \"maintenance\" Havent seen news about that anywhere. https://register.fca.org.uk/Developer/s/ I wonder what the opinion here is of the security standards of the Canada Revenue Agency. The seem to take it seriously - logins are annoying, in a good way. Not sure if double-2FA (via both authenticator app & text message) is a strict requirement, but it is an option....",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen"
+    },
+    {
+      "engagement_total": 123,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Is it only me, or did this year\u2019s rewind counts increase dramatically? Literally, every service did this; I don\u2019t remember it being like that last year [dupe] Discussion: https://news.ycombinator.com/item?id=50909809 If you\u2019re in Australia, this is the most interesting year in review this year!",
+      "title": "Pwned Rewind: Your Data Breach History in Review"
+    },
+    {
+      "engagement_total": 104,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "MRDIMMs are big!  https://www.micron.com/products/memory/dram-modules/mrdimm\nFirst time I'd come across them. 512 threads and 1,600GB/s of memory bandwidth, sounds like it would get close to GPU territory for inference? +1 for the nautical jokes.",
+      "title": "AMD's Venice SoC: Navigating the Data Canals"
+    },
+    {
+      "engagement_total": 314,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "God, I hope someone from Apple sees this and does something. My phone _should_ have plenty of space, but I'm constantly at the edge with apps I use all of the time being off-loaded. I took the extreme measure of doing a full wipe and restore (which is a non-trivial undertaking), and it cleared some ... This is amazing! I've always been frustrated by the complete lack of transparency into what is going on in System Data. A few notes from my attempt to grab this data: I couldn't get the alternative [1] method to work. The Feedback app generates the report just fine, but it simply displays the filena... Something worth bearing in mind is that APFS is a...",
+      "title": "What's using all my System Data on iOS?"
+    },
+    {
+      "engagement_total": 77,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Iskierka \u2013 programming language for synthetic data generation",
+      "title": "Iskierka \u2013 programming language for synthetic data generation"
+    },
+    {
+      "engagement_total": 74,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority"
+    },
+    {
+      "engagement_total": 33,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "PBS station learned \"important lessons\" after losing access to 50TB of data",
+      "title": "PBS station learned \"important lessons\" after losing access to 50TB of data"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Months of generating data. Two GPUs turning my room into a sauna. One thesis defense. \ud83c\udf93  Time for the...",
+      "title": "\ud83d\udcca The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines",
+      "title": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "think. Cape is a privacy-first mobile carrier built to help protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED . \ud83d\udc49 Heads",
+      "title": "How Fireblocks Says It Shielded $300M From Attackers as AI Speeds Up Hacking"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Open Source Endowment awarded first data-driven grants",
+      "title": "Open Source Endowment awarded first data-driven grants"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "DATA INGESTION DEFINED\n\nData ingestion is the process of collecting data from source systems and transferring it to a destination where it can be stored, processed and consumed. It gives teams a repeatable and scalable way to bring new and changing source data into downstream systems, either in periodic transfers or as a continuous flow.\n\nFor much of the history of enterprise data engineering, the infrastructure required to move data limited what teams could build with it. Getting data out of op",
+      "title": "Data Ingestion: Pipelines, Types & Best Practices | Snowflake"
+    },
+    {
+      "engagement_total": 10,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Quest Diagnostics breach exposes health data of 2.45M patients",
+      "title": "Quest Diagnostics breach exposes health data of 2.45M patients"
+    },
+    {
+      "engagement_total": 10,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "November 29, 2022\n\n...\n\n## What is a data engineering lifecycle?\nThe data engineering lifecycle is a method for overseeing data engineering processes including data acquisition, integration, storage, processing, and analysis. This lifecycle incorporates structured and interconnected stages aimed at consistently delivering high-quality data engineering projects. The main objective is to assist data engineers in creating reliable, high-quality data sets that are suitable for their intended use and",
+      "title": "Streamline data processes with the data engineering lifecycle"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Why Europe's search data sharing mandate puts users' privacy at risk",
+      "title": "Why Europe's search data sharing mandate puts users' privacy at risk"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Data engineering and data management are two sides of one coin: engineering moves data through an organization, and management keeps it secure, trustworthy and compliant. The article walks through Reis and Housley's five-stage Data Engineering Lifecycle",
+      "title": "An Introduction to Data Engineering & Data Management"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "With this practical book, you'll learn how to plan and build systems to serve the needs of your organization and customers by evaluating the best technologies available through the framework of the data engineering lifecycle.Authors Joe Reis and Matt",
+      "title": "Fundamentals of Data Engineering: Plan and Build Robust Data Systems"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "A data engineer builds and maintains the systems that collect, move, clean and store data so that analysts, data scientists, applications and AI models can use it. Everyone else on a data team depends on the pipelines a data engineer builds, which is why a broken pipeline at 2 a.m. is the data engineer's problem before it is anyone else's.\n\nThe core skills are SQL, Python, data modeling, a distributed engine such as Spark, an orchestrator such as Airflow or Dagster, and at least one cloud data p",
+      "title": "What Does a Data Engineer Do, and How Do You Become One?"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "LLM data engineering requires iterative experimentation to determine how data selection, rewards, and curricula affect model learning, making it a natural setting for AI-for-AI (AI4AI) research. Can agents use experimental feedback to progressively improve strategies, and do the resulting strategies improve target-model performance on held-out data? We study how agents use experimental feedback to",
+      "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large language model agents increasingly automate data workflows, but end-to-end cloud data engineering and analytical execution require reliable coordination across code, data, infrastructure, and runtime environments. We present two zero-trust frameworks. Zero-Trust Agentic Data Engineering generates, deploys, and verifies complete cloud data-engineering solutions from natural-language tasks, wi",
+      "title": "Graph, Loop, and Harness Engineering for Zero-Trust Agentic Data Engineering and Analytical Processing"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Context: Large language model (LLM) agents are increasingly used as software and data-engineering assistants, yet evidence about locally deployable open-weight agents remains limited. Existing evaluations often emphasise textual responses or isolated code rather than complete engineering artifacts. Objectives: We evaluate whether local LLM agents can produce correct and reliable data-engineering a",
+      "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large Language Models are increasingly deployed for sophisticated data engineering tasks such as generating structured queries from natural language, Text-to-SQL, and automating complex spreadsheet operations. However, maximizing their utility demands both higher finetuning-free accuracy and solutions to the computational bottleneck imposed by the Transformer architectures inherent quadratic (On2)",
+      "title": "Neurosymbolics for Data Engineering: Achieving Long Context Token Reduction Without Finetuning"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large Language Models (LLMs) have demonstrated strong performance on general tasks, while often struggling to adapt to specialized domains without high-quality domain-specific data. Existing LLM-based data curation methods primarily rely on human-designed workflows, leaving it unexamined whether LLMs can autonomously execute an end-to-end data engineering pipeline for model specialization. We form",
+      "title": "Exploring Autonomous Agentic Data Engineering for Model Specialization"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Modern computer vision systems increasingly encounter performance limitations in data-scarce domains, where collecting large-scale, high-quality labeled data is costly or impractical. While controllable diffusion models enable scalable synthetic image generation, directly applying synthetic augmentation often leads to unstable performance gains due to dataset-level quality issues and insufficient",
+      "title": "A Real-Calibrated Synthetic-First Data Engine"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Accurate crop yield prediction relies on diverse data streams, including satellite, meteorological, soil, and topographic information. However, despite rapid advances in machine learning, existing approaches remain crop- or region-specific and require data engineering efforts. This limits scalability, reproducibility, and operational deployment. This study introduces UniCrop, a universal and reusa",
+      "title": "UniCrop: A Universal, Multi-Source Data Engineering Pipeline for Scalable Crop Yield Prediction"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large language models (LLMs) and LLM-based agents are increasingly being deployed to automate complex workflows, promising to revolutionize data management and processing. However, existing benchmarks predominantly focus on simplified Text-to-SQL translation or data analysis, leaving the critical and complex domain of end-to-end data engineering largely unexplored. To bridge this gap, we introduce",
+      "title": "DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Embedding retrofitting adjusts pre-trained word vectors using knowledge graph constraints to improve domain-specific retrieval. However, the effectiveness of retrofitting depends critically on knowledge graph quality, which in turn depends on text preprocessing. This paper presents a data engineering framework that addresses data quality degradation from annotation artifacts in real-world corpora.",
+      "title": "Embedding Retrofitting: Data Engineering for better RAG"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Modern software systems increasingly depend on data for analysis, prediction, testing, and decision-making. Yet many important domains, including medicine, safety-critical systems, and regulated industries, lack abundant, shareable, or representative data. Synthetic data generation is often proposed as a remedy, but our experience engineering software for intraoperative radiotherapy (IORT) in brea",
+      "title": "Property-Driven Synthetic Data Engineering for Data-Scarce Software Systems: Reflections from the Breast Cancer Domain"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Ciklum - Software Engineering and Enterprise AI",
+      "title": "Ciklum - Software Engineering and Enterprise AI"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-21T08:45:43.818739Z",
+  "query": "data engineering",
+  "results": [
+    {
+      "candidate_id": "https://github.com/dbt-labs/dbt",
+      "cluster": 0,
+      "engagement": {
+        "open_issues": 2114,
+        "stars": 14329
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.4563,
+      "source": "github",
+      "summary": "Project: dbt-labs/dbt (14K stars, 2114 open issues/PRs, Rust)\n  dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.\n  README: <p align=\"center\">\n  <img width=\"750\" alt=\"dbt logo\" src=\"assets/dbt-logo-full.png\" />\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/dbt-labs/dbt/actions/workflows/ci.yml?query=b",
+      "title": "dbt-labs/dbt (14K stars) - 2114 open issues/PRs",
+      "url": "https://github.com/dbt-labs/dbt"
+    },
+    {
+      "candidate_id": "https://github.com/maltzsama/baleia",
+      "cluster": 1,
+      "engagement": {
+        "open_issues": 20,
+        "stars": 1
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.4462,
+      "source": "github",
+      "summary": "Project: maltzsama/baleia (1 stars, 20 open issues/PRs, Go)\n  Write SQL, browse Iceberg catalogs, keep your lakehouse healthy. Self-hosted and Trino-native.\n  README: <h1 align=\"center\">\n  <img src=\"web/static/baleia.svg\" alt=\"\" width=\"120\"><br>\n  Baleia\n</h1>\n\n<p align=\"center\"><strong>A self-hosted SQL workspace for your data platform.</strong></p>\n\n<p align=\"center\"><strong>Baleia is in beta</s",
+      "title": "maltzsama/baleia (1 stars) - 20 open issues/PRs",
+      "url": "https://github.com/maltzsama/baleia"
+    },
+    {
+      "candidate_id": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "cluster": 2,
+      "engagement": {
+        "comments": 32,
+        "reactions": 12
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3995,
+      "source": "devto",
+      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
+      "title": "Prompt Injection Evals \u2014 Six Models, One Boundary, Nothing Left the Company",
+      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8"
+    },
+    {
+      "candidate_id": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "cluster": 3,
+      "engagement": {
+        "comments": 101,
+        "points": 536
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3964,
+      "source": "hackernews",
+      "summary": "\"[C]allers\u2019 names, addresses and the dates and times they contacted the agency\" do not seem like \"low sensitivity\" data. Instead, they seem like great metadata to use for scams impersonating HMRC, or for illegal targeted advertising. It feels a bit like HMRC are thinking about data that is valuabl... Heads up that FCA dev portal has been down for days now in \"maintenance\" Havent seen news about that anywhere. https://register.fca.org.uk/Developer/s/ I wonder what the opinion here is of the security standards of the Canada Revenue Agency. The seem to take it seriously - logins are annoying, in a good way. Not sure if double-2FA (via both authenticator app & text message) is a strict requirement, but it is an option....",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "candidate_id": "https://troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review",
+      "cluster": 4,
+      "engagement": {
+        "comments": 25,
+        "points": 123
+      },
+      "published_at": "2026-12-16",
+      "relevance_score": 0.3731,
+      "source": "hackernews",
+      "summary": "Is it only me, or did this year\u2019s rewind counts increase dramatically? Literally, every service did this; I don\u2019t remember it being like that last year [dupe] Discussion: https://news.ycombinator.com/item?id=50909809 If you\u2019re in Australia, this is the most interesting year in review this year!",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"
+    },
+    {
+      "candidate_id": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "cluster": 5,
+      "engagement": {
+        "comments": 35,
+        "points": 104
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3551,
+      "source": "hackernews",
+      "summary": "MRDIMMs are big!  https://www.micron.com/products/memory/dram-modules/mrdimm\nFirst time I'd come across them. 512 threads and 1,600GB/s of memory bandwidth, sounds like it would get close to GPU territory for inference? +1 for the nautical jokes.",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+    },
+    {
+      "candidate_id": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "cluster": 6,
+      "engagement": {
+        "comments": 97,
+        "points": 314
+      },
+      "published_at": "2026-12-16",
+      "relevance_score": 0.345,
+      "source": "hackernews",
+      "summary": "God, I hope someone from Apple sees this and does something. My phone _should_ have plenty of space, but I'm constantly at the edge with apps I use all of the time being off-loaded. I took the extreme measure of doing a full wipe and restore (which is a non-trivial undertaking), and it cleared some ... This is amazing! I've always been frustrated by the complete lack of transparency into what is going on in System Data. A few notes from my attempt to grab this data: I couldn't get the alternative [1] method to work. The Feedback app generates the report just fine, but it simply displays the filena... Something worth bearing in mind is that APFS is a...",
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data"
+    },
+    {
+      "candidate_id": "https://github.com/wojfil/iskierka",
+      "cluster": 7,
+      "engagement": {
+        "comments": 6,
+        "points": 77
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3425,
+      "source": "hackernews",
+      "summary": "Iskierka \u2013 programming language for synthetic data generation",
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka"
+    },
+    {
+      "candidate_id": "https://vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien",
+      "cluster": 8,
+      "engagement": {
+        "comments": 15,
+        "points": 74
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3285,
+      "source": "hackernews",
+      "summary": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/"
+    },
+    {
+      "candidate_id": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+      "cluster": 9,
+      "engagement": {
+        "comments": 6,
+        "points": 33
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3129,
+      "source": "hackernews",
+      "summary": "PBS station learned \"important lessons\" after losing access to 50TB of data",
+      "title": "PBS station learned \"important lessons\" after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+    },
+    {
+      "candidate_id": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
+      "cluster": 10,
+      "engagement": {
+        "comments": 0,
+        "reactions": 5
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3064,
+      "source": "devto",
+      "summary": "Months of generating data. Two GPUs turning my room into a sauna. One thesis defense. \ud83c\udf93  Time for the...",
+      "title": "\ud83d\udcca The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)",
+      "url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5",
+      "cluster": 11,
+      "engagement": {},
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3051,
+      "source": "news_rss",
+      "summary": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines",
+      "title": "Agentic Data Engineering: How AI Agents Build, Govern and Repair Pipelines",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuejQ3Nk5BYVlja1U2VlJ1ZzJWV2NLU0FpOGFQTTVfdWFwU2RRTEYzSkFKdHBsbkUtcVIzZGF5blk2SjhWeVJQNGprZ0VzSm5vS3VmSEtKbnc5NUQ0Z2Fua3oxSVA?oc=5"
+    },
+    {
+      "candidate_id": "https://unchainedcrypto.com/how-fireblocks-says-it-shielded-300m-from-attackers-as-ai-speeds-up-hacking-b035abfaf97211f191d107030ac08bc5",
+      "cluster": 12,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.3027,
+      "source": "dripstack",
+      "summary": "think. Cape is a privacy-first mobile carrier built to help protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED . \ud83d\udc49 Heads",
+      "title": "How Fireblocks Says It Shielded $300M From Attackers as AI Speeds Up Hacking",
+      "url": "https://unchainedcrypto.com/how-fireblocks-says-it-shielded-300m-from-attackers-as-ai-speeds-up-hacking-b035abfaf97211f191d107030ac08bc5"
+    },
+    {
+      "candidate_id": "https://endowment.dev/grants/v1",
+      "cluster": 13,
+      "engagement": {
+        "comments": 5,
+        "points": 13
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.2953,
+      "source": "hackernews",
+      "summary": "Open Source Endowment awarded first data-driven grants",
+      "title": "Open Source Endowment awarded first data-driven grants",
+      "url": "https://endowment.dev/grants/v1/"
+    },
+    {
+      "candidate_id": "https://snowflake.com/en/data-engineering/data-ingestion",
+      "cluster": 14,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.2913,
+      "source": "grounding",
+      "summary": "DATA INGESTION DEFINED\n\nData ingestion is the process of collecting data from source systems and transferring it to a destination where it can be stored, processed and consumed. It gives teams a repeatable and scalable way to bring new and changing source data into downstream systems, either in periodic transfers or as a continuous flow.\n\nFor much of the history of enterprise data engineering, the infrastructure required to move data limited what teams could build with it. Getting data out of op",
+      "title": "Data Ingestion: Pipelines, Types & Best Practices | Snowflake",
+      "url": "https://www.snowflake.com/en/data-engineering/data-ingestion/"
+    },
+    {
+      "candidate_id": "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+      "cluster": 15,
+      "engagement": {
+        "comments": 0,
+        "points": 10
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.2901,
+      "source": "hackernews",
+      "summary": "Quest Diagnostics breach exposes health data of 2.45M patients",
+      "title": "Quest Diagnostics breach exposes health data of 2.45M patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+      "candidate_id": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands",
+      "cluster": 16,
+      "engagement": {
+        "comments": 0,
+        "points": 10
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.2857,
+      "source": "hackernews",
+      "summary": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
+    },
+    {
+      "candidate_id": "https://wf.fivetran.com/blog/how-understanding-the-data-engineering-lifecycle-helps-us-all-work-better-with-data-engineers",
+      "cluster": 17,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.2822,
+      "source": "grounding",
+      "summary": "November 29, 2022\n\n...\n\n## What is a data engineering lifecycle?\nThe data engineering lifecycle is a method for overseeing data engineering processes including data acquisition, integration, storage, processing, and analysis. This lifecycle incorporates structured and interconnected stages aimed at consistently delivering high-quality data engineering projects. The main objective is to assist data engineers in creating reliable, high-quality data sets that are suitable for their intended use and",
+      "title": "Streamline data processes with the data engineering lifecycle",
+      "url": "https://wf.fivetran.com/blog/how-understanding-the-data-engineering-lifecycle-helps-us-all-work-better-with-data-engineers"
+    },
+    {
+      "candidate_id": "https://tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "cluster": 18,
+      "engagement": {
+        "comments": 0,
+        "points": 6
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.2797,
+      "source": "hackernews",
+      "summary": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
+    },
+    {
+      "candidate_id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "cluster": 19,
+      "engagement": {
+        "comments": 1,
+        "points": 7
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.2796,
+      "source": "hackernews",
+      "summary": "Why Europe's search data sharing mandate puts users' privacy at risk",
+      "title": "Why Europe's search data sharing mandate puts users' privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    },
+    {
+      "candidate_id": "https://daily.dev/posts/an-introduction-to-data-engineering-data-management-wasw4hhjn",
+      "cluster": 20,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.2732,
+      "source": "grounding",
+      "summary": "Data engineering and data management are two sides of one coin: engineering moves data through an organization, and management keeps it secure, trustworthy and compliant. The article walks through Reis and Housley's five-stage Data Engineering Lifecycle",
+      "title": "An Introduction to Data Engineering & Data Management",
+      "url": "https://daily.dev/posts/an-introduction-to-data-engineering-data-management-wasw4hhjn"
+    },
+    {
+      "candidate_id": "https://amazon.com/Fundamentals-Data-Engineering-Robust-Systems/dp/1098108302",
+      "cluster": 21,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.2651,
+      "source": "grounding",
+      "summary": "With this practical book, you'll learn how to plan and build systems to serve the needs of your organization and customers by evaluating the best technologies available through the framework of the data engineering lifecycle.Authors Joe Reis and Matt",
+      "title": "Fundamentals of Data Engineering: Plan and Build Robust Data Systems",
+      "url": "https://www.amazon.com/Fundamentals-Data-Engineering-Robust-Systems/dp/1098108302"
+    },
+    {
+      "candidate_id": "https://c-sharpcorner.com/article/what-does-a-data-engineer-do-and-how-do-you-become-one",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.2064,
+      "source": "grounding",
+      "summary": "A data engineer builds and maintains the systems that collect, move, clean and store data so that analysts, data scientists, applications and AI models can use it. Everyone else on a data team depends on the pipelines a data engineer builds, which is why a broken pipeline at 2 a.m. is the data engineer's problem before it is anyone else's.\n\nThe core skills are SQL, Python, data modeling, a distributed engine such as Spark, an orchestrator such as Airflow or Dagster, and at least one cloud data p",
+      "title": "What Does a Data Engineer Do, and How Do You Become One?",
+      "url": "https://www.c-sharpcorner.com/article/what-does-a-data-engineer-do-and-how-do-you-become-one"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBhN0g5T3lSOW1NTjRUQzQ1WkRsdy1TTVJjY3VhWkJreV9meU9BYm9lY0ZxN0Q2cVduUGh3UlZyQQ?oc=5",
+      "cluster": 33,
+      "engagement": {},
+      "published_at": "2026-12-20",
+      "relevance_score": 0.0,
+      "source": "news_rss",
+      "summary": "Ciklum - Software Engineering and Enterprise AI",
+      "title": "Ciklum - Software Engineering and Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBhN0g5T3lSOW1NTjRUQzQ1WkRsdy1TTVJjY3VhWkJreV9meU9BYm9lY0ZxN0Q2cVduUGh3UlZyQQ?oc=5"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2610.14238v1",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-10-09",
+      "relevance_score": 0.1119,
+      "source": "arxiv",
+      "summary": "LLM data engineering requires iterative experimentation to determine how data selection, rewards, and curricula affect model learning, making it a natural setting for AI-for-AI (AI4AI) research. Can agents use experimental feedback to progressively improve strategies, and do the resulting strategies improve target-model performance on held-out data? We study how agents use experimental feedback to",
+      "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study",
+      "url": "https://arxiv.org/abs/2610.14238v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.29668v1",
+      "cluster": 24,
+      "engagement": {},
+      "published_at": "2026-08-30",
+      "relevance_score": 0.1119,
+      "source": "arxiv",
+      "summary": "Large language model agents increasingly automate data workflows, but end-to-end cloud data engineering and analytical execution require reliable coordination across code, data, infrastructure, and runtime environments. We present two zero-trust frameworks. Zero-Trust Agentic Data Engineering generates, deploys, and verifies complete cloud data-engineering solutions from natural-language tasks, wi",
+      "title": "Graph, Loop, and Harness Engineering for Zero-Trust Agentic Data Engineering and Analytical Processing",
+      "url": "https://arxiv.org/abs/2609.29668v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2610.11482v3",
+      "cluster": 25,
+      "engagement": {},
+      "published_at": "2026-10-08",
+      "relevance_score": 0.1118,
+      "source": "arxiv",
+      "summary": "Context: Large language model (LLM) agents are increasingly used as software and data-engineering assistants, yet evidence about locally deployable open-weight agents remains limited. Existing evaluations often emphasise textual responses or isolated code rather than complete engineering artifacts. Objectives: We evaluate whether local LLM agents can produce correct and reliable data-engineering a",
+      "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+      "url": "https://arxiv.org/abs/2610.11482v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.00367v1",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-06-30",
+      "relevance_score": 0.1118,
+      "source": "arxiv",
+      "summary": "Large Language Models are increasingly deployed for sophisticated data engineering tasks such as generating structured queries from natural language, Text-to-SQL, and automating complex spreadsheet operations. However, maximizing their utility demands both higher finetuning-free accuracy and solutions to the computational bottleneck imposed by the Transformer architectures inherent quadratic (On2)",
+      "title": "Neurosymbolics for Data Engineering: Achieving Long Context Token Reduction Without Finetuning",
+      "url": "https://arxiv.org/abs/2609.00367v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.30407v3",
+      "cluster": 27,
+      "engagement": {},
+      "published_at": "2026-05-28",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Large Language Models (LLMs) have demonstrated strong performance on general tasks, while often struggling to adapt to specialized domains without high-quality domain-specific data. Existing LLM-based data curation methods primarily rely on human-designed workflows, leaving it unexamined whether LLMs can autonomously execute an end-to-end data engineering pipeline for model specialization. We form",
+      "title": "Exploring Autonomous Agentic Data Engineering for Model Specialization",
+      "url": "https://arxiv.org/abs/2605.30407v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.09699v2",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-05-10",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Modern computer vision systems increasingly encounter performance limitations in data-scarce domains, where collecting large-scale, high-quality labeled data is costly or impractical. While controllable diffusion models enable scalable synthetic image generation, directly applying synthetic augmentation often leads to unstable performance gains due to dataset-level quality issues and insufficient",
+      "title": "A Real-Calibrated Synthetic-First Data Engine",
+      "url": "https://arxiv.org/abs/2605.09699v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2601.01655v1",
+      "cluster": 29,
+      "engagement": {},
+      "published_at": "2026-01-04",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Accurate crop yield prediction relies on diverse data streams, including satellite, meteorological, soil, and topographic information. However, despite rapid advances in machine learning, existing approaches remain crop- or region-specific and require data engineering efforts. This limits scalability, reproducibility, and operational deployment. This study introduces UniCrop, a universal and reusa",
+      "title": "UniCrop: A Universal, Multi-Source Data Engineering Pipeline for Scalable Crop Yield Prediction",
+      "url": "https://arxiv.org/abs/2601.01655v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2607.28033v1",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-07-30",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Large language models (LLMs) and LLM-based agents are increasingly being deployed to automate complex workflows, promising to revolutionize data management and processing. However, existing benchmarks predominantly focus on simplified Text-to-SQL translation or data analysis, leaving the critical and complex domain of end-to-end data engineering largely unexplored. To bridge this gap, we introduce",
+      "title": "DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness",
+      "url": "https://arxiv.org/abs/2607.28033v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2601.15298v2",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-01-06",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Embedding retrofitting adjusts pre-trained word vectors using knowledge graph constraints to improve domain-specific retrieval. However, the effectiveness of retrofitting depends critically on knowledge graph quality, which in turn depends on text preprocessing. This paper presents a data engineering framework that addresses data quality degradation from annotation artifacts in real-world corpora.",
+      "title": "Embedding Retrofitting: Data Engineering for better RAG",
+      "url": "https://arxiv.org/abs/2601.15298v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2607.06133v1",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-07-07",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Modern software systems increasingly depend on data for analysis, prediction, testing, and decision-making. Yet many important domains, including medicine, safety-critical systems, and regulated industries, lack abundant, shareable, or representative data. Synthetic data generation is often proposed as a remedy, but our experience engineering software for intraoperative radiotherapy (IORT) in brea",
+      "title": "Property-Driven Synthetic Data Engineering for Data-Scarce Software Systems: Reflections from the Breast Cancer Domain",
+      "url": "https://arxiv.org/abs/2607.06133v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "techmeme": "ok"
+  },
+  "usage": null,
+  "window_days": 7
+}

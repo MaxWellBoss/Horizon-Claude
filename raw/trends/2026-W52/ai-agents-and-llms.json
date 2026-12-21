@@ -1,0 +1,875 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 133,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Up, a relatively new bank here in Australia, launched their MCP and I\u2019ve found it to be pretty useful so far. Glad to see other banks doing so the same. As an aside, while I really don\u2019t love the bank\u2019s app, they\u2019ve continually been at the forefront of customer-facing tech features for years now, to... Lots of negative comments here, but I would love if my bank would do the same. Freely access my account with whatever tool I want. I am from Brazil. Nubank is easily our most popular bank today, everyone has an account there. They simply brought friction to zero. The app is fast, responsive, easy to use, and clean. Not sure how the situation is in...",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents"
+    },
+    {
+      "engagement_total": 15,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Other bigger discussion:\nhttps://news.ycombinator.com/item?id=50982847 OG post: https://openai.com/safety-alignment/misalignment-reports/une... \"no evidence that the incident affected anyone outside OpenAI\" - this sentence really should have ended \"outside  its sandbox\". Are they not learning anything?",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory"
+    },
+    {
+      "engagement_total": 16,
+      "sources": [
+        "digg"
+      ],
+      "summary": "Graham Neubig says CMU\u2019s Fall 2026 AI Agents videos are posted, with all assignments available to try at home. The course site describes hands-on work with LLM-based agents that use tools, navigate interfaces and write code. Neubig notes lecture 16 was CMU-internal and says the course will return in Spring 2027.",
+      "title": "CMU\u2019s AI Agents videos are up\u2014and so is the homework, instructors say"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "title": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "title": "AI agents can now do our Christmas shopping. But can we trust them?"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Pesto: Self-hosted human memory for AI agents",
+      "title": "Pesto: Self-hosted human memory for AI agents"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Using AI agents to test a bank's security",
+      "title": "Using AI agents to test a bank's security"
+    },
+    {
+      "engagement_total": 27,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Today I was going to refactor a gui file that the agent had built up over several days of just accumulation, it had got to 160KB and it was genuinely starting to blow context up just existing for anything that touched the GUI. So I suggested a few refactors for components that could come out and if ... As someone who is very specific about the architecture in which I allow code to be produced, there are moments where I wonder if I'm missing out by letting the agents run wild like in all the popular posts in my feeds.\nMy confirmation-bias appreciates this research",
+      "title": "Evaluating AI agents on open-ended computer architecture design"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Recently, while working with an AI agent on the OpenTelemetry documentation, I noticed it struggled...",
+      "title": "Following an AI agent through the OpenTelemetry and Jaeger docs"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Over the past year, AnalogJS adoption has grown faster than I ever expected. Across npm, monthly...",
+      "title": "Maintaining Open Source Projects with AI Agents, Automations, and Antigravity"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "title": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Problem\nThe repository does not currently include machine-readable guidelines for AI coding agents and contributors (`AGENTS.md`, `SKILLS.md`, or `llms.txt`).\n\n## Scope / Acceptance Criteria\n- Add root `AGENTS.md` documenting:\n  - Repository structure and key entry points\n  - Exact setup, test (`",
+      "title": "[Docs] Add AGENTS.md, SKILLS.md, and llms.txt for AI/Agent Readiness"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Summary\n\nImprove Google Search discoverability (SEO/AEO/GEO) and provide deterministic installation playbooks for AI coding agents installing MUST Power Desk for users.\n\n## Scope\n- Add `AGENTS.md` (universal standard for Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity)\n- Add",
+      "title": "SEO & AI-Agent Onboarding: Add AGENTS.md, llms.txt, CLAUDE.md, bilingual FAQ, and GitHub Pages Schema.org landing page"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "South Korea is offering free AI agents",
+      "title": "South Korea is offering free AI agents"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "github"
+      ],
+      "summary": "**Draft: don't merge until `@zmnatz/usa-club-rugby-mcp` is on npm** (#186, #191, #190, then the release). The file tells agents to run `npx -y @zmnatz/usa-club-rugby-mcp`, which doesn't exist until then.\n\n## What\n- `/llms.txt` (`pages/llms.txt.tsx`, `src/utils/llmsTxt.ts`): the llmstxt.org layout. A",
+      "title": "Serve /llms.txt, pointing AI agents at the MCP server"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "I am really happy to see you read my blog. \nMore than happy to implement all the changes",
+      "title": "[Feature]: Make the docs readable by AI agents (llms.txt, Markdown copies, current-version signals)"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Surgical pre-pilot tightening (zero homepage layout/copy changes):\n- `ai-agents/how-it-works.html`: explicitly notes that ordinary OS processes, scripts, or external editors writing directly to disk bypass client hooks, and lists JSONC (`wrangler.jsonc`) among covered local formats.\n- `ai-agents/llm",
+      "title": "docs(ai-agents): document direct-write hook boundary, trim llms.txt by 76%, and sync to v0.99.73"
+    },
+    {
+      "engagement_total": 3,
+      "sources": [
+        "github"
+      ],
+      "summary": "Escalated by the maintainer: this is top priority. An agent working in the Dart flavor currently has no guidance on ospreylang.dev, so it has to probe the compiler for every construct. Please acknowledge and assign an owner. **Version tested:** `/opt/homebrew/bin/osprey --version` \u2192 `osprey 0.46.2` / `commit 2353db2c` (Homebrew `nimblesite/tap/osprey`, macOS arm64); VSIX `~/.vscode/extensions/nimblesite.osprey-0.46.2-darwin-arm64` installed, its bundled compiler reports the same.\n\n**Steps:** `curl` of the live site afte... **Version tested:** `/opt/homebrew/bin/osprey --version` \u2192 `osprey 0.46.3` / `commit 51e2b2a6` (Homebrew `nimblesite/tap/osprey`, macOS arm64); VSIX `~/.vscode/extensions/nimblesite.osprey-0.46.3-darwin-arm64` installed, its bundled compiler reports the same.\n\n**Steps:** `curl` of the live site afte...",
+      "title": "Docs: the For AI agents page and llms.txt omit the Dart flavor entirely"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"Specifxx\"} -->\n_Requested by **Bill** \u00b7 [project thread](https://claude.ai/code/project/chan_011AYd2hoQtZFjimJcnW7myJ?thread=cmsg_011AYd2hoQtZFjimJcnW7myJX5LHa8gzM3QA1KMc47DL9K)_\n\nThis adds a \"For AI shopping agents\" section to `/llms.txt`. It asks",
+      "title": "llms.txt: \"For AI shopping agents\" section"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"bricedupuy\"} -->\n_Requested by **brice** \u00b7 [project thread](https://claude.ai/code/project/chan_01RLKXEkDvY9SnScTe6LfW21?thread=cmsg_01RLKXEkDvY9SnScTe6LfW214bpKJLm7qXG6dQcBGZTcMU)_\n\nStep 6 of #751: help people and agents find and use Oneverse's MCP",
+      "title": "AI agents step 6: prompts, llms.txt, a Oneverse skill, README"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Escalated by the maintainer: this is top priority. The main site's for-ai page sends agents here for UI work, and both agent URLs return 404. Please acknowledge and assign an owner.",
+      "title": "Docs: no llms.txt or For AI agents page (both URLs 404); FerroUI host undocumented for agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier",
+      "title": "Who knew Gavin Rossdale was a prophet"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Triage (2026-12-18)\r\n\r\n**Goal:** when someone asks an AI coding agent (e.g. Claude Code) to align geometries to reference borders, the agent should use brdr instead of writing ad-hoc snapping code with shapely.\r\n\r\n**Current state**\r\n- Inside a clone of this repo, Claude Code auto-discovers `CLAUD",
+      "title": "Make brdr discoverable and usable by AI coding agents (Claude plugin, MCP, llms.txt)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "`/robots.txt` currently falls through to the homepage HTML on Cloudflare Pages (`200 text/html`), so crawlers get an invalid robots file.\n\n- New `robots.txt`: allows all crawlers, with a comment pointing AI agents to `llms.txt` and `llms-full.txt`.\n- Deploy workflow copies it into `_site/`.\n\nAfter m",
+      "title": "Add robots.txt pointing AI agents to llms.txt"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "devto"
+      ],
+      "summary": "The scariest sentence in AI engineering isn't \"the model hallucinated.\"  It's \"the agent already...",
+      "title": "How to Build an Undo Button for AI Agents (and Why Hallucination Detection Isn't Enough)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Adobe unveils tools to help businesses serve AI shopping agents",
+      "title": "Adobe unveils tools to help businesses serve AI shopping agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "HashKey Holdings Limited ('HashKey' or the 'Company', Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research team from ...",
+      "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Asking a model to explain how to fix a bug is a different task from asking a system to read the repository, modify the code, run the tests, and deliver a patch. The latter requires the system to keep execution state, select tools, interpret feedback, and adjust its actions after failures. The central question in AI agent research is how to organize a model\u2019s reasoning ability into such a goal-directed execution process.\n\nAgents broadly include rule-based, planning-based, and learning-based syste",
+      "title": "AI Agents: A Survey \u2013 Tingde Liu \u2013 Personal Blog & Research Notes"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## 4. Agentic AI\n\nAn agent is a language model in a loop.\n\n### Chat Model vs. Agent\n\nSame model; the difference is the program around it.\n\n| Chat assistant | Agent |\n| --- | --- |\n| One answer per user message | Many steps per task |\n| Output is text for a human | Output can be an action (tool call) |\n| The user decides the next step | The model decides the next step |\n\n> Definition \n> \n> Agent: a language model that repeatedly chooses actions (tool calls), sees their results and continues until",
+      "title": "L09 - LLM Systems: Inference, Retrieval and Agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "bug\n\n...\n\n| Model | Thinks and picks the next step | Guesses which file holds the bug |\n| Tools | Functions or APIs that act in the outside world | Search files, read a file, run tests, write to a\n\n...\n\nrepo, don't call it done until the tests pass\" |",
+      "title": "How AI agents work: subagents and orchestration - Science Syntax"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## How Tool Use and Agents Work\n\nA prompt shapes what a model says; tool use lets it act. Tool use, also called function calling, is the mechanism that lets a model read a file, query an API or run a command. The most important fact about it: the model never executes anything. It only emits text describing a call it wants made. Everything that happens, happens in code you control. The loop is:\n\n1. You declare the available tools: a name, a description and a JSON Schema for the arguments. These d",
+      "title": "LLMs and Agents Field Manual | Platform Field Manual"
+    },
+    {
+      "engagement_total": 16,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Postman's 2025 State of the API report noted the following: 89% of developers use AI, but only 24%...",
+      "title": "Design Patterns for building usable MCP Servers"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Running powerful AI models locally has always sounded great in theory.  No subscription fees. No...",
+      "title": "Qwen4 Just Made Local AI INSANELY Fast"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "devto"
+      ],
+      "summary": "An AI engineer vs. the toughest audience: relatives at a family function. Robots, Sharma ji ka beta, RishtaAgent with human-in-the-loop, WhatsApp University and the government job question, in comics.",
+      "title": "Explaining AI to Indian Relatives: A Survival Guide (in Comics) \ud83d\ude05"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "devto"
+      ],
+      "summary": "How we built the FailProof Travel Booking Agent to prove that runtime policy enforcement\u2014not endless...",
+      "title": "Same Model, Same Prompt, 100% Reliability: Stopping AI Agent Failures at Runtime with FailproofAI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "A large language model-based agent (LLM agent) is an autonomous system that uses a large language model (LLM) as its central cognitive component ('brain') to perceive its environment, plan, and execute complex multi-step tasks. Unlike passive LLMs, which",
+      "title": "AI Agent"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprece",
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Agentic AI systems -- Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions -- can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployment",
+      "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-21T08:45:02.032701Z",
+  "query": "AI agents and LLMs",
+  "results": [
+    {
+      "candidate_id": "https://nu-mcp.nubank.com.br?lang=en",
+      "cluster": 0,
+      "engagement": {
+        "comments": 66,
+        "points": 133
+      },
+      "published_at": "2026-12-15",
+      "relevance_score": 0.4227,
+      "source": "hackernews",
+      "summary": "Up, a relatively new bank here in Australia, launched their MCP and I\u2019ve found it to be pretty useful so far. Glad to see other banks doing so the same. As an aside, while I really don\u2019t love the bank\u2019s app, they\u2019ve continually been at the forefront of customer-facing tech features for years now, to... Lots of negative comments here, but I would love if my bank would do the same. Freely access my account with whatever tool I want. I am from Brazil. Nubank is easily our most popular bank today, everyone has an account there. They simply brought friction to zero. The app is fast, responsive, easy to use, and clean. Not sure how the situation is in...",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en"
+    },
+    {
+      "candidate_id": "https://bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "cluster": 1,
+      "engagement": {
+        "comments": 5,
+        "points": 15
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.4211,
+      "source": "hackernews",
+      "summary": "Other bigger discussion:\nhttps://news.ycombinator.com/item?id=50982847 OG post: https://openai.com/safety-alignment/misalignment-reports/une... \"no evidence that the incident affected anyone outside OpenAI\" - this sentence really should have ended \"outside  its sandbox\". Are they not learning anything?",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+      "candidate_id": "https://napster.com",
+      "cluster": 2,
+      "engagement": {
+        "comments": 5,
+        "points": 6
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.4048,
+      "source": "hackernews",
+      "summary": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "url": "https://www.napster.com"
+    },
+    {
+      "candidate_id": "https://digg.com/ai/r9oiqu4s",
+      "cluster": 3,
+      "engagement": {
+        "digg_score": 73,
+        "postCount": 16,
+        "uniqueAuthors": 7
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.4026,
+      "source": "digg",
+      "summary": "Graham Neubig says CMU\u2019s Fall 2026 AI Agents videos are posted, with all assignments available to try at home. The course site describes hands-on work with LLM-based agents that use tools, navigate interfaces and write code. Neubig notes lecture 16 was CMU-internal and says the course will return in Spring 2027.",
+      "title": "CMU\u2019s AI Agents videos are up\u2014and so is the homework, instructors say",
+      "url": "https://digg.com/ai/r9oiqu4s"
+    },
+    {
+      "candidate_id": "https://motionscript.dev",
+      "cluster": 4,
+      "engagement": {
+        "comments": 5,
+        "points": 6
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3872,
+      "source": "hackernews",
+      "summary": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "title": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "url": "https://motionscript.dev"
+    },
+    {
+      "candidate_id": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+      "cluster": 5,
+      "engagement": {
+        "comments": 1,
+        "points": 5
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.387,
+      "source": "hackernews",
+      "summary": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176"
+    },
+    {
+      "candidate_id": "https://github.com/junobustos/pesto",
+      "cluster": 6,
+      "engagement": {
+        "comments": 1,
+        "points": 3
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3853,
+      "source": "hackernews",
+      "summary": "Pesto: Self-hosted human memory for AI agents",
+      "title": "Pesto: Self-hosted human memory for AI agents",
+      "url": "https://github.com/junobustos/pesto"
+    },
+    {
+      "candidate_id": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "cluster": 7,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3833,
+      "source": "hackernews",
+      "summary": "Using AI agents to test a bank's security",
+      "title": "Using AI agents to test a bank's security",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2612.21142",
+      "cluster": 8,
+      "engagement": {
+        "comments": 3,
+        "points": 27
+      },
+      "published_at": "2026-12-16",
+      "relevance_score": 0.3796,
+      "source": "hackernews",
+      "summary": "Today I was going to refactor a gui file that the agent had built up over several days of just accumulation, it had got to 160KB and it was genuinely starting to blow context up just existing for anything that touched the GUI. So I suggested a few refactors for components that could come out and if ... As someone who is very specific about the architecture in which I allow code to be produced, there are moments where I wonder if I'm missing out by letting the agents run wild like in all the popular posts in my feeds.\nMy confirmation-bias appreciates this research",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142"
+    },
+    {
+      "candidate_id": "https://dev.to/aws-builders/following-an-ai-agent-through-the-opentelemetry-and-jaeger-docs-590d",
+      "cluster": 9,
+      "engagement": {
+        "comments": 4,
+        "reactions": 9
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3791,
+      "source": "devto",
+      "summary": "Recently, while working with an AI agent on the OpenTelemetry documentation, I noticed it struggled...",
+      "title": "Following an AI agent through the OpenTelemetry and Jaeger docs",
+      "url": "https://dev.to/aws-builders/following-an-ai-agent-through-the-opentelemetry-and-jaeger-docs-590d"
+    },
+    {
+      "candidate_id": "https://dev.to/brandontroberts/maintaining-open-source-projects-with-ai-agents-automations-and-antigravity-1ai9",
+      "cluster": 10,
+      "engagement": {
+        "comments": 2,
+        "reactions": 7
+      },
+      "published_at": "2026-12-15",
+      "relevance_score": 0.3728,
+      "source": "devto",
+      "summary": "Over the past year, AnalogJS adoption has grown faster than I ever expected. Across npm, monthly...",
+      "title": "Maintaining Open Source Projects with AI Agents, Automations, and Antigravity",
+      "url": "https://dev.to/brandontroberts/maintaining-open-source-projects-with-ai-agents-automations-and-antigravity-1ai9"
+    },
+    {
+      "candidate_id": "https://narioinc.github.io/sentinel-v2",
+      "cluster": 11,
+      "engagement": {
+        "comments": 2,
+        "points": 5
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3691,
+      "source": "hackernews",
+      "summary": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "title": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "url": "https://narioinc.github.io/sentinel-v2/"
+    },
+    {
+      "candidate_id": "https://github.com/PicadoLabs/ai-model-router/issues/104",
+      "cluster": 12,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3631,
+      "source": "github",
+      "summary": "## Problem\nThe repository does not currently include machine-readable guidelines for AI coding agents and contributors (`AGENTS.md`, `SKILLS.md`, or `llms.txt`).\n\n## Scope / Acceptance Criteria\n- Add root `AGENTS.md` documenting:\n  - Repository structure and key entry points\n  - Exact setup, test (`",
+      "title": "[Docs] Add AGENTS.md, SKILLS.md, and llms.txt for AI/Agent Readiness",
+      "url": "https://github.com/PicadoLabs/ai-model-router/issues/104"
+    },
+    {
+      "candidate_id": "https://github.com/weby-homelab/Must-Inverter-Dashboard/issues/9",
+      "cluster": 13,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.363,
+      "source": "github",
+      "summary": "## Summary\n\nImprove Google Search discoverability (SEO/AEO/GEO) and provide deterministic installation playbooks for AI coding agents installing MUST Power Desk for users.\n\n## Scope\n- Add `AGENTS.md` (universal standard for Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity)\n- Add",
+      "title": "SEO & AI-Agent Onboarding: Add AGENTS.md, llms.txt, CLAUDE.md, bilingual FAQ, and GitHub Pages Schema.org landing page",
+      "url": "https://github.com/weby-homelab/Must-Inverter-Dashboard/issues/9"
+    },
+    {
+      "candidate_id": "https://all.adot.ai",
+      "cluster": 14,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3571,
+      "source": "hackernews",
+      "summary": "South Korea is offering free AI agents",
+      "title": "South Korea is offering free AI agents",
+      "url": "https://all.adot.ai/"
+    },
+    {
+      "candidate_id": "https://github.com/zmnatz/usa-club-rugby-eligibility/pull/196",
+      "cluster": 15,
+      "engagement": {
+        "comments": 3,
+        "reactions": 0
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.354,
+      "source": "github",
+      "summary": "**Draft: don't merge until `@zmnatz/usa-club-rugby-mcp` is on npm** (#186, #191, #190, then the release). The file tells agents to run `npx -y @zmnatz/usa-club-rugby-mcp`, which doesn't exist until then.\n\n## What\n- `/llms.txt` (`pages/llms.txt.tsx`, `src/utils/llmsTxt.ts`): the llmstxt.org layout. A",
+      "title": "Serve /llms.txt, pointing AI agents at the MCP server",
+      "url": "https://github.com/zmnatz/usa-club-rugby-eligibility/pull/196"
+    },
+    {
+      "candidate_id": "https://github.com/jaegertracing/documentation/issues/1229",
+      "cluster": 16,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3488,
+      "source": "github",
+      "summary": "I am really happy to see you read my blog. \nMore than happy to implement all the changes",
+      "title": "[Feature]: Make the docs readable by AI agents (llms.txt, Markdown copies, current-version signals)",
+      "url": "https://github.com/jaegertracing/documentation/issues/1229"
+    },
+    {
+      "candidate_id": "https://github.com/confighub/helm-expt/pull/2631",
+      "cluster": 17,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3487,
+      "source": "github",
+      "summary": "Surgical pre-pilot tightening (zero homepage layout/copy changes):\n- `ai-agents/how-it-works.html`: explicitly notes that ordinary OS processes, scripts, or external editors writing directly to disk bypass client hooks, and lists JSONC (`wrangler.jsonc`) among covered local formats.\n- `ai-agents/llm",
+      "title": "docs(ai-agents): document direct-write hook boundary, trim llms.txt by 76%, and sync to v0.99.73",
+      "url": "https://github.com/confighub/helm-expt/pull/2631"
+    },
+    {
+      "candidate_id": "https://github.com/Nimblesite/osprey/issues/751",
+      "cluster": 18,
+      "engagement": {
+        "comments": 3,
+        "reactions": 0
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3457,
+      "source": "github",
+      "summary": "Escalated by the maintainer: this is top priority. An agent working in the Dart flavor currently has no guidance on ospreylang.dev, so it has to probe the compiler for every construct. Please acknowledge and assign an owner. **Version tested:** `/opt/homebrew/bin/osprey --version` \u2192 `osprey 0.46.2` / `commit 2353db2c` (Homebrew `nimblesite/tap/osprey`, macOS arm64); VSIX `~/.vscode/extensions/nimblesite.osprey-0.46.2-darwin-arm64` installed, its bundled compiler reports the same.\n\n**Steps:** `curl` of the live site afte... **Version tested:** `/opt/homebrew/bin/osprey --version` \u2192 `osprey 0.46.3` / `commit 51e2b2a6` (Homebrew `nimblesite/tap/osprey`, macOS arm64); VSIX `~/.vscode/extensions/nimblesite.osprey-0.46.3-darwin-arm64` installed, its bundled compiler reports the same.\n\n**Steps:** `curl` of the live site afte...",
+      "title": "Docs: the For AI agents page and llms.txt omit the Dart flavor entirely",
+      "url": "https://github.com/Nimblesite/osprey/issues/751"
+    },
+    {
+      "candidate_id": "https://github.com/Specifxx/mtgcompare/pull/553",
+      "cluster": 19,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3449,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"Specifxx\"} -->\n_Requested by **Bill** \u00b7 [project thread](https://claude.ai/code/project/chan_011AYd2hoQtZFjimJcnW7myJ?thread=cmsg_011AYd2hoQtZFjimJcnW7myJX5LHa8gzM3QA1KMc47DL9K)_\n\nThis adds a \"For AI shopping agents\" section to `/llms.txt`. It asks",
+      "title": "llms.txt: \"For AI shopping agents\" section",
+      "url": "https://github.com/Specifxx/mtgcompare/pull/553"
+    },
+    {
+      "candidate_id": "https://github.com/Vulcio/Oneverse/pull/760",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3448,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"bricedupuy\"} -->\n_Requested by **brice** \u00b7 [project thread](https://claude.ai/code/project/chan_01RLKXEkDvY9SnScTe6LfW21?thread=cmsg_01RLKXEkDvY9SnScTe6LfW214bpKJLm7qXG6dQcBGZTcMU)_\n\nStep 6 of #751: help people and agents find and use Oneverse's MCP",
+      "title": "AI agents step 6: prompts, llms.txt, a Oneverse skill, README",
+      "url": "https://github.com/Vulcio/Oneverse/pull/760"
+    },
+    {
+      "candidate_id": "https://github.com/Nimblesite/osprey-native/issues/111",
+      "cluster": 21,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3411,
+      "source": "github",
+      "summary": "Escalated by the maintainer: this is top priority. The main site's for-ai page sends agents here for UI work, and both agent URLs return 404. Please acknowledge and assign an owner.",
+      "title": "Docs: no llms.txt or For AI agents page (both URLs 404); FerroUI host undocumented for agents",
+      "url": "https://github.com/Nimblesite/osprey-native/issues/111"
+    },
+    {
+      "candidate_id": "https://twitter-ericbalchunas/2134039925183951189",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3371,
+      "source": "dripstack",
+      "summary": "sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier",
+      "title": "Who knew Gavin Rossdale was a prophet",
+      "url": "https://twitter-ericbalchunas/2134039925183951189"
+    },
+    {
+      "candidate_id": "https://github.com/OnroerendErfgoed/brdr/issues/409",
+      "cluster": 23,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3366,
+      "source": "github",
+      "summary": "## Triage (2026-12-18)\r\n\r\n**Goal:** when someone asks an AI coding agent (e.g. Claude Code) to align geometries to reference borders, the agent should use brdr instead of writing ad-hoc snapping code with shapely.\r\n\r\n**Current state**\r\n- Inside a clone of this repo, Claude Code auto-discovers `CLAUD",
+      "title": "Make brdr discoverable and usable by AI coding agents (Claude plugin, MCP, llms.txt)",
+      "url": "https://github.com/OnroerendErfgoed/brdr/issues/409"
+    },
+    {
+      "candidate_id": "https://github.com/pengqianhan/vibecoding-app-store/pull/21",
+      "cluster": 24,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.3365,
+      "source": "github",
+      "summary": "`/robots.txt` currently falls through to the homepage HTML on Cloudflare Pages (`200 text/html`), so crawlers get an invalid robots file.\n\n- New `robots.txt`: allows all crawlers, with a comment pointing AI agents to `llms.txt` and `llms-full.txt`.\n- Deploy workflow copies it into `_site/`.\n\nAfter m",
+      "title": "Add robots.txt pointing AI agents to llms.txt",
+      "url": "https://github.com/pengqianhan/vibecoding-app-store/pull/21"
+    },
+    {
+      "candidate_id": "https://dev.to/nanda072007/how-to-build-an-undo-button-for-ai-agents-and-why-hallucination-detection-isnt-enough-2eha",
+      "cluster": 25,
+      "engagement": {
+        "comments": 4,
+        "reactions": 1
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.3331,
+      "source": "devto",
+      "summary": "The scariest sentence in AI engineering isn't \"the model hallucinated.\"  It's \"the agent already...",
+      "title": "How to Build an Undo Button for AI Agents (and Why Hallucination Detection Isn't Enough)",
+      "url": "https://dev.to/nanda072007/how-to-build-an-undo-button-for-ai-agents-and-why-hallucination-detection-isnt-enough-2eha"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtZG9sRTN0TDJuVmVzbFNoYmpFOEVWZVNVUWNJU2dxOFJ0RDVLVzRISTZ6OS1ERnhLdlRjcl8wVHA2RkQ3OG1PSlJoTFRmdDBDREE2eVNqa05zVHZBNnplY1hwbGlaUFY4VXk5Q2ZlT1VFNXFBdUR4WUFR0gGOAUFVX3lxTFBhdmQ5UDdOY1BVRW5NTE01QnhnYnpYMy1lVjNkSUIwbjZYQVM3bWZQWkFrN0czcklSTFdsRXVyQ2h6VDU3RkM0UUZRcDhRZVpTczRmLXJkY2tXWGJWYWlrMEw5WHVtT2FZbHVCQ0R1bUZhcmhnSTR1amlwcGFKV1A1YWk5Sl9FTThCbGpFVnc?oc=5",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3222,
+      "source": "news_rss",
+      "summary": "Adobe unveils tools to help businesses serve AI shopping agents",
+      "title": "Adobe unveils tools to help businesses serve AI shopping agents",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtZG9sRTN0TDJuVmVzbFNoYmpFOEVWZVNVUWNJU2dxOFJ0RDVLVzRISTZ6OS1ERnhLdlRjcl8wVHA2RkQ3OG1PSlJoTFRmdDBDREE2eVNqa05zVHZBNnplY1hwbGlaUFY4VXk5Q2ZlT1VFNXFBdUR4WUFR0gGOAUFVX3lxTFBhdmQ5UDdOY1BVRW5NTE01QnhnYnpYMy1lVjNkSUIwbjZYQVM3bWZQWkFrN0czcklSTFdsRXVyQ2h6VDU3RkM0UUZRcDhRZVpTczRmLXJkY2tXWGJWYWlrMEw5WHVtT2FZbHVCQ0R1bUZhcmhnSTR1amlwcGFKV1A1YWk5Sl9FTThCbGpFVnc?oc=5"
+    },
+    {
+      "candidate_id": "https://manilatimes.net/2026/12/21/tmt-newswire/pr-newswire/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents/2495099",
+      "cluster": 27,
+      "engagement": {},
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3048,
+      "source": "news_rss",
+      "summary": "HashKey Holdings Limited ('HashKey' or the 'Company', Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research team from ...",
+      "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
+      "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/pr-newswire/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents/2495099"
+    },
+    {
+      "candidate_id": "https://tingdeliu.github.io/en/AI-Agent-Survey",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.295,
+      "source": "grounding",
+      "summary": "Asking a model to explain how to fix a bug is a different task from asking a system to read the repository, modify the code, run the tests, and deliver a patch. The latter requires the system to keep execution state, select tools, interpret feedback, and adjust its actions after failures. The central question in AI agent research is how to organize a model\u2019s reasoning ability into such a goal-directed execution process.\n\nAgents broadly include rule-based, planning-based, and learning-based syste",
+      "title": "AI Agents: A Survey \u2013 Tingde Liu \u2013 Personal Blog & Research Notes",
+      "url": "https://tingdeliu.github.io/en/AI-Agent-Survey/"
+    },
+    {
+      "candidate_id": "https://yuazi.github.io/notes/lectures/foundationmodels/09-llm-systems",
+      "cluster": 29,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.277,
+      "source": "grounding",
+      "summary": "## 4. Agentic AI\n\nAn agent is a language model in a loop.\n\n### Chat Model vs. Agent\n\nSame model; the difference is the program around it.\n\n| Chat assistant | Agent |\n| --- | --- |\n| One answer per user message | Many steps per task |\n| Output is text for a human | Output can be an action (tool call) |\n| The user decides the next step | The model decides the next step |\n\n> Definition \n> \n> Agent: a language model that repeatedly chooses actions (tool calls), sees their results and continues until",
+      "title": "L09 - LLM Systems: Inference, Retrieval and Agents",
+      "url": "https://yuazi.github.io/notes/lectures/foundationmodels/09-llm-systems"
+    },
+    {
+      "candidate_id": "https://sciencesyntax.com/en/articles/how-ai-agents-work",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.2609,
+      "source": "grounding",
+      "summary": "bug\n\n...\n\n| Model | Thinks and picks the next step | Guesses which file holds the bug |\n| Tools | Functions or APIs that act in the outside world | Search files, read a file, run tests, write to a\n\n...\n\nrepo, don't call it done until the tests pass\" |",
+      "title": "How AI agents work: subagents and orchestration - Science Syntax",
+      "url": "https://sciencesyntax.com/en/articles/how-ai-agents-work"
+    },
+    {
+      "candidate_id": "https://platformfieldmanual.com/docs/llms_agents",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.2058,
+      "source": "grounding",
+      "summary": "## How Tool Use and Agents Work\n\nA prompt shapes what a model says; tool use lets it act. Tool use, also called function calling, is the mechanism that lets a model read a file, query an API or run a command. The most important fact about it: the model never executes anything. It only emits text describing a call it wants made. Everything that happens, happens in code you control. The loop is:\n\n1. You declare the available tools: a name, a description and a JSON Schema for the arguments. These d",
+      "title": "LLMs and Agents Field Manual | Platform Field Manual",
+      "url": "https://platformfieldmanual.com/docs/llms_agents/"
+    },
+    {
+      "candidate_id": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
+      "cluster": 32,
+      "engagement": {
+        "comments": 9,
+        "reactions": 16
+      },
+      "published_at": "2026-12-16",
+      "relevance_score": 0.0352,
+      "source": "devto",
+      "summary": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
+    },
+    {
+      "candidate_id": "https://dev.to/kirtivr/design-patterns-for-building-usable-mcp-servers-4f9d",
+      "cluster": 33,
+      "engagement": {
+        "comments": 6,
+        "reactions": 7
+      },
+      "published_at": "2026-12-17",
+      "relevance_score": 0.0158,
+      "source": "devto",
+      "summary": "Postman's 2025 State of the API report noted the following: 89% of developers use AI, but only 24%...",
+      "title": "Design Patterns for building usable MCP Servers",
+      "url": "https://dev.to/kirtivr/design-patterns-for-building-usable-mcp-servers-4f9d"
+    },
+    {
+      "candidate_id": "https://dev.to/vivek_shetye/qwen4-just-made-local-ai-insanely-fast-1jlo",
+      "cluster": 34,
+      "engagement": {
+        "comments": 1,
+        "reactions": 6
+      },
+      "published_at": "2026-12-15",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Running powerful AI models locally has always sounded great in theory.  No subscription fees. No...",
+      "title": "Qwen4 Just Made Local AI INSANELY Fast",
+      "url": "https://dev.to/vivek_shetye/qwen4-just-made-local-ai-insanely-fast-1jlo"
+    },
+    {
+      "candidate_id": "https://dev.to/sridhar_s_dfc5fa7b6b295f9/explaining-ai-to-indian-relatives-a-survival-guide-in-comics-2aof",
+      "cluster": 35,
+      "engagement": {
+        "comments": 1,
+        "reactions": 2
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "An AI engineer vs. the toughest audience: relatives at a family function. Robots, Sharma ji ka beta, RishtaAgent with human-in-the-loop, WhatsApp University and the government job question, in comics.",
+      "title": "Explaining AI to Indian Relatives: A Survival Guide (in Comics) \ud83d\ude05",
+      "url": "https://dev.to/sridhar_s_dfc5fa7b6b295f9/explaining-ai-to-indian-relatives-a-survival-guide-in-comics-2aof"
+    },
+    {
+      "candidate_id": "https://dev.to/sandeep_chakravartty_219e/same-model-same-prompt-100-reliability-stopping-ai-agent-failures-at-runtime-with-failproofai-7jb",
+      "cluster": 36,
+      "engagement": {
+        "comments": 0,
+        "reactions": 1
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "How we built the FailProof Travel Booking Agent to prove that runtime policy enforcement\u2014not endless...",
+      "title": "Same Model, Same Prompt, 100% Reliability: Stopping AI Agent Failures at Runtime with FailproofAI",
+      "url": "https://dev.to/sandeep_chakravartty_219e/same-model-same-prompt-100-reliability-stopping-ai-agent-failures-at-runtime-with-failproofai-7jb"
+    },
+    {
+      "candidate_id": "https://systems-analysis.info/eng/AI_Agent",
+      "cluster": 37,
+      "engagement": {},
+      "published_at": "2026-12-19",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "A large language model-based agent (LLM agent) is an autonomous system that uses a large language model (LLM) as its central cognitive component ('brain') to perceive its environment, plan, and execute complex multi-step tasks. Unlike passive LLMs, which",
+      "title": "AI Agent",
+      "url": "https://systems-analysis.info/eng/AI_Agent"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2612.29823v1",
+      "cluster": 38,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.0,
+      "source": "arxiv",
+      "summary": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprece",
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "url": "https://arxiv.org/abs/2612.29823v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.23989v1",
+      "cluster": 39,
+      "engagement": {},
+      "published_at": "2026-05-17",
+      "relevance_score": 0.0025,
+      "source": "arxiv",
+      "summary": "Agentic AI systems -- Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions -- can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployment",
+      "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security",
+      "url": "https://arxiv.org/abs/2605.23989v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "ok",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "jobs": "no-results",
+    "news_rss": "ok",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

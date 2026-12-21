@@ -1,0 +1,852 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 34,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Hello Devs \ud83d\udc4b  I've been noticing a change in how developers use AI coding tools. Many of us are no...",
+      "title": "AI Code Review in the Terminal \ud83e\uddd1\u200d\ud83d\udcbb"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Design review for Tutti, a tool that paces quotas of AI coding agents. Its telemetry of the last 7 days (categories and numbers only) follows. Name the two or three changes to its design that would cut failures, stalls, wasted quota or idle capacity the most, each with the evidence. End with one lin",
+      "title": "Scout grok: tutti-ai-design Design review for Tutti, a tool that paces quotas of AI coding agents."
+    },
+    {
+      "engagement_total": 41,
+      "sources": [
+        "devto"
+      ],
+      "summary": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.   AI coding agents can...",
+      "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them."
+    },
+    {
+      "engagement_total": 28,
+      "sources": [
+        "devto"
+      ],
+      "summary": "An AI software factory is a setup where several AI coding agents work through a queue of tickets at...",
+      "title": "Building a Software Factory: Full Tutorial"
+    },
+    {
+      "engagement_total": 15,
+      "sources": [
+        "devto"
+      ],
+      "summary": "*We're celebrating how much software AI can produce. Perhaps we should spend more time asking what...",
+      "title": "AI Can Write Your Code. But Can You Still Call Yourself the Developer?"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Seven AI agents built my rowing app for eight days, then I switched them off. Two weeks of Ergy told as seven lessons: CI bills, tokens, merge trains, a loaded Mac, and why I went back to AIDD.",
+      "title": "Two weeks, 391 pull requests, and the bot factory I shut down"
+    },
+    {
+      "engagement_total": 2,
+      "sources": [
+        "github"
+      ],
+      "summary": "## Summary\n- Sync `ios/AppStore/metadata.toml` `name` from `\"Sheprd Assistant\"` to `\"Sheprd: AI Coding Agents\"` (24/30 chars) to match the updated App Store Connect listing for v1.0.1.\n\n## QA Checklist\n- [x] `python3 ios/tools/test_app_store.py` (4/4 tests passed)\n- [x] `git diff --check ios/AppStor",
+      "title": "chore(ios): update App Store name to \"Sheprd: AI Coding Agents\""
+    },
+    {
+      "engagement_total": 15,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Other bigger discussion:\nhttps://news.ycombinator.com/item?id=50982847 OG post: https://openai.com/safety-alignment/misalignment-reports/une... \"no evidence that the incident affected anyone outside OpenAI\" - this sentence really should have ended \"outside  its sandbox\". Are they not learning anything?",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Claude. The company sells access through developer tools Claude Platform, coding agents Claude Code, workplace agents Claude Cowork and consumer/enterprise chat products Claude AI, plus specialized offerings in areas like",
+      "title": "If you\u2019re looking to buy an AI stock right now, I think there\u2019s a few names that might come up.  $META - Their business is a cash cow. Muse is their AI agent and they also are integrating it with..."
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds `AGENTS.md` at the repository root documenting:\n- Core architectural invariants (zero external crates, strict ISO C99, cross-OS Linux/macOS/Windows rules, backward-compatible `1.x` contracts, capability & `Send` boundaries)\n- Repository module map (`src/`, `runtime/ur_rt.h`, `tests/`, `examples",
+      "title": "docs: add AGENTS.md guide for AI coding agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds an \"AI coding agents\" section after \"Installation\" in `packages/core/README.md`, so the README that ships with `@serenity-js/core` says how to link its agent skills.\n\nThe section:\n- says that `@serenity-js/core` ships with agent skills, without listing them, since core will ship more\n- shows ho",
+      "title": "docs(core): added AI coding agents section to the README"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Coding agents fill a Mac quietly: the history of every session, which some tools keep forever; a virtual machine image for an agent's sandbox; each update's command-line tool kept beside the last; editor extensions an update left behind; and local model weights that run to tens of gigabytes. Pengki",
+      "title": "A section for coding agents and AI tools"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "**Tool:** PADIUS\n**Category:** Developer Tools (AI coding agents)\n**Official website:** https://padius.app/\n**Official documentation:** https://padius.app/docs/providers\n**Public launch:** https://www.producthunt.com/posts/padius\n\nPADIUS brings supported AI coding agents such as Claude Code and Code",
+      "title": "[New Resource]: PADIUS \u2014 free desktop workspace for AI coding agents"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "title": "AI agents can now do our Christmas shopping. But can we trust them?"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Using AI agents to test a bank's security",
+      "title": "Using AI agents to test a bank's security"
+    },
+    {
+      "engagement_total": 6,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "title": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents"
+    },
+    {
+      "engagement_total": 8,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "title": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Ateve launched on Product Hunt on December 17, 2026 with a tagline aimed straight at every agent...",
+      "title": "Ateve Is Search Built for AI Agents: $5 per 1,000 Searches, 2,000 Free Requests a Day, and the Exa Math"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "TL;DR: An AI coding agent takes a task in plain English - \"add rate limiting to the API\" - then reads the relevant code, edits files, runs the tests, and keeps iterating on failures until the work is done. It is the difference between a tool that suggests a line and a tool that finishes a ticket, and it is the entry the rest of AI-assisted development builds on.\n\n## How it works\n\nA coding agent is a language model wrapped in a loop with tools. Given a task, the model decides what it needs to kno",
+      "title": "AI Coding Agents - How Autonomous Coding Tools Work"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "South Korea is offering free AI agents",
+      "title": "South Korea is offering free AI agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "AI-Hulud Virus Targets Coding Agents To Spread Across Software Repositories",
+      "title": "AI-Hulud Virus Targets Coding Agents To Spread Across Software Repositories"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## The four kinds of AI coding agents\n\n| Type | How you use it | Examples |\n| --- | --- | --- |\n| AI-first IDE | A whole editor designed around agents, chat and autocomplete | Google Antigravity, Grok Build (Cursor), Devin Desktop (Windsurf), Kiro, Zed, Trae |\n| Terminal agent | Runs in your command line and edits the project folder you point it at | Claude Code, OpenAI Codex CLI, OpenCode, Aider, Gemini CLI, Warp |\n| Editor extension | Adds an agent to VS Code, JetBrains or similar | GitHub Cop",
+      "title": "AI Coding Agents and AI IDEs: Every Tool Compared"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "techmeme"
+      ],
+      "summary": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+      "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "### Project URL\n\nhttps://github.com/Devanshupardeshi/understanding-rattle\n\n### What does it do?\n\nThe [build-rattle skill](https://github.com/Devanshupardeshi/understanding-rattle/tree/main/skills/build-rattle) includes 11 chapters that help AI coding agents build complete Rattle applications from us",
+      "title": "Suggest Understanding Rattle \u2014 An interactive guide for developers and AI coding agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Hey Euan \ud83d\udc4b\n\nI've been exploring Rattle since its release and came across your Learn Rattle project while looking for community learning resources.\n\nI've been working on an independent open-source project called [Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle), and I t",
+      "title": "Resource suggestion \u2014 Understanding Rattle, an interactive learning guide for developers and AI coding agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## 1.2 What are AI coding agents?\n\nAI coding agents are AI agents specialized for coding. They differ from other AI coding tools in important ways:\n\nCompared to inline coding assistants (like traditional autocomplete), coding agents work autonomously rather than providing suggestions as you type. They can navigate entire codebases, execute commands, and complete multi-step tasks without constant human guidance.\n\nCompared to AI chatbots (like ChatGPT or Claude), coding agents don\u2019t just generate",
+      "title": "Coding Agents \u2013 Working with AI"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "### 3. Check integrations and permissions\n\nCheck if the agent is compatible with your IDE, repository, frameworks and services. Analyze its access to files, terminal, credentials and external tools. Avoid operating sensitive functions unless they are properly protected.\n\n### 4. Test code quality and reliability\n\nAssign the same representative task to each shortlisted tool. Test the code to confirm it works, check whether the agent runs tests, and assess how it handles errors. Review edge cases,",
+      "title": "8 Best AI Coding Agents In 2026 For Developers"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "/> <b>Other</b> &#8211; other ways to get in touch: <a href=\"https://lexfridman.com/contact\">https://lexfridman.com/contact</a></p> <p><b>EPISODE LINKS:</b><br /> Boris&#8217;s X: <a href=\"https://x.com/bcherny\">https://x.com/bcherny</a><br /> Katelyn&#8217;s X: <a href=\"https://x.com/katelyn_lesse\">https://x.com/katelyn_lesse</a><br /> Boris&#8217;s Website: <a href=\"https://borischerny.com/\">https://borischerny.com/</a><br /> Katelyn&#8217;s Website: <a href=\"https://katelynlesse.com\">https://katelynlesse.com</a><br /> Claude: <a href=\"https://claude.ai\">https://claude.ai</a><br /> Claude Code: <a href=\"https://claude.com/product/claude-code\">https://claude.com/product/claude-code</a><br /> Anthropic: <a href=\"https://anthropic.com\">https://anthropic.com</a></p> <p><b>SPONSORS:</b><br /> To support this podcast, check out our sponsors &#38; get discounts:<br /> <b>Crosby:</b> AI law firm for commercial contracts.<br /> Go to <a href=\"https://lexfridman.com/s/crosby-ep507-sc\">https://crosby.ai/lex</a><br /> <b>Shop:</b> Turns any AI agent into your personal shopper.<br /> Go to <a href=\"https://lexfridman.com/s/shop-ep507-sc\">https://shop.md/lex</a><br /> <b>LMNT:</b> Zero-sugar electrolyte drink mix.<br /> Go to <a href=\"https://lexfridman.com/s/lmnt-ep507-sc\">https://drinklmnt.com/lex</a><br /> <b>NetSuite:</b> Business management software.<br /> Go to <a href=\"https://lexfridman.com/s/netsuite-ep507-sc\">https://netsuite.ai/lex</a><br /> <b>Plaud:</b>",
+      "title": "#507 \u2013 Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The rapid adoption of AI coding agents and AI assistant web services is fundamentally changing how developers discover, consume, and interact with technical documentation. This paper studies that transformation across three interconnected dimensions: documentation accessibility, content analytics, and feedback systems. We present an empirical study of HTTP request fingerprints from nine AI coding",
+      "title": "Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Agentic AI coding tools increasingly automate software development tasks. Developers can configure these tools through versioned repository-level artifacts such as Markdown and JSON files. We present a systematic analysis of configuration mechanisms for agentic AI coding tools, covering Claude Code, GitHub Copilot, Cursor, Gemini, and Codex. We identify eight configuration mechanisms spanning from",
+      "title": "Harness Engineering for Agentic AI Coding Tools: An Exploratory Study"
+    },
+    {
+      "engagement_total": 16,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "techmeme"
+      ],
+      "summary": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
+      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Obviously talking their book\u2026 they were short ai stocks in the summer\u2026 now they are long\u2026 we know how the game is played\u2026 they just play it better than most.",
+      "title": "Obviously talking their book\u2026 they were short ai stocks in the summer\u2026 now they are long\u2026 we know how the game is played\u2026 they just play it better than most."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Skydive makes more tasks worth delegating.",
+      "title": "Weekly | AI Applications Lead the Year-End Rebound"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "@DPIKnower I dont think you have seen what AI can do if you know how to set it up right.\nleevalueroach",
+      "title": "@DPIKnower I dont think you have seen what AI can do if you know how to set it up right."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "In this quickstart, you use an AI agent in Visual Studio Code to build a small web app from a natural-language prompt. You then review the generated code, let the agent validate the app with browser tools, and verify the result yourself.\n\n...\n\n## 3. Review and validate the result\n\nIt's important to review the generated code and outcome carefully. You can let the agent validate key scenarios and edge cases for you by running the app in the integrated browser and observing its behavior.\n\n...\n\n## 4",
+      "title": "Quickstart: Complete your first task with an agent"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "Inside Microsoft\u2019s AI Agent Platform\nStop attackers from exploiting your AI apps (Sponsored)\nStop attackers from exploiting your AI apps (Sponsored)\nByteByteGo",
+      "title": "Inside Microsoft\u2019s AI Agent Platform"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-21T08:45:24.830499Z",
+  "query": "AI coding agents and developer tools",
+  "results": [
+    {
+      "candidate_id": "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm",
+      "cluster": 0,
+      "engagement": {
+        "comments": 5,
+        "reactions": 34
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.4578,
+      "source": "devto",
+      "summary": "Hello Devs \ud83d\udc4b  I've been noticing a change in how developers use AI coding tools. Many of us are no...",
+      "title": "AI Code Review in the Terminal \ud83e\uddd1\u200d\ud83d\udcbb",
+      "url": "https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm"
+    },
+    {
+      "candidate_id": "https://github.com/ventura8/Tutti/issues/4304",
+      "cluster": 1,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.4381,
+      "source": "github",
+      "summary": "Design review for Tutti, a tool that paces quotas of AI coding agents. Its telemetry of the last 7 days (categories and numbers only) follows. Name the two or three changes to its design that would cut failures, stalls, wasted quota or idle capacity the most, each with the evidence. End with one lin",
+      "title": "Scout grok: tutti-ai-design Design review for Tutti, a tool that paces quotas of AI coding agents.",
+      "url": "https://github.com/ventura8/Tutti/issues/4304"
+    },
+    {
+      "candidate_id": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6",
+      "cluster": 2,
+      "engagement": {
+        "comments": 41,
+        "reactions": 16
+      },
+      "published_at": "2026-12-14",
+      "relevance_score": 0.4352,
+      "source": "devto",
+      "summary": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.   AI coding agents can...",
+      "title": "AI-Written Tests Passed. Then I Ran 113 Mutations Against Them.",
+      "url": "https://dev.to/shib_itsme/ai-written-tests-passed-then-i-ran-113-mutations-against-them-4gp6"
+    },
+    {
+      "candidate_id": "https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd",
+      "cluster": 3,
+      "engagement": {
+        "comments": 4,
+        "reactions": 28
+      },
+      "published_at": "2026-12-15",
+      "relevance_score": 0.4226,
+      "source": "devto",
+      "summary": "An AI software factory is a setup where several AI coding agents work through a queue of tickets at...",
+      "title": "Building a Software Factory: Full Tutorial",
+      "url": "https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd"
+    },
+    {
+      "candidate_id": "https://dev.to/alexcodebytes/ai-can-write-your-code-but-can-you-still-call-yourself-the-developer-48gm",
+      "cluster": 4,
+      "engagement": {
+        "comments": 4,
+        "reactions": 15
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.4051,
+      "source": "devto",
+      "summary": "*We're celebrating how much software AI can produce. Perhaps we should spend more time asking what...",
+      "title": "AI Can Write Your Code. But Can You Still Call Yourself the Developer?",
+      "url": "https://dev.to/alexcodebytes/ai-can-write-your-code-but-can-you-still-call-yourself-the-developer-48gm"
+    },
+    {
+      "candidate_id": "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg",
+      "cluster": 5,
+      "engagement": {
+        "comments": 6,
+        "reactions": 3
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3964,
+      "source": "devto",
+      "summary": "Seven AI agents built my rowing app for eight days, then I switched them off. Two weeks of Ergy told as seven lessons: CI bills, tokens, merge trains, a loaded Mac, and why I went back to AIDD.",
+      "title": "Two weeks, 391 pull requests, and the bot factory I shut down",
+      "url": "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg"
+    },
+    {
+      "candidate_id": "https://github.com/sheprd-labs/sheprd/pull/2545",
+      "cluster": 6,
+      "engagement": {
+        "comments": 2,
+        "reactions": 1
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3882,
+      "source": "github",
+      "summary": "## Summary\n- Sync `ios/AppStore/metadata.toml` `name` from `\"Sheprd Assistant\"` to `\"Sheprd: AI Coding Agents\"` (24/30 chars) to match the updated App Store Connect listing for v1.0.1.\n\n## QA Checklist\n- [x] `python3 ios/tools/test_app_store.py` (4/4 tests passed)\n- [x] `git diff --check ios/AppStor",
+      "title": "chore(ios): update App Store name to \"Sheprd: AI Coding Agents\"",
+      "url": "https://github.com/sheprd-labs/sheprd/pull/2545"
+    },
+    {
+      "candidate_id": "https://bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "cluster": 7,
+      "engagement": {
+        "comments": 5,
+        "points": 15
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3837,
+      "source": "hackernews",
+      "summary": "Other bigger discussion:\nhttps://news.ycombinator.com/item?id=50982847 OG post: https://openai.com/safety-alignment/misalignment-reports/une... \"no evidence that the incident affected anyone outside OpenAI\" - this sentence really should have ended \"outside  its sandbox\". Are they not learning anything?",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+      "candidate_id": "https://twitter-grindeoptions/2134734924683022395",
+      "cluster": 8,
+      "engagement": {},
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3797,
+      "source": "dripstack",
+      "summary": "Claude. The company sells access through developer tools Claude Platform, coding agents Claude Code, workplace agents Claude Cowork and consumer/enterprise chat products Claude AI, plus specialized offerings in areas like",
+      "title": "If you\u2019re looking to buy an AI stock right now, I think there\u2019s a few names that might come up.  $META - Their business is a cash cow. Muse is their AI agent and they also are integrating it with...",
+      "url": "https://twitter-grindeoptions/2134734924683022395"
+    },
+    {
+      "candidate_id": "https://github.com/dek1billiontoken/yant/pull/13",
+      "cluster": 9,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3752,
+      "source": "github",
+      "summary": "Adds `AGENTS.md` at the repository root documenting:\n- Core architectural invariants (zero external crates, strict ISO C99, cross-OS Linux/macOS/Windows rules, backward-compatible `1.x` contracts, capability & `Send` boundaries)\n- Repository module map (`src/`, `runtime/ur_rt.h`, `tests/`, `examples",
+      "title": "docs: add AGENTS.md guide for AI coding agents",
+      "url": "https://github.com/dek1billiontoken/yant/pull/13"
+    },
+    {
+      "candidate_id": "https://github.com/serenity-js/serenity-js/pull/3684",
+      "cluster": 10,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3752,
+      "source": "github",
+      "summary": "Adds an \"AI coding agents\" section after \"Installation\" in `packages/core/README.md`, so the README that ships with `@serenity-js/core` says how to link its agent skills.\n\nThe section:\n- says that `@serenity-js/core` ships with agent skills, without listing them, since core will ship more\n- shows ho",
+      "title": "docs(core): added AI coding agents section to the README",
+      "url": "https://github.com/serenity-js/serenity-js/pull/3684"
+    },
+    {
+      "candidate_id": "https://github.com/JaviLorbada/pengki/issues/160",
+      "cluster": 11,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3745,
+      "source": "github",
+      "summary": "Coding agents fill a Mac quietly: the history of every session, which some tools keep forever; a virtual machine image for an agent's sandbox; each update's command-line tool kept beside the last; editor extensions an update left behind; and local model weights that run to tens of gigabytes. Pengki",
+      "title": "A section for coding agents and AI tools",
+      "url": "https://github.com/JaviLorbada/pengki/issues/160"
+    },
+    {
+      "candidate_id": "https://napster.com",
+      "cluster": 12,
+      "engagement": {
+        "comments": 5,
+        "points": 6
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3716,
+      "source": "hackernews",
+      "summary": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+      "url": "https://www.napster.com"
+    },
+    {
+      "candidate_id": "https://github.com/aniketkolse/FreeStack/issues/60",
+      "cluster": 13,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.363,
+      "source": "github",
+      "summary": "**Tool:** PADIUS\n**Category:** Developer Tools (AI coding agents)\n**Official website:** https://padius.app/\n**Official documentation:** https://padius.app/docs/providers\n**Public launch:** https://www.producthunt.com/posts/padius\n\nPADIUS brings supported AI coding agents such as Claude Code and Code",
+      "title": "[New Resource]: PADIUS \u2014 free desktop workspace for AI coding agents",
+      "url": "https://github.com/aniketkolse/FreeStack/issues/60"
+    },
+    {
+      "candidate_id": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+      "cluster": 14,
+      "engagement": {
+        "comments": 1,
+        "points": 5
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3581,
+      "source": "hackernews",
+      "summary": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+      "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176"
+    },
+    {
+      "candidate_id": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "cluster": 15,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3544,
+      "source": "hackernews",
+      "summary": "Using AI agents to test a bank's security",
+      "title": "Using AI agents to test a bank's security",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security"
+    },
+    {
+      "candidate_id": "https://motionscript.dev",
+      "cluster": 16,
+      "engagement": {
+        "comments": 5,
+        "points": 6
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.354,
+      "source": "hackernews",
+      "summary": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "title": "Show HN: Motionscript \u2013 open-source motion graphics for humans and AI agents",
+      "url": "https://motionscript.dev"
+    },
+    {
+      "candidate_id": "https://github.com/Muxlio/muxlio",
+      "cluster": 17,
+      "engagement": {
+        "comments": 0,
+        "points": 8
+      },
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3493,
+      "source": "hackernews",
+      "summary": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "url": "https://github.com/Muxlio/muxlio"
+    },
+    {
+      "candidate_id": "https://narioinc.github.io/sentinel-v2",
+      "cluster": 18,
+      "engagement": {
+        "comments": 2,
+        "points": 5
+      },
+      "published_at": "2026-12-19",
+      "relevance_score": 0.3401,
+      "source": "hackernews",
+      "summary": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "title": "Show HN: Sentinel \u2013 OSS Authorization Platform for Microservices and AI Agents",
+      "url": "https://narioinc.github.io/sentinel-v2/"
+    },
+    {
+      "candidate_id": "https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8",
+      "cluster": 19,
+      "engagement": {
+        "comments": 1,
+        "reactions": 5
+      },
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3399,
+      "source": "devto",
+      "summary": "Ateve launched on Product Hunt on December 17, 2026 with a tagline aimed straight at every agent...",
+      "title": "Ateve Is Search Built for AI Agents: $5 per 1,000 Searches, 2,000 Free Requests a Day, and the Exa Math",
+      "url": "https://dev.to/paullovelace/ateve-is-search-built-for-ai-agents-5-per-1000-searches-2000-free-requests-a-day-and-the-exa-2e8"
+    },
+    {
+      "candidate_id": "https://newstack.ai/coding/ai-coding-agents",
+      "cluster": 20,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3368,
+      "source": "grounding",
+      "summary": "TL;DR: An AI coding agent takes a task in plain English - \"add rate limiting to the API\" - then reads the relevant code, edits files, runs the tests, and keeps iterating on failures until the work is done. It is the difference between a tool that suggests a line and a tool that finishes a ticket, and it is the entry the rest of AI-assisted development builds on.\n\n## How it works\n\nA coding agent is a language model wrapped in a loop with tools. Given a task, the model decides what it needs to kno",
+      "title": "AI Coding Agents - How Autonomous Coding Tools Work",
+      "url": "https://newstack.ai/coding/ai-coding-agents/"
+    },
+    {
+      "candidate_id": "https://all.adot.ai",
+      "cluster": 21,
+      "engagement": {
+        "comments": 1,
+        "points": 4
+      },
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3281,
+      "source": "hackernews",
+      "summary": "South Korea is offering free AI agents",
+      "title": "South Korea is offering free AI agents",
+      "url": "https://all.adot.ai/"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWJsODhaQmhONFlWRmo4QzZzV3VUM3RobWtLV29zUHFLSTJrMXlHU1pFWFFsOG5VTEJkb1ZCUEV3YXVmUVN6TWc0cGZxZFRCZmdCMkpmVXB4SGttYThaMlBsNW5PQTJ6d3VydWV0RDc5dXloTlRUTC1wOWtFUWlRQk55bDNVQWJ0LU1TcjNJaV84aVFNQ1I2NU1QdHE4a3U0R2dZc3pMYzhxTUsxanE4aU9lWHhsUVFGUDZFR1JseDgzMGhUY0RpVVJaSHJkSjQ?oc=5",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3267,
+      "source": "news_rss",
+      "summary": "AI-Hulud Virus Targets Coding Agents To Spread Across Software Repositories",
+      "title": "AI-Hulud Virus Targets Coding Agents To Spread Across Software Repositories",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWJsODhaQmhONFlWRmo4QzZzV3VUM3RobWtLV29zUHFLSTJrMXlHU1pFWFFsOG5VTEJkb1ZCUEV3YXVmUVN6TWc0cGZxZFRCZmdCMkpmVXB4SGttYThaMlBsNW5PQTJ6d3VydWV0RDc5dXloTlRUTC1wOWtFUWlRQk55bDNVQWJ0LU1TcjNJaV84aVFNQ1I2NU1QdHE4a3U0R2dZc3pMYzhxTUsxanE4aU9lWHhsUVFGUDZFR1JseDgzMGhUY0RpVVJaSHJkSjQ?oc=5"
+    },
+    {
+      "candidate_id": "https://aitechmodel.com/ai-coding-agents-and-ai-ides-explained",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3215,
+      "source": "grounding",
+      "summary": "## The four kinds of AI coding agents\n\n| Type | How you use it | Examples |\n| --- | --- | --- |\n| AI-first IDE | A whole editor designed around agents, chat and autocomplete | Google Antigravity, Grok Build (Cursor), Devin Desktop (Windsurf), Kiro, Zed, Trae |\n| Terminal agent | Runs in your command line and edits the project folder you point it at | Claude Code, OpenAI Codex CLI, OpenCode, Aider, Gemini CLI, Warp |\n| Editor extension | Adds an agent to VS Code, JetBrains or similar | GitHub Cop",
+      "title": "AI Coding Agents and AI IDEs: Every Tool Compared",
+      "url": "https://aitechmodel.com/ai-coding-agents-and-ai-ides-explained/"
+    },
+    {
+      "candidate_id": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "cluster": 24,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.3139,
+      "source": "techmeme",
+      "summary": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+      "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    },
+    {
+      "candidate_id": "https://github.com/rattlelang/awesome-rattle/issues/32",
+      "cluster": 25,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3125,
+      "source": "github",
+      "summary": "### Project URL\n\nhttps://github.com/Devanshupardeshi/understanding-rattle\n\n### What does it do?\n\nThe [build-rattle skill](https://github.com/Devanshupardeshi/understanding-rattle/tree/main/skills/build-rattle) includes 11 chapters that help AI coding agents build complete Rattle applications from us",
+      "title": "Suggest Understanding Rattle \u2014 An interactive guide for developers and AI coding agents",
+      "url": "https://github.com/rattlelang/awesome-rattle/issues/32"
+    },
+    {
+      "candidate_id": "https://github.com/EuanSmith2/learn-rattle/issues/1",
+      "cluster": 26,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-20",
+      "relevance_score": 0.3124,
+      "source": "github",
+      "summary": "Hey Euan \ud83d\udc4b\n\nI've been exploring Rattle since its release and came across your Learn Rattle project while looking for community learning resources.\n\nI've been working on an independent open-source project called [Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle), and I t",
+      "title": "Resource suggestion \u2014 Understanding Rattle, an interactive learning guide for developers and AI coding agents",
+      "url": "https://github.com/EuanSmith2/learn-rattle/issues/1"
+    },
+    {
+      "candidate_id": "https://morrison-lab.github.io/wai/chapters/coding-agents.html",
+      "cluster": 27,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.311,
+      "source": "grounding",
+      "summary": "## 1.2 What are AI coding agents?\n\nAI coding agents are AI agents specialized for coding. They differ from other AI coding tools in important ways:\n\nCompared to inline coding assistants (like traditional autocomplete), coding agents work autonomously rather than providing suggestions as you type. They can navigate entire codebases, execute commands, and complete multi-step tasks without constant human guidance.\n\nCompared to AI chatbots (like ChatGPT or Claude), coding agents don\u2019t just generate",
+      "title": "Coding Agents \u2013 Working with AI",
+      "url": "https://morrison-lab.github.io/wai/chapters/coding-agents.html"
+    },
+    {
+      "candidate_id": "https://emergent.sh/learn/best-ai-coding-agents",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-12-14",
+      "relevance_score": 0.2949,
+      "source": "grounding",
+      "summary": "### 3. Check integrations and permissions\n\nCheck if the agent is compatible with your IDE, repository, frameworks and services. Analyze its access to files, terminal, credentials and external tools. Avoid operating sensitive functions unless they are properly protected.\n\n### 4. Test code quality and reliability\n\nAssign the same representative task to each shortlisted tool. Test the code to confirm it works, check whether the agent runs tests, and assess how it handles errors. Review edge cases,",
+      "title": "8 Best AI Coding Agents In 2026 For Developers",
+      "url": "https://emergent.sh/learn/best-ai-coding-agents"
+    },
+    {
+      "candidate_id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "cluster": 29,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.288,
+      "source": "news_rss",
+      "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+      "candidate_id": "https://lexfridman.com/boris-cherny-katelyn-lesse",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-12-20",
+      "relevance_score": 0.2788,
+      "source": "dripstack",
+      "summary": "/> <b>Other</b> &#8211; other ways to get in touch: <a href=\"https://lexfridman.com/contact\">https://lexfridman.com/contact</a></p> <p><b>EPISODE LINKS:</b><br /> Boris&#8217;s X: <a href=\"https://x.com/bcherny\">https://x.com/bcherny</a><br /> Katelyn&#8217;s X: <a href=\"https://x.com/katelyn_lesse\">https://x.com/katelyn_lesse</a><br /> Boris&#8217;s Website: <a href=\"https://borischerny.com/\">https://borischerny.com/</a><br /> Katelyn&#8217;s Website: <a href=\"https://katelynlesse.com\">https://katelynlesse.com</a><br /> Claude: <a href=\"https://claude.ai\">https://claude.ai</a><br /> Claude Code: <a href=\"https://claude.com/product/claude-code\">https://claude.com/product/claude-code</a><br /> Anthropic: <a href=\"https://anthropic.com\">https://anthropic.com</a></p> <p><b>SPONSORS:</b><br /> To support this podcast, check out our sponsors &#38; get discounts:<br /> <b>Crosby:</b> AI law firm for commercial contracts.<br /> Go to <a href=\"https://lexfridman.com/s/crosby-ep507-sc\">https://crosby.ai/lex</a><br /> <b>Shop:</b> Turns any AI agent into your personal shopper.<br /> Go to <a href=\"https://lexfridman.com/s/shop-ep507-sc\">https://shop.md/lex</a><br /> <b>LMNT:</b> Zero-sugar electrolyte drink mix.<br /> Go to <a href=\"https://lexfridman.com/s/lmnt-ep507-sc\">https://drinklmnt.com/lex</a><br /> <b>NetSuite:</b> Business management software.<br /> Go to <a href=\"https://lexfridman.com/s/netsuite-ep507-sc\">https://netsuite.ai/lex</a><br /> <b>Plaud:</b>",
+      "title": "#507 \u2013 Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming",
+      "url": "https://lexfridman.com/boris-cherny-katelyn-lesse"
+    },
+    {
+      "candidate_id": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6",
+      "cluster": 33,
+      "engagement": {
+        "comments": 9,
+        "reactions": 16
+      },
+      "published_at": "2026-12-16",
+      "relevance_score": 0.0294,
+      "source": "devto",
+      "summary": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
+    },
+    {
+      "candidate_id": "https://ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "cluster": 34,
+      "engagement": {},
+      "published_at": "2026-12-19",
+      "relevance_score": 0.0,
+      "source": "techmeme",
+      "summary": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
+      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
+      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da"
+    },
+    {
+      "candidate_id": "https://twitter-jonahlupton/2134806192983519627",
+      "cluster": 35,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "Obviously talking their book\u2026 they were short ai stocks in the summer\u2026 now they are long\u2026 we know how the game is played\u2026 they just play it better than most.",
+      "title": "Obviously talking their book\u2026 they were short ai stocks in the summer\u2026 now they are long\u2026 we know how the game is played\u2026 they just play it better than most.",
+      "url": "https://twitter-jonahlupton/2134806192983519627"
+    },
+    {
+      "candidate_id": "https://fundaai.substack.com/weekly-ai-applications-lead-the-year",
+      "cluster": 36,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "Skydive makes more tasks worth delegating.",
+      "title": "Weekly | AI Applications Lead the Year-End Rebound",
+      "url": "https://fundaai.substack.com/weekly-ai-applications-lead-the-year"
+    },
+    {
+      "candidate_id": "https://twitter-leevalueroach/2133310323327459596",
+      "cluster": 37,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "@DPIKnower I dont think you have seen what AI can do if you know how to set it up right.\nleevalueroach",
+      "title": "@DPIKnower I dont think you have seen what AI can do if you know how to set it up right.",
+      "url": "https://twitter-leevalueroach/2133310323327459596"
+    },
+    {
+      "candidate_id": "https://code.visualstudio.com/docs/agents/quickstart",
+      "cluster": 38,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "In this quickstart, you use an AI agent in Visual Studio Code to build a small web app from a natural-language prompt. You then review the generated code, let the agent validate the app with browser tools, and verify the result yourself.\n\n...\n\n## 3. Review and validate the result\n\nIt's important to review the generated code and outcome carefully. You can let the agent validate key scenarios and edge cases for you by running the app in the integrated browser and observing its behavior.\n\n...\n\n## 4",
+      "title": "Quickstart: Complete your first task with an agent",
+      "url": "https://code.visualstudio.com/docs/agents/quickstart"
+    },
+    {
+      "candidate_id": "https://blog.bytebytego.com/inside-microsofts-ai-agent-platform",
+      "cluster": 39,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.0,
+      "source": "dripstack",
+      "summary": "Inside Microsoft\u2019s AI Agent Platform\nStop attackers from exploiting your AI apps (Sponsored)\nStop attackers from exploiting your AI apps (Sponsored)\nByteByteGo",
+      "title": "Inside Microsoft\u2019s AI Agent Platform",
+      "url": "https://blog.bytebytego.com/inside-microsofts-ai-agent-platform"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2604.02544v3",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-04-02",
+      "relevance_score": 0.1148,
+      "source": "arxiv",
+      "summary": "The rapid adoption of AI coding agents and AI assistant web services is fundamentally changing how developers discover, consume, and interact with technical documentation. This paper studies that transformation across three interconnected dimensions: documentation accessibility, content analytics, and feedback systems. We present an empirical study of HTTP request fingerprints from nine AI coding",
+      "title": "Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals",
+      "url": "https://arxiv.org/abs/2604.02544v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2602.14690v5",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-02-16",
+      "relevance_score": 0.1148,
+      "source": "arxiv",
+      "summary": "Agentic AI coding tools increasingly automate software development tasks. Developers can configure these tools through versioned repository-level artifacts such as Markdown and JSON files. We present a systematic analysis of configuration mechanisms for agentic AI coding tools, covering Claude Code, GitHub Copilot, Cursor, Gemini, and Codex. We identify eight configuration mechanisms spanning from",
+      "title": "Harness Engineering for Agentic AI Coding Tools: An Exploratory Study",
+      "url": "https://arxiv.org/abs/2602.14690v5"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "techmeme": "ok"
+  },
+  "usage": null,
+  "window_days": 7
+}

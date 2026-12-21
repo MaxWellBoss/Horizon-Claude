@@ -1,0 +1,198 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "$NVDA in a bear market. $TSLA in a bear market. $GOOGL in a bear market. $MSFT in a bear market. $AMZN in a technical correction. $META in a technical correction. $AAPL in a technical correction.",
+      "title": "$NVDA in a bear market. $TSLA in a bear market. $GOOGL in a bear market. $MSFT in a bear market. $AMZN in a technical correction. $META in a technical correction. $AAPL in a technical correction."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Codex Cloud \ub300\ud589 \uc870\ub9bd \u2014 `data/debate_reports.json` \uac31\uc2e0 (2026-12-18)\n\n\uc6d0\uaca9 \uae30\uc874 \ub9ac\ud3ec\ud2b8\ub97c \ubcf4\uc874\ud55c \ubcd1\ud569 \uacb0\uacfc \u2014 \ud30c\uc77c \uc804\uccb4 93\uac74.\n\n| report_id | ticker | status | news_state | skills_kept | late |\n| --- | --- | --- | --- | --- | --- |\n| 2026-11-20-GOOGL-debate-01 | GOOGL | complete | insufficient_evidence | 6 | False |\n| 2026-11-2",
+      "title": "debate: ADBE, GOOGL, MSFT, NVDA @ 2026-12-18"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "12/15/2026: MAGnificent meltdown. - $MAGS continue to bleed being lead down by $NVDA $AAPL $MSFT $GOOGL. - Former leaders are all firmly in downtrends. $DRAM $WGMI $FOTO $SMH - $HACK $CIBR nice bounce",
+      "title": "12/15/2026: MAGnificent meltdown. - $MAGS continue to bleed being lead down by $NVDA $AAPL $MSFT $GOOGL. - Former leaders are all firmly in downtrends. $DRAM $WGMI $FOTO $SMH - $HACK $CIBR nice..."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "WisemanCap (Kaushik) wrote: So we sell MSFT GOOGL NVDA and buy ANT? @WisemanCap I will do the opposite",
+      "title": "@WisemanCap I will do the opposite \ud83d\ude4b\ud83c\udffc\u200d\u2642\ufe0f"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "stocks that are components in the S&P500, Dow Jones, and Nasdaq-100. $NVDA, $GOOGL, $MSFT the biggest laggards of the 8. https://t.co/fnwXnC3Kht mr_derivatives",
+      "title": "Fun fact: These are the only 8 stocks that are components in the S&P500, Dow Jones, and Nasdaq-100. $NVDA, $GOOGL, $MSFT the biggest laggards of the 8. https://t.co/fnwXnC3Kht"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "The 30% growth pace marks a slowdown from the past two years; capex increased by 82% in 2025 and an estimated 87% in 2026. AI data center buildout faces more risk in 2027 than in any prior year, ...",
+      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "# NVDA \u2014 NVIDIA CORP\n\nNVIDIA CORP (NVDA) closed at $141.22, up +$3.45 (+2.50%) on Fri, Dec 18.\n\n## Trading Session\n\n- Open: $137.69\n- High: $141.72\n- Low: $134.57\n- Close: $141.22\n- Volume: 373.81M\n\n## Previous Close\n\n- Close: $137.77",
+      "title": "NVIDIA CORP (NVDA) | Closed at $141.22 (+2.50%) | Dec 18, 2026"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-21T08:46:12.548779Z",
+  "query": "NVDA MSFT GOOGL META AMZN AAPL TSLA stocks",
+  "results": [
+    {
+      "candidate_id": "https://twitter-mr_derivatives/2133313518711837128",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.3485,
+      "source": "dripstack",
+      "summary": "$NVDA in a bear market. $TSLA in a bear market. $GOOGL in a bear market. $MSFT in a bear market. $AMZN in a technical correction. $META in a technical correction. $AAPL in a technical correction.",
+      "title": "$NVDA in a bear market. $TSLA in a bear market. $GOOGL in a bear market. $MSFT in a bear market. $AMZN in a technical correction. $META in a technical correction. $AAPL in a technical correction.",
+      "url": "https://twitter-mr_derivatives/2133313518711837128"
+    },
+    {
+      "candidate_id": "https://github.com/top03071188-debug/us-stock-advisor/pull/29",
+      "cluster": 1,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-18",
+      "relevance_score": 0.2951,
+      "source": "github",
+      "summary": "Codex Cloud \ub300\ud589 \uc870\ub9bd \u2014 `data/debate_reports.json` \uac31\uc2e0 (2026-12-18)\n\n\uc6d0\uaca9 \uae30\uc874 \ub9ac\ud3ec\ud2b8\ub97c \ubcf4\uc874\ud55c \ubcd1\ud569 \uacb0\uacfc \u2014 \ud30c\uc77c \uc804\uccb4 93\uac74.\n\n| report_id | ticker | status | news_state | skills_kept | late |\n| --- | --- | --- | --- | --- | --- |\n| 2026-11-20-GOOGL-debate-01 | GOOGL | complete | insufficient_evidence | 6 | False |\n| 2026-11-2",
+      "title": "debate: ADBE, GOOGL, MSFT, NVDA @ 2026-12-18",
+      "url": "https://github.com/top03071188-debug/us-stock-advisor/pull/29"
+    },
+    {
+      "candidate_id": "https://twitter-realsimpleariel/2133003621335728352",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-16",
+      "relevance_score": 0.277,
+      "source": "dripstack",
+      "summary": "12/15/2026: MAGnificent meltdown. - $MAGS continue to bleed being lead down by $NVDA $AAPL $MSFT $GOOGL. - Former leaders are all firmly in downtrends. $DRAM $WGMI $FOTO $SMH - $HACK $CIBR nice bounce",
+      "title": "12/15/2026: MAGnificent meltdown. - $MAGS continue to bleed being lead down by $NVDA $AAPL $MSFT $GOOGL. - Former leaders are all firmly in downtrends. $DRAM $WGMI $FOTO $SMH - $HACK $CIBR nice...",
+      "url": "https://twitter-realsimpleariel/2133003621335728352"
+    },
+    {
+      "candidate_id": "https://twitter-pharmdca/2132875766077808957",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.2732,
+      "source": "dripstack",
+      "summary": "WisemanCap (Kaushik) wrote: So we sell MSFT GOOGL NVDA and buy ANT? @WisemanCap I will do the opposite",
+      "title": "@WisemanCap I will do the opposite \ud83d\ude4b\ud83c\udffc\u200d\u2642\ufe0f",
+      "url": "https://twitter-pharmdca/2132875766077808957"
+    },
+    {
+      "candidate_id": "https://twitter-mr_derivatives/2132907783091818895",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-15",
+      "relevance_score": 0.2689,
+      "source": "dripstack",
+      "summary": "stocks that are components in the S&P500, Dow Jones, and Nasdaq-100. $NVDA, $GOOGL, $MSFT the biggest laggards of the 8. https://t.co/fnwXnC3Kht mr_derivatives",
+      "title": "Fun fact: These are the only 8 stocks that are components in the S&P500, Dow Jones, and Nasdaq-100. $NVDA, $GOOGL, $MSFT the biggest laggards of the 8. https://t.co/fnwXnC3Kht",
+      "url": "https://twitter-mr_derivatives/2132907783091818895"
+    },
+    {
+      "candidate_id": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
+      "cluster": 5,
+      "engagement": {},
+      "published_at": "2026-12-17",
+      "relevance_score": 0.2536,
+      "source": "news_rss",
+      "summary": "The 30% growth pace marks a slowdown from the past two years; capex increased by 82% in 2025 and an estimated 87% in 2026. AI data center buildout faces more risk in 2027 than in any prior year, ...",
+      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html"
+    },
+    {
+      "candidate_id": "https://exa.ai/library/markets/stocks/NVDA",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.1908,
+      "source": "grounding",
+      "summary": "# NVDA \u2014 NVIDIA CORP\n\nNVIDIA CORP (NVDA) closed at $141.22, up +$3.45 (+2.50%) on Fri, Dec 18.\n\n## Trading Session\n\n- Open: $137.69\n- High: $141.72\n- Low: $134.57\n- Close: $141.22\n- Volume: 373.81M\n\n## Previous Close\n\n- Close: $137.77",
+      "title": "NVIDIA CORP (NVDA) | Closed at $141.22 (+2.50%) | Dec 18, 2026",
+      "url": "https://exa.ai/library/markets/stocks/NVDA"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.08825v1",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-08-09",
+      "relevance_score": 0.0084,
+      "source": "arxiv",
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction",
+      "url": "https://arxiv.org/abs/2608.08825v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.19526v1",
+      "cluster": 8,
+      "engagement": {},
+      "published_at": "2026-08-20",
+      "relevance_score": 0.0025,
+      "source": "arxiv",
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)",
+      "url": "https://arxiv.org/abs/2608.19526v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "no-results",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "no-results",
+    "news_rss": "ok",
+    "stocktwits": "error",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

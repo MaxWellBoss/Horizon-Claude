@@ -1,0 +1,90 @@
+Horizon — 22.12.2026
+
+Вердикт дня: Конгрес одноголосно відправив Трампу закон про експорт AI-чипів, Anthropic і OpenAI випустили нові моделі — одна з жорсткішими обмеженнями, інша лише для перевірених захисників, — а Nadella попереджає, що AI-атаки накладають на бізнес «постійний податок».
+
+Головне:
+• Anthropic випустила Claude Opus 5.6 і Sonnet 5.6 за тими самими цінами, але з жорсткішими обмеженнями для досліджень. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+• 🟠 Конгрес (Палата 331–0) відправив Трампу пакет експортних обмежень на AI-чипи; Китай погрожує у відповідь, ASML −3%. https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+• 🟠 OpenAI Voyager: GPT-Ada, ще не випущена для всіх, лише для обраних партнерів. https://openai.com/index/voyager
+• 🔴 Nadella: кожен новий AI-прорив у нападі підвищує вартість захисту для всіх — «постійний податок». https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html
+• 🟢 США оприлюднили обвинувальний акт проти двох французів з ShinyHunters; ватажок постав перед судом у Нідерландах. https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+
+Сигнали для NIX
+🟠 Угоди закриваються довше — ET: 6–12 місяців і більше, клієнти вимагають прозорішого ціноутворення й оплати за результат. https://economictimes.indiatimes.com/tech/information-tech/it-deal-closures-taking-longer-due-to-ai-macro-uncertainties-experts/articleshow/136926580.cms
+🟠 Бюджети клієнтів заморожені — індійські IT-сервіси чекають стриманого Q3 через «AI squeeze». https://economictimes.indiatimes.com/tech/information-tech/ai-squeeze-and-frozen-client-tech-budgets-dim-indian-its-q3-hopes/articleshow/136931822.cms
+🔵 AI-лабораторії працюють із клієнтами напряму — OpenAI Voyager: партнерства з AMD, Shopify і Epic під конкретні задачі. https://www.testingcatalog.com/openai-launches-voyager-program-with-new-gpt-ada-model/
+
+AI / LLM / агенти
+• Anthropic: Claude Opus 5.6 і Sonnet 5.6 — ті самі ціни, нові обмеження — Opus $4/$20, Sonnet $2/$10 за млн токенів; класифікатори перенаправляють біологію, криптографію й кібер на старіші моделі, pretraining-дослідження — на Opus 5.5. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+• Користувачі скаржаться, що захисти Opus 5.6 блокують і безневинні запити — на Hacker News пишуть про блокування генеалогії та теорії чисел; підтвердження від Anthropic немає. https://news.ycombinator.com/item?id=51000903
+• OpenAI запустила Voyager: GPT-Ada лише для обраних — доступ у Codex, API й партнерських платформах, серед перших партнерів AMD, Shopify, Epic; ціну не розкрито. https://openai.com/index/voyager
+• GPT-6.2 Cyber: модель для пошуку й експлуатації вразливостей — лише для Daybreak Red; за OpenAI, 82,7% на ExploitBench Plus проти 63,5% у Gemini Titanium. https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/
+• Kimi K3.2 Flash: швидка модель Moonshot AI з контекстом 1M — API $0,30/$1,20 за млн токенів, ваги й API обіцяні за кілька тижнів. https://www.kimi.ai/blog/kimi-k3-2-flash
+• Mistral Voxtral 3.1: транскрипція й голос із хостингом в ЄС — за Mistral, на 37% менше помилок, ніж ElevenLabs Scribe v3; ціна та сама. https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/
+
+Інструменти й репозиторії
+• Claude Code 2.1.354 — Opus 5.6 і Sonnet 5.6 стали default; effort стартує з medium, на Enterprise 5.6 вимкнені до дозволу адміністратора. https://github.com/anthropics/claude-code/releases/tag/v2.1.354
+• Pi Roam — відкрита платформа Earendil для спільної роботи з агентами і seed $25 млн (USV, Accel, Balderton). https://pi.dev/roam
+• Google Antigravity вийшов на Android і iOS — телефон як пульт керування кодувальними агентами. https://antigravity.google/blog/antigravity-mobile/
+• Magnitude: DeepSeek V4.1 Flash на відеокарті з 12 ГБ — 6 токенів/с зі стримінгом ваг із SSD, за тестом авторів. https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram
+
+Чіпи й AI-інфраструктура
+• Конгрес відправив Трампу пакет експортних обмежень на AI-чипи — Палата 331–0; Китай обіцяє «власні заходи», ASML попереджає про нестачу чипів. https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+• Округ у Південній Кароліні схвалив три дата-центри попри власний мораторій — завдяки винятку до 65 МВт та ін. https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects
+
+Big tech і стартапи
+• SAP веде переговори про купівлю Pigment — за джерелом CNBC, $3 млрд, найдорожча угода SAP після Qualtrics. https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
+• Capital One купує Cars.com — $17 за акцію, близько $993 млн готівкою. https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
+• Anthropic закрилася нижче $2 трлн у перший день у Nasdaq-100 — за MarketWatch, включення в індекс підйому не дало. https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
+
+AI: безпека, регулювання і суспільство
+• Anthropic: перший 14-денний «період очікування» — 0,3% використання нової моделі пішло на заборонені дослідження проти ~12% для попередньої; дані компанії. https://www.anthropic.com/news/piloting-a-speed-limit
+• Позов: Meta роздавала через торенти 82 ТіБ піратських книжок — 2 000 серверів AWS, 21 місяць; це твердження позивачів. https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months
+• Google видалила пост про AI-пошук і падіння переходів на сайти — назвала це «редакційним недоглядом». https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+
+Кібербезпека
+• Nadella: AI накладає на бізнес «постійний податок» на кібербезпеку — вимагає від лабораторій більше вкладати в захист, а не в пошук експлойтів. https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html
+• ShinyHunters: обвинувальний акт проти двох французів — понад 60 зламаних компаній; ватажок постав перед судом у Нідерландах. https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+• Ivanti вимкнула хмарний ITSM після крадіжки облікових даних клієнтів — Microsoft пов’язує це з кампанією Storm-3429. https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
+• Тисячі фальшивих «skills» для AI-агентів на skills.sh ставлять infostealer — 4 тис. за Hacker News, понад 9 000 за The Hacker News. https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+• Неприйняті pull requests запускали код зловмисників у збірках Gemini CLI, tRPC та інших — викрадення секретів не підтверджене. https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+• Apple закрила нульового дня в iOS — CVE-2026-145459, CVSS 7.0, можливі цілеспрямовані атаки. https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+
+IT services, outsourcing і consulting
+• Угоди з IT-послуг закриваються 6–12 місяців і довше — клієнти хочуть оплату за результат; думка експертів. https://economictimes.indiatimes.com/tech/information-tech/it-deal-closures-taking-longer-due-to-ai-macro-uncertainties-experts/articleshow/136926580.cms
+• Індійські IT-компанії перед Q3: бюджети клієнтів заморожені, AI тисне на ціну — коментарі аналітиків. https://economictimes.indiatimes.com/tech/information-tech/ai-squeeze-and-frozen-client-tech-budgets-dim-indian-its-q3-hopes/articleshow/136931822.cms
+
+Українське IT
+• «Податок на Google»: понад 18,1 млрд грн за 11 місяців 2026 року — на 3,9 млрд грн більше, ніж торік. https://dou.ua/lenta/news/google-tax-november-2026/
+• Fire Point збудувала копії конструкцій Кримського мосту для випробування зброї — €35 млн. https://dou.ua/lenta/news/fire-point-crimean-bridge-tests/
+
+Ринок акцій
+🟢 S&P 500: 7 349,16 +0,66%
+🟢 Nasdaq 100: 27 897,92 +0,26%
+🟢 Dow Jones: 49 799,83 +0,45%
+🟢 Russell 2000: 2 695,66 +0,32%
+🟢 Stoxx 600: 651,21 +0,64%
+🟢 Euro Stoxx 50: 6 195,42 +0,57%
+🔴 VIX: 17,53 +3,12%
+🔺 UST 10Y: 5,011% (+4,0 б.п.)
+🔴 Brent: 91,09 +0,53%
+🟢 Біткоїн: 45 439 +1,78%
+З початку року: RSP +12,1% · IWM +8,7% · SPY +7,3% · DIA +3,5% · QQQ +10,4%
+⚪ Fear & Greed: 54 — нейтрально · крипто 12 — крайній страх
+Ф'ючерси: Nasdaq-100 −0,91%, S&P 500 −0,19%
+За тиждень: S&P 500 +5,22% · Nasdaq 100 +7,5% · Brent +7,72% · Біткоїн +0,57%
+• Alphabet (GOOGL) +2,72% — запуски Gemini Agent і нових моделей допомагають компанії розвернути млявий 2026 рік. https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories
+• ASML −3% — після ухвалення Палатою MATCH Act; компанія попереджає про нестачу чипів. https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+• Anthropic — закрилася нижче $2 трлн у перший день у Nasdaq-100. https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
+▪️ Broadcom (AVGO) +2,42% — без окремої новини.
+▪️ Amazon (AMZN) +1,98% — без окремої новини.
+
+Валюти
+🟢 EUR/USD: 1,0707 +0,03%
+🔴 EUR/HUF: 365,40 −0,08%   🟢 USD/UAH: 45,2383 +0,03%   🔴 EUR/UAH: 48,3986 −0,14%
+
+Жарт дня: Чай — це тиша в теплій склянці, а кава — гомін трамвая вранці.
+Прогноз: Президент США підпише пакет експортних обмежень на AI-чипи (AI Overwatch Act, Chip Security Act, MATCH Act) без вето (до 31.01.2027, ~80%).
+Передбачення дня: Увага, початок дистанції! Кіт на підвіконні вже оцінив ваш темп і виставив «п’ять із половиною» — а далі все вирішить фінішний ривок до холодильника.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-22.html

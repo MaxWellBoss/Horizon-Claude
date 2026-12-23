@@ -11,7 +11,6 @@ Horizon — 23.12.2026
 
 Сигнали для NIX
 🔵 Інтегратор забирає IT-операції клієнта — HCLTech: аутсорсинг IT-операцій і хмари Societe Generale на суму до $250 млн, поки банк скорочує щонайменше 700 FTE (дані профспілки). https://economictimes.indiatimes.com/tech/information-tech/hcltech-secures-societe-generale-it-outsourcing-deal-worth-up-to-250-million/articleshow/136958056.cms
-🔵 Великі інтегратори йдуть в AI-інженерію — Accenture і Volkswagen Group створюють спільне підприємство; за заголовком, деталей немає. https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzdXNnN2Q3hsX2N4U1lxNm4tb2o3bWVpS2ZadldyZDZXWnlhVnR0eFdpMzk5anlBV0lwT29OcF94MnlXYkU5UUVKaU1PVGNHMUc4d1RKczAyVy1DQWZRNDM5SlFlUktHQy13ZE1CWU53REtEX056UkhYVUVqUEhQSmk1M1l1TFY3RXRWdnVYdzM1Wl9qM2tnRm55dHd5VU9MR2xCMmdGdm1Pbzk1LTJpWkxiUdIBuAFBVV95cUxPUjA2R3NjTks2OW9FS21pX1dxQVA2Y2NkaEM3T2lHa3BpMGRjT2E1MUk1ZnZoQVZOalB0clZFYXZuQ2F2SXFNZHg5a3E1RjI0bWZfN1U3d2xrWlktZFl4U25BbmZWWk43dWxnWjRURkJKRU91SW12YnNzUUZjeVZxbnAxNm8zY2VHZ1I3bnU5dGRKRFRPR1RKNkVCaUdHMXhBMy0tQ1h5Y2pacnY4Y2YwMVpFek5sQlFV?oc=5
 🟠 Команди пишуть код інакше — CTO Preply каже, що інженери «дійсно перестали писати код» руками (слова компанії, не незалежні дані). https://dou.ua/lenta/interviews/dmytro-voloshyn-preply-interview/
 
 AI / LLM / агенти
@@ -56,7 +55,6 @@ Data engineering
 
 IT services, outsourcing і consulting
 • HCLTech отримала від Societe Generale аутсорсинг IT-операцій і хмари на суму до $250 млн — HCLTech забрала IT-операції й хмару Societe Generale на суму до $250 млн; за профспілкою, реструктуризація банку зачепить ≥700 FTE (224 у Франції). Офіційного підтвердження немає. https://economictimes.indiatimes.com/tech/information-tech/hcltech-secures-societe-generale-it-outsourcing-deal-worth-up-to-250-million/articleshow/136958056.cms
-• Volkswagen Group і Accenture створюють спільне підприємство з AI-інженерії — За заголовком Consultancy.eu, Volkswagen Group і Accenture створюють спільне підприємство для AI-інженерії; деталей немає. https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzdXNnN2Q3hsX2N4U1lxNm4tb2o3bWVpS2ZadldyZDZXWnlhVnR0eFdpMzk5anlBV0lwT29OcF94MnlXYkU5UUVKaU1PVGNHMUc4d1RKczAyVy1DQWZRNDM5SlFlUktHQy13ZE1CWU53REtEX056UkhYVUVqUEhQSmk1M1l1TFY3RXRWdnVYdzM1Wl9qM2tnRm55dHd5VU9MR2xCMmdGdm1Pbzk1LTJpWkxiUdIBuAFBVV95cUxPUjA2R3NjTks2OW9FS21pX1dxQVA2Y2NkaEM3T2lHa3BpMGRjT2E1MUk1ZnZoQVZOalB0clZFYXZuQ2F2SXFNZHg5a3E1RjI0bWZfN1U3d2xrWlktZFl4U25BbmZWWk43dWxnWjRURkJKRU91SW12YnNzUUZjeVZxbnAxNm8zY2VHZ1I3bnU5dGRKRFRPR1RKNkVCaUdHMXhBMy0tQ1h5Y2pacnY4Y2YwMVpFek5sQlFV?oc=5
 
 Українське IT
 • В українській команді Nortal звільнили близько 30 IT-фахівців: замовник скасував підряд — Nortal: ~30 українських фахівців втратили роботу, бо американський GovTech-замовник припинив співпрацю з підрядниками; попередили за місяць, компенсацій немає. https://dou.ua/lenta/news/nortal-layoffs/

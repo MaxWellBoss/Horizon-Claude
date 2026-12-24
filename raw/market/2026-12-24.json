@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 08:42",
+ "generated_utc": "2026-12-24 08:45",
  "source": "CNBC quotes (cnbc.com); YTD from CNBC charts; Fear & Greed from CNN, crypto from alternative.me; official FX from ECB and NBU; FRED as a backup",
  "note": "change_pct: since the previous close; last_time: time of the last price; yields are in percent, their change_pct is the change of the yield itself",
  "errors": [],
@@ -42,46 +42,46 @@
   },
   "Stoxx Europe 600": {
    "symbol": ".STOXX",
-   "last": "658.48",
-   "change_pct": "+0.21%",
+   "last": "658.53",
+   "change_pct": "+0.22%",
    "previous_close": "657.07",
-   "last_time": "2026-12-24T08:27:00.000+0000",
+   "last_time": "2026-12-24T08:29:00.000+0000",
    "market_status": "REG_MKT",
-   "ytd_pct": 11.19
+   "ytd_pct": 11.2
   },
   "Euro Stoxx 50": {
    "symbol": ".STOXX50E",
-   "last": "6,253.99",
-   "change_pct": "+0.20%",
+   "last": "6,254.51",
+   "change_pct": "+0.21%",
    "previous_close": "6,241.50",
-   "last_time": "2026-12-24T08:27:00.000+0000",
+   "last_time": "2026-12-24T08:29:00.000+0000",
    "market_status": "REG_MKT",
-   "ytd_pct": 7.99
+   "ytd_pct": 8.0
   }
  },
  "futures": {
   "S&P 500 futures": {
    "symbol": "@SP.1",
-   "last": "7,454.25",
+   "last": "7,454.50",
    "change_pct": "+0.17%",
    "previous_close": "7,441.50",
-   "last_time": "2026-12-24T03:32:06.000-0500",
+   "last_time": "2026-12-24T03:34:56.000-0500",
    "market_status": "REG_MKT"
   },
   "Nasdaq-100 futures": {
    "symbol": "@ND.1",
-   "last": "28,184.25",
+   "last": "28,185.50",
    "change_pct": "+0.15%",
    "previous_close": "28,142.50",
-   "last_time": "2026-12-24T03:32:06.000-0500",
+   "last_time": "2026-12-24T03:34:58.000-0500",
    "market_status": "REG_MKT"
   },
   "Dow futures": {
    "symbol": "@DJ.1",
-   "last": "50,618.00",
+   "last": "50,621.00",
    "change_pct": "+0.27%",
    "previous_close": "50,484.00",
-   "last_time": "2026-12-24T03:32:04.000-0500",
+   "last_time": "2026-12-24T03:34:44.000-0500",
    "market_status": "REG_MKT"
   }
  },
@@ -135,10 +135,10 @@
  "rates_fx_commodities": {
   "VIX": {
    "symbol": ".VIX",
-   "last": "15.59",
-   "change_pct": "-0.57%",
+   "last": "15.60",
+   "change_pct": "-0.51%",
    "previous_close": "15.68",
-   "last_time": "2026-12-24T03:42:01.000-0500",
+   "last_time": "2026-12-24T03:44:46.000-0500",
    "market_status": "REG_MKT"
   },
   "UST 2Y yield": {
@@ -146,7 +146,7 @@
    "last": "4.858%",
    "change_pct": "+0.0195%",
    "previous_close": "4.865%",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:44:13.000-0500",
    "market_status": "REG_MKT"
   },
   "UST 10Y yield": {
@@ -154,15 +154,15 @@
    "last": "5.015%",
    "change_pct": "-0.2586%",
    "previous_close": "5.028%",
-   "last_time": "2026-12-24T03:41:58.000-0500",
+   "last_time": "2026-12-24T03:45:01.000-0500",
    "market_status": "REG_MKT"
   },
   "USD Index": {
    "symbol": ".DXY",
-   "last": "106.307",
+   "last": "106.311",
    "change_pct": "-0.05%",
    "previous_close": "106.365",
-   "last_time": "2026-12-24T03:42:09.000-0500",
+   "last_time": "2026-12-24T03:45:00.000-0500",
    "market_status": "REG_MKT"
   },
   "EUR/USD": {
@@ -170,49 +170,49 @@
    "last": "1.0677",
    "change_pct": "+0.0281%",
    "previous_close": "1.0674",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:44:00.000-0500",
    "market_status": "REG_MKT"
   },
   "Gold": {
    "symbol": "@GC.1",
-   "last": "3,669.50",
-   "change_pct": "+1.41%",
+   "last": "3,670.20",
+   "change_pct": "+1.43%",
    "previous_close": "3,618.60",
-   "last_time": "2026-12-24T03:32:06.000-0500",
+   "last_time": "2026-12-24T03:34:28.000-0500",
    "market_status": "REG_MKT"
   },
   "WTI oil": {
    "symbol": "@CL.1",
-   "last": "80.72",
-   "change_pct": "-0.70%",
+   "last": "80.80",
+   "change_pct": "-0.60%",
    "previous_close": "81.29",
-   "last_time": "2026-12-24T03:32:07.000-0500",
+   "last_time": "2026-12-24T03:34:57.000-0500",
    "market_status": "REG_MKT"
   },
   "Brent oil": {
    "symbol": "@LCO.1",
-   "last": "89.78",
-   "change_pct": "-0.96%",
+   "last": "89.86",
+   "change_pct": "-0.87%",
    "previous_close": "90.65",
-   "last_time": "2026-12-24T09:32:07.000+0100",
+   "last_time": "2026-12-24T09:34:57.000+0100",
    "market_status": "REG_MKT"
   },
   "Bitcoin": {
    "symbol": "BTC.CB=",
-   "last": "48,084.50",
-   "change_pct": "+2.00%",
+   "last": "47,981.86",
+   "change_pct": "+1.78%",
    "previous_close": "47,141.11",
-   "last_time": "2026-12-24T03:41:58.000-0500",
+   "last_time": "2026-12-24T03:44:58.000-0500",
    "market_status": "REG_MKT"
   }
  },
  "fx_live": {
   "EUR/HUF": {
    "symbol": "EURHUF=",
-   "last": "366.03",
-   "change_pct": "-0.0027%",
+   "last": "365.94",
+   "change_pct": "-0.0273%",
    "previous_close": "366.13",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:44:00.000-0500",
    "market_status": "REG_MKT"
   },
   "USD/HUF": {
@@ -220,7 +220,7 @@
    "last": "342.91",
    "change_pct": "-0.0058%",
    "previous_close": "343.01",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:45:00.000-0500",
    "market_status": "REG_MKT"
   },
   "USD/UAH": {
@@ -228,7 +228,7 @@
    "last": "44.95",
    "change_pct": "+0.04%",
    "previous_close": "44.9308",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:44:00.000-0500",
    "market_status": "REG_MKT"
   },
   "EUR/UAH": {
@@ -236,7 +236,7 @@
    "last": "47.9931",
    "change_pct": "+0.07%",
    "previous_close": "47.9591",
-   "last_time": "2026-12-24T03:42:00.000-0500",
+   "last_time": "2026-12-24T03:44:00.000-0500",
    "market_status": "REG_MKT"
   }
  },
@@ -400,13 +400,13 @@
    "week_pct": 3.15
   },
   "stoxx600": {
-   "week_pct": 3.88
+   "week_pct": 3.89
   },
   "eurostoxx50": {
-   "week_pct": 3.92
+   "week_pct": 3.93
   },
   "vix": {
-   "week_pct": -30.49
+   "week_pct": -30.45
   },
   "ust2y": {
    "week_pct": 2.49
@@ -415,19 +415,19 @@
    "week_pct": 1.62
   },
   "dxy": {
-   "week_pct": -0.03
+   "week_pct": -0.02
   },
   "eurusd": {
    "week_pct": -0.2
   },
   "gold": {
-   "week_pct": -0.62
+   "week_pct": -0.6
   },
   "brent": {
-   "week_pct": 2.28
+   "week_pct": 2.37
   },
   "btc": {
-   "week_pct": 6.46
+   "week_pct": 6.24
   },
   "fear_greed": {
    "week_pct": 113.04

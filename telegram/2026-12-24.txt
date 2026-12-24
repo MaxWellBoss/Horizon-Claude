@@ -1,0 +1,85 @@
+Horizon — 24.12.2026
+
+Вердикт дня: Трамп досі не вирішив щодо закону про експорт AI-чипів, а США й Китай продовжили торгове перемир'я до 10 липня; Altman просить федеральне агентство для контролю над найсильнішими AI-моделями, а кіберкоманди тонуть в атаках з AI-інструментами.
+
+Головне:
+• 🟠 Sam Altman пропонує федеральне агентство, яке обмежуватиме найсильніші AI-системи. https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+• 🟠 Перемир'я США—Китай продовжено до 10 липня; Пекін, за Reuters, розглядає обмеження на рідкісноземи. https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+• 🟢 Акції Anthropic +10%, оцінка знову $2 трлн. https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories
+• 🔴 Cloudflare: звернення до команди реагування +3 000% з 1 грудня через AI-атаки. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+• 🟠 HFS Research: AI може скоротити ринок традиційних IT-послуг до 23% за п'ять років. https://economictimes.indiatimes.com/tech/information-tech/it-faces-10-billion-ai-threat-as-outsourcing-ops-shift-to-software/articleshow/136991160.cms
+
+Сигнали для NIX
+🟠 Ринок послуг стискається — HFS: традиційний ринок до −23% за п'ять років, Services-as-Software до $1,5 трлн до 2035 (оцінка аналітиків). https://economictimes.indiatimes.com/tech/information-tech/it-faces-10-billion-ai-threat-as-outsourcing-ops-shift-to-software/articleshow/136991160.cms
+🟠 Менше джуніорів — DOU (26 компаній): найм помітно менший, AI/ML-найм зріс більш ніж утричі. https://dou.ua/lenta/articles/junior-analytics-2026/
+🔵 Суверенний AI для корпорацій — Cohere завершила об'єднання з Aleph Alpha. https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/
+
+AI / LLM / агенти
+• Devin порівняла Neon з Opus 5.6 на реальних задачах — у коментарях думки розійшлися. https://devin.ai/blog/neon-vs-opus
+
+Інструменти й репозиторії
+• Inferrax — LLM-рушій на Rust і Metal 4.1: MoE 95B-A7B у ~23 ГіБ на Apple Silicon (дані автора). https://github.com/erfanzar/inferrex
+
+Чіпи й AI-інфраструктура
+• Перемир'я США—Китай до 10 липня — Трамп не пообіцяв підписати закон про чипи, Китай може відповісти рідкісноземами. https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+• CBS: китайські компанії уклали 23 угоди на $512,1 млн на обмежені чипи Nvidia, доставлено на $177,5 млн. https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls
+• Нестача підстанцій уже гальмує 34 ГВт AI-дата-центрів у Внутрішній Монголії (SemiAnalysis). https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity
+
+Big tech і стартапи
+• Акції Anthropic +10%, капіталізація знову $2 трлн; CNBC: впровадження AI уповільнюється. https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories
+• Cohere завершила об'єднання з Aleph Alpha: понад 1 000 співробітників, офіси в Торонто й Берліні. https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/
+• Nvidia створила тимчасову команду з операційного управління на випадок відсутності Huang. https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310
+• SpaceX: Starlink в Україні сповільнили через «масове несанкціоноване» використання для дронів; Україна каже, що не отримувала попередження. https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
+
+AI: безпека, регулювання і суспільство
+• Altman пропонує агентство з лімітами на «наскільки розумним» може бути AI відносно людей. https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+
+Кібербезпека
+• Cloudflare: +3 000% звернень до команди реагування з 1 грудня; причина — автономні AI-інструменти атак. https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+• Okta: група O-UNC-103, схожа на китайську, атакує чипмейкерів із фреймворком ARTEX. https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions
+• ServiceNow AI Platform: нульовий день CVE-2026-138442 використовували в атаках, CISA додала до каталогу. https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
+• W3C скинула паролі всім акаунтам після зламу через Nu HTML Checker. https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+• Palo Alto Networks купує Terra Security (за Calcalist — $550 млн). https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+• Anthropic: maintainers виправили 21 337 вразливостей, знайдених її OSS Scanner. https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
+
+Роботи й фізичний AI
+• Tesla віддала перший Cybercab приватному покупцеві: $29 990 + $299 на місяць, NHTSA досі перевіряє. https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+
+Data engineering
+• DuckDB 2.0.1 у 64 МБ: менше потоків виправило 12 із 13 OOM-збоїв (тест одного автора). https://medium.com/@nazmul_hasan/i-cut-the-duckdb-memory-limit-to-64-mb-fewer-threads-fixed-12-of-13-oom-failures-05b4992d5231?source=rss------data_engineering-5
+
+IT services, outsourcing і consulting
+• HFS Research: AI може скоротити ринок традиційних IT-послуг до 23% за п'ять років. https://economictimes.indiatimes.com/tech/information-tech/it-faces-10-billion-ai-threat-as-outsourcing-ops-shift-to-software/articleshow/136991160.cms
+
+Українське IT
+• DOU: майже 3 000 джуніорів найняли у 2026, але помітно менше, ніж раніше. https://dou.ua/lenta/articles/junior-analytics-2026/
+• Uklon запустив навігатор, що працює під час глушіння GPS, за датчиками смартфона. https://dou.ua/lenta/news/uklon-navigator-without-gps/
+• Fire Point: ракета FP-7 — до 300 км і точність 14 м (дані компанії). https://ain.ua/2026/12/23/fire-point-predstavila-fp-7/
+
+Ринок акцій
+🟢 S&P 500: 7 378,44 +0,82%
+🟢 Nasdaq 100: 27 865,04 +1,22%
+🟢 Dow Jones: 50 106,46 +0,65%
+🟢 Russell 2000: 2 688,78 +0,45%
+🟢 Stoxx 600: 658,48 +0,21%
+🟢 Euro Stoxx 50: 6 253,99 +0,20%
+🟢 VIX: 15,59 −0,57%
+🔻 UST 10Y: 5,015% (−1,3 б.п.)
+🟢 Brent: 89,78 −0,96%
+🟢 Біткоїн: 48 084,50 +2,00%
+З початку року: RSP +12,8% · IWM +8,4% · SPY +7,7% · DIA +4,1% · QQQ +10,3%
+⚪ Fear & Greed: 49 — нейтрально
+Ф'ючерси: Nasdaq-100 +0,15%, S&P 500 +0,17%
+• Nvidia (NVDA) +4,36% — відскок після мінімуму року 15 грудня; Altimeter повернулася в акції. https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
+• Anthropic (ANT) +10% — після запуску Opus 5.6 і Sonnet 5.6. https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories
+▪️ Broadcom (AVGO) +2,75% — без окремої новини.
+
+Валюти
+🔴 EUR/USD: 1,0678 −0,11% (ЄЦБ, 23.12)
+🟢 EUR/HUF: 366,83 +0,08%   🔴 USD/UAH: 44,9851 −0,33%   🔴 EUR/UAH: 48,0514 −0,52%
+
+Жарт дня: На багажній каруселі кожен хоч раз упевнено хапав чужу валізу, дуже схожу на свою. Це єдина мить у подорожі, коли радієш, що вона виявилась не твоєю.
+Прогноз: Китай офіційно оголосить розширені обмеження на експорт рідкісноземів, спрямовані на США чи ланцюжок постачання чипів (до 31.03, ~25%).
+Передбачення дня: Се речено: хто нині в полудень пирога надкусить, той до вечора пізнає, що найсмачніший шматок завжди той, який лишили для тебе.
+
+Повна версія: https://maxwellboss.github.io/Horizon-Claude/digests/2026-12-24.html

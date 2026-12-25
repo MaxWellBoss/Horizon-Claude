@@ -151,31 +151,40 @@ def drop_seo(items, console):
     return keep
 
 
+HF_STATE = Path(__file__).resolve().parent.parent / "state" / "hf_models.json"
+
+
 async def fetch_hf_models(since, console):
+    """New public model repos of the leading labs.
+
+    Hugging Face gives the date a repo was created, often weeks before it is
+    made public, so a model counts as new when it shows up in the org's list
+    for the first time (known ids are kept in state/hf_models.json).
+    """
     import httpx
     from src.models import ContentItem, SourceType
-    out = []
+    known = json.loads(HF_STATE.read_text()) if HF_STATE.exists() else {}
+    out, seen = [], {}
     async with httpx.AsyncClient(timeout=20, headers={"User-Agent": UA}) as client:
         async def org(name):
             try:
                 r = await client.get("https://huggingface.co/api/models",
                                      params={"author": name, "sort": "createdAt",
-                                             "direction": -1, "limit": 15})
-                models = r.json() if r.status_code == 200 else []
+                                             "direction": -1, "limit": 30})
                 if r.status_code != 200:
                     console.print(f"  HF {name}: HTTP {r.status_code}")
-                elif name == "zai-org" and models:
-                    console.print(f"  HF {name}: newest {models[0].get('id')} {models[0].get('createdAt')}")
+                    return
+                models = r.json()
             except Exception as e:
                 console.print(f"  HF {name}: {type(e).__name__}")
                 return
+            ids = [m.get("id") or m.get("modelId") for m in models]
+            seen[name] = sorted(set(known.get(name, [])) | {i for i in ids if i})
+            if name not in known:  # first run for this org: remember, don't report
+                return
             for m in models:
                 mid = m.get("id") or m.get("modelId") or ""
-                created = m.get("createdAt")
-                if not mid or not created or any(k in mid.lower() for k in HF_SKIP):
-                    continue
-                when = datetime.fromisoformat(created.replace("Z", "+00:00"))
-                if when < since:
+                if not mid or mid in known[name] or any(k in mid.lower() for k in HF_SKIP):
                     continue
                 card = ""
                 try:
@@ -191,10 +200,13 @@ async def fetch_hf_models(since, console):
                     content=(f"{name} published {mid} ({m.get('pipeline_tag') or 'model'}), "
                              f"likes {m.get('likes', 0)}, downloads {m.get('downloads', 0)}.\n\n"
                              + card)[:MAX_CONTENT_CHARS],
-                    author=name, published_at=when,
+                    author=name, published_at=datetime.now(timezone.utc),
                     metadata={"feed_name": "Hugging Face: new models", "category": "ai",
                               "likes": m.get("likes", 0)}))
         await asyncio.gather(*(org(o) for o in HF_ORGS))
+    if seen:
+        HF_STATE.parent.mkdir(exist_ok=True)
+        HF_STATE.write_text(json.dumps({**known, **seen}, indent=1, sort_keys=True))
     console.print(f"Hugging Face new models: {len(out)}")
     return out
 
@@ -223,9 +235,7 @@ def main() -> None:
     except Exception as e:  # never break the main collection
         console.print(f"Date-only feeds skipped: {e}")
     try:
-        prev = previous_urls(Path(args.out))
-        items += [i for i in asyncio.run(fetch_hf_models(since - timedelta(hours=EXTRA_HOURS), console))
-                  if str(i.url) not in prev]
+        items += asyncio.run(fetch_hf_models(since, console))
     except Exception as e:
         console.print(f"Hugging Face skipped: {e}")
     items = drop_seo(items, console)

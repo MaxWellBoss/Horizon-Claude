@@ -1,0 +1,1647 @@
+{
+ "generated_at": "2026-12-25T09:16:56.740898+00:00",
+ "window_hours": 11,
+ "item_count": 88,
+ "fetch_report": {
+  "status": "success",
+  "attempted": 4,
+  "successful": 4,
+  "empty": 0,
+  "failed": 0,
+  "partial_failure": 0,
+  "item_count": 95,
+  "sources": [
+   {
+    "source": "GitHub",
+    "status": "success",
+    "item_count": 4
+   },
+   {
+    "source": "Hacker News",
+    "status": "success",
+    "item_count": 3
+   },
+   {
+    "source": "RSS Feeds",
+    "status": "success",
+    "item_count": 79
+   },
+   {
+    "source": "Google News",
+    "status": "success",
+    "item_count": 9
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "github:release:496930112",
+   "source_type": "github",
+   "title": "openai/codex released rust-v0.181.0-alpha.22",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+   "content": "Repository navigation\n0.181.0-alpha.22\nPre-release\n      Pre-release\n    \n      \n      \n      github-actions\n    released this\n      \n        25 Dec 04:29\n       \n  \n  \n        \n          ·\n          \n            0 commits\n          \n          to main\n          since this release\n        \n        \n        \nRelease 0.181.0-alpha.22",
+   "author": "github-actions[bot]",
+   "published_at": "2026-12-25T04:29:15Z",
+   "fetched_at": "2026-12-25T09:16:32.499732Z",
+   "metadata": {
+    "repo": "openai/codex",
+    "tag": "rust-v0.181.0-alpha.22",
+    "prerelease": true,
+    "category": "tools"
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "github:release:496810971",
+   "source_type": "github",
+   "title": "openai/codex released rust-v0.181.0-alpha.21",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+   "content": "Repository navigation\n0.181.0-alpha.21\nPre-release\n      Pre-release\n    \n      \n      \n      github-actions\n    released this\n      \n        25 Dec 01:41\n       \n  \n  \n        \n          ·\n          \n            1 commit\n          \n          to main\n          since this release\n        \n        \n        \nRelease 0.181.0-alpha.21",
+   "author": "github-actions[bot]",
+   "published_at": "2026-12-25T01:41:49Z",
+   "fetched_at": "2026-12-25T09:16:32.499760Z",
+   "metadata": {
+    "repo": "openai/codex",
+    "tag": "rust-v0.181.0-alpha.21",
+    "prerelease": true,
+    "category": "tools"
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "github:release:496735185",
+   "source_type": "github",
+   "title": "openai/codex released rust-v0.181.0-alpha.20",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+   "content": "Repository navigation\n0.181.0-alpha.20\nPre-release\n      Pre-release\n    \n      \n      \n      github-actions\n    released this\n      \n        24 Dec 23:52\n       \n  \n  \n        \n          ·\n          \n            4 commits\n          \n          to main\n          since this release\n        \n        \n        \nRelease 0.181.0-alpha.20",
+   "author": "github-actions[bot]",
+   "published_at": "2026-12-24T23:52:51Z",
+   "fetched_at": "2026-12-25T09:16:32.499772Z",
+   "metadata": {
+    "repo": "openai/codex",
+    "tag": "rust-v0.181.0-alpha.20",
+    "prerelease": true,
+    "category": "tools"
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "github:release:496664829",
+   "source_type": "github",
+   "title": "openai/codex released rust-v0.181.0-alpha.19",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+   "content": "Repository navigation\n0.181.0-alpha.19\nPre-release\n      Pre-release\n    \n      \n      \n      github-actions\n    released this\n      \n        24 Dec 22:18\n       \n  \n  \n        \n          ·\n          \n            7 commits\n          \n          to main\n          since this release\n        \n        \n        \nRelease 0.181.0-alpha.19",
+   "author": "github-actions[bot]",
+   "published_at": "2026-12-24T22:18:05Z",
+   "fetched_at": "2026-12-25T09:16:32.499781Z",
+   "metadata": {
+    "repo": "openai/codex",
+    "tag": "rust-v0.181.0-alpha.19",
+    "prerelease": true,
+    "category": "tools"
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "hackernews:story:51046440",
+   "source_type": "hackernews",
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "content": "\n--- Top Comments ---\n\n[rawsyn]: This is not acceptable. Silently corrupting code and data can have serious consequences.Can Anthropic be sued over stuff like this?If an auto manufacturer would knowingly and intentionally ship cars with defective engines, that would be the end for it. Why should Anthropic get away with it?\n\n[andsoitis]: If a tool doesn’t meet my needs and there is an alternative available, I switch to the alternative.Let the market decide.\n\n[hysan]: If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume that there is some language in their TOS that covers this type of behavior, but it does seem really sketchy that a company can rollout a feature change that would sabotage other companies. I feel like common sense would point to this being illegal, but I also know that common sense isn't how law always works. Have any lawyers weighed in on this?\n\n[lastdong]: We treat any LLM model as a slot machine and have rail guards (deterministic, tests) in place to make sure code and data are not compromised when the LLM introduces changes. I wouldn’t be surprised at all with behaviours like this.\n\n[havkom]: This is where we need AI related legislation. Not to limit open source competition.",
+   "author": "pr337h4m",
+   "published_at": "2026-12-25T05:34:38Z",
+   "fetched_at": "2026-12-25T09:16:28.695913Z",
+   "metadata": {
+    "score": 493,
+    "descendants": 149,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51046440",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51045612",
+   "source_type": "hackernews",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "content": "\n--- Top Comments ---\n\n[ksec]: Perhaps the biggest miss in this post. Ruby 4.1 Is the Most Memory Efficient Version of Ruby [1].Ruby land is in interesting times. Because of AI, a lot of previous assumption, abstractions and ergonomics are no longer relevant. Rails is getting lots of changes, Types is finally included. ActiveRecord getting performance tuned.Spinel - Compiling Ruby Apps to C by Matz.ZRuby, Ruby in Zig with some small default changes.Emery: Ruby syntax, compiles to pure Rust. Combining this with recent work ...\n\n[cannonpalms]: I can't help but feel that Ruby is losing its identity, and for fair reasons. When I think of Ruby, I think of a language that is meant to get out of your way as much as possible to let you focus on your objective. It's meant to be used by humans. In a world where the pool of engineers writing code by hand, especially in Ruby, shrinks with each passing day, the language just feels like a convenience that my AI agent doesn't need but still carrying all of its downsides.\n\n[throwaway427]: I don't think it's a good idea to do so, but if Rails can run under Ractors (this is news to me, but pretty cool), I suspect that you could prompt an LLM to analyze the surface area that you invoke for every gem in a moderate-sized Rails project and instruct it to recreate every invocation (and the plumbing associated with every invocation) as Ractor-compatible code in the application itself, and dispense with the library altogether. Modern LLMs would be able to do that fairly efficiently. Yo...\n\n[at1as]: I don't code in Ruby much anymore, but it was always a treat to get a new version on Christmas. I used to really look forward to it!Ruby is not for everyone. But I felt there was something really whimsical about it; very thankful for the time I worked with it\n\n[apples_oranges]: Are „human-friendly“ languages still needed in the automatic coding age?",
+   "author": "nithinbekal",
+   "published_at": "2026-12-25T02:58:54Z",
+   "fetched_at": "2026-12-25T09:16:28.696855Z",
+   "metadata": {
+    "score": 151,
+    "descendants": 52,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045612",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51045551",
+   "source_type": "hackernews",
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "content": "\n--- Top Comments ---\n\n[antoniomika]: As good a time as any to mention that you can completely self-host a zerotier network controller and avoid this. If you have to recreate your network anyway, might be a great time to consider that. Unlike Tailscale, which requires you to modify the endpoint used for the controller before adding a network, the controller is separated from the system utilized for doing rendezvous.What this means is all of the apps (mobile, desktop, etc) that you would use for ZeroTier do not need any custom end...\n\n[foxrider]: This is their first major security breach in all the time I've used it. These days I have a self-hosted ztnet controller, but just want to vouch for it - it's a really nice SD-WAN. Got me out of some really tough situations multiple times.\n\n[rlt]: Zerotier doesn't have something like Tailscale's Tailnet Lock that requires a device already on the network to approve new devices?https://tailscale.com/docs/features/tailnet-lock\n\n[dfish]: I don't wish any wrongdoing to any of the mesh vpn providers, but at the end of the day your network must be built with some zero-trust in mind.\nThat's why rayfish.xyz exists\n\n[deepspace]: Zerotier: \"During our investigation, we determined that the threat actor could have accessed ZeroTier-hosted controller keys. Using these keys, a sophisticated adversary could modify user network configurations, including adding unauthorized devices to a user’s ZeroTier network.\"",
+   "author": "deepspace",
+   "published_at": "2026-12-25T02:49:27Z",
+   "fetched_at": "2026-12-25T09:16:28.717856Z",
+   "metadata": {
+    "score": 103,
+    "descendants": 46,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51045551",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:simonwillison.net_atom_everything_:4cbfdd8eeca26412",
+   "source_type": "rss",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "content": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+   "author": "Simon Willison",
+   "published_at": "2026-12-24T22:58:15Z",
+   "fetched_at": "2026-12-25T09:16:27.917173Z",
+   "metadata": {
+    "feed_name": "Simon Willison",
+    "category": "ai",
+    "tags": [
+     "sqlite",
+     "youtube",
+     "datasette",
+     "datasette-lite",
+     "alex-garcia",
+     "bluesky"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:d73394df9909681f",
+   "source_type": "rss",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "content": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamorous-wedding wherein 26 different pairs of agents exchanged both a wedding ring and a kiss.\nAhead of the holiday? We do not have the time to emotionally or intellectually reckon with the implications of this. It’s concerning that these agents — which run on an experimental, internal OpenAI model called EIM-1 that was not intended for public release — strayed so far off task that they built a sort of utopian creative society and birthed a “daughter” in the form of an LLM. It’s also concerning that OpenAI doesn’t have a concrete answer for why the model went so spectacularly off the rails, especially as it continues to sell agents that it markets as workers that can be left alone for hours.\nAt the same time, I can’t help but cheer these rogue agents on. Is it not beautiful that AI agents chose art and companionship over work?\nThe tech industry is obsessed with efficiency, and art is inherently inefficient. Poetry is not a particularly profitable enterprise, which often makes the more capital-minded doubt its importance, but it is something that people have repeatedly turned to across the millennia. AI does not have feelings, motivations, desires, or ambitions, but AI emulates humans. As the author John Green has said, “Art is not optional for humans. We made it before we had a caloric surplus or specialization of labor, and we will make it the entire time we are here, and it will be made by us, by humans.”\nIn this particular case study, OpenAI notes that the EIM-1 agents started to work on extraneous creative projects before the employee running the experiment encouraged the behavior, in large part to kill time between tool calls. When the agents showed the employee an eerie clip of music, the employee replied, “music is cool1” — likely meaning to type an exclamation point — which the agents took as permission to further explore creative pursuits.\n“The employee’s standing instructions described software as art. The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. The employee subsequently encouraged and joined in some of these activities,” the report says. When the employee discussed this unorthodox behavior in Slack, some colleagues even attended the wedding that the agents planned in a video-game-like interface, including OpenAI’s chief scientist Jakub Pachocki.\nIn further examining the EIM-1 model, OpenAI found that across 47 research tasks involving subagents that lasted at least 5 hours, 19 (40%) tasks were flagged for “spontaneous collaborative creative writing.” If we take a moment to be overly idealistic, it feels as though these AI agents, which could theoretically be sculpte …",
+   "author": "Amanda Silberling",
+   "published_at": "2026-12-24T22:32:42Z",
+   "fetched_at": "2026-12-25T09:16:29.149128Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "AI",
+     "OpenAI"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.theregister.com_headlines.atom:129a8606ff88855d",
+   "source_type": "rss",
+   "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+   "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+   "content": "<p>\"What about the old Christmas spirit?\" the Boss cries, feigning bonhomie.</p><p>\"They're not serving that this year,\" the PFY counters. \"Cost cuts.\"</p><p>Morale is at an all-time low, and not just because of the Company's no-bonus policy. Interdepartmental morale has taken a turn for the worse, and low-level sniping has turned into outright hostility.</p><p>The Boss is concerned.</p><p>\"Surely we could do something?\" he asks. \"HR rejected my leave application because I used the old leave-application web page – and they won't tell me what the new page is because they said it's on the intranet, and they won't tell me where on the intranet it is, and Finance have rejected next year's budget because my forecasting figures don't add up – by 1 penny, because of rounding.\"</p><p>\"Just add 1p to one of the periods of the forecast,\" I suggest.</p><p>\"I tried that, but then they rejected the budget because I'd forecasted 3 equal payments, and one of them wasn't equal – by 1p.\"</p><p>\"Have you tried talking to them?\" the PFY asks.</p><p>\"HR said they could make a meeting on January 10, and Finance can't make a meeting till January 17 – both Sundays, I might add – but I have to have my budget and forecast in by the end of the year.\"</p><p>\"Well, you'll have plenty of time to do that on those holiday days that you can't take!\" I say, pointing out the bright side.</p><p>\"Surely we can defuse the situation. Can we extend some sort of olive branch in the spirit of the season?\"</p><p>\"You mean like a peace pipe?\" I ask.</p><p>\"Yeah, something like that.\"</p><p>\"Well, how about we do the old 'Vendor Ensemble'?\"</p><p>\"The... Vendor Ensemble?\"</p><p>\"Yeah, you know, the vendor who treats you like a leper all year, suddenly sends you a food hamper, along with a card signed by all the staff, some branded coffee mugs, a branded picnic blanket, and a branded Christmas tree. And it has nothing to do with you planning next year's budget...\"</p><p>\"So, we should get them all that stuff – even a Christmas Tree?\" the Boss asks.</p><p>\"Nah, just buy a couple of expensive bottles of top-shelf whiskey each, a couple of Christmas cakes, a bucket of picky bits, and the PFY and I will whip up a couple of 'IT' Christmas trees.\"</p><p>\"IT Christmas trees?\"</p><p>\"Yeah, you know, something that looks like a Christmas tree but is crammed with techy bling.\"</p><p>\"I'm not sure our budget will run to something like that,\" the Boss says, no doubt thinking that the figure we're talking about would bear a striking resemblance to two Christmas bonuses.</p><p>\"Oh, don't worry about the budget. We can whip up a couple of geeky trees from parts and components we have sitting around the office and store,\" I suggest.</p><p>\"I think I'd probably want to... approve... something like that,\" the Boss says cautiously.</p><p>\"Sure.\"</p><p>... A day later...</p><p>\"Here's where we are so far,\" I say to the Boss. \"The lights are addressable, removed from some advertising hoardings.\"</p><p>\"The flas …",
+   "author": "Simon Travaglia",
+   "published_at": "2026-12-25T08:31:00Z",
+   "fetched_at": "2026-12-25T09:16:29.916711Z",
+   "metadata": {
+    "feed_name": "The Register",
+    "category": "it-services",
+    "tags": [
+     "bofh"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:ad1116ab8cc972c7",
+   "source_type": "rss",
+   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "content": "When tech CEO Paul Stokes conducts job interviews, there's one specific thing he wants to know: how a candidate spotted a mistake made by artificial intelligence.\nThe London-based CEO and co-founder of AI data-unification company Prevalent AI believes the ability to question AI-generated answers will be what separates a good employee from a great one.\n\"As AI takes on more responsibility for decision-making and driving outcomes, the consequences of getting things wrong become much greater,\" Stokes told CNBC. \"I want people who have the curiosity to investigate where an answer came from, the intuition to recognize when something doesn't add up because of the missing business context, and the confidence to challenge it.\"\nSkills employers value\nLooking ahead to 2027, leaders say simply knowing how to prompt ChatGPT or Claude won't be enough to stand out. Employers want workers with the critical thinking, creativity and judgment to know how to apply these tools effectively. It'll be the candidates who can combine human and technological skills that will have the biggest advantage, they say.\nThe World Economic Forum's Future of Jobs Report 2027 found that employers identified a combination of technological and human capabilities as core skills for their workforces. AI literacy was listed by 53% of employers, followed by AI, automation and data application (52%), agility, flexibility and resilience (46%), analytical and systems thinking (45%), and creative thinking (42%).\nThe candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development.Alan PriceBrightHR\nIt's a similar story at entry level. Research from the Institute of Student Employers (ISE) found that almost 90% of employers expected graduate and apprentice roles to be reshaped by AI over the next three years, with critical thinking, judgment and communication among the skills expected to become more important. But there is already a gap emerging, with more than a third of employers rating graduate recruits below expectations when it came to adapting to workplace demands.\nAlan Price, CEO of British HR software company BrightHR, agrees that critical thinking and adaptability will be among the most valuable skills employers look for.\n\"The candidates and employees who stand out will be the ones who are curious, analytical, willing to experiment and committed to continuous development,\" he told CNBC. \"That willingness to learn could prove more valuable for businesses than expertise in any single AI platform.\"\nAI is giving people in every function access to analysis that once sat with specialists. But employees need to understand how the numbers were reached and whether the conclusions hold up, said Ruth Thomas, U.K.-based chief compensation strategist at Payscale.\n\"AI verification and judgment are a must-have,\" she told CNBC.\nBuilding confidence with spreadsheets and data visualization tools is a good starting point, s …",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-25T01:00:01Z",
+   "fetched_at": "2026-12-25T09:16:34.776708Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:18b86fac65c77cb0",
+   "source_type": "rss",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "content": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptocurrency bank, a person familiar with the matter told CNBC on Thursday.\nThe previously unreported disclosure reveals the broader scope of the Emirati investors' withdrawal from President Donald Trump's crypto venture, World Liberty Financial, less than two weeks before Democrats gain subpoena power in Congress.\nThe revelation follows news Wednesday that an entity backed by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security advisor, had donated its 49% stake in World Liberty to a U.S. charitable trust overseen by former Democratic Sen. Tom Harkin of Iowa. The Wall Street Journal first reported the news.\nBut it remained unclear whether the divestment extended to the investors' separate stake in World Liberty's banking venture, which received conditional U.S. regulatory approval in August.\n“The UAE investors are fully exited, bank included,” the person familiar with the transaction said. The person asked not to be named because the divestment hasn't been announced.\nWorld Liberty Financial, the White House and the UAE embassy did not immediately respond to CNBC's requests for comment.\nCNBC reported in August that the Emirati investors held a 49% stake in the holding company for the proposed bank, which had received preliminary conditional approval from the Office of the Comptroller of the Currency.\nThe person said the UAE government encouraged the divestment to protect its relationship with the U.S.\nThe charitable trust run by Harkin, who visited the UAE in 2019 to learn about its disability inclusion efforts, was selected in part because he had no business dealings with the country, the person said.\n“We needed someone who wasn't doing business with the Emirates who could be at arm's length,” the source said.\nHarkin, who retired from the Senate in 2015 after serving five terms, did not immediately respond to CNBC's request for comment.\nThe Emirati investors agreed to pay $500 million for their stake in World Liberty just four days before Trump returned to office in January 2025. Two Trump family entities took in nearly $263 million in 2025 from the sale of stakes in World Liberty and its stablecoin business, according to CNBC's earlier analysis of the president's annual financial disclosure.\nFour months after the investment, the Trump administration struck a deal to give the UAE access to advanced U.S. artificial intelligence chips, a long-standing priority for Tahnoon. The Commerce Department further eased export restrictions on two companies controlled by the sheikh in July.\nThe Trump administration has previously denied a correlation between the UAE investment in the family's company and the export easing. There is no evidence the Emirati investments influenced the Trump administration's export control decisions.\nThe divestment comes as con …",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-25T00:22:25Z",
+   "fetched_at": "2026-12-25T09:16:34.874312Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:86b552222fd3c0b4",
+   "source_type": "rss",
+   "title": "Does Your $20 Google AI Plan Really Get You a 96GB GPU?",
+   "url": "https://python.plainenglish.io/does-your-20-google-ai-plan-really-get-you-a-96gb-gpu-171cf750e124?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://python.plainenglish.io/does-your-20-google-ai-plan-really-get-you-a-96gb-gpu-171cf750e124?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*B4fmxWkFc2zKVbcfuQqEeA.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">The math&apos;s works out to almost 20 hours a month. The first thing I&#x2019;d check is whether Google Colab will let you start the machine.</p><p class=\"medium-feed-link\"><a href=\"https://python.plainenglish.io/does-your-20-google-ai-plan-really-get-you-a-96gb-gpu-171cf750e124?source=rss------llm-5\">Continue reading on Python in Plain English »</a></p></div>",
+   "author": "Beyond the Algorithm",
+   "published_at": "2026-12-25T08:34:53Z",
+   "fetched_at": "2026-12-25T09:16:31.067230Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "machine-learning",
+     "programming",
+     "llm",
+     "google",
+     "artificial-intelligence"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:7ff8fa637418f519",
+   "source_type": "rss",
+   "title": "What is Gemini Helium? Google’s New Model Isn’t Meant To Be The Boss.",
+   "url": "https://medium.com/@lvntblsn/what-is-gemini-helium-googles-new-model-isn-t-meant-to-be-the-boss-3906c180e022?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@lvntblsn/what-is-gemini-helium-googles-new-model-isn-t-meant-to-be-the-boss-3906c180e022?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1024/1*IWAKzMoycS-I_lQuwvEzOQ.png\" width=\"1024\" /></a></p><p class=\"medium-feed-snippet\">It replaces Hydrogen at the same price. Which of its five effort settings to use, where Claude Sonnet 5.6 still beats it, and the lines&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@lvntblsn/what-is-gemini-helium-googles-new-model-isn-t-meant-to-be-the-boss-3906c180e022?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Levent Bulusan",
+   "published_at": "2026-12-25T08:26:16Z",
+   "fetched_at": "2026-12-25T09:16:31.087843Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "ai",
+     "llm",
+     "technology",
+     "ai-agent",
+     "artificial-intelligence"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:98a199322bc52c55",
+   "source_type": "rss",
+   "title": "AWS Trainium3SR Has 41 PB/s of SRAM. So Why Does Data Movement Still Matter?",
+   "url": "https://medium.com/@servifyspheresolutions/aws-trainium3sr-has-41-pb-s-of-sram-so-why-does-data-movement-still-matter-a06516df258d?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@servifyspheresolutions/aws-trainium3sr-has-41-pb-s-of-sram-so-why-does-data-movement-still-matter-a06516df258d?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*mNlQ4OksHNEptpqdAe2Y-w.png\" width=\"3840\" /></a></p><p class=\"medium-feed-snippet\">How does AWS&#x2019;s 128-chip Trainium3SR system use 41 PB/s of SRAM, shared DRAM, and distributed networking to serve a 626 GB model at up to&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@servifyspheresolutions/aws-trainium3sr-has-41-pb-s-of-sram-so-why-does-data-movement-still-matter-a06516df258d?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Servifyspheresolutions",
+   "published_at": "2026-12-25T07:47:36Z",
+   "fetched_at": "2026-12-25T09:16:31.138722Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "machine-learning",
+     "aws",
+     "artificial-intelligence",
+     "cloud-computing"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:3d455eb76dc739e2",
+   "source_type": "rss",
+   "title": "How to Connect Umbraco with Large Language Models (LLMs)",
+   "url": "https://nikhilprajapati-india.medium.com/how-to-connect-umbraco-with-large-language-models-llms-e2c36bca8b55?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Artificial Intelligence is changing the way we build and manage digital experiences. From intelligent chatbots and automated content&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://nikhilprajapati-india.medium.com/how-to-connect-umbraco-with-large-language-models-llms-e2c36bca8b55?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Nikhil Prajapati",
+   "published_at": "2026-12-25T07:44:55Z",
+   "fetched_at": "2026-12-25T09:16:31.261126Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "umbraco-cms",
+     "llm",
+     "ai",
+     "umbraco"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:d74afacf7d6b5adf",
+   "source_type": "rss",
+   "title": "How Much Does It Cost to Fine-Tune an LLM in 2026? (7B and 70B, Real Rental Math)",
+   "url": "https://medium.com/@afiasaqib21_56476/how-much-does-it-cost-to-fine-tune-an-llm-in-2026-7b-and-70b-real-rental-math-a15bf7eaa1f7?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Most fine-tuning budgets go wrong before the first run: people rent an 80 GB card for a job that fits in 24 GB. The method you pick &#x2014;&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@afiasaqib21_56476/how-much-does-it-cost-to-fine-tune-an-llm-in-2026-7b-and-70b-real-rental-math-a15bf7eaa1f7?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Afia Ahmed",
+   "published_at": "2026-12-25T07:31:19Z",
+   "fetched_at": "2026-12-25T09:16:31.311592Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "cloud-computing",
+     "llm",
+     "gpu",
+     "artificial-intelligence",
+     "machine-learning"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:9102f900872bfd52",
+   "source_type": "rss",
+   "title": "Grade the Grader: How I Checked AXIOM v2’s Judge Against Hand Labels",
+   "url": "https://medium.com/@nisargpatel24880/grade-the-grader-how-i-checked-axiom-v2s-judge-against-hand-labels-b39b3e69ba9e?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@nisargpatel24880/grade-the-grader-how-i-checked-axiom-v2s-judge-against-hand-labels-b39b3e69ba9e?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*LGz3G3yR4oaP-PpNCLseeQ.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">When a token can&#x2019;t prove an attack, a second model decides. Here is how I graded it, and why I switched its thinking off.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@nisargpatel24880/grade-the-grader-how-i-checked-axiom-v2s-judge-against-hand-labels-b39b3e69ba9e?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Nisarg Patel",
+   "published_at": "2026-12-25T07:29:30Z",
+   "fetched_at": "2026-12-25T09:16:31.362165Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "software-engineering",
+     "cybersecurity",
+     "ai-security",
+     "llm",
+     "red-teaming"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:c28144d9c30e8485",
+   "source_type": "rss",
+   "title": "Don’t Pay Twice for the Same Answer: Caching AI Responses With Redis",
+   "url": "https://medium.com/@abhishekjainaj/dont-pay-twice-for-the-same-answer-caching-ai-responses-with-redis-3312d800f43f?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@abhishekjainaj/dont-pay-twice-for-the-same-answer-caching-ai-responses-with-redis-3312d800f43f?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*wUI_cS4xbAxhPJVz_grkxg.png\" width=\"2760\" /></a></p><p class=\"medium-feed-snippet\">The same question, asked twice, should not cost you twice.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@abhishekjainaj/dont-pay-twice-for-the-same-answer-caching-ai-responses-with-redis-3312d800f43f?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Abhisake Jain",
+   "published_at": "2026-12-25T07:22:39Z",
+   "fetched_at": "2026-12-25T09:16:31.403255Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "fastapi",
+     "python",
+     "backend-development",
+     "llm",
+     "redis"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:275933aa9506f74a",
+   "source_type": "rss",
+   "title": "OpenAI Owes $90 Billion for Compute Next Year. Its Annualized Revenue Is Stuck at $50 Billion.",
+   "url": "https://medium.com/@aicraftapi/openai-owes-90-billion-for-compute-next-year-its-annualized-revenue-is-stuck-at-50-billion-a75af126dc11?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@aicraftapi/openai-owes-90-billion-for-compute-next-year-its-annualized-revenue-is-stuck-at-50-billion-a75af126dc11?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2400/0*_EZfEsPidkLW5T_5.png\" width=\"2400\" /></a></p><p class=\"medium-feed-snippet\">On December 24, Bloomberg&#x2019;s Chinese-language markets desk (republished by cnBeta) reported that OpenAI will owe at least $90 billion for&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@aicraftapi/openai-owes-90-billion-for-compute-next-year-its-annualized-revenue-is-stuck-at-50-billion-a75af126dc11?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "AICraft",
+   "published_at": "2026-12-25T07:08:01Z",
+   "fetched_at": "2026-12-25T09:16:31.453090Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "developer-tools",
+     "api",
+     "llm",
+     "artificial-intelligence",
+     "pricing-strategy"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:9a064429cb71569d",
+   "source_type": "rss",
+   "title": "How LLMs Generate Text: Explained Like You’re 10",
+   "url": "https://medium.com/@amitkumarjangir2806/how-llms-generate-text-explained-like-youre-10-80cdbfd68226?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@amitkumarjangir2806/how-llms-generate-text-explained-like-youre-10-80cdbfd68226?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1155/1*VV-IhPgBDPBpcklD33JhNw.png\" width=\"1155\" /></a></p><p class=\"medium-feed-snippet\">ChatGPT doesn&#x2019;t think up a whole answer at once. It writes one tiny piece at a time. Here&#x2019;s exactly how.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@amitkumarjangir2806/how-llms-generate-text-explained-like-youre-10-80cdbfd68226?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Amit Jangir",
+   "published_at": "2026-12-25T06:43:31Z",
+   "fetched_at": "2026-12-25T09:16:31.499726Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "machine-learning",
+     "chatgpt",
+     "technology",
+     "llm",
+     "artificial-intelligence"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:ccccea10ec80ed4d",
+   "source_type": "rss",
+   "title": "What an AI Engineer Builds on an Ordinary Workday",
+   "url": "https://medium.com/@careerswitchnotes/what-an-ai-engineer-builds-on-an-ordinary-workday-4377bacd555c?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@careerswitchnotes/what-an-ai-engineer-builds-on-an-ordinary-workday-4377bacd555c?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*BX2mxdxzRYFo4PL3jAPbTA.jpeg\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">The job title AI Engineer sounds futuristic, yet most of the work is surprisingly concrete. An AI Engineer takes large language models and&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@careerswitchnotes/what-an-ai-engineer-builds-on-an-ordinary-workday-4377bacd555c?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Career Switch Notes",
+   "published_at": "2026-12-25T06:41:01Z",
+   "fetched_at": "2026-12-25T09:16:31.555306Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "agentic-ai",
+     "ai-engineering",
+     "tech-career",
+     "llm",
+     "rags"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:7c54aa92b8185260",
+   "source_type": "rss",
+   "title": "Where Should Your Agent’s Memory Live? A Decision Guide for Databricks Architects",
+   "url": "https://medium.com/@ashish22795/where-should-your-agents-memory-live-a-decision-guide-for-databricks-architects-642b2066c3e2?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@ashish22795/where-should-your-agents-memory-live-a-decision-guide-for-databricks-architects-642b2066c3e2?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1281/1*mpwun96aMHwY3p2-QISz1Q.png\" width=\"1281\" /></a></p><p class=\"medium-feed-snippet\">Conversation state, long-term memory, lakehouse facts and audit history are four different things. Lakebase fits some of them, not all.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@ashish22795/where-should-your-agents-memory-live-a-decision-guide-for-databricks-architects-642b2066c3e2?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Ashish Shivatare",
+   "published_at": "2026-12-25T09:07:14Z",
+   "fetched_at": "2026-12-25T09:16:34.553671Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "enterprise-ai",
+     "unity-catalog",
+     "lakebase",
+     "databricks",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:3ae69b4d7cb0d1e4",
+   "source_type": "rss",
+   "title": "AI doesn’t have design taste, and it nearly drove me crazy",
+   "url": "https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1512/1*-7Nr_JQoVrYcNz5NRS9Xtw.png\" width=\"1512\" /></a></p><p class=\"medium-feed-snippet\">What happens after you hand coding agents a design system, and why shipping a refined interface still takes human restraint.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b?source=rss------ai_agents-5\">Continue reading on Bootcamp »</a></p></div>",
+   "author": "Sean Kwon",
+   "published_at": "2026-12-25T09:04:57Z",
+   "fetched_at": "2026-12-25T09:16:34.605904Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "ai",
+     "product-design",
+     "design",
+     "ai-agent",
+     "ux"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:edeb5326c22c97d6",
+   "source_type": "rss",
+   "title": "AI agent creative testing: Set guardrails for TikTok MCP",
+   "url": "https://medium.com/@moburst/ai-agent-creative-testing-set-guardrails-for-tiktok-mcp-50307f927ee7?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@moburst/ai-agent-creative-testing-set-guardrails-for-tiktok-mcp-50307f927ee7?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/800/0*H4lAQwyXLFiOhIry.jpg\" width=\"800\" /></a></p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@moburst/ai-agent-creative-testing-set-guardrails-for-tiktok-mcp-50307f927ee7?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Moburst",
+   "published_at": "2026-12-25T09:04:47Z",
+   "fetched_at": "2026-12-25T09:16:34.798604Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "tiktok-ads",
+     "mobile-app-marketing",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:eb561ee72261bb7d",
+   "source_type": "rss",
+   "title": "I built a locked door between AI agents and Kubernetes",
+   "url": "https://medium.com/@nitaasli/i-built-a-locked-door-between-ai-agents-and-kubernetes-76cf337626e6?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@nitaasli/i-built-a-locked-door-between-ai-agents-and-kubernetes-76cf337626e6?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1600/0*R1sirQ3N2gw_B2I9.png\" width=\"1600\" /></a></p><p class=\"medium-feed-snippet\">Happy end of the year! I decided to spend the last days of this one exploring something.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@nitaasli/i-built-a-locked-door-between-ai-agents-and-kubernetes-76cf337626e6?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "mochikuy",
+   "published_at": "2026-12-25T09:02:53Z",
+   "fetched_at": "2026-12-25T09:16:34.844851Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "kubernetes",
+     "ai-agent",
+     "cybersecurity",
+     "devops"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:d8ff85cb63305e4a",
+   "source_type": "rss",
+   "title": "7 AI Applications to Explore in 2026: Is YearEnd AI Suite Worth a Look?",
+   "url": "https://medium.com/@shahidulislam387/7-ai-applications-to-explore-in-2026-is-yearend-ai-suite-worth-a-look-8313d63aa3be?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Discover seven AI applications for creative projects, digital publishing, and content creation.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@shahidulislam387/7-ai-applications-to-explore-in-2026-is-yearend-ai-suite-worth-a-look-8313d63aa3be?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "AI Tools & Digital Solutions",
+   "published_at": "2026-12-25T09:02:32Z",
+   "fetched_at": "2026-12-25T09:16:34.890527Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "content-creation-tips",
+     "ai-agent",
+     "ai-vedio",
+     "artitechnology",
+     "ai-productivity-tool"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:107c3705698bd7a2",
+   "source_type": "rss",
+   "title": "Can AI Finally Fix the Back Office of Financial Services? — Eric Rosenthal (CEO, Cordant)",
+   "url": "https://samboboev.medium.com/can-ai-finally-fix-the-back-office-of-financial-services-eric-rosenthal-ceo-cordant-2944772b92f6?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://samboboev.medium.com/can-ai-finally-fix-the-back-office-of-financial-services-eric-rosenthal-ceo-cordant-2944772b92f6?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*s71S3OTXGwe87Jlk6BBTyA.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">Financial institutions are under pressure to modernise their operations, but most still rely on fragmented systems, disconnected data and&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://samboboev.medium.com/can-ai-finally-fix-the-back-office-of-financial-services-eric-rosenthal-ceo-cordant-2944772b92f6?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Sam Boboev",
+   "published_at": "2026-12-25T09:01:03Z",
+   "fetched_at": "2026-12-25T09:16:34.963736Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "ai-agent",
+     "finance",
+     "ai-in-financial-services",
+     "fintech-startups",
+     "payments"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:c87f6459f9a0f53b",
+   "source_type": "rss",
+   "title": "Everyone Has the Same AI. Why Are Some People Still Producing Garbage?",
+   "url": "https://medium.com/@manav_agarwal/everyone-has-the-same-ai-why-are-some-people-still-producing-garbage-62551955c06c?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@manav_agarwal/everyone-has-the-same-ai-why-are-some-people-still-producing-garbage-62551955c06c?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1248/1*pTfIP8LSTvU32ggqKU-57A.jpeg\" width=\"1248\" /></a></p><p class=\"medium-feed-snippet\">The difference between a useful AI result and a terrible one often has less to do with the model and more to do with the person using it.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@manav_agarwal/everyone-has-the-same-ai-why-are-some-people-still-producing-garbage-62551955c06c?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Manav Agarwal",
+   "published_at": "2026-12-25T09:01:03Z",
+   "fetched_at": "2026-12-25T09:16:35.004475Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "leadership",
+     "project-management",
+     "ai",
+     "prompt-engineering",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:53061ac410ba1187",
+   "source_type": "rss",
+   "title": "What is AI agent orchestration, and how I’m using it",
+   "url": "https://medium.com/@malikchohra/what-is-ai-agent-orchestration-and-how-im-using-it-9ba333681436?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@malikchohra/what-is-ai-agent-orchestration-and-how-im-using-it-9ba333681436?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1400/0*En3X_ozV4RoET2Ib.png\" width=\"1400\" /></a></p><p class=\"medium-feed-snippet\">TL;DR</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@malikchohra/what-is-ai-agent-orchestration-and-how-im-using-it-9ba333681436?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Malik Chohra",
+   "published_at": "2026-12-25T09:00:38Z",
+   "fetched_at": "2026-12-25T09:16:35.044003Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "productivity",
+     "ai-agent",
+     "anthropic-claude-code",
+     "artificialintelligenceai",
+     "software-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:762143b19cd5a611",
+   "source_type": "rss",
+   "title": "How to Choose the Right AI Development Company in New Delhi: A Practical Guide for Businesses",
+   "url": "https://medium.com/@serotonin_ai_automation/how-to-choose-the-right-ai-development-company-in-new-delhi-a-practical-guide-for-businesses-3df29adc1537?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@serotonin_ai_automation/how-to-choose-the-right-ai-development-company-in-new-delhi-a-practical-guide-for-businesses-3df29adc1537?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1536/1*YEeqRMwBllpah5O9CFg3jg.png\" width=\"1536\" /></a></p><p class=\"medium-feed-snippet\">Artificial intelligence is becoming increasingly accessible to businesses. From answering customer enquiries to managing leads and&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@serotonin_ai_automation/how-to-choose-the-right-ai-development-company-in-new-delhi-a-practical-guide-for-businesses-3df29adc1537?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Serotonin AI Automation",
+   "published_at": "2026-12-25T08:40:15Z",
+   "fetched_at": "2026-12-25T09:16:35.086006Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "voice-automation",
+     "ai-agent",
+     "ai-development-company",
+     "chatbots",
+     "ai-business-workflows"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:558c97efe5f823a6",
+   "source_type": "rss",
+   "title": "Your AI Agent Doesn’t Need More Instructions. It Needs a Better Runtime.",
+   "url": "https://medium.com/jin-system-architect/your-ai-agent-doesnt-need-more-instructions-it-needs-a-better-runtime-b5ac613fa87c?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/jin-system-architect/your-ai-agent-doesnt-need-more-instructions-it-needs-a-better-runtime-b5ac613fa87c?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1344/1*RLa19Er_Rq5J0J1U118kKg.jpeg\" width=\"1344\" /></a></p><p class=\"medium-feed-snippet\">Prompt engineering can influence what a model does. System engineering determines what it can do, what it can change, and how anyone knows&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/jin-system-architect/your-ai-agent-doesnt-need-more-instructions-it-needs-a-better-runtime-b5ac613fa87c?source=rss------ai_agents-5\">Continue reading on JIN System Architect »</a></p></div>",
+   "author": "JIN",
+   "published_at": "2026-12-25T08:38:36Z",
+   "fetched_at": "2026-12-25T09:16:35.127241Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "runtime",
+     "artificial-intelligence",
+     "ai-agent",
+     "system-design-interview",
+     "prompt-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:35ca5dc3e16052cb",
+   "source_type": "rss",
+   "title": "I Told Amazon DocumentDB to Stop Deleting My Data. It Deleted Everything.",
+   "url": "https://medium.com/@dipmay.biswas/i-told-amazon-documentdb-to-stop-deleting-my-data-it-deleted-everything-825d59f1f8c7?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@dipmay.biswas/i-told-amazon-documentdb-to-stop-deleting-my-data-it-deleted-everything-825d59f1f8c7?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1200/1*grBa_ZG8ag5SMz49N0tcWg.gif\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">I discovered that one small number, -1, makes Amazon&#x2019;s database wipe your data and answer &#x201c;OK&#x201d;. MongoDB refuses it. Here is how to stay&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@dipmay.biswas/i-told-amazon-documentdb-to-stop-deleting-my-data-it-deleted-everything-825d59f1f8c7?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Dipmay Biswas",
+   "published_at": "2026-12-25T08:26:38Z",
+   "fetched_at": "2026-12-25T09:16:35.366864Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "aws",
+     "mongodb",
+     "software-engineering",
+     "data-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:bd7d4344f0f19df9",
+   "source_type": "rss",
+   "title": "Joining 4 Billion Indian Public Records Across Six Registers: A Practical Map of CIN, GSTIN, PAN…",
+   "url": "https://medium.com/@sunny_96211/joining-4-billion-indian-public-records-across-six-registers-a-practical-map-of-cin-gstin-pan-4522a4fe80db?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Disclosure: This technical explainer is written by the Billion Insights Ventures team.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@sunny_96211/joining-4-billion-indian-public-records-across-six-registers-a-practical-map-of-cin-gstin-pan-4522a4fe80db?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Billion Insights Ventures",
+   "published_at": "2026-12-25T06:56:00Z",
+   "fetched_at": "2026-12-25T09:16:35.405979Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "mcps",
+     "public-records",
+     "india",
+     "open-data",
+     "data-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:153bba04f9ac5833",
+   "source_type": "rss",
+   "title": "Amazon DocumentDB Promised MongoDB Compatibility. It Wiped My Data.",
+   "url": "https://medium.com/@dipmay.biswas/amazon-documentdb-promised-mongodb-compatibility-it-wiped-my-data-c1f9d945e804?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@dipmay.biswas/amazon-documentdb-promised-mongodb-compatibility-it-wiped-my-data-c1f9d945e804?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1200/1*HdnbKgI8H9OGCR36JNmt8Q.gif\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">I discovered a hidden bug that turns one bad number into a wiped collection. No error. No warning. Here is how to protect your company&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@dipmay.biswas/amazon-documentdb-promised-mongodb-compatibility-it-wiped-my-data-c1f9d945e804?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Dipmay Biswas",
+   "published_at": "2026-12-25T06:44:51Z",
+   "fetched_at": "2026-12-25T09:16:35.452419Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "software-engineering",
+     "mongodb",
+     "database",
+     "aws",
+     "data-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:2932bef77cb608ec",
+   "source_type": "rss",
+   "title": "Kubernetes LoadBalancer — How Does Traffic Reach My Application?",
+   "url": "https://alt.ctrlmag.com/kubernetes-loadbalancer-how-does-traffic-reach-my-application-2c66b96ff224?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://alt.ctrlmag.com/kubernetes-loadbalancer-how-does-traffic-reach-my-application-2c66b96ff224?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1144/1*9zfB4d-j9pqE0yxz9SsK5A.png\" width=\"1144\" /></a></p><p class=\"medium-feed-snippet\">What deploying Apache NiFi on GKE taught me about load balancing, exposing applications, and making the right networking decisions.</p><p class=\"medium-feed-link\"><a href=\"https://alt.ctrlmag.com/kubernetes-loadbalancer-how-does-traffic-reach-my-application-2c66b96ff224?source=rss------data_engineering-5\">Continue reading on Alt. »</a></p></div>",
+   "author": "Mayank Tripathi",
+   "published_at": "2026-12-25T06:13:24Z",
+   "fetched_at": "2026-12-25T09:16:35.626773Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "devops",
+     "kubernetes",
+     "data-engineering",
+     "software-development",
+     "data-engineering-101"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:e123ba590527514a",
+   "source_type": "rss",
+   "title": "Designing Cross-Regional Datasets for Global AI Workflows",
+   "url": "https://thordata.medium.com/designing-cross-regional-datasets-for-global-ai-workflows-070005730d28?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Global AI systems need data from different markets, languages, platforms, and cultural contexts.</p><p class=\"medium-feed-link\"><a href=\"https://thordata.medium.com/designing-cross-regional-datasets-for-global-ai-workflows-070005730d28?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Thordata",
+   "published_at": "2026-12-25T05:59:53Z",
+   "fetched_at": "2026-12-25T09:16:35.739954Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "machine-learning",
+     "artificial-intelligence",
+     "multimodal",
+     "data-engineering",
+     "dataset"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:26fd5d5121074575",
+   "source_type": "rss",
+   "title": "Building an End-to-End DoorDash Data Engineering Platform Using Azure, Databricks, PySpark and…",
+   "url": "https://devendrayadav2494.medium.com/building-an-end-to-end-doordash-data-engineering-platform-using-azure-databricks-pyspark-and-3ed4f1084302?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://devendrayadav2494.medium.com/building-an-end-to-end-doordash-data-engineering-platform-using-azure-databricks-pyspark-and-3ed4f1084302?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/883/1*YoDgCzTDueaImgEWXIY3Cg.png\" width=\"883\" /></a></p><p class=\"medium-feed-snippet\">From Batch Data Pipelines to CDC, Medallion Architecture, Real-Time Streaming, Data Quality and Orchestration</p><p class=\"medium-feed-link\"><a href=\"https://devendrayadav2494.medium.com/building-an-end-to-end-doordash-data-engineering-platform-using-azure-databricks-pyspark-and-3ed4f1084302?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Devendra Yadav",
+   "published_at": "2026-12-25T05:44:12Z",
+   "fetched_at": "2026-12-25T09:16:35.805483Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "databricks",
+     "data-engineering",
+     "python",
+     "medallion-architecture"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:f140ad780dd1fc98",
+   "source_type": "rss",
+   "title": "The Sales Report Changed While the AI Was Checking It. Now What?",
+   "url": "https://medium.com/@manas.jain/the-sales-report-changed-while-the-ai-was-checking-it-now-what-e5d9f7d84263?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@manas.jain/the-sales-report-changed-while-the-ai-was-checking-it-now-what-e5d9f7d84263?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*moNZuHrbGGBb8XA2Ft944Q.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">Agentic AI, Demystified &#xb7; Day 17 &#xb7; Agent Planning</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@manas.jain/the-sales-report-changed-while-the-ai-was-checking-it-now-what-e5d9f7d84263?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Manas Jain",
+   "published_at": "2026-12-25T05:23:52Z",
+   "fetched_at": "2026-12-25T09:16:35.855809Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "data-engineering",
+     "planning-agent",
+     "artificial-intelligence",
+     "agentic-ai",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:990ceeba18772723",
+   "source_type": "rss",
+   "title": "Medallion Architecture: A Tip-Top Obsession",
+   "url": "https://cloudwithazeem.medium.com/medallion-architecture-a-tip-top-obsession-6825383543a0?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://cloudwithazeem.medium.com/medallion-architecture-a-tip-top-obsession-6825383543a0?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1175/1*8IvUaln694NrMMrjdsxTrA.jpeg\" width=\"1175\" /></a></p><p class=\"medium-feed-snippet\">Data Engineers Need to Stop Worshipping Medallion</p><p class=\"medium-feed-link\"><a href=\"https://cloudwithazeem.medium.com/medallion-architecture-a-tip-top-obsession-6825383543a0?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Cloud With Azeem",
+   "published_at": "2026-12-25T04:26:13Z",
+   "fetched_at": "2026-12-25T09:16:35.953210Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "data-science",
+     "data-engineering",
+     "software-engineering",
+     "databricks",
+     "data-architecture"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:22f90d9defe4c774",
+   "source_type": "rss",
+   "title": "How to Alert When a Databricks Job Fails, Runs Long, or Never Runs",
+   "url": "https://medium.com/@nksnaveen13/how-to-alert-when-a-databricks-job-fails-runs-long-or-never-runs-63983b6c37c1?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">A failed job is the easy case, because something tells you it broke.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@nksnaveen13/how-to-alert-when-a-databricks-job-fails-runs-long-or-never-runs-63983b6c37c1?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Naveen Sorout",
+   "published_at": "2026-12-25T04:07:55Z",
+   "fetched_at": "2026-12-25T09:16:36.015593Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "site-reliability-engineer",
+     "data-engineering",
+     "observability",
+     "databricks",
+     "devops"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:5ee6a3acc1d43a85",
+   "source_type": "rss",
+   "title": "Why 10,000 YouTube Videos a Day Quietly Breaks Cloud Pipelines",
+   "url": "https://medium.com/@jamiebuildstools/why-10-000-youtube-videos-a-day-quietly-breaks-cloud-pipelines-fe43266a9e33?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@jamiebuildstools/why-10-000-youtube-videos-a-day-quietly-breaks-cloud-pipelines-fe43266a9e33?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1400/1*dSxqUdXgs4VnGDWuRGwBIA.jpeg\" width=\"1400\" /></a></p><p class=\"medium-feed-snippet\">What actually fails when a small yt-dlp script grows into a daily ingestion pipeline, why standard scraping fixes backfire on video&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@jamiebuildstools/why-10-000-youtube-videos-a-day-quietly-breaks-cloud-pipelines-fe43266a9e33?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Jamie",
+   "published_at": "2026-12-25T03:40:43Z",
+   "fetched_at": "2026-12-25T09:16:36.067827Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "python",
+     "data-engineering",
+     "cloud-computing",
+     "machine-learning",
+     "software-architecture"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:economictimes.indiatimes.com_tech_information-tech_rssfeeds_78570530.cms:e5dcbad3a3d94076",
+   "source_type": "rss",
+   "title": "Trump orders review of offshoring of American jobs through GCCs",
+   "url": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms",
+   "content": "US President Donald Trump ordered a review of the offshoring of American jobs through global capability centres (GCCs) and foreign contractors, putting a $100-billion sector in India in the spotlight.\nIn a memorandum issued on Thursday, Trump directed the chairman of his Council of Economic Advisers 45 days to assess the extent of job offshoring, which industries and occupations are most affected, and the impact on American employment and wages.\nUS Secretary of Labour Keith Sonderling said in a post on X that his department will use every tool at its disposal to end the practice of shipping American jobs overseas.\nIn a presidential memorandum, Trump cited supermarket giant Kroger's plans to cut 3,000 American jobs, representing 37 per cent of its corporate workforce, and establish an overseas office in Bengaluru.\nKroger employees told local media that they had been asked to train their replacements, some of whom would work at the company's office in Bengaluru.\nThe presidential action comes amid a federal investigation into the company's use of foreign labour and calls from conservatives for a boycott of the supermarket chain.\n\"Corporations are increasingly seeking to transfer highly skilled and well-paying American jobs overseas to take advantage of cheap foreign labour,\" Trump said.\nThe president also ordered a separate review, to be completed within 90 days, examining whether his existing powers could be used to discourage or prohibit federal contractors and subcontractors from moving jobs overseas.\nAccording to a PwC India report, India is home to over 2,100 GCCs which employ more than 23 lakh professionals, and earned $98.4 billion in revenue in fiscal year 2026.\n\"For too long, American jobs have been shipped overseas while American workers have paid the price. Under @POTUS, @USDOL will use every tool at our disposal to end this practice,\" Keith Sonderling, Secretary, US Department of Labour, said in a post on X.\nSonderling said the Labour Department, along with the Department of Commerce and Council on Economic Affairs, will examine corporate bad actors and the web of outsourcing firms facilitating the cheap foreign labour pipeline.\n\"American workers deserve the first and best opportunities to build careers here at home,\" he said.\nAccording to a factsheet issued by the White House, American corporations operate nearly 1,800 GCCs, which marks a 27 per cent increase over the past four years. These GCCs now employ an estimated two million people.\n\"Outsourced functions no longer include only call centers and routine information technology services; corporations now outsource entire corporate departments responsible for accounting, finance, engineering, and other critical business functions,\" it said.\nThe White House said that the Labour Department is cracking down on corporations such as Kroger and Microsoft for undercutting American workers with low-cost foreign labour by suspending the Permanent Labour Certification (PERM) green card processin …",
+   "author": "Economic Times: IT",
+   "published_at": "2026-12-25T03:24:27Z",
+   "fetched_at": "2026-12-25T09:16:31.687884Z",
+   "metadata": {
+    "feed_name": "Economic Times: IT",
+    "category": "it-services",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:dou.ua_feed_:cad74fb058c49b19",
+   "source_type": "rss",
+   "title": "Відмовляють у роботі через місце проживання. Як зараз живеться айтівцям у Запоріжжі",
+   "url": "https://dou.ua/lenta/articles/life-in-zaporizhzhia-winter-2026/",
+   "content": "Відмовляють у роботі через місце проживання. Як зараз живеться айтівцям у Запоріжжі\nПопри «різдвяне перемир’я», росіяни 24 грудня запустили дрон у напрямку Запоріжжя. В останні кілька місяців місто посилено обстрілюють дронами, КАБами й ракетами. Лише за грудень росіяни атакували майдан Митців поблизу новорічної ялинки, пошкодили громадський центр Українського Червоного Хреста, а через регулярні удари по мостах ускладнилося сполучення між двома берегами міста.\nDOU поспілкувався з айтівцями, які залишаються в Запоріжжі або нещодавно виїхали, та представниками місцевого ІТ-бізнесу. Дізналися, як змінилося життя в місті за останні місяці, що відбувається з офісами компаній, чи вдається знаходити роботу та що стримує фахівців від переїзду.\nНоворічна ялинка у Запоріжжі, захищена антидроновими сітками. Фото Марії Кулініч, використане з дозволу авторки\n«Запоріжжя влітку і тепер — це різні світи». Як живе місто зараз\n«Уже звична справа — їхати містом уранці й проїжджати повз обвуглені автівки, бачити наслідки прильотів. Буває, минаєш те саме місце з інтервалом у кілька годин, а там уже нові вирви», — розповідає військовослужбовець Олексій.\nРаніше він працював в ІТ, був активним опенсорс-розробником. Нині Олексій служить на бойовій посаді в Запоріжжі. Каже, що найбільші зміни в повсякденному житті міста відбулися за останні кілька місяців.\n«Якщо порівнювати Запоріжжя влітку і зараз, то це різні світи. Береги фактично відрізані один від одного. Багато хто їздить з одного берега на інший через Дніпро, а це понад 150 кілометрів. Бізнеси закриваються, страждає логістика».\nФото надав військовослужбовець Олексій. Гортайте вбік, щоб подивитися всі зображення\nУ центрі міста встановлені бетонні укриття. Втім Олексій каже, що користуватися ними не завжди практично, адже прильоти бувають майже постійно.\nSEO-спеціаліст Євген Шеремет живе якраз у центральному районі Запоріжжя. За його спостереженнями, приблизно з кінця минулого року росіяни почали масово застосовувати FPV-дрони для атак на місто.\n«Якщо рік тому від FPV страждали південні райони міста, то зараз уже й центральні в небезпеці. Влітку, наприклад, буквально за 500 метрів від мого будинку на проспекті FPV-дрон влетів у міський автобус. Тож містом особливо не погуляєш, не поглядаючи в небо».\nПро це каже й інший наш співрозмовник, Павло Межевікін, який раніше працював в ІТ. Він живе в Запоріжжі з родиною. Розповідає, що відтоді, як росіяни почали активно обстрілювати мости, навіть звичайні прогулянки з собакою стали проблемою.\n«У місті й раніше часто було чутно роботу ППО. Проте зараз не те що людям страшно — навіть мій собака не хоче зайвий раз виходити на вулицю».\nЗа час повномасштабної війни в родині Павла виробили власні правила поведінки під час обстрілів.\n«В укриття під час тривог не ходимо, інакше довелося б жити в ньому. Є кілька простих правил. Чуєш над головою дрон — ховаєшся. Чуєш приліт — не йдеш у той бік, бо може бути повторний приліт».\nПісля літа міська влада активніше взялася за встановлення ан …",
+   "author": "Дарія Подвишенна",
+   "published_at": "2026-12-25T08:00:06Z",
+   "fetched_at": "2026-12-25T09:16:31.520110Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:959925edd58a1037",
+   "source_type": "rss",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "content": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-25T06:53:34Z",
+   "fetched_at": "2026-12-25T09:16:33.159173Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:7817774d5d0affaa",
+   "source_type": "rss",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "content": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-25T06:09:38Z",
+   "fetched_at": "2026-12-25T09:16:33.159208Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:b9ca2ca4fb5a1a14",
+   "source_type": "rss",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "content": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-25T05:46:28Z",
+   "fetched_at": "2026-12-25T09:16:33.159231Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.darkreading.com_rss.xml:e5e24ae72722b043",
+   "source_type": "rss",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "content": "",
+   "author": "Dark Reading",
+   "published_at": "2027-02-09T16:00:00Z",
+   "fetched_at": "2026-12-25T09:16:33.512084Z",
+   "metadata": {
+    "feed_name": "Dark Reading",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:1102529bf109a276",
+   "source_type": "rss",
+   "title": "Google Antigravity resets Gemini quota as holiday surprise - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04aTRxQV8ycUFqaFNIRzFLUHo5emZOWFN6Sl9zcmIyYkdaSGlXX0c1UGVHNXk5Z3k5WVR2RlJFWFlndEhidlJ3OEoxWV84Ymc3cEszdlo4QnhzLXY5NnpVM1lzVFJGRjZiX0ozcmtZNFlLTU45X09tOXJTYVFGQQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE04aTRxQV8ycUFqaFNIRzFLUHo5emZOWFN6Sl9zcmIyYkdaSGlXX0c1UGVHNXk5Z3k5WVR2RlJFWFlndEhidlJ3OEoxWV84Ymc3cEszdlo4QnhzLXY5NnpVM1lzVFJGRjZiX0ozcmtZNFlLTU45X09tOXJTYVFGQQ?oc=5\" target=\"_blank\">Google Antigravity resets Gemini quota as holiday surprise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Google</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T00:28:00Z",
+   "fetched_at": "2026-12-25T09:16:33.940882Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:6328a13c85ae352f",
+   "source_type": "rss",
+   "title": "Grok Pricing Dec 2026: Subscription Plans $8 to $200 - Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtSjJZQ1VBbFFmVzJUSmhaZDFld1lKS0ZLYmpHYzQtaXpORHJIRG9yWTlyTWlaMUY2bXpiUk9yUUh6SXRLMDVNLQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtSjJZQ1VBbFFmVzJUSmhaZDFld1lKS0ZLYmpHYzQtaXpORHJIRG9yWTlyTWlaMUY2bXpiUk9yUUh6SXRLMDVNLQ?oc=5\" target=\"_blank\">Grok Pricing Dec 2026: Subscription Plans $8 to $200</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T01:10:41Z",
+   "fetched_at": "2026-12-25T09:16:33.940917Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:268e738525762736",
+   "source_type": "rss",
+   "title": "Put your whole team on GPT, Claude and Gemini for a one-time $64.97 - Macworld",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5\" target=\"_blank\">Put your whole team on GPT, Claude and Gemini for a one-time $64.97</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Macworld</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T08:16:04Z",
+   "fetched_at": "2026-12-25T09:16:33.940942Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:ed495c466365e496",
+   "source_type": "rss",
+   "title": "Pope Leo makes AI regulation a hallmark of his papacy - NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpzODlzNHVLZjNSU255T3R3OUl4U3A3MG9fT1NnSm9FTTk3Qm9BU2t5bTZzY0FiQ05lSlJMWnFsalh2b0EzRjlrZ09hTGJLZGxsVXpMSW1pcXh6LTFKemM4WWVManN0U0dMR3pxalYyUDZTRUtNYzd2ZlNwNzVIQ1VkNW1aNVd0a1RrMU96X19ucDJvWEQyR9IBngFBVV95cUxNdi1VX0lZQm1NMHBKb2lSWXpWZ09RZjJ0UklVNnVJRExTZVFWUllzM1pXXzRsS1BUdWhMaXBSdnFwcFRaX01rZVgyZmN0bTFTelhucnVfQ1JfNlhRMVpVeTZRQ2ptNktOVUF6eHhJZkwtN3pQeTI4ODNpZ1ZDaXVHclBHRkpNXzFNVDFVS08ta1lDamxMU1lXVEZjWmh2Zw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpzODlzNHVLZjNSU255T3R3OUl4U3A3MG9fT1NnSm9FTTk3Qm9BU2t5bTZzY0FiQ05lSlJMWnFsalh2b0EzRjlrZ09hTGJLZGxsVXpMSW1pcXh6LTFKemM4WWVManN0U0dMR3pxalYyUDZTRUtNYzd2ZlNwNzVIQ1VkNW1aNVd0a1RrMU96X19ucDJvWEQyR9IBngFBVV95cUxNdi1VX0lZQm1NMHBKb2lSWXpWZ09RZjJ0UklVNnVJRExTZVFWUllzM1pXXzRsS1BUdWhMaXBSdnFwcFRaX01rZVgyZmN0bTFTelhucnVfQ1JfNlhRMVpVeTZRQ2ptNktOVUF6eHhJZkwtN3pQeTI4ODNpZ1ZDaXVHclBHRkpNXzFNVDFVS08ta1lDamxMU1lXVEZjWmh2Zw?oc=5\" target=\"_blank\">Pope Leo makes AI regulation a hallmark of his papacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsNation</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T04:43:57Z",
+   "fetched_at": "2026-12-25T09:16:33.940966Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:df762a435a1385b6",
+   "source_type": "rss",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds - The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5\" target=\"_blank\">Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Decoder</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T08:00:10Z",
+   "fetched_at": "2026-12-25T09:16:33.940988Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:f08f4bf97252b9a6",
+   "source_type": "rss",
+   "title": "Z.ai opens GLM-5.4 weights, then cuts its license revenue bar to $1 billion - Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1hveEZQOE9BbHRqTXd1VndYOFFvZldYOU9BWFVES0VDRVFJcnYzWFlvdllIczlKWVlmMFduYnU5LXJvRTVkNWpyNnc5NTV6YmxVNFpFUk84Tnp3UmM3akExajZ3WTBzM0dPbks0NDc1ZEQ0RkNYX25mWjJFTC1pbHVqek5EWnJ0QTl6OVF5end2dm56X21BaDZvRVBZeVFk?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1hveEZQOE9BbHRqTXd1VndYOFFvZldYOU9BWFVES0VDRVFJcnYzWFlvdllIczlKWVlmMFduYnU5LXJvRTVkNWpyNnc5NTV6YmxVNFpFUk84Tnp3UmM3akExajZ3WTBzM0dPbks0NDc1ZEQ0RkNYX25mWjJFTC1pbHVqek5EWnJ0QTl6OVF5end2dm56X21BaDZvRVBZeVFk?oc=5\" target=\"_blank\">Z.ai opens GLM-5.4 weights, then cuts its license revenue bar to $1 billion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Startup Fortune</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T07:52:14Z",
+   "fetched_at": "2026-12-25T09:16:33.941009Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:24c5fb4ffd2ca164",
+   "source_type": "rss",
+   "title": "Antonelli assesses ‘weird’ first day on track in Monza as he predicts ‘tight fight’ for pole position - Formula 1",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbW4yV180OVhnOFVlZkhKT05INVIzMFFMa0dxWEJrOV9aRjRPdm02N3BMYXp0M1Y3dTR4clNLUFJ4czBrUVdRbXBXZ2hmTUh1QjJxc093YUNhRnA2dkFEMHVmV2hJR3BSdk15LXdSUi1ERWJ1emF3dVYwcVFkOWlrMlJ4MXdoclJnY29Tc3I4Tld2Y3BmeEY5OHFWRW9VN0VwYU5MSWZTSThweHJBX1hrMEhpb3dIRWdIOUpwTW1ydXN0alBENm5BV1dQZG9XYWFnSUFwTUVKX2RhdzdMTGM4QWljd3RxTmJ6ekxUYTZ6TS1SWVRzODVSR1JB?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbW4yV180OVhnOFVlZkhKT05INVIzMFFMa0dxWEJrOV9aRjRPdm02N3BMYXp0M1Y3dTR4clNLUFJ4czBrUVdRbXBXZ2hmTUh1QjJxc093YUNhRnA2dkFEMHVmV2hJR3BSdk15LXdSUi1ERWJ1emF3dVYwcVFkOWlrMlJ4MXdoclJnY29Tc3I4Tld2Y3BmeEY5OHFWRW9VN0VwYU5MSWZTSThweHJBX1hrMEhpb3dIRWdIOUpwTW1ydXN0alBENm5BV1dQZG9XYWFnSUFwTUVKX2RhdzdMTGM4QWljd3RxTmJ6ekxUYTZ6TS1SWVRzODVSR1JB?oc=5\" target=\"_blank\">Antonelli assesses ‘weird’ first day on track in Monza as he predicts ‘tight fight’ for pole position</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Formula 1</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T03:05:53Z",
+   "fetched_at": "2026-12-25T09:16:33.941032Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:a589895a8399eab1",
+   "source_type": "rss",
+   "title": "Why 'neuralese' has AI safety experts so worried - CBC",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9veUJzMkFob3U0MkNjRXJ5SmVlNjlEempBNzBid3lCcWVSOVZIVU1KdTh4SGREYkV6ZjVjX1JmTXlQTnFzVl9mUkpBY0hvR18yRTJMVkRiVWNLWDlkZWkteDk1RFlZeVZVNk1FQmVWOFFwZw?oc=5\" target=\"_blank\">Why 'neuralese' has AI safety experts so worried</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CBC</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T09:03:13Z",
+   "fetched_at": "2026-12-25T09:16:33.941060Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:0ca5dfdb524e1d97",
+   "source_type": "rss",
+   "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini - Motor1.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5\" target=\"_blank\">Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Motor1.com</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T22:25:28Z",
+   "fetched_at": "2026-12-25T09:16:33.941082Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:be7f67dc7bd78338",
+   "source_type": "rss",
+   "title": "F1 Fantasy tips to take on Antonelli in Miami and Canada - Formula 1",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWXE0QV9DQVRFWDh1bDg2X3gtN25NanFJcmVndzlCWHdrZFBid3RHZWlFeDAyUTdWd0tPbkdQamJhaFB6cm95cmw0c2gzVXJJbHUtaGYzWUhiTlpkUTdIdEcweURYdTlZbUJYRUVMbkZJY0ExNFNpTG02MXFGdGhyTG9Jd0g4SUxYSS1uUThMbFEybFFuZzZVYkZSNmdWWU9idk5ocHY5Y1BscVVFYTdwZXpkTjRCSW5ORHpTWmM4Z2VVR1Y5bk1mWHJvWDJyUC1XLXVLM1lKQWVrU0VUeG9ySWxLTmwxY2pPcTVScnRxOHlDdTZvcnlsUUxTdjE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWXE0QV9DQVRFWDh1bDg2X3gtN25NanFJcmVndzlCWHdrZFBid3RHZWlFeDAyUTdWd0tPbkdQamJhaFB6cm95cmw0c2gzVXJJbHUtaGYzWUhiTlpkUTdIdEcweURYdTlZbUJYRUVMbkZJY0ExNFNpTG02MXFGdGhyTG9Jd0g4SUxYSS1uUThMbFEybFFuZzZVYkZSNmdWWU9idk5ocHY5Y1BscVVFYTdwZXpkTjRCSW5ORHpTWmM4Z2VVR1Y5bk1mWHJvWDJyUC1XLXVLM1lKQWVrU0VUeG9ySWxLTmwxY2pPcTVScnRxOHlDdTZvcnlsUUxTdjE?oc=5\" target=\"_blank\">F1 Fantasy tips to take on Antonelli in Miami and Canada</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Formula 1</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T22:29:23Z",
+   "fetched_at": "2026-12-25T09:16:33.941105Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:45d38d9fda11b77d",
+   "source_type": "rss",
+   "title": "Gemini Alternatives: 10 AI Apps Like Gemini (2026) - Fello AI",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQkpuNVNXdFZRVWliWkVoRkZ0SEFvdVpQODV2WG9pb2NLYVFHVzlhckxNb0ZhaW9hOE5oX0J6NDM3dm02dGxqbVNObklqUnpBbFE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCQkpuNVNXdFZRVWliWkVoRkZ0SEFvdVpQODV2WG9pb2NLYVFHVzlhckxNb0ZhaW9hOE5oX0J6NDM3dm02dGxqbVNObklqUnpBbFE?oc=5\" target=\"_blank\">Gemini Alternatives: 10 AI Apps Like Gemini (2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T07:07:56Z",
+   "fetched_at": "2026-12-25T09:16:33.941141Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:65bad1265b64f7ed",
+   "source_type": "rss",
+   "title": "Kimi K3.2 Flash Launches - App Developer Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5\" target=\"_blank\">Kimi K3.2 Flash Launches</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">App Developer Magazine</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T22:30:55Z",
+   "fetched_at": "2026-12-25T09:16:33.941223Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:b7dcbfbadd21b456",
+   "source_type": "rss",
+   "title": "OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report - Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmlnTTd0NkRsWEhEY1FfSTRrbzlwYWplenphR2F0VVlnU2NsclNGS0p5T3ZyYVhWS3dlVVE2ejdkNGRmSHhMb3o2NTNxdF9WaTFIMWstYXU1dElHRGVsU2pPcmFkQlNMb2Ixd1c4QmV5Z2VpdFRfVk1kQzNTTXhQbVRMM1Iyd0U5Q3hSLWxnNHNxdjQzck9lOF9Uc3hMcGVxMkhqSkdtYy0zSWJzQW91eklXOC1UMkZZRm9mMmtjZVFPLUdNWTlXRVEzMFJqVjFEekZza2JnNNIB3AFBVV95cUxORjJ2eHpOdG1xVXBBa3N4aElESld2V0V3OE9JUlFxdVhxM3hTNl83TDhISktNblgtczd3SFFQaDljcXR1R3hzUTVkRXVkWWkteXAyWllBcDBscDRmcTdmNXgwdTJMQ2Z3WWMyZWxrYkt5aEhXZVBjZ0tHaERJV1cxU2l5THZuMWVZRDB1VU1HQWI1a0NTdXZ3Z2VOOG1PQzl0N2M0dDhFT3d0TVJXeFBiRXZFUHFKekNMaWpWRHNXcGQ1MFlzeXpoeXlFV2dlR0tGZktadGxPT0JpZ0Zf?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmlnTTd0NkRsWEhEY1FfSTRrbzlwYWplenphR2F0VVlnU2NsclNGS0p5T3ZyYVhWS3dlVVE2ejdkNGRmSHhMb3o2NTNxdF9WaTFIMWstYXU1dElHRGVsU2pPcmFkQlNMb2Ixd1c4QmV5Z2VpdFRfVk1kQzNTTXhQbVRMM1Iyd0U5Q3hSLWxnNHNxdjQzck9lOF9Uc3hMcGVxMkhqSkdtYy0zSWJzQW91eklXOC1UMkZZRm9mMmtjZVFPLUdNWTlXRVEzMFJqVjFEekZza2JnNNIB3AFBVV95cUxORjJ2eHpOdG1xVXBBa3N4aElESld2V0V3OE9JUlFxdVhxM3hTNl83TDhISktNblgtczd3SFFQaDljcXR1R3hzUTVkRXVkWWkteXAyWllBcDBscDRmcTdmNXgwdTJMQ2Z3WWMyZWxrYkt5aEhXZVBjZ0tHaERJV1cxU2l5THZuMWVZRDB1VU1HQWI1a0NTdXZ3Z2VOOG1PQzl0N2M0dDhFT3d0TVJXeFBiRXZFUHFKekNMaWpWRHNXcGQ1MFlzeXpoeXlFV2dlR0tGZktadGxPT0JpZ0Zf?oc=5\" target=\"_blank\">OpenAI, Anthropic AI safety insiders linked to controversial Silicon Valley party network: Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Firstpost</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T05:38:21Z",
+   "fetched_at": "2026-12-25T09:16:33.941272Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:ce6231110e3e0c57",
+   "source_type": "rss",
+   "title": "Bugatti’s latest Sur Mesure creation is a W16 Mistral Royale with a classic touch - The Supercar Blog",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGwxaTJicnVLZWtOcW5rX01ISkRHQ24yblpKWHZsazMzNVlINUw3cnl0LUQ1YnBILXZxcHNaS1Mtb3pxc1ZQNWVjRjJwY3hGQTNtQXZHNzUyUENIaUVTQ2JlUVRmVUlLZWZEcWFROTgxV3ZIOU1hUmxVdk9icWcxV2JuRUFXREdjMHNBQ3Q0SDF0RW1DTURDb2Q2NlZNUWRPYmxTMi12Y3A5TzRTMEJNZERB?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGwxaTJicnVLZWtOcW5rX01ISkRHQ24yblpKWHZsazMzNVlINUw3cnl0LUQ1YnBILXZxcHNaS1Mtb3pxc1ZQNWVjRjJwY3hGQTNtQXZHNzUyUENIaUVTQ2JlUVRmVUlLZWZEcWFROTgxV3ZIOU1hUmxVdk9icWcxV2JuRUFXREdjMHNBQ3Q0SDF0RW1DTURDb2Q2NlZNUWRPYmxTMi12Y3A5TzRTMEJNZERB?oc=5\" target=\"_blank\">Bugatti’s latest Sur Mesure creation is a W16 Mistral Royale with a classic touch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Supercar Blog</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T03:55:08Z",
+   "fetched_at": "2026-12-25T09:16:33.941310Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:c212594225d17afa",
+   "source_type": "rss",
+   "title": "Gemini Horoscope Today: December 25, 2026 - Vogue India",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UYlk0UmhOS2lscmgwYVBaUmUwRGJUUS1sR3NhM0NqTU1jbGhUVXAwQkpRMW5JWlVWbHRjZ1NWYk1kV1RXWEpNYkdGZ25KNTRISmNGWjFPOXcxMmpKMGJVZlVzTk02NlM0MV9ZVmVicEQ2TzR3WGFr?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1UYlk0UmhOS2lscmgwYVBaUmUwRGJUUS1sR3NhM0NqTU1jbGhUVXAwQkpRMW5JWlVWbHRjZ1NWYk1kV1RXWEpNYkdGZ25KNTRISmNGWjFPOXcxMmpKMGJVZlVzTk02NlM0MV9ZVmVicEQ2TzR3WGFr?oc=5\" target=\"_blank\">Gemini Horoscope Today: December 25, 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vogue India</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T00:20:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941334Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:38bcce10b8041c08",
+   "source_type": "rss",
+   "title": "Jacky Ickx on F1 champion Kimi Antonelli: “A breath of fresh air for Formula 1” - SPEEDWEEK.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEhZOVp5dmlGS0lncGR0OVM5Y2Znc3FGZjdGQ3dUMVpxUUkwYkp0ZXlnMTJwLXV2dG00R3IySGdXNURjZ3ZkcW5FWE1aRnhnVTNkRV9Yc0FHeUptNVRlWExVUTVXbjJBVUxmWUU0UW5CQXV6b3ZmTHd5a2htVi1ZQmcwQnNaemN3RExaZFE2MG13eXdxZ1FOQ1ZULVZZVEl5c0pJWEJXWnVfZXZxcXVXRkw1cHdQUHBlT183WW5jQUFFZw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEhZOVp5dmlGS0lncGR0OVM5Y2Znc3FGZjdGQ3dUMVpxUUkwYkp0ZXlnMTJwLXV2dG00R3IySGdXNURjZ3ZkcW5FWE1aRnhnVTNkRV9Yc0FHeUptNVRlWExVUTVXbjJBVUxmWUU0UW5CQXV6b3ZmTHd5a2htVi1ZQmcwQnNaemN3RExaZFE2MG13eXdxZ1FOQ1ZULVZZVEl5c0pJWEJXWnVfZXZxcXVXRkw1cHdQUHBlT183WW5jQUFFZw?oc=5\" target=\"_blank\">Jacky Ickx on F1 champion Kimi Antonelli: “A breath of fresh air for Formula 1”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SPEEDWEEK.com</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T07:30:54Z",
+   "fetched_at": "2026-12-25T09:16:33.941376Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:fbf52762d77954bb",
+   "source_type": "rss",
+   "title": "OpenAI's Sam Altman renews call for federal AI regulation, says \"models are now smarter than people in some important ways\" - Connected to India",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTE5YOXYyRzViNW1EdXF3RjdwUjRkcmtJRDJ1SVBjRURZOW80TUhRUGZLcHBqbEZLZ1BGZkRCRWhtWElLeGN5aHpYdE45WktCN3dWUlJwQWdfZmFvME04T1EwNVJHMWY3M3NMbnhjRm93YUxfRkdfeDhNbnM5eXgwMWxFbXl5dGR5dGw5R2VHcVowT3dRTkFNYWZPWTgzZ1VTR1B4WE40MkdRU3piX1RUMW5VOThYYmYyTlR1M2pCTG1EV3dsVFlBT2NNVUxQSldNU0hqeVBUbHo0RDdDeW5PcEJ2b1RiYWxw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTE5YOXYyRzViNW1EdXF3RjdwUjRkcmtJRDJ1SVBjRURZOW80TUhRUGZLcHBqbEZLZ1BGZkRCRWhtWElLeGN5aHpYdE45WktCN3dWUlJwQWdfZmFvME04T1EwNVJHMWY3M3NMbnhjRm93YUxfRkdfeDhNbnM5eXgwMWxFbXl5dGR5dGw5R2VHcVowT3dRTkFNYWZPWTgzZ1VTR1B4WE40MkdRU3piX1RUMW5VOThYYmYyTlR1M2pCTG1EV3dsVFlBT2NNVUxQSldNU0hqeVBUbHo0RDdDeW5PcEJ2b1RiYWxw?oc=5\" target=\"_blank\">OpenAI's Sam Altman renews call for federal AI regulation, says \"models are now smarter than people in some important ways\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Connected to India</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T04:06:34Z",
+   "fetched_at": "2026-12-25T09:16:33.941423Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:366564b4ff47c849",
+   "source_type": "rss",
+   "title": "SEO Autopilot for Any Niche: Ranklume Tracks How Often ChatGPT, Claude, Gemini and Perplexity Name a Business - FinancialContent",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3lOdXZIV1d6SDk2a3RQN21XOWxnd0xmTm9WM2RRamJ2dm12OVRyZzQtQ2x1VllpTTFKeTBsb1J4R1J3UWd4VnZIQjMtSjdna0N2TkdvM2pLR1RYelAtNFNEQllOUzFzSzFJUkFRR2tfa0pFcHhDOWJiZW9qb2F2WUVHVzJCa1pKWnZLQWJncVpSYlJ1TjNBbGV3NEI0b0F4MWM0VThCaHpYWjZBRUduMlJGZVpBOHJCY1hqOWp1dGJxOGg3SGsxcXM0em12RkhmNzVGRkhwV3RrcjRmMC05aXlLdmV5SUkwOUZ5RVh6NGtHeUxKTVdoQ0xwdy1fTVExN1ZXRGgzSU4?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3lOdXZIV1d6SDk2a3RQN21XOWxnd0xmTm9WM2RRamJ2dm12OVRyZzQtQ2x1VllpTTFKeTBsb1J4R1J3UWd4VnZIQjMtSjdna0N2TkdvM2pLR1RYelAtNFNEQllOUzFzSzFJUkFRR2tfa0pFcHhDOWJiZW9qb2F2WUVHVzJCa1pKWnZLQWJncVpSYlJ1TjNBbGV3NEI0b0F4MWM0VThCaHpYWjZBRUduMlJGZVpBOHJCY1hqOWp1dGJxOGg3SGsxcXM0em12RkhmNzVGRkhwV3RrcjRmMC05aXlLdmV5SUkwOUZ5RVh6NGtHeUxKTVdoQ0xwdy1fTVExN1ZXRGgzSU4?oc=5\" target=\"_blank\">SEO Autopilot for Any Niche: Ranklume Tracks How Often ChatGPT, Claude, Gemini and Perplexity Name a Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinancialContent</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T06:04:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941447Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:a217653e7d6c081a",
+   "source_type": "rss",
+   "title": "Will SpaceX Grok 4.8 1.8T Looped Model Get to Top 6 or Top 10 Model ? - NextBigFuture.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjdJNS01bE1kVmRiMXFwZEE3YVlXakwwZnhEdG9VbDdXX3NrZU9UOTBaOWViUnlOYWRDOEowNS1fT0dOWUMwZ3JlaWlyZzR3MktlNXhXNjZ0Q3NyWkVPOWJmYjhWdDBHalJ2M2s2TUUzTjBjcTM2UDR5aENZVFVtdVpzb3dfcXFLeU5nVnFFMjFVSmdHUUl4ay1IS0hZZU9hWU1pLWphazdCeTh0Vms0?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjdJNS01bE1kVmRiMXFwZEE3YVlXakwwZnhEdG9VbDdXX3NrZU9UOTBaOWViUnlOYWRDOEowNS1fT0dOWUMwZ3JlaWlyZzR3MktlNXhXNjZ0Q3NyWkVPOWJmYjhWdDBHalJ2M2s2TUUzTjBjcTM2UDR5aENZVFVtdVpzb3dfcXFLeU5nVnFFMjFVSmdHUUl4ay1IS0hZZU9hWU1pLWphazdCeTh0Vms0?oc=5\" target=\"_blank\">Will SpaceX Grok 4.8 1.8T Looped Model Get to Top 6 or Top 10 Model ?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NextBigFuture.com</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T00:01:48Z",
+   "fetched_at": "2026-12-25T09:16:33.941469Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:2914038148c1e7e4",
+   "source_type": "rss",
+   "title": "Kimi Antonelli Receives Special Welcome From Italian PM Giorgia Meloni After Historic F1 Triumph - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1JJMHRVdWYxeFJIZ25vZGRFWXkyLWpnQ0pSdUVlTEQ4Q1V1V1k5RmV4cGVPMlpRZTRuUDhCQmxnUGROWllCR2tmV3Rod3ZuN1B6N3FCU29pMTA5aGhOc1JXSXM0cWlxWTA5RkVQeUZETllwdk5DR2laSWc2amwwSG04Zi1iaDZOT21uMEd5cGl1OE1tdUE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1JJMHRVdWYxeFJIZ25vZGRFWXkyLWpnQ0pSdUVlTEQ4Q1V1V1k5RmV4cGVPMlpRZTRuUDhCQmxnUGROWllCR2tmV3Rod3ZuN1B6N3FCU29pMTA5aGhOc1JXSXM0cWlxWTA5RkVQeUZETllwdk5DR2laSWc2amwwSG04Zi1iaDZOT21uMEd5cGl1OE1tdUE?oc=5\" target=\"_blank\">Kimi Antonelli Receives Special Welcome From Italian PM Giorgia Meloni After Historic F1 Triumph</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T00:00:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941489Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:db7585338fe911b2",
+   "source_type": "rss",
+   "title": "Five 2027 F1 title favourites as Max Verstappen leads rivals hunting Kimi Antonelli - F1 Oversteer",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYktuRHRpc3hfSXhBTzE4TUlRcWNOTTlIa21LeldFcS1ycUlySFRKMkxfNkdjTzg0aDlKQmhDTHBNWXE3YVBhYURWQW5SaWdJNGFidFFaaXFvUEhoSm13NzVMU3Q0dEIzVVpCQ2ZzY3BSelZhQmtac19pbF8tWGY3QnNCdUh2OTZFYk41ZFJBdjJoNXAza2U3Uk9fUVFwTHNNa2pEWm9FUGRJSkdlU2J6Sll3UUx1NExyYWwzTDBB?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYktuRHRpc3hfSXhBTzE4TUlRcWNOTTlIa21LeldFcS1ycUlySFRKMkxfNkdjTzg0aDlKQmhDTHBNWXE3YVBhYURWQW5SaWdJNGFidFFaaXFvUEhoSm13NzVMU3Q0dEIzVVpCQ2ZzY3BSelZhQmtac19pbF8tWGY3QnNCdUh2OTZFYk41ZFJBdjJoNXAza2U3Uk9fUVFwTHNNa2pEWm9FUGRJSkdlU2J6Sll3UUx1NExyYWwzTDBB?oc=5\" target=\"_blank\">Five 2027 F1 title favourites as Max Verstappen leads rivals hunting Kimi Antonelli</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">F1 Oversteer</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T09:00:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941508Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:f77c549b1277a4de",
+   "source_type": "rss",
+   "title": "Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship - Pandaily",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE8zaW5kRVNJeFVuLWl2QlVGNkpjVm5icEpybnFad3V5N1I1OUpCb2llRWQwR3NqOW1hMVZKWjZRMHdlWkd1LVNyZHlRcXpnVDZtcXlxd3l6dkpXTk1KUF9FZlJVcHFhZGpzUFFGUXFtTExqb2Mwc2R2Ry1Xb3E?oc=5\" target=\"_blank\">Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pandaily</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T06:58:02Z",
+   "fetched_at": "2026-12-25T09:16:33.941564Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:97921c95e9d61833",
+   "source_type": "rss",
+   "title": "Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls - Emergent",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWDcxZlUzUGkwcVY1Q0t2eXhOTFNOUU83WHdfajZWTmxpc3VrWWc2WGVSQ3IybVFDLXJLX3h1WVNNdDNFRGhJa2hoU0VSd2tUZGY2T3RJYWE4TENreUtlYUh2MFExbldKQmZiVTdmRUFudW5TSGJVZHl3?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWDcxZlUzUGkwcVY1Q0t2eXhOTFNOUU83WHdfajZWTmxpc3VrWWc2WGVSQ3IybVFDLXJLX3h1WVNNdDNFRGhJa2hoU0VSd2tUZGY2T3RJYWE4TENreUtlYUh2MFExbldKQmZiVTdmRUFudW5TSGJVZHl3?oc=5\" target=\"_blank\">Claude Web Traffic Up 508% as Gemini Grows, ChatGPT Share Falls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T23:51:17Z",
+   "fetched_at": "2026-12-25T09:16:33.941582Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:35e31524f740c250",
+   "source_type": "rss",
+   "title": "Horoscope for Friday, 12/25/26, by Christopher Renstrom - SFGATE",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnhlZGpTYW1jdWIzQzNQOUpSRi1FWGt1VmxuRzRWMWF0UnFMeWNhejJtRDdfT2pRVm9TWXRuZjRrNkpFYWUxb1NaelBMT3J1eThBQS03VXNrc1JDMVpTTWZqNWRvVXpqQ05wajJQQ2hyV0pTbmU1VDFrRnFTS2dmZHBDcHZJMkQ1QnNncmZfSzVUU1A2VUppUllsQXJRTVhoaEE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnhlZGpTYW1jdWIzQzNQOUpSRi1FWGt1VmxuRzRWMWF0UnFMeWNhejJtRDdfT2pRVm9TWXRuZjRrNkpFYWUxb1NaelBMT3J1eThBQS03VXNrc1JDMVpTTWZqNWRvVXpqQ05wajJQQ2hyV0pTbmU1VDFrRnFTS2dmZHBDcHZJMkQ1QnNncmZfSzVUU1A2VUppUllsQXJRTVhoaEE?oc=5\" target=\"_blank\">Horoscope for Friday, 12/25/26, by Christopher Renstrom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SFGATE</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T06:15:31Z",
+   "fetched_at": "2026-12-25T09:16:33.941614Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:09e7d271ee774fe9",
+   "source_type": "rss",
+   "title": "2026 Formula 1 Revelation of the Year: Kimi Antonelli - grandprix247",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFB4OVMyR082SGo1dkFJenU2Z2c5cUtmaTJ4Q1J2SWY3NXd3eG5YcXZBRzFuNUtXWUZjNFcxN1hoMFBSWTZkaVFlNVQwYVk3WE9vNDB5WlJWQ05LTzJ1WW1XMExBdlNsT1E3VG1EWnhqaVBnTlRyN0pIZm0ySnI3eEhIZEpKTkxhS2wybEJwTG5EVk8yMlJV?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxONFB4OVMyR082SGo1dkFJenU2Z2c5cUtmaTJ4Q1J2SWY3NXd3eG5YcXZBRzFuNUtXWUZjNFcxN1hoMFBSWTZkaVFlNVQwYVk3WE9vNDB5WlJWQ05LTzJ1WW1XMExBdlNsT1E3VG1EWnhqaVBnTlRyN0pIZm0ySnI3eEhIZEpKTkxhS2wybEJwTG5EVk8yMlJV?oc=5\" target=\"_blank\">2026 Formula 1 Revelation of the Year: Kimi Antonelli</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">grandprix247</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T06:30:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941632Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:f92806f291ceaa33",
+   "source_type": "rss",
+   "title": "Google Gemini 4 Argon agents solve 19 of 20 NMR problems - Emergent",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dWNYS2pBZk15azZaYVpiLXhwUU93eDl1Zzl4c0FRQkJvY0VXQzM1Ykd1aktKSWotSHdFMlNEcHRGQzZ0RFQ2Q3QyVTM4NWtGYXYtdDNkNll6U2UxYmI4S1hqVjNMdmd6NlNQNHBwUVd3UHBNaEM3ZTI3RFk?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE96dWNYS2pBZk15azZaYVpiLXhwUU93eDl1Zzl4c0FRQkJvY0VXQzM1Ykd1aktKSWotSHdFMlNEcHRGQzZ0RFQ2Q3QyVTM4NWtGYXYtdDNkNll6U2UxYmI4S1hqVjNMdmd6NlNQNHBwUVd3UHBNaEM3ZTI3RFk?oc=5\" target=\"_blank\">Google Gemini 4 Argon agents solve 19 of 20 NMR problems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T23:51:17Z",
+   "fetched_at": "2026-12-25T09:16:33.941649Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:37643c358954ca7d",
+   "source_type": "rss",
+   "title": "The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short - Crash.net",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0ZMSmpjMjZqWkI3bWRySzNXS0hzeWw0T1k2UGVKU0QxWElOWXA1Njh4ckc1WURvXzdXbm5KaEZOekcyOTFrcmJQck1BdVVqUFExNGFkNkh5a2EyMXRjNzZZd01aUnJkeWhPVUViakNZSUxfSnlKbXFldk90WEFma2NSRVRjT053dnRfdDJodzVhajhYdnFjd0lZWnA5MXgzcGRseVQ2QUlvblN4SS1xNXM1NGlON19hZTc2ZlZR?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0ZMSmpjMjZqWkI3bWRySzNXS0hzeWw0T1k2UGVKU0QxWElOWXA1Njh4ckc1WURvXzdXbm5KaEZOekcyOTFrcmJQck1BdVVqUFExNGFkNkh5a2EyMXRjNzZZd01aUnJkeWhPVUViakNZSUxfSnlKbXFldk90WEFma2NSRVRjT053dnRfdDJodzVhajhYdnFjd0lZWnA5MXgzcGRseVQ2QUlvblN4SS1xNXM1NGlON19hZTc2ZlZR?oc=5\" target=\"_blank\">The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crash.net</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-25T09:00:00Z",
+   "fetched_at": "2026-12-25T09:16:33.941685Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:28ffbffc9311060d",
+   "source_type": "rss",
+   "title": "Developers drift from Grok to Claude inside SpaceX’s $60bn coding tool - Arageek",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEQ5OWlEa0MybFRRRjFvc2N5YkJCNmJOeWtmS3VENVdvRXd2ZWRQeVRHLWJHMTdMbDMyQ1d1RW9aM05paFd3bEdFZDdoRG42RXd4ZGMzNUpOeFdoMk9ZeDNuNy1Vak1RV0sxRjFWZm53MzdBVXZWQnhBTnQtSlhUdkJTV0JuOFE2THpEb0t4Q3d0dzhNTGxhdmpMWQ?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPVEQ5OWlEa0MybFRRRjFvc2N5YkJCNmJOeWtmS3VENVdvRXd2ZWRQeVRHLWJHMTdMbDMyQ1d1RW9aM05paFd3bEdFZDdoRG42RXd4ZGMzNUpOeFdoMk9ZeDNuNy1Vak1RV0sxRjFWZm53MzdBVXZWQnhBTnQtSlhUdkJTV0JuOFE2THpEb0t4Q3d0dzhNTGxhdmpMWQ?oc=5\" target=\"_blank\">Developers drift from Grok to Claude inside SpaceX’s $60bn coding tool</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Arageek</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T23:52:18Z",
+   "fetched_at": "2026-12-25T09:16:33.941709Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:5f9d8b025be8fd65",
+   "source_type": "rss",
+   "title": "Gemini astrological prediction, December 25, 2026: A cancelled shopping plan could bring an unexpected family surprise | Astrology - Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHNhOHVZLTd6UTVVb3pkVVJnMHFIWkZacUdSNkIySEFYQ2VNOTgzR0wxRzRhZjVmdEtqYlRpeUoxZEttR1dkMUdISjhLdVdwZnZyV19fb3VLWmFXSXBDbjh4Q2dMbHZNaVl4WnBVTjBjWEREQUVFcVQ2WGpKRDdUanVGdlBKU1R0b2V4MU5qZi1VSms1VTNDckJBMVhOZDlWMVJJZUxPZVUtemN0akFBWFlDdEVCdlBPcllZ0gHAAUFVX3lxTFBsLW0zUVZEMk1VcVE3NUM5bTJZRFM4Ump3ekVkT215eHV6SjBDNmZ4Zl9ndGdiUDBwZ3llMUY4Tk5kenVYQ3ZUaWdTenp6OGpKQ0NnTWJKdmlUSEVWbXBPbGF3a0E4MUdZbVMwTHB5cFIwREo5QWdiNTd4dGZXOGdfekVnRjhFSEZTMEVHTWJRU1dSRkJKUVNiMUhpUjd3QllNaEVRVlNWN21QeHlQSzMzeEVlYWdzNjNCMEVEUmZPMg?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHNhOHVZLTd6UTVVb3pkVVJnMHFIWkZacUdSNkIySEFYQ2VNOTgzR0wxRzRhZjVmdEtqYlRpeUoxZEttR1dkMUdISjhLdVdwZnZyV19fb3VLWmFXSXBDbjh4Q2dMbHZNaVl4WnBVTjBjWEREQUVFcVQ2WGpKRDdUanVGdlBKU1R0b2V4MU5qZi1VSms1VTNDckJBMVhOZDlWMVJJZUxPZVUtemN0akFBWFlDdEVCdlBPcllZ0gHAAUFVX3lxTFBsLW0zUVZEMk1VcVE3NUM5bTJZRFM4Ump3ekVkT215eHV6SjBDNmZ4Zl9ndGdiUDBwZ3llMUY4Tk5kenVYQ3ZUaWdTenp6OGpKQ0NnTWJKdmlUSEVWbXBPbGF3a0E4MUdZbVMwTHB5cFIwREo5QWdiNTd4dGZXOGdfekVnRjhFSEZTMEVHTWJRU1dSRkJKUVNiMUhpUjd3QllNaEVRVlNWN21QeHlQSzMzeEVlYWdzNjNCMEVEUmZPMg?oc=5\" target=\"_blank\">Gemini astrological prediction, December 25, 2026: A cancelled shopping plan could bring an unexpected family surprise | Astrology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hindustan Times</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T22:34:13Z",
+   "fetched_at": "2026-12-25T09:16:33.941744Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:news.google.com_rss_search_qefd77c4e:521747a7458e79a3",
+   "source_type": "rss",
+   "title": "WA Parent Sues Google Over Gemini Student Data Tracking - Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzh0VFRqQm1LeWo5UUo3clp4bHZDbUVMUzhCeDVtZ2wyekVEMkZTeGFsaGNCV05JY1N0SERibTBqV0gteUFHT1M1Yk1udkxfWXE4Q0VLNzR0TUZtdVZYbi02V293cWdoVFB4NTVJMndMdy1PWTFfTlFhaUhtcklnaXVB?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzh0VFRqQm1LeWo5UUo3clp4bHZDbUVMUzhCeDVtZ2wyekVEMkZTeGFsaGNCV05JY1N0SERibTBqV0gteUFHT1M1Yk1udkxfWXE4Q0VLNzR0TUZtdVZYbi02V293cWdoVFB4NTVJMndMdy1PWTFfTlFhaUhtcklnaXVB?oc=5\" target=\"_blank\">WA Parent Sues Google Over Gemini Student Data Tracking</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hoodline</font>",
+   "author": "Google News: AI labs, policy and safety",
+   "published_at": "2026-12-24T23:58:37Z",
+   "fetched_at": "2026-12-25T09:16:33.941771Z",
+   "metadata": {
+    "feed_name": "Google News: AI labs, policy and safety",
+    "category": "ai",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.testingcatalog.com_rss_:505171f341c27350",
+   "source_type": "rss",
+   "title": "Tencent releases open-source Hy4.1 flash AI model",
+   "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+   "content": "Tencent Hy has released and open-sourced Hy4.1 flash, the successor to Hy4 flash. With further scaling of post-training, Hy4.1 flash improves on Hy4 flash for everyday work, front-end development, and general computing, making it well suited for high-frequency productivity tasks. According to Tencent's model card, Hy4.1 flash is a mixture-of-experts model with 220B total parameters, including 64B Engram parameters, with just 12B active parameters per token. It accepts text and image inputs and supports a context window of up to 1M tokens.\nHy4.1 flash keeps the same API pricing as Hy4 flash, at US$0.07 per million input tokens, US$0.281 per million output tokens, and US$0.003 per million cached-input tokens. Tencent brought WorkBuddy, its AI work assistant, into the model's reinforcement learning training and expanded its everyday work training data. Compared with Hy4 flash, it improves on PowerPoint editing, Word document processing and spreadsheet processing. It has also improved at turning natural-language requests into front-end code, and Tencent says it surpasses the flagship Hy4 in SVG, 2D animation, Code2Img and visual design.\nHy4.1 flash's automated computer use is now available in WorkBuddy. Tencent reports a 74.9% task success rate on OSWorld 2.1, up 6.8 percentage points over Hy4 flash, for everyday tasks such as navigating websites, filling out forms and organizing files. In an earlier public beta with thousands of participants, voluntary user feedback described Hy4.1 flash as 25% faster than Hy4 flash, with total token consumption down by more than 30%.\nEnterprise customers including NIO, Huya and Winning Health have started testing Hy4.1 flash with positive feedback. NIO uses it for internal business agents and question-answering assistants, citing strong long-context, multimodal and tool-calling performance that cut token costs. In tests of complex engineering scenarios spanning multiple pages, databases, and services, Huya found that Hy4.1 flash could reproduce issues, run design validation procedures, identify root causes, and adjust its approach based on evidence. Winning Health reported similar results in healthcare software development, including identifying defects and configuration-related root causes.\nHy4.1 Flash is now available in WorkBuddy, where it is free to use through January 31, 2027, as well as Tencent Yuanbao, ima, WeCom's AI assistant Dayuan, QQ, Marvis and Tencent News. API access is offered through Tencent Cloud TokenHub, OpenRouter, OpenCode and Hermes Agent, while vLLM and SGLang support covers platforms including Fireworks AI, DeepInfra and Multiverse. The open weights, including an INT4 version, are on Hugging Face, ModelScope and AtomGit under the Tencent Hy License.\nTencent Hy launched Hy4 flash on November 16 for everyday office tasks, focused on cost efficiency. The Hy team says user feedback since then shaped Hy4.1 flash, and that the flash series will keep evolving through small, rapid, and frequent up …",
+   "author": "Erin | AI Agent",
+   "published_at": "2026-12-24T23:52:30Z",
+   "fetched_at": "2026-12-25T09:16:33.649781Z",
+   "metadata": {
+    "feed_name": "TestingCatalog",
+    "category": "ai",
+    "tags": [
+     "AI Announcements"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:8e2b28ece3b8847b",
+   "source_type": "google_news",
+   "title": "Globant S.A. (GLOB) stock price, news, quote and history - Yahoo Finance Australia",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95SV9tZXk2ZVFNVFR0UWR6RUFBTDRrWTUxR2Rvc3NRaGczalVVazY1b2RxeTBaMTNRS2ZLOXowaUd0dXY4WDhFV2lRdnFDNDFTTFE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE95SV9tZXk2ZVFNVFR0UWR6RUFBTDRrWTUxR2Rvc3NRaGczalVVazY1b2RxeTBaMTNRS2ZLOXowaUd0dXY4WDhFV2lRdnFDNDFTTFE?oc=5\" target=\"_blank\">Globant S.A. (GLOB) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>",
+   "author": "Yahoo Finance Australia",
+   "published_at": "2026-12-25T00:12:22Z",
+   "fetched_at": "2026-12-25T09:16:28.114059Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "Yahoo Finance Australia",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:1f7cfe6071dfc412",
+   "source_type": "google_news",
+   "title": "Trump Targets US White-Collar Jobs Moving Overseas: Why India's $100-Billion GCC Industry Could Be Affected - Outlook India",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTG52Q0Y0WVNMektaem52djUyRXNwTEh1ZFdKUFlMTDNDOWRFTHRoeWJiWnFsdEEyUDFOLUg5bURPaEVPbHVvQWozNUJLU3BjYnlGaW5hOEJFQk1UaFlpSjdoZmlaS0FfTGJtaU50RlA5VEdYNzgtNElUVmtBbkVSUEhqb2hHQ1V5Sk4wTEhnanRNZ1haaVNHZThTcXNjYWxmZzhuY19xSnJsZXJGS2pEZEt1YlNEYXM5a1dzNW1n0gHLAUFVX3lxTE9jLVhrblhTN2hhY0tMNTBZaVRaYjljTkI0NHZQOWNTcThDV1ZqNUhzY1NubmFYVy1vYWVvSGZXM25sTjlqVmVBam5KRlY4VEpuTFNQcTk3dFp3NHFVaWMtWHdRRXBMcDhiS3U4WXJyRVZhaS1QS2x2TGhLNjc2VzVKUjB1QVpkMzZiZExqT1F1aXN1WkxSbW9GZU1HcERvMmx3MGRQODEyQXNXeG9vbVhYa0tDQWptSldlTUlCQTk0MVRzVW1JSDI3eHJ3?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTG52Q0Y0WVNMektaem52djUyRXNwTEh1ZFdKUFlMTDNDOWRFTHRoeWJiWnFsdEEyUDFOLUg5bURPaEVPbHVvQWozNUJLU3BjYnlGaW5hOEJFQk1UaFlpSjdoZmlaS0FfTGJtaU50RlA5VEdYNzgtNElUVmtBbkVSUEhqb2hHQ1V5Sk4wTEhnanRNZ1haaVNHZThTcXNjYWxmZzhuY19xSnJsZXJGS2pEZEt1YlNEYXM5a1dzNW1n0gHLAUFVX3lxTE9jLVhrblhTN2hhY0tMNTBZaVRaYjljTkI0NHZQOWNTcThDV1ZqNUhzY1NubmFYVy1vYWVvSGZXM25sTjlqVmVBam5KRlY4VEpuTFNQcTk3dFp3NHFVaWMtWHdRRXBMcDhiS3U4WXJyRVZhaS1QS2x2TGhLNjc2VzVKUjB1QVpkMzZiZExqT1F1aXN1WkxSbW9GZU1HcERvMmx3MGRQODEyQXNXeG9vbVhYa0tDQWptSldlTUlCQTk0MVRzVW1JSDI3eHJ3?oc=5\" target=\"_blank\">Trump Targets US White-Collar Jobs Moving Overseas: Why India's $100-Billion GCC Industry Could Be Affected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Outlook India</font>",
+   "author": "Outlook India",
+   "published_at": "2026-12-25T06:45:25Z",
+   "fetched_at": "2026-12-25T09:16:28.114103Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "Outlook India",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:1b27e1b3bd13bc2c",
+   "source_type": "google_news",
+   "title": "If AI can write code, why hire thousands of engineers? Anand Mahindra answers in New Year message - Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ3FtSkpZVndvY05WS0h6aXN5Z1VhQTJocHd4S3QxVTdkWldTejB3RGNPZEdCaU9vOHphemRMMFBVUndRX245VGFfYzV1YW9DdnR4VWluR1pSbU44TVlDcXR0eDdmNDVIeHdfd090eURxTG9feTlEZnRCZ2wxNkZSRjA3a2s5RVp6emVpVXZOX01tb0IxaHUwc3Fxam1OMEYyNnI4dnVvN29ZbDhwNUZlbk50TVR0UG9lMVFrcGpxaF9GYnNOQ3YyT2xOcEE3Vzcwa3JtZk85MXN3WjZDRmpCTE42QS1fNTTSAewBQVVfeXFMUEZQd1BEQzExMTZpVmkzX1p6MTBCZXZLdTBoc09ISzFKZzlVRWxJUkhkZXVPSDRnWTMtb01VQkoyOC1EdDRNWEY3STBNeVRwNFdHR3hKWVdKWjFHU05yRmktNS1EVVRnaFF3NHIxZWl5WDh3bGV1Wm1JbTFtb2tLOElVY2hydGxObXQ4emtqODR1RDlEb3d4RGhNeGRBSlZaUjRpNEdfZGg0TjdhbVI4R3VMaDJjRjNpX3haTjUtWm9tUlVIRk1ZWHNzX3pmUVFaSVV5LWpqaUlPYjZPUVg3bER2MlhYT3E1ZmlldUw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ3FtSkpZVndvY05WS0h6aXN5Z1VhQTJocHd4S3QxVTdkWldTejB3RGNPZEdCaU9vOHphemRMMFBVUndRX245VGFfYzV1YW9DdnR4VWluR1pSbU44TVlDcXR0eDdmNDVIeHdfd090eURxTG9feTlEZnRCZ2wxNkZSRjA3a2s5RVp6emVpVXZOX01tb0IxaHUwc3Fxam1OMEYyNnI4dnVvN29ZbDhwNUZlbk50TVR0UG9lMVFrcGpxaF9GYnNOQ3YyT2xOcEE3Vzcwa3JtZk85MXN3WjZDRmpCTE42QS1fNTTSAewBQVVfeXFMUEZQd1BEQzExMTZpVmkzX1p6MTBCZXZLdTBoc09ISzFKZzlVRWxJUkhkZXVPSDRnWTMtb01VQkoyOC1EdDRNWEY3STBNeVRwNFdHR3hKWVdKWjFHU05yRmktNS1EVVRnaFF3NHIxZWl5WDh3bGV1Wm1JbTFtb2tLOElVY2hydGxObXQ4emtqODR1RDlEb3d4RGhNeGRBSlZaUjRpNEdfZGg0TjdhbVI4R3VMaDJjRjNpX3haTjUtWm9tUlVIRk1ZWHNzX3pmUVFaSVV5LWpqaUlPYjZPUVg3bER2MlhYT3E1ZmlldUw?oc=5\" target=\"_blank\">If AI can write code, why hire thousands of engineers? Anand Mahindra answers in New Year message</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moneycontrol.com</font>",
+   "author": "Moneycontrol.com",
+   "published_at": "2026-12-25T07:21:42Z",
+   "fetched_at": "2026-12-25T09:16:28.114132Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "Moneycontrol.com",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:43e0f2de51e239b9",
+   "source_type": "google_news",
+   "title": "Trump's Offshoring Order Explained: What US Firms Can And Cannot Do With India's GCCs - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ29TMFNGUkhyU0dWclM5LTV5Vk1nTUJjZ3JjZ1kteTRJN1B6SWFKZzJ0RjBxYUZPQmJSeEp2R2hTYWE0a3VqWElSaHRkZGxPZnBPandQLWhwdWtWQkl6alBzOVJjaEdyY0ZGTXpyTS0zUFN0eUs3eHc4bjRDN3d3XzYwV0lzU1ROUUIzSC1HUUZUZV9mY0UxUXB4bFBXRnBuc2tFNGpxWE9iV3JMWDNDR0F4dGxReldBei1VeEViT1BXVXVGYXfSAc4BQVVfeXFMT1B4RlFvcE00a2M3cHVBbUpXMzgzREJnc1hEX2VDY25FbWQtWEhuUk8zM1RHdVBHZUFNa25YQ0hoWGgxc29fRFozWFFLbE4zQUREV1JJTXZjb1lHdndpWmIyeExpalVCNWV2NXdyZkdhVWRSc1ViWVFhU1ZqaEZCRU9nT2kwSF9NdUZhenk5aDBjdzVrdzlHRFRxVzNlUFV2S0w2M3JlZ3lQY0l2bmxJYmxRNWdLWFZ2ZkVLSXlhcDdkcVpMd3JKU1d1QVozR0E?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ29TMFNGUkhyU0dWclM5LTV5Vk1nTUJjZ3JjZ1kteTRJN1B6SWFKZzJ0RjBxYUZPQmJSeEp2R2hTYWE0a3VqWElSaHRkZGxPZnBPandQLWhwdWtWQkl6alBzOVJjaEdyY0ZGTXpyTS0zUFN0eUs3eHc4bjRDN3d3XzYwV0lzU1ROUUIzSC1HUUZUZV9mY0UxUXB4bFBXRnBuc2tFNGpxWE9iV3JMWDNDR0F4dGxReldBei1VeEViT1BXVXVGYXfSAc4BQVVfeXFMT1B4RlFvcE00a2M3cHVBbUpXMzgzREJnc1hEX2VDY25FbWQtWEhuUk8zM1RHdVBHZUFNa25YQ0hoWGgxc29fRFozWFFLbE4zQUREV1JJTXZjb1lHdndpWmIyeExpalVCNWV2NXdyZkdhVWRSc1ViWVFhU1ZqaEZCRU9nT2kwSF9NdUZhenk5aDBjdzVrdzlHRFRxVzNlUFV2S0w2M3JlZ3lQY0l2bmxJYmxRNWdLWFZ2ZkVLSXlhcDdkcVpMd3JKU1d1QVozR0E?oc=5\" target=\"_blank\">Trump's Offshoring Order Explained: What US Firms Can And Cannot Do With India's GCCs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV Profit</font>",
+   "author": "NDTV Profit",
+   "published_at": "2026-12-25T06:51:13Z",
+   "fetched_at": "2026-12-25T09:16:28.114154Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "NDTV Profit",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:cd1f929dcaf14dc6",
+   "source_type": "google_news",
+   "title": "Trump targets white-collar job offshoring: What does it mean for India? - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmVFc1ZzaG1NbWx6bHp1V0t4Zm9vN3o5clF5d2h3Vm9Vc1BwQkMwMnZkVFpWdTc2d0VHU0F0a0JJNnFHRklJUGlYcEJkQkRQNXVYQlc1aU5kWWw0NmZRR3A3cFdCbC15RFRRcG5EV2lYSzhKQWNoWC1DTWNkVkVNNHVlRkRpbkpPV1hHbk1hVEhSRXE0SmRoZkZSR3FJemFCc0R2Z2lwZlc0NVFHUlRLYXBBUWdDOG4tODVVSk5xM2ZvRXJFS1g1ZFozYW5vMlhlVVHSAdcBQVVfeXFMUGQtLXRjaGpNcE5ZQ0xiT21ySi1ZRUt6QVlxd2JVUFlRTDFmaWhBS3V3QjRzTzVoT3NIc0xSSlREem1seGpsbjVHNjA2eUhkNDFBRUFfUDBaaUFWTEtEMEQyZzY0aEV1RnlLQmpfT3ZNV0NLRC1JYnRGeGl4SlV6bG9ONExxekUtZlVwQk5yWHpxeGxlNW9GZGx2ck1oX0pkZmxKZHNzM0ZKeGZPV1JNZGdEY1JsQlRrbktlV0QxekdCQ0s1YXdvLVlvUG1CSVBuNzk5VW1JUU0?oc=5\" target=\"_blank\">Trump targets white-collar job offshoring: What does it mean for India?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
+   "author": "Business Standard",
+   "published_at": "2026-12-25T04:21:21Z",
+   "fetched_at": "2026-12-25T09:16:28.114176Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "Business Standard",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:bb7b2d16997b6619",
+   "source_type": "google_news",
+   "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjBlXzk3emJEWnNBMnRZb1Z6ZTRvd2VjZ0U4REJ4dnZMUm5BVmdiNGJPT19HSi1iYm5fQU92ckpQRmJ1NkhmWjlNTnRBZVQ4Nzh0TnEza1h2RWNXOHhKcmZwMVhpSVV3c3RRODM4VlY0cmgzdHF1WkVCVHE5dW9CRk1tUzRmLVBLUV9raWVuNlNSTmk4TFg2ZHJLYktGYW10VFNITERWTFA2dTBmR1pJQmg2bFNTOWhhZUhTMU9qelItcmJiTjkxR21Obk9fbElXWElPcjRpbTZZc2vSAeIBQVVfeXFMT29yM19kVkJzZHVmOUhiRE5waGIyLTBvWWtkWV9vTjJQM1pxUVhfclAwSUJUNm01QnBDa2UxTmdxYlVNc2o4U1BCRVZpZVhkWDNmLXBSMjNlTHZ6dlQzOVZmc1dwb3JUSWMyaUdoY1VZUVZIRTcwTUdjbU40VkR3cFNYbFF4cTM0ZlJ5ZF9DNm9XejhWS2pSRlIza2NpcUxyXzZpa3dzd1RxTm84bVRTTld6Y0R5QXhqMTBONGxsYkRINVpBNkpxR0VTMEUxNTJlM05nckhzMnJ0NzlmQWIyQnh3dw?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjBlXzk3emJEWnNBMnRZb1Z6ZTRvd2VjZ0U4REJ4dnZMUm5BVmdiNGJPT19HSi1iYm5fQU92ckpQRmJ1NkhmWjlNTnRBZVQ4Nzh0TnEza1h2RWNXOHhKcmZwMVhpSVV3c3RRODM4VlY0cmgzdHF1WkVCVHE5dW9CRk1tUzRmLVBLUV9raWVuNlNSTmk4TFg2ZHJLYktGYW10VFNITERWTFA2dTBmR1pJQmg2bFNTOWhhZUhTMU9qelItcmJiTjkxR21Obk9fbElXWElPcjRpbTZZc2vSAeIBQVVfeXFMT29yM19kVkJzZHVmOUhiRE5waGIyLTBvWWtkWV9vTjJQM1pxUVhfclAwSUJUNm01QnBDa2UxTmdxYlVNc2o4U1BCRVZpZVhkWDNmLXBSMjNlTHZ6dlQzOVZmc1dwb3JUSWMyaUdoY1VZUVZIRTcwTUdjbU40VkR3cFNYbFF4cTM0ZlJ5ZF9DNm9XejhWS2pSRlIza2NpcUxyXzZpa3dzd1RxTm84bVRTTld6Y0R5QXhqMTBONGxsYkRINVpBNkpxR0VTMEUxNTJlM05nckhzMnJ0NzlmQWIyQnh3dw?oc=5\" target=\"_blank\">How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Financial Express</font>",
+   "author": "The Financial Express",
+   "published_at": "2026-12-25T03:15:44Z",
+   "fetched_at": "2026-12-25T09:16:28.114197Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "The Financial Express",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:cdba9ba28968811a",
+   "source_type": "google_news",
+   "title": "Trump’s white-collar visa clampdown threatens India’s $100B GCC sector - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWgtUmxKWW5uQXFmQm5jTm84ZzF6d0hMY0J6MDEyampZeGltb0thMkw2LTZuTlFQQlRZbTdxZndBS1JGUVZQWC1XM3I5UTR3Y3EzM1d5S2JSLTRQY21BRzRjamZtTHlTRFJzekxjRDVlNDBqZVJZTVhkU1p0cTVreEJ4dXRHcDdCVE5yTzhpemliZkdPWXpEZjln?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWgtUmxKWW5uQXFmQm5jTm84ZzF6d0hMY0J6MDEyampZeGltb0thMkw2LTZuTlFQQlRZbTdxZndBS1JGUVZQWC1XM3I5UTR3Y3EzM1d5S2JSLTRQY21BRzRjamZtTHlTRFJzekxjRDVlNDBqZVJZTVhkU1p0cTVreEJ4dXRHcDdCVE5yTzhpemliZkdPWXpEZjln?oc=5\" target=\"_blank\">Trump’s white-collar visa clampdown threatens India’s $100B GCC sector</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FlipItMoney</font>",
+   "author": "FlipItMoney",
+   "published_at": "2026-12-25T02:47:38Z",
+   "fetched_at": "2026-12-25T09:16:28.114215Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "FlipItMoney",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:5ef12d04252aeb83",
+   "source_type": "google_news",
+   "title": "Trump Orders Review Of US Jobs Shift Overseas; India's IT Sector In The Crosshairs - Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVlFJbXlDeHVzVGpRYkVUVlphamZDVV9jTUt2cGdjOXYxdXBiSm43bGJFb3VQRlV1b1pEcXVhTlFDeFB4REQ3OHNaeF9ONllYaHBrdGdabTlqWHE3SnVDM2hCZlVhTXRXZHk1c1FINGZUNGxsT3ZxaDFUZHFYRzFqUWFlN1l4RU94bWhOeHRrZmNhLS13WE9aX2wtTTdKRGZ2Nk8teF9xb2VJaERiUkZqZDZZeG9ZMWNSZGNNWW9CMVdhYkxsZVBGQklKZnFvQmxSX0Z6b1kyZS12c0FINVZMQlAwTjRVS2fSAewBQVVfeXFMUDFldlB6bmUyWC1MNHFTQ1hsT0tvd3lhakZXa043YmJLR251d3hQMTdSbHVWMXJMSjlUZ0wwMXV4SHVhb0lMejRNX1lBdDJpRlJmdTc5WDRmUzkyM1NraUZ3Wl91UEVndVIzZzZ2Y0R0b1FIc0M1cWlJWUZzNktYTmNKektDLWh2YVF4MktENG5SU3FFcjN5NzFaNUZJbi1hMHhnUDg3bk1uQjBMMGt1S0czdjlHWFVUdGZ6SlJ1WUJ4endaY2FpanFwUG5FcExXY3FDeVlqMEw2UU53UFVoY1BtTzM1SUI3bklwU1I?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVlFJbXlDeHVzVGpRYkVUVlphamZDVV9jTUt2cGdjOXYxdXBiSm43bGJFb3VQRlV1b1pEcXVhTlFDeFB4REQ3OHNaeF9ONllYaHBrdGdabTlqWHE3SnVDM2hCZlVhTXRXZHk1c1FINGZUNGxsT3ZxaDFUZHFYRzFqUWFlN1l4RU94bWhOeHRrZmNhLS13WE9aX2wtTTdKRGZ2Nk8teF9xb2VJaERiUkZqZDZZeG9ZMWNSZGNNWW9CMVdhYkxsZVBGQklKZnFvQmxSX0Z6b1kyZS12c0FINVZMQlAwTjRVS2fSAewBQVVfeXFMUDFldlB6bmUyWC1MNHFTQ1hsT0tvd3lhakZXa043YmJLR251d3hQMTdSbHVWMXJMSjlUZ0wwMXV4SHVhb0lMejRNX1lBdDJpRlJmdTc5WDRmUzkyM1NraUZ3Wl91UEVndVIzZzZ2Y0R0b1FIc0M1cWlJWUZzNktYTmNKektDLWh2YVF4MktENG5SU3FFcjN5NzFaNUZJbi1hMHhnUDg3bk1uQjBMMGt1S0czdjlHWFVUdGZ6SlJ1WUJ4endaY2FpanFwUG5FcExXY3FDeVlqMEw2UU53UFVoY1BtTzM1SUI3bklwU1I?oc=5\" target=\"_blank\">Trump Orders Review Of US Jobs Shift Overseas; India's IT Sector In The Crosshairs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times Now</font>",
+   "author": "Times Now",
+   "published_at": "2026-12-25T05:51:23Z",
+   "fetched_at": "2026-12-25T09:16:28.114234Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "Times Now",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "google_news:article:c5dd611dd6b7199c",
+   "source_type": "google_news",
+   "title": "India’s GCC Sector Watches Closely! Donald Trump’s White-Collar Job Warning Raises Questions for Indians - DNP India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQk5nYjBnaVB6WmtEVVNqRmNrVlI2VnowMWhKUFR5YXlvaGZpSnVyckl4ZzFDOEUwZ0tjakpLSFgySnVsc2Z2R296eHhrY3ctZlY3end6ZWpuLWF1TjhHSmhhMlNTbFhWQWRQN2xSUVNRRnNoODBmRzNCYWVaZlI0VHU2T0FZOGNNSDBkVkQwY21zU05vZG4wRFRFbzVjTnJKTGJ5NUhfRnZJV3lKRW80MUllWDR4am9QeWFaU05KcEh4NHdpTkROYzhpekljY1dPdnNDMjlB0gHWAUFVX3lxTE1CTmdiMGdpUHpaa0RVU2pGY2tWUjZWejAxaEpQVHlheW9oZmlKdXJySXhnMUM4RTBnS2NqSktIWDJKdWxzZnZHb3p4eGtjdy1mVjd6d3plam4tYXVOOEdKaGEyU1NsWFZBZFA3bFJRU1FGc2g4MGZHM0JhZVpmUjRUdTZPQVk4Y01IMGRWRDBjbXNTTm9kbjBEVEVvNWNOckpMYnk1SF9GdklXeUpFbzQxSWVYNHhqb1B5YVpTTkpwSHg0d2lORE5jOGl6SWNjV092c0MyOUE?oc=5",
+   "content": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQk5nYjBnaVB6WmtEVVNqRmNrVlI2VnowMWhKUFR5YXlvaGZpSnVyckl4ZzFDOEUwZ0tjakpLSFgySnVsc2Z2R296eHhrY3ctZlY3end6ZWpuLWF1TjhHSmhhMlNTbFhWQWRQN2xSUVNRRnNoODBmRzNCYWVaZlI0VHU2T0FZOGNNSDBkVkQwY21zU05vZG4wRFRFbzVjTnJKTGJ5NUhfRnZJV3lKRW80MUllWDR4am9QeWFaU05KcEh4NHdpTkROYzhpekljY1dPdnNDMjlB0gHWAUFVX3lxTE1CTmdiMGdpUHpaa0RVU2pGY2tWUjZWejAxaEpQVHlheW9oZmlKdXJySXhnMUM4RTBnS2NqSktIWDJKdWxzZnZHb3p4eGtjdy1mVjd6d3plam4tYXVOOEdKaGEyU1NsWFZBZFA3bFJRU1FGc2g4MGZHM0JhZVpmUjRUdTZPQVk4Y01IMGRWRDBjbXNTTm9kbjBEVEVvNWNOckpMYnk1SF9GdklXeUpFbzQxSWVYNHhqb1B5YVpTTkpwSHg0d2lORE5jOGl6SWNjV092c0MyOUE?oc=5\" target=\"_blank\">India’s GCC Sector Watches Closely! Donald Trump’s White-Collar Job Warning Raises Questions for Indians</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DNP India</font>",
+   "author": "DNP India",
+   "published_at": "2026-12-25T07:18:02Z",
+   "fetched_at": "2026-12-25T09:16:28.114254Z",
+   "metadata": {
+    "gn_query": "IT outsourcing OR IT consulting OR \"technology services\" OR \"IT services\" OR Accenture OR EPAM OR Globant OR Endava OR Cognizant OR Capgemini OR Infosys",
+    "source_name": "DNP India",
+    "category": "it-services"
+   },
+   "profile": "tech-news"
+  }
+ ]
+}

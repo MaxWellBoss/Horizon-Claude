@@ -162,7 +162,12 @@ async def fetch_hf_models(since, console):
                                      params={"author": name, "sort": "createdAt",
                                              "direction": -1, "limit": 15})
                 models = r.json() if r.status_code == 200 else []
-            except Exception:
+                if r.status_code != 200:
+                    console.print(f"  HF {name}: HTTP {r.status_code}")
+                elif name == "zai-org" and models:
+                    console.print(f"  HF {name}: newest {models[0].get('id')} {models[0].get('createdAt')}")
+            except Exception as e:
+                console.print(f"  HF {name}: {type(e).__name__}")
                 return
             for m in models:
                 mid = m.get("id") or m.get("modelId") or ""

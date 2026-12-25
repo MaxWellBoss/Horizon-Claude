@@ -99,8 +99,8 @@ Rules:
 - Each numbered item is 2–3 full sentences: what happened, the key number,
   why it matters. Never just a headline or a fragment.
 
-Telegram `telegram/<DAY>-tech-week.txt`: title, the one-sentence summary, the
-best 2–3 items of each group ("N/ one line", ending with its primary link), and
+Telegram `telegram/<DAY>-tech-week.txt`: the full report as on the page (every
+numbered item with its text and primary link, the trends with all their parts), and
 the link `https://maxwellboss.github.io/Horizon-Claude/weekly/tech-<ISO week>.html`.
 Email subject: `Horizon — tech за тиждень <ISO week>` (HTML letter: `scripts/email_html.py`, see ROUTINE step 7).
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.
@@ -171,9 +171,9 @@ links). Mark forecasts as forecasts.
 *Критерії скринінгу:* the two `rules` lines from the file.
 ```
 
-Telegram `telegram/<DAY>-market-week.txt`: title, one-sentence summary, the
-5 value and 5 momentum tickers (one line each: ticker, one key number, a few
-words why), 2–3 risks, and the link
+Telegram `telegram/<DAY>-market-week.txt`: the full report as on the page
+(the week, the sectors as lines, 5 value and 5 momentum picks with their key
+numbers and reasons, the trends with all their parts, the risks), and the link
 `https://maxwellboss.github.io/Horizon-Claude/weekly/market-<ISO week>.html`.
 Email subject: `Horizon — ринок за тиждень <ISO week>` (HTML letter: `scripts/email_html.py`).
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.

@@ -385,7 +385,9 @@ top of the `## Випуски` list (newest first). Do not remove older lines.
 
 ## 5. Telegram text
 
-Create `telegram/DAY.txt` (plain text, no Markdown, no HTML, up to ~10000 characters;
+Telegram is Max's main way to read the digest: it carries the SAME news content
+as the page, not a short version. Create `telegram/DAY.txt` (plain text, no
+Markdown, no HTML, no length limit;
 write full URLs at the end of each line: the sending workflow hides them under
 the title automatically, so the title is the part before " — ";
 the workflow splits it into several messages, so never drop links to save space):
@@ -402,7 +404,7 @@ Horizon — DD.MM.YYYY
 🔴/🟠/🔵 Thesis — one short sentence. url
 
 AI / LLM / агенти
-• Title — one short sentence. url
+• Title — the same 1–3 sentences as on the page. url
 ...
 
 Жарт дня: the same joke.
@@ -413,9 +415,12 @@ AI / LLM / агенти
 ```
 
 In Telegram each line has one link: the primary source (see step 2).
-Every news line is "• Title — one short sentence with the key fact (a number,
-who, what changed). url". Never a title alone before the URL: the title
-becomes the link, and the sentence is what the reader reads.
+Every news line is "• Title — the full text of the item from the page (1–3
+sentences with the facts, numbers and caveats). url". Do not shorten the
+items for Telegram, and never put a title alone before the URL: the title
+becomes the link, and the text after the dash is what the reader reads.
+All sections of the page go to Telegram, in the same order, including the
+market block (step 4) and "На завершення".
 
 ## 6. Check links, then publish
 

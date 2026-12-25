@@ -542,7 +542,7 @@
       {
         "name": "The Robot Report",
         "url": "https://www.therobotreport.com/feed/",
-        "enabled": true,
+        "enabled": false,
         "category": "robotics",
         "profile": "tech-news"
       },

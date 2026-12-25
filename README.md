@@ -105,6 +105,10 @@ connector asks for too many permissions.
   - media and blogs for every section (tech, chips, security, robotics, data, IT services,
     Ukrainian IT, markets), TestingCatalog, a16z, MIT Technology Review.
 
+  New open-weight models: new public repos of 18 lab orgs on Hugging Face
+  (`state/hf_models.json` keeps the ones already seen). Google News copies from SEO
+  sites (OrcaRouter and similar) are dropped in `scripts/collect.py`.
+
   Plus Hacker News and Google News (GDELT is off: it kept answering 429). Google News answers 429 when asked too
   often: keep at most two Google News queries (now: IT services and AI labs/policy).
   `scripts/check_feeds.py` checks the feeds after every change (`reports/feeds.md`).

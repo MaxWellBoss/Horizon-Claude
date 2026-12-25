@@ -32,7 +32,7 @@ def resolve_google_news(items, console, limit=160):
     except ImportError:
         console.print("googlenewsdecoder not installed: keeping Google News links")
         return items
-    done = 0
+    done, ok, errors = 0, 0, []
     # The IT-services Google News query matters most: decode its links first.
     ordered = sorted(items, key=lambda it: 0 if it.source_type.value == "google_news" else 1)
     for item in ordered:
@@ -45,9 +45,14 @@ def resolve_google_news(items, console, limit=160):
             if r.get("status") and r.get("decoded_url"):
                 item.metadata["google_news_url"] = url
                 item.url = r["decoded_url"]
+                ok += 1
+            elif len(errors) < 3:
+                errors.append(str(r.get("message"))[:200])
         except Exception as e:  # keep the wrapper link
             console.print(f"decode failed: {e}")
-    console.print(f"Google News links resolved: {done} tried")
+    console.print(f"Google News links: {done} tried, {ok} resolved")
+    for e in errors:
+        console.print(f"  decode error: {e}")
     return items
 
 

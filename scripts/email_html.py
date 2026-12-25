@@ -58,8 +58,17 @@ def inline(text):
     out.append(_fmt(html.escape(text[pos:], quote=False)))
     s = "".join(out)
     # bare URLs left in text
-    s = re.sub(r'(?<!["=>])(https?://[^\s<]+)', lambda m: f'<a href="{m.group(1)}">посилання</a>', s)
+    s = re.sub(r'(?<!["=>])(https?://[^\s<]+)', _bare_link, s)
     return s
+
+
+def _bare_link(m):
+    """A URL in plain text: keep sentence punctuation and a closing bracket outside."""
+    url, tail = m.group(1), ""
+    while url and (url[-1] in ".,;:!?»”'" or (url[-1] == ")" and url.count("(") < url.count(")"))):
+        tail = url[-1] + tail
+        url = url[:-1]
+    return f'<a href="{url}">посилання</a>{tail}'
 
 
 def _fmt(s):

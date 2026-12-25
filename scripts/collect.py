@@ -25,32 +25,37 @@ from src.storage.manager import StorageManager  # noqa: E402
 MAX_CONTENT_CHARS = 3000  # full text from Medium/Substack feeds is cut here
 
 
-def resolve_google_news(items, console, limit=160):
-    """Replace news.google.com wrapper links with the real article URL (best effort)."""
+def resolve_google_news(items, console, limit=300):
+    """Replace news.google.com wrapper links with the real article URL (best effort).
+
+    googlenewsdecoder returns {"success": True, "decoded_url": ...}; a list of
+    links is decoded with one request per batch.
+    """
     try:
         from googlenewsdecoder import gnewsdecoder
     except ImportError:
         console.print("googlenewsdecoder not installed: keeping Google News links")
         return items
-    done, ok, errors = 0, 0, []
     # The IT-services Google News query matters most: decode its links first.
-    ordered = sorted(items, key=lambda it: 0 if it.source_type.value == "google_news" else 1)
-    for item in ordered:
-        url = str(item.url)
-        if "news.google.com" not in url or done >= limit:
-            continue
-        done += 1
+    todo = sorted((i for i in items if "news.google.com" in str(i.url)),
+                  key=lambda it: 0 if it.source_type.value == "google_news" else 1)[:limit]
+    ok, errors = 0, []
+    for start in range(0, len(todo), 20):
+        batch = todo[start:start + 20]
         try:
-            r = gnewsdecoder(url, interval=0.3)
-            if r.get("status") and r.get("decoded_url"):
-                item.metadata["google_news_url"] = url
-                item.url = r["decoded_url"]
+            results = gnewsdecoder([str(i.url) for i in batch], interval=1)
+        except Exception as e:
+            errors.append(f"{type(e).__name__}: {e}"[:200])
+            continue
+        for item, r in zip(batch, results):
+            url = r.get("decoded_url") if isinstance(r, dict) else None
+            if r.get("success") and url:
+                item.metadata["google_news_url"] = str(item.url)
+                item.url = url
                 ok += 1
             elif len(errors) < 3:
                 errors.append(str(r.get("message"))[:200])
-        except Exception as e:  # keep the wrapper link
-            console.print(f"decode failed: {e}")
-    console.print(f"Google News links: {done} tried, {ok} resolved")
+    console.print(f"Google News links: {len(todo)} tried, {ok} resolved")
     for e in errors:
         console.print(f"  decode error: {e}")
     return items

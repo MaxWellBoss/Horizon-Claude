@@ -1,52 +1,51 @@
-# RSS feed check — 2026-12-14 09:14 UTC
+# RSS feed check — 2026-12-25 09:13 UTC
 
 | Feed | Status | HTTP | Items | Newest item | URL |
 |---|---|---|---|---|---|
-| Simon Willison | OK | 200 | 30 | 2026-12-13 23:45 | https://simonwillison.net/atom/everything/ |
-| OpenAI News | OK | 200 | 1459 | 2026-12-11 19:00 | https://openai.com/news/rss.xml |
-| Google AI Blog | OK | 200 | 20 | 2026-12-10 17:00 | https://blog.google/technology/ai/rss/ |
-| Hugging Face Blog | OK | 200 | 937 | 2026-12-11 00:00 | https://huggingface.co/blog/feed.xml |
-| Latent Space | OK | 200 | 20 | 2026-12-12 04:30 | https://www.latent.space/feed |
-| TechCrunch | OK | 200 | 20 | 2026-12-13 21:51 | https://techcrunch.com/feed/ |
-| Ars Technica | OK | 200 | 20 | 2026-12-13 12:05 | https://feeds.arstechnica.com/arstechnica/index |
-| The Register | OK | 200 | 50 | 2026-12-14 06:29 | https://www.theregister.com/headlines.atom |
-| Data Engineering Weekly | OK | 200 | 20 | 2026-12-14 05:48 | https://www.dataengineeringweekly.com/feed |
-| Databricks Blog | OK | 200 | 10 | 2026-12-13 05:19 | https://www.databricks.com/feed |
-| CNBC Finance | OK | 200 | 30 | 2026-12-12 19:27 | https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664 |
-| CNBC Technology | OK | 200 | 30 | 2026-12-14 08:16 | https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910 |
-| MarketWatch Top Stories | OK | 200 | 10 | 2026-12-13 18:15 | https://feeds.content.dowjones.io/public/rss/mw_topstories |
+| Simon Willison | OK | 200 | 30 | 2026-12-24 22:58 | https://simonwillison.net/atom/everything/ |
+| OpenAI News | OK | 200 | 1492 | 2026-12-23 00:00 | https://openai.com/news/rss.xml |
+| Google AI Blog | OK | 200 | 20 | 2026-12-21 16:00 | https://blog.google/technology/ai/rss/ |
+| Hugging Face Blog | OK | 200 | 100 | 2026-12-21 18:12 | https://huggingface.co/blog/feed.xml |
+| Latent Space | OK | 200 | 20 | 2026-12-24 19:22 | https://www.latent.space/feed |
+| TechCrunch | OK | 200 | 20 | 2026-12-24 22:32 | https://techcrunch.com/feed/ |
+| Ars Technica | OK | 200 | 20 | 2026-12-24 18:44 | https://feeds.arstechnica.com/arstechnica/index |
+| The Register | OK | 200 | 50 | 2026-12-25 08:31 | https://www.theregister.com/headlines.atom |
+| Data Engineering Weekly | OK | 200 | 20 | 2026-12-23 04:53 | https://www.dataengineeringweekly.com/feed |
+| Databricks Blog | OK | 200 | 10 | 2026-12-23 16:00 | https://www.databricks.com/feed |
+| CNBC Finance | OK | 200 | 30 | 2026-12-24 18:08 | https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664 |
+| CNBC Technology | OK | 200 | 30 | 2026-12-25 02:30 | https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910 |
+| MarketWatch Top Stories | OK | 200 | 10 | 2026-12-24 22:15 | https://feeds.content.dowjones.io/public/rss/mw_topstories |
 | Import AI (Jack Clark) | OK | 200 | 10 | 2026-12-07 14:02 | https://jack-clark.net/feed/ |
-| Interconnects (Nathan Lambert) | OK | 200 | 20 | 2026-12-11 14:29 | https://www.interconnects.ai/feed |
-| One Useful Thing (Ethan Mollick) | OK | 200 | 20 | 2026-11-30 22:03 | https://www.oneusefulthing.org/feed |
-| Ahead of AI (Sebastian Raschka) | OK | 200 | 20 | 2026-12-12 12:21 | https://magazine.sebastianraschka.com/feed |
-| Medium: LLM | OK | 200 | 10 | 2026-12-14 08:57 | https://medium.com/feed/tag/llm |
-| Medium: AI Agents | OK | 200 | 10 | 2026-12-14 09:10 | https://medium.com/feed/tag/ai-agents |
-| dbt Blog | OK | 200 | 25 | 2026-12-14 08:59 | https://www.getdbt.com/blog/rss.xml |
-| Confluent Blog | OK | 200 | 10 | 2026-12-02 14:49 | https://www.confluent.io/rss.xml |
-| Medium: Data Engineering | OK | 200 | 10 | 2026-12-14 09:05 | https://medium.com/feed/tag/data-engineering |
-| Economic Times: IT | OK | 200 | 50 | 2026-12-13 21:43 | https://economictimes.indiatimes.com/tech/information-tech/rssfeeds/78570530.cms |
-| DOU.ua | OK | 200 | 5 | 2026-12-14 10:00 | https://dou.ua/feed/ |
-| AIN.ua | OK | 200 | 50 | 2026-12-14 09:53 | https://ain.ua/feed/ |
-| SemiAnalysis | OK | 200 | 15 | 2026-12-12 08:22 | https://newsletter.semianalysis.com/feed |
-| The Next Platform | OK | 200 | 85 | 2026-12-11 00:24 | https://www.nextplatform.com/feed/ |
-| Tom's Hardware | OK | 200 | 50 | 2026-12-13 19:22 | https://www.tomshardware.com/feeds/all |
-| ServeTheHome | OK | 200 | 6 | 2026-12-13 21:42 | https://www.servethehome.com/feed/ |
-| Krebs on Security | OK | 200 | 10 | 2026-12-11 13:07 | https://krebsonsecurity.com/feed/ |
-| BleepingComputer | OK | 200 | 15 | 2026-12-14 09:04 | https://www.bleepingcomputer.com/feed/ |
-| The Hacker News (security) | OK | 200 | 50 | 2026-12-14 13:27 | https://feeds.feedburner.com/TheHackersNews |
-| Dark Reading | OK | 200 | 50 | 2026-12-11 21:13 | https://www.darkreading.com/rss.xml |
-| The Verge | OK | 200 | 10 | 2026-12-13 19:43 | https://www.theverge.com/rss/index.xml |
-| Crunchbase News | OK | 200 | 10 | 2026-12-11 18:58 | https://news.crunchbase.com/feed/ |
-| Anthropic News | OK | 200 | 293 | 2026-12-10 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml |
+| Interconnects (Nathan Lambert) | OK | 200 | 20 | 2026-12-19 14:24 | https://www.interconnects.ai/feed |
+| One Useful Thing (Ethan Mollick) | OK | 200 | 20 | 2026-12-21 19:38 | https://www.oneusefulthing.org/feed |
+| Ahead of AI (Sebastian Raschka) | OK | 200 | 20 | 2026-12-21 23:10 | https://magazine.sebastianraschka.com/feed |
+| Medium: LLM | OK | 200 | 10 | 2026-12-25 08:34 | https://medium.com/feed/tag/llm |
+| Medium: AI Agents | OK | 200 | 10 | 2026-12-25 09:07 | https://medium.com/feed/tag/ai-agents |
+| dbt Blog | OK | 200 | 25 | 2026-12-25 08:13 | https://www.getdbt.com/blog/rss.xml |
+| Confluent Blog | OK | 200 | 10 | 2026-12-22 06:31 | https://www.confluent.io/rss.xml |
+| Medium: Data Engineering | OK | 200 | 10 | 2026-12-25 08:26 | https://medium.com/feed/tag/data-engineering |
+| Economic Times: IT | OK | 200 | 50 | 2026-12-25 08:54 | https://economictimes.indiatimes.com/tech/information-tech/rssfeeds/78570530.cms |
+| DOU.ua | OK | 200 | 5 | 2026-12-25 10:00 | https://dou.ua/feed/ |
+| AIN.ua | OK | 200 | 50 | 2026-12-24 17:46 | https://ain.ua/feed/ |
+| SemiAnalysis | OK | 200 | 15 | 2026-12-23 14:03 | https://newsletter.semianalysis.com/feed |
+| The Next Platform | OK | 200 | 87 | 2026-12-24 00:00 | https://www.nextplatform.com/feed/ |
+| Tom's Hardware | OK | 200 | 50 | 2026-12-24 21:30 | https://www.tomshardware.com/feeds/all |
+| ServeTheHome | OK | 200 | 6 | 2026-12-24 18:00 | https://www.servethehome.com/feed/ |
+| Krebs on Security | OK | 200 | 10 | 2026-12-21 23:05 | https://krebsonsecurity.com/feed/ |
+| BleepingComputer | OK | 200 | 15 | 2026-12-25 09:04 | https://www.bleepingcomputer.com/feed/ |
+| The Hacker News (security) | OK | 200 | 50 | 2026-12-25 12:23 | https://feeds.feedburner.com/TheHackersNews |
+| Dark Reading | OK | 200 | 50 | 2027-02-09 16:00 | https://www.darkreading.com/rss.xml |
+| The Verge | OK | 200 | 10 | 2026-12-24 13:00 | https://www.theverge.com/rss/index.xml |
+| Crunchbase News | OK | 200 | 10 | 2026-12-23 12:00 | https://news.crunchbase.com/feed/ |
+| Anthropic News | OK | 200 | 301 | 2026-12-21 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml |
 | Anthropic Engineering | OK | 200 | 30 | 2026-11-25 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml |
-| Claude Blog | OK | 200 | 351 | 2026-12-11 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml |
-| OpenAI Developers | OK | 200 | 41 | 2026-12-11 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml |
-| Mistral News | OK | 200 | 100 | 2026-12-03 12:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml |
+| Claude Blog | OK | 200 | 371 | 2026-12-21 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml |
+| OpenAI Developers | OK | 200 | 43 | 2026-12-22 00:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml |
+| Mistral News | OK | 200 | 102 | 2026-12-22 12:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml |
 | Cursor Blog | OK | 200 | 30 | 2026-11-13 12:00 | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml |
-| Google News: AI labs, policy and safety | OK | 200 | 100 | 2026-12-14 09:05 | https://news.google.com/rss/search?q=%28DeepSeek+OR+Qwen+OR+Grok+OR+Mistral+OR+Gemini+OR+%22Meta+AI%22+OR+Kimi+OR+GLM+OR+%22Google+DeepMind%22+OR+%22AI+Act%22+OR+%22AI+regulation%22+OR+%22AI+safety%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen |
-| TestingCatalog | OK | 200 | 100 | 2026-12-12 23:41 | https://www.testingcatalog.com/rss/ |
-| a16z news | OK | 200 | 20 | 2026-12-11 15:08 | https://www.a16z.news/feed |
-| Show HN (100+ points) | OK | 200 | 20 | 2026-12-12 18:35 | https://hnrss.org/show?points=100 |
-| The Robot Report | OK | 200 | 15 | 2026-12-11 22:37 | https://www.therobotreport.com/feed/ |
-| IEEE Spectrum: Robotics | OK | 200 | 30 | 2026-12-08 13:00 | https://spectrum.ieee.org/feeds/topic/robotics.rss |
-| MIT Technology Review: AI | OK | 200 | 10 | 2026-12-11 18:23 | https://www.technologyreview.com/topic/artificial-intelligence/feed |
+| Google News: AI labs, policy and safety | OK | 200 | 100 | 2026-12-25 09:01 | https://news.google.com/rss/search?q=%28DeepSeek+OR+Qwen+OR+Grok+OR+Mistral+OR+Gemini+OR+%22Meta+AI%22+OR+Kimi+OR+GLM+OR+%22Google+DeepMind%22+OR+%22AI+Act%22+OR+%22AI+regulation%22+OR+%22AI+safety%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen |
+| TestingCatalog | OK | 200 | 100 | 2026-12-24 23:52 | https://www.testingcatalog.com/rss/ |
+| a16z news | OK | 200 | 20 | 2026-12-18 15:20 | https://www.a16z.news/feed |
+| Show HN (100+ points) | OK | 200 | 20 | 2026-12-24 11:07 | https://hnrss.org/show?points=100 |
+| IEEE Spectrum: Robotics | OK | 200 | 30 | 2026-12-24 14:00 | https://spectrum.ieee.org/feeds/topic/robotics.rss |
+| MIT Technology Review: AI | OK | 200 | 10 | 2026-12-24 10:00 | https://www.technologyreview.com/topic/artificial-intelligence/feed |

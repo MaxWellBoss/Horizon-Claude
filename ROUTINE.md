@@ -140,6 +140,14 @@ or drop them.
 - Balance: at most 6 items per section (less where stated), at most 30 in
   total (without the market block). Order by score. A section with nothing
   worth reading is skipped.
+- **Major model releases are never skipped.** A new model or version from a
+  leading lab (OpenAI, Anthropic, Google, Meta, xAI, Mistral, DeepSeek,
+  Qwen/Alibaba, Z.ai/Zhipu, Moonshot/Kimi, MiniMax, Nvidia) always gets an item
+  in "AI / LLM / агенти", even when it arrives only through Google News or
+  small sites. Link the primary source when there is one (the Hugging Face
+  repo in the raw data — "Hugging Face: new models" —, the lab's blog or
+  GitHub), else the most credible outlet; group many copies of the same story
+  into one item.
 - **Primary source first.** When a company, lab or project announced the news
   itself (its blog, newsroom, changelog, GitHub release, paper, official
   post), the main link goes there; a media article is the second link if it

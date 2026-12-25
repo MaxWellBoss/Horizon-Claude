@@ -10,6 +10,7 @@ Claude task that reads the JSON written here. See ROUTINE.md.
 import argparse
 import asyncio
 import json
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -128,6 +129,71 @@ async def enrich_thin(items, console):
     console.print(f"Thin items: {len(todo)} tried, {ok} filled with article text")
 
 
+# Open-weight releases: the model repo on Hugging Face is the primary source.
+HF_ORGS = ["zai-org", "deepseek-ai", "Qwen", "moonshotai", "MiniMaxAI", "mistralai",
+           "google", "meta-llama", "openai", "nvidia", "microsoft", "ibm-granite",
+           "allenai", "tencent", "baidu", "XiaomiMiMo", "stepfun-ai", "black-forest-labs"]
+HF_SKIP = ("gguf", "awq", "gptq", "fp8", "int4", "int8", "mlx", "bnb", "-4bit", "-8bit", "nvfp4")
+
+# Google News also returns SEO sites that rewrite the same news many times.
+SEO_SOURCES = {"OrcaRouter", "CASRAI", "remio", "CryptoRank", "Forkast News", "Blockchain News",
+               "AInvest", "Meyka", "Coinfomania", "The Crypto Basic", "OpenTools"}
+
+
+def drop_seo(items, console):
+    keep = []
+    for i in items:
+        src = i.title.rsplit(" - ", 1)[-1].strip() if " - " in i.title else ""
+        if "news.google.com" in str(i.url) and src in SEO_SOURCES:
+            continue
+        keep.append(i)
+    console.print(f"SEO sites dropped: {len(items) - len(keep)}")
+    return keep
+
+
+async def fetch_hf_models(since, console):
+    import httpx
+    from src.models import ContentItem, SourceType
+    out = []
+    async with httpx.AsyncClient(timeout=20, headers={"User-Agent": UA}) as client:
+        async def org(name):
+            try:
+                r = await client.get("https://huggingface.co/api/models",
+                                     params={"author": name, "sort": "createdAt",
+                                             "direction": -1, "limit": 15})
+                models = r.json() if r.status_code == 200 else []
+            except Exception:
+                return
+            for m in models:
+                mid = m.get("id") or m.get("modelId") or ""
+                created = m.get("createdAt")
+                if not mid or not created or any(k in mid.lower() for k in HF_SKIP):
+                    continue
+                when = datetime.fromisoformat(created.replace("Z", "+00:00"))
+                if when < since:
+                    continue
+                card = ""
+                try:
+                    c = await client.get(f"https://huggingface.co/{mid}/raw/main/README.md")
+                    if c.status_code == 200:
+                        card = re.sub(r"\A---.*?---", "", c.text, flags=re.S).strip()
+                except Exception:
+                    pass
+                out.append(ContentItem(
+                    id=f"rss:huggingface:{mid}", source_type=SourceType.RSS,
+                    title=f"New model on Hugging Face: {mid}",
+                    url=f"https://huggingface.co/{mid}",
+                    content=(f"{name} published {mid} ({m.get('pipeline_tag') or 'model'}), "
+                             f"likes {m.get('likes', 0)}, downloads {m.get('downloads', 0)}.\n\n"
+                             + card)[:MAX_CONTENT_CHARS],
+                    author=name, published_at=when,
+                    metadata={"feed_name": "Hugging Face: new models", "category": "ai",
+                              "likes": m.get("likes", 0)}))
+        await asyncio.gather(*(org(o) for o in HF_ORGS))
+    console.print(f"Hugging Face new models: {len(out)}")
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True)
@@ -151,6 +217,13 @@ def main() -> None:
         items += new
     except Exception as e:  # never break the main collection
         console.print(f"Date-only feeds skipped: {e}")
+    try:
+        prev = previous_urls(Path(args.out))
+        items += [i for i in asyncio.run(fetch_hf_models(since - timedelta(hours=EXTRA_HOURS), console))
+                  if str(i.url) not in prev]
+    except Exception as e:
+        console.print(f"Hugging Face skipped: {e}")
+    items = drop_seo(items, console)
     items = orchestrator.merge_cross_source_duplicates(items)
     items = resolve_google_news(items, console)
     try:

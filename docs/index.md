@@ -29,6 +29,8 @@ title: Horizon Digest
 
 ## Тижневі огляди
 
+- [Ринок за тиждень 2026-W53](weekly/market-2026-W53.html)
+- [Tech за тиждень 2026-W53](weekly/tech-2026-W53.html)
 - [Ринок за тиждень 2026-W52](weekly/market-2026-W52.html)
 - [Tech за тиждень 2026-W52](weekly/tech-2026-W52.html)
 - [Ринок за тиждень 2026-W51](weekly/market-2026-W51.html)

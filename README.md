@@ -15,13 +15,19 @@ Site: https://maxwellboss.github.io/Horizon-Claude/ · delivery: email, Telegram
    - on Monday, `scripts/market_weekly.py` screens the S&P 500 and last30days collects the weekly trends;
    - last30days collects data for pending deep dives.
 
-   When `raw/<date>.done` appears, Claude scores the news, writes the digest
-   and briefs, checks every link (`scripts/check_links.py`), pushes and emails them.
-   If a step fails, Claude emails the error.
+   When `raw/<date>.done` appears (or `raw/<date>.failed` with the reason),
+   Claude reads a short index of the news (`scripts/news.py`), scores it,
+   writes the digest and briefs, checks every link (`scripts/check_links.py`),
+   pushes and emails them (`scripts/email_html.py`). Market numbers and icons
+   come from `scripts/market_block.py`, the joke format and theme from
+   `scripts/fun_pick.py`. If a step fails, Claude emails the error.
 2. **GitHub Pages** publishes `docs/`. **`telegram.yml`** sends the Telegram texts
-   (links hidden under titles, bold headings via `scripts/tg_format.py`).
-3. GitHub's own schedule (`morning.yml` 07:15 UTC) is only a best-effort extra:
-   GitHub often delays or skips it.
+   added by a push (links hidden under titles, `## ` headings in bold via
+   `scripts/tg_format.py`, split into messages and retried by `scripts/tg_send.py`).
+   To resend one: run the workflow by hand with the file name.
+3. Old files are pruned on every run (`scripts/prune.py`): raw news after 21
+   days, market snapshots after 45, bot summaries and triggers after 7.
+   GitHub's own schedule is not used: the Claude task starts each run.
 
 ## What is in the digest
 
@@ -87,13 +93,6 @@ Extra email recipients are kept in the Claude task, not in this public repo.
 - Web search: Exa, then Serper if their keys are set; without keys, Parallel.
   Reddit and YouTube are off without a ScrapeCreators key.
 
-## Outside summaries (inbox)
-
-`inbox/perplexity/` takes JSON summaries from other tools (format in
-`inbox/README.md`, a ready Perplexity prompt in `inbox/PERPLEXITY_PROMPT.md`).
-The digest reads them as one more source. Not in use now: Perplexity's GitHub
-connector asks for too many permissions.
-
 ## Change things
 
 - Sources: `config/config.json` (`sources`). About 50 active RSS feeds, among them:
@@ -107,10 +106,11 @@ connector asks for too many permissions.
 
   New open-weight models: new public repos of 18 lab orgs on Hugging Face
   (`state/hf_models.json` keeps the ones already seen). Google News copies from SEO
-  sites (OrcaRouter and similar) are dropped in `scripts/collect.py`.
+  sites (OrcaRouter and similar) and pre-releases (rc, beta, nightly) are
+  dropped in `scripts/collect.py`.
 
-  Plus Hacker News and Google News (GDELT is off: it kept answering 429). Google News answers 429 when asked too
-  often: keep at most two Google News queries (now: IT services and AI labs/policy).
+  Plus Hacker News and Google News. Google News answers 429 when asked too
+  often (links are decoded in batches of 10 with a pause): keep at most two Google News queries (now: IT services and AI labs/policy).
   `scripts/check_feeds.py` checks the feeds after every change (`reports/feeds.md`).
 - Weekly trend topics: `config/trends.json`.
 - NIX theses: `config/theses.md`.

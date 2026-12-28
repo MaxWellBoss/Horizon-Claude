@@ -51,14 +51,23 @@ def num(s):
         return None
 
 
-def quotes(symbols):
+def quotes(symbols, errors=None):
+    """Quotes in batches of 25. A failed batch is retried once, then skipped
+    (its symbols show up as "no quote"), so one bad batch does not lose all."""
     out = {}
     for i in range(0, len(symbols), 25):
         part = "|".join(symbols[i:i + 25])
-        d = get(QUOTE_URL.format(urllib.parse.quote(part, safe="|")))
-        for q in d["FormattedQuoteResult"]["FormattedQuote"]:
-            if q.get("last") is not None:
-                out[q["symbol"]] = q
+        for attempt in (1, 2):
+            try:
+                d = get(QUOTE_URL.format(urllib.parse.quote(part, safe="|")))
+                for q in d["FormattedQuoteResult"]["FormattedQuote"]:
+                    if q.get("last") is not None:
+                        out[q["symbol"]] = q
+                break
+            except Exception as e:
+                if attempt == 2 and errors is not None:
+                    errors.append(f"quotes batch {i // 25 + 1}: {type(e).__name__} {str(e)[:80]}")
+                time.sleep(3)
     return out
 
 
@@ -186,7 +195,7 @@ def main():
            "errors": []}
     all_syms = [s for items, _ in GROUPS.values() for s in items.values()]
     try:
-        q = quotes(all_syms)
+        q = quotes(all_syms, out["errors"])
     except Exception as e:
         q = {}
         out["errors"].append(f"quotes: {type(e).__name__} {str(e)[:100]}")

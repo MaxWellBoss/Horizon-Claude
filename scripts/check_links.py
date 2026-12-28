@@ -88,6 +88,11 @@ def main():
         print("\n".join(problems))
         sys.exit(1)
     print("Link check OK")
+    wrapped = sorted({u for p in sys.argv[1:] for u in URL.findall(Path(p).read_text(encoding="utf-8"))
+                      if "news.google.com/" in u})
+    if wrapped:
+        print(f"Note: {len(wrapped)} Google News wrapper link(s). Where the raw item or a quick "
+              "search gives the original article URL, use that instead (not required).")
 
 
 if __name__ == "__main__":

@@ -30,6 +30,8 @@ for f in json.load(open("config/config.json"))["sources"]["rss"]:
                     dates.append(datetime.fromisoformat(d.strip().replace("Z", "+00:00")))
                 except Exception:
                     pass
+        # mixed naive/aware dates cannot be compared: treat naive ones as UTC
+        dates = [x if x.tzinfo else x.replace(tzinfo=timezone.utc) for x in dates]
         newest = max(dates).strftime("%Y-%m-%d %H:%M") if dates else "no dates"
     except Exception as e:
         code, n, status, newest = getattr(e, "code", "-"), 0, f"ERROR {type(e).__name__}: {str(e)[:80]}", "-"

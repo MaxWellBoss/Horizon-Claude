@@ -1,0 +1,1654 @@
+{
+ "generated_at": "2026-12-28T12:06:22.452597+00:00",
+ "window_hours": 14,
+ "item_count": 83,
+ "fetch_report": {
+  "status": "partial_failure",
+  "attempted": 4,
+  "successful": 2,
+  "empty": 0,
+  "failed": 2,
+  "partial_failure": 1,
+  "item_count": 84,
+  "sources": [
+   {
+    "source": "GitHub",
+    "status": "success",
+    "item_count": 1
+   },
+   {
+    "source": "Hacker News",
+    "status": "success",
+    "item_count": 15
+   },
+   {
+    "source": "RSS Feeds",
+    "status": "partial_failure",
+    "item_count": 68,
+    "error": "The Next Platform: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nextplatform.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; Google News: AI labs, policy and safety: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503; Show HN (100+ points): HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hnrss.org/show'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+    "failures": {
+     "The Next Platform": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nextplatform.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+     "Google News: AI labs, policy and safety": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+     "Show HN (100+ points)": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hnrss.org/show'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+    }
+   },
+   {
+    "source": "Google News",
+    "status": "failure",
+    "item_count": 0,
+    "error": "search: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=IT+outsourcing+OR+IT+consulting+OR+%22technology+services%22+OR+%22IT+services%22+OR+Accenture+OR+EPAM+OR+Globant+OR+Endava+OR+Cognizant+OR+Capgemini+OR+Infosys+when%3A15h&hl=en&gl=US&ceid=US%3Aen'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "failures": {
+     "search": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=IT+outsourcing+OR+IT+consulting+OR+%22technology+services%22+OR+%22IT+services%22+OR+Accenture+OR+EPAM+OR+Globant+OR+Endava+OR+Cognizant+OR+Capgemini+OR+Infosys+when%3A15h&hl=en&gl=US&ceid=US%3Aen'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+    }
+   }
+  ]
+ },
+ "extras": {
+  "date_only_feeds": {
+   "found": 0,
+   "new": 0
+  },
+  "huggingface": {
+   "orgs": 18,
+   "new_models": 0
+  },
+  "pre_releases_dropped": 1,
+  "google_news": {
+   "tried": 0,
+   "resolved": 0,
+   "errors": []
+  },
+  "thin_items": {
+   "tried": 0,
+   "filled": 0
+  }
+ },
+ "items": [
+  {
+   "id": "hackernews:story:51085372",
+   "source_type": "hackernews",
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "content": "\n--- Top Comments ---\n\n[Martin_Silenus]: > agentic AI just takes the fun out of it all. now when i try to program anything without ai (and, despite the kinds of things people say, i can still do this just fine) it feels pointless.This is a business POV. Demoscene has always been pointless too.Even before AI, I never bought pre-made engines too. This kind of things would just take the most of my pleasure out of making my own engines. Being proud of it. Being fully aware of all of it.I sincerely love writting code, that's all. I will ...\n\n[kenty]: All of these posts are fallout from the current transitionary period where finally LLM capability got good enough but people's mindsets and workflows did not accordingly adjust yet. It is in my eyes a better period than a year ago or so where LLMs were not good enough so babysitting them cost more trouble than it was worth but expectations were sky high. The problem now is that non LLM assisted workflows are simply dead which causes a lot of friction to people which got comfortable with that ...\n\n[tsylba]: It was my issue with game engine to begin with, the lost craft of doing the hard part yourself. Nowadays peoples start to say in those spaces \"AI is bad for Art but okay for code\", because somehow it's deemed okay to give the seemingly mechanical stuff to a machine compared to the rest of it. But of course it's not: A craft is a process, a process that influence the design of the creation, its output and feedback loop.I do prefer the time where building games from the ground up where harder, ...\n\n[yangrq]: People like masterpieces with human effort devoted. If a task that once took a year to complete can now be finished in just a month with the help of AI, the threshold for what is considered an achievement will shift to where it would now take a full year to complete even with AI. \"Using AI is cheap, show me your effort\".The new winner will be products, games and softwares emergeing beyond our imagination.\n\n[krisgenre]: Not just games, all software that doesn't require a substantial infrastructure to run are under threat.Just tried cloning Obsidian using Craft Anything and Antigravity (minimal features that I need) and it did a prefect job in one shot. Then simply asked Antigravity to rewrite in Rust + GPUI and again a prefect one shot. Asked it to rebrand with an appropriate name and icon and it did a great job.I don't have plans to publish this but will add sync and use it for myself. How many others will ...",
+   "author": "Fraterkes",
+   "published_at": "2026-12-28T10:49:57Z",
+   "fetched_at": "2026-12-28T12:06:10.957693Z",
+   "metadata": {
+    "score": 127,
+    "descendants": 82,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51085372",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080911",
+   "source_type": "hackernews",
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
+   "content": "\n--- Top Comments ---\n\n[tecoholic]: Sidenote - I recently replaced Nomad on my single node home server with K3s as well. Once you get used to ArgoCD and gitops, it’s difficult to not reach for it to run containerised services.\n\n[sisve]: This is my setup as well :)- Forgejo- ArgoCD- Tailscale / Headscale- K3s with Hubble- Dependency-Track- Apps in Go, plain HTML or Astro for frontend, REST APIs with Swagger- Authentik- RustFS- Sweego- Connected a phone to receive SMS for MFA- Grafana stack (Loki, Prometheus, Tempo)Works great. Do not look at PRs.\n\n[coffeebeqn]: How do you manage context in long running large projects? Is it one main agent that tries to compact and delegate\n\n[gw0]: Why Incus as agentic dev environment next to K3s? Why not just spin up per-project dev containers in K3s? Anyone using K3s as OpenShell backend?\n\n[Essential1361]: I run almost this exact same setup but with just Forgejo on a M1 laptop - just having that setup alone is like a superpower.",
+   "author": "jacobobryant",
+   "published_at": "2026-12-28T02:42:00Z",
+   "fetched_at": "2026-12-28T12:06:11.128889Z",
+   "metadata": {
+    "score": 101,
+    "descendants": 42,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080911",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51081936",
+   "source_type": "hackernews",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "content": "\n--- Top Comments ---\n\n[sedictious]: This looks like a rad project, but I would be terrified of using my actual GB at its age. From what I can see, other than the control interface, nothing really requires the GB hardware itself -- even though the addition of a second chain that allows for direct headphone connection is really coolHow did the trace antenna serve you? If it's the exposed trace at the edge, it looks like it might be insufficient for actual use but your sample sounds crispier than what I would have expected\n\n[Kits4beats]: love that the unused audio in pin finally got a use like this. I wonder how noisy it gets with headphones vs the built in speaker, the speaker on mine is pretty rough these days\n\n[verjuice]: Headphone cables work well as FM antennas since quarter-wave at 100 MHz is roughly 75 cm.\n\n[hey_haunted]: How much of a problem was RF interference from the Game Boy itself? I'm curious which of the seven PCB revisions made the biggest difference to reception.\n\n[thin_carapace]: would love to hear more about circuitry behind the gameboy cartridge audio input pin that went unused in production gb games , if anyone is familiar ...",
+   "author": "mindracer",
+   "published_at": "2026-12-28T04:39:26Z",
+   "fetched_at": "2026-12-28T12:06:11.129194Z",
+   "metadata": {
+    "score": 106,
+    "descendants": 10,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081936",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080837",
+   "source_type": "hackernews",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "content": "\n--- Top Comments ---\n\n[tekacs]: For those who don't have context: they shipped a 255 KB encrypted binary (resources/umber-finch.bin) that had ciphertexts and no local decryption key.If they enabled the gate server-side, it sent the decryption key in /device_check_token and... then sent another encrypted report back to Anthropic so that you couldn't inspect what it was sending even if you looked at network traffic.Whether or not the actual data it was sending back was malicious, this is... a pretty godawful way to ship somet...\n\n[AlexErrant]: Here is my problem with Anthropic: if you convince yourselves you're the \"good guys\", then everything you do by definition is for the greater good, and therefore you can do anything.China bad, distillers bad, everyone stealing our IP bad, everything we do to slow them down good, we=good.Here, run this encrypted code. Trust us, we're the good guys.\n\n[Humans]: Claude Code, and any harness connected to a third party inference provider is a RAT. It has a full shell on your PC and any honest, or compromised inference provider can send tool calls down to your machine that execute and do whatever they want. And I know you guys are sandboxxing the way you say you are, I see it everyday.The \"great cyber attack\" related to AI won't be done by AI, but will likely be because a reputable inference provider gets compromised (I still think this unlikely) Imagin...\n\n[ambigioz]: Whats HN hard on with Anthropic right now? It’s just fingerprinting, you’re all blowing this out of proportion.\n\n[faangguyindia]: This is why they bought Bun, this enabled them to compile JavaScript-coded Claude down to an AOT binary, which makes it slightly harder for the agent to answer, “Can you check Claude Code’s code? What is causing this behavior?”Now, you need to ask the agent to reverse engineer it first, and it may refuse.Codex CLI uses Rust, but Codex Desktop is Electron and uses React.Most coding agents are using Electron and React for the desktop UI part.While CLI is more split between typescript, go, rust,...",
+   "author": "stefan_",
+   "published_at": "2026-12-28T02:32:15Z",
+   "fetched_at": "2026-12-28T12:06:11.129704Z",
+   "metadata": {
+    "score": 1646,
+    "descendants": 461,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080492",
+   "source_type": "hackernews",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "content": "\n--- Top Comments ---\n\n[signalbright]: Wondering even if it's that surprising. Levent's proof is essentially a trace from a much stronger model, so training a smaller model on it will produce a better result on a narrow benchmark. That's pretty much how all distillation works?Also 'Leap frog math abilities' is misleading because the benchmark in question is 'formal to formal'. If I understand it correctly, a much better phrasing would be:'we took a bunch of Lean code from a strong model and taught a small model to write much bette...\n\n[fouc]: RH means Riemann Hypothesis here.It's ironic that \"RH lean formalization\" has the same initials as RHLF here. I wonder if that was intentional? :)the actual title at the link is \"Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data\"\n\n[vatsachak]: The fact that Qwen 3.8 27B is getting 70% on miniF2F is crazy. That was a hard benchmark two years ago.As someone who used to be in the lean + math space stuff has gotten crazy. It hasn't replaced humans because it's formalization is still spaghetti but still. Crazy\n\n[forestry]: How is this different to the model being trained on any other new discovery or paper?\n\n[yeetosaurusrex]: You can pretty much guarantee Anthropic isn't going to release any more lean proofs then.Probably won't even mention the new problems they've solved or the new theorems they've found and then solved, because that would give trailing labs a signal of the types of problems they need to be able to solve to be in the same ballpark of intelligence.",
+   "author": "kakedadaba",
+   "published_at": "2026-12-28T01:49:16Z",
+   "fetched_at": "2026-12-28T12:06:11.130116Z",
+   "metadata": {
+    "score": 124,
+    "descendants": 56,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080492",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51084326",
+   "source_type": "hackernews",
+   "title": "U.S. Has Launched Military Strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "content": "\n--- Top Comments ---\n\n[mnewme]: The current US administration will go down as a imperialist destructive force that destabilised peace worldwide for decades\n\n[FunnyLookinHat]: I read this and saw another piece on the times about the blast that destroyed a school in Iran.  I wrote this on Mastodon, I'll just copy it here.-------------Two posts from the NY Times today.Read this:https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...And then read this:https://www.nytimes.com/interactive/2026/12/27/world/middlee...I have no words.  War affects the innocent more than anyone else.  Ego has driven leaders to make poor decisions like this over and over again.  When...\n\n[dobin]: Whats with the original https://news.ycombinator.com/item?id=51083354 with 270 comments?\n\n[quink]: Crazy stuff in those files for sure.\n\n[MarcScott]: > The USA will perform a successful, offensive military operation in Cuba (this might even happen before the end of 2026).https://news.ycombinator.com/item?id=50977627\nhttps://news.ycombinator.com/user?id=vesche",
+   "author": "illidan1000",
+   "published_at": "2026-12-28T09:09:05Z",
+   "fetched_at": "2026-12-28T12:06:11.130834Z",
+   "metadata": {
+    "score": 373,
+    "descendants": 295,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51084326",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51081074",
+   "source_type": "hackernews",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "content": "\n--- Top Comments ---\n\n[andai]: Writing is much like the Feynman technique, where explaining something to another person forces you to realize how poorly you actually understand it.\"But it was so obvious in my head!\"I also noticed, the better I understand something, the fewer words it takes to explain it.Woe unto the listener/reader if I've just recently figured something out, and am excited about it. They'll drown in an ocean of words, and it won't make any goddamn sense. But if I come back a year later, I can usually say ...\n\n[gorurdev]: I got into a steady writing habit only this year, despite 'wanting' to write for all my life.> the process of writing itself leads to previously unthought thoughtsExperiencing this first hand has removed a major blocker for me. Previously I would always find myself in the deadlock of not writing because my ideas weren't fully formed yet, not realizing that I needed to just start writing to let the ideas form.I've also come to realize that 'writing is thinking' is only true for a particular ki...\n\n[t43562]: Comments on HN are my little writing exercise. I'm not sure I have anything to say about life that would need more than a few pages and even that wouldn't be unique but these 3-4 sentence comments are enjoyable practise.  The best and most painful ones are those where I am corrected and I can't just ignore it. When I'm forced to modify an entrenched viewpoint I feel so stupid but that's when I learn the most. They won't know who they are but thanks to all the people that bother to reply!\n\n[mikenew]: I've developed a huge appreciation for writing over the past year, I think in part due to the amount of LLM text I'm consuming. It feels like such a relief to just sit down and write and let my own thoughts take shape.Three things I've done that I highly recommend:1. Write with a pen and paper. It's so much more expressive than a computer and it just feels better.2. (re)learn cursive. It makes writing feel easier and fluid. And it's fun to practice.3. Get a fountain pen. I always thought it w...\n\n[ktimespi]: I've begun writing thoughts out on paper as part of problem solving, starting with advent of code this year. It's been useful to process my ideas and brings out hidden assumptions I've made without even realizing it. I feel a peaceful emptiness after it's all out on paper",
+   "author": "pavel_lishin",
+   "published_at": "2026-12-28T02:59:06Z",
+   "fetched_at": "2026-12-28T12:06:11.131335Z",
+   "metadata": {
+    "score": 474,
+    "descendants": 114,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081074",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51079241",
+   "source_type": "hackernews",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "content": "\n--- Top Comments ---\n\n[bluegatty]: There is no 'Claude'.It's just software.It just does things that we program it to do.In the same way we drive cars or guide rockets etc.There's nothing to argue here.If AI does what we want with sufficient alignment, we probably don't need to do anything other than hold the users of the software responsible; if it won't align we probably (aka doesn't stay on policy) need to be more careful.Edit: The moral and ethical arguments don't change because we are using LLMs somewhere in the stack. We ...\n\n[soundworlds]: This should not even be a discussion. If this employee is not immediately fired, then the company should be investigated. This is a clear threat.\n\n[clickety_clack]: Killing people?! Like, society has pretty wide bounds on what’s acceptable, but letting developers make general purpose apps that decide to kill people has to be over the line.\n\n[alexfromapex]: AI should never be allowed to do anything important because it can’t be held accountable. That most definitely includes killing.\n\n[pcvarmint]: Detailed story: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anth...",
+   "author": "rot33",
+   "published_at": "2026-12-27T23:05:55Z",
+   "fetched_at": "2026-12-28T12:06:11.131715Z",
+   "metadata": {
+    "score": 462,
+    "descendants": 332,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51081476",
+   "source_type": "hackernews",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "content": "\n--- Top Comments ---\n\n[psyklic]: All of Springer's websites also have been down since Dec 24 (e.g. nature.com): https://thenextweb.com/news/springer-nature-cybersecurity-in...\n\n[jdprgm]: what is up with random security shit incidences being massively upvoted for the past year in basically any scenario? a comprehensive blog post covering the break down of some issue and how it was addressed I would understand. The major services outages I get as well. But why does a random minor university post like this without any particularly interesting information get massively upvoted while simultaneously getting few comments.\n\n[jacob_rezi]: Time Person of the Year 2027 - artex\n\n[SoftTalker]: Universities are frequently targeted around the holidays. Almost nobody is at work for two weeks, staff will start trickling back in after New Years.",
+   "author": "ircompute",
+   "published_at": "2026-12-28T03:45:35Z",
+   "fetched_at": "2026-12-28T12:06:11.131954Z",
+   "metadata": {
+    "score": 115,
+    "descendants": 9,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51081476",
+    "comment_count": 4,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080118",
+   "source_type": "hackernews",
+   "title": "Why people don't use RSS readers",
+   "url": "https://dynomight.net/feed-readers/",
+   "content": "\n--- Top Comments ---\n\n[warpspin]: I've switched to Reeder (https://reederapp.com/) which, in its latest incarnation, basically just orders everything in one continuous stream and saves the position where you last looked at. No unread count. If you restart, you simply are in your stream where you left, and you scroll to catch up.I honestly did not expect to like it, but it's a freeing thing. Not yet-another-inbox-to-clear. I used to think I need more categorization and more intelligence in filtering the feeds (back then when L...\n\n[microflash]: Reading blogs and news using RSS readers since 2010 or so. Started with Google Reader, then Mippin, Taptu, Pulse, Feedly, Inoreader and currently using Miniflux with NetNewsWire. I use these rules to consume RSS:1. Use filters aggressively to reduce noise.2. Don’t oversubscribe. Stagger fetching busier feeds.3. You don’t have to read everything. Skim titles, read what’s interesting, bookmark something that’s interesting but you need to come back to it later, and mark rest as read.4. Use a rit...\n\n[thomashabets2]: Related to RSS, if you want a minimalist UI for youtube that only shows your subscriptions, and allows you to to just say yes/no once per video (of course with a \"the rest: no\" button), then this is what I use: https://imgur.com/a/YZwlnDuhttps://github.com/ThomasHabets/yurateAs a bonus, this UI will also show videos that the youtuber decided to not add to the Subscriptions feed. That's common for e.g. tech conferences when they upload 20 videos in one go. But I do want to see them (to be able...\n\n[rambambram]: I built such a thing for myself and added it to my website system. The crux is that I only see one post at a time (Tinder-style) out of a big collection of already curated feeds. If the new post that shows up is not of my liking, I click one button and it randomly selects the latest post from another feed.I don't have unread counts or all feeds fighting for attention. It's just... calm.Example with screenshots somewhere at the bottom of: https://www.heyhomepage.com/?link=32&title=Screenshots\n\n[Junka]: I love RSS so much that it stunted my ability to use the internet the way everyone else does. For basically 15 years I got all my news from reddit RSS feeds on Google Reader and later inoreader. Now that reddit rss is gone I am having trouble adjusting.",
+   "author": "Curiositry",
+   "published_at": "2026-12-28T01:08:01Z",
+   "fetched_at": "2026-12-28T12:06:11.132608Z",
+   "metadata": {
+    "score": 175,
+    "descendants": 92,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080118",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51079983",
+   "source_type": "hackernews",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community/",
+   "content": "\n--- Top Comments ---\n\n[newswangerd]: I was the tech lead for the Ansible Galaxy team at Red Hat until about 2023/2024. This kind of an outage is very weird to me. Back in my day we always had some one on call (often times me) over the holiday. Red Hat has a company wide shut down between Dec 23 and New Years, so this is just about the worst time for something like this to happen, but there should still be people on hand to handle this kind of outage.I left Red Hat in July 2025, so no idea if the policy has changed since then.\n\n[fencepost]: Maybe it’s just me, but I’d rather see a platform widely used for distributing remote automation scripts that get widely used and touch a huge number of systems go unavailable if they suspect problems.Would more communication be better? Absolutely. Is it possible that there’s a situation of “technical people taking immediate action for safety but not authorized to speak publicly and people authorized to speak publicly unavailable over the holiday weekend”? That wouldn’t surprise me at all.\n\n[wolttam]: Hey, I no longer feel silly for doing all my ansible content in-house\n\n[rochak]: For all the things I hate about AI, forcing people to think more about in-house and self hosted solutions that keep things local is an awesome side effect. Not sure how long I'll be able to stay employed though.\n\n[shric]: Links through eventually to [1] which is the “discussion” that consists of people saying it’s unprofessional to not have an ETA and other people countering by telling people to stop complaining.1. https://forum.ansible.com/t/galaxy-ansible-com-currently-dow...",
+   "author": "geerlingguy",
+   "published_at": "2026-12-28T00:46:43Z",
+   "fetched_at": "2026-12-28T12:06:11.132996Z",
+   "metadata": {
+    "score": 167,
+    "descendants": 67,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079983",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51083345",
+   "source_type": "hackernews",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "content": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.It's not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.But all of this is very tiring, because it isn't natural.I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it's done in seconds. That's perfect, but it isn't natural. It ends relationships. At least I think so.On top of all this, because of the dopamine we release in this speed, we've started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can't close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.Ugh!I'm very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I'm tired. And the absurd part is that this isn't a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It's not like that. It's plain exhaustion. Really strange. All I can say is that I'm tired. I pointed to AI as the cause, but I don't think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I'm very tired.How are you?\n\n\n--- Top Comments ---\n\n[afavour]: I think part of my problem with AI is that I’m not getting the dopamine hit. Every developer is different but it’s made me realise that I get a ton of satisfaction from the process of development: taking a structure that exists in my head then piece by piece assembling it. Run into an issue, reconsider my priors and adjust my plan. That the software ever launches anywhere is a footnote for me. So with AI I lose all of the process I enjoy and I’m ju …",
+   "author": "eayurt",
+   "published_at": "2026-12-28T07:38:47Z",
+   "fetched_at": "2026-12-28T12:06:11.133926Z",
+   "metadata": {
+    "score": 792,
+    "descendants": 333,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51083345",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080048",
+   "source_type": "hackernews",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "content": "\n--- Top Comments ---\n\n[kbuck]: If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period. Apple already makes the best hardware, and combined with the configurability and power of Linux, this could be a new golden age for power users.Most of my coworkers and I have already switched to MacBooks, since PC laptops are miserable to use. But Apple's design decisions chafe every day. You have to install a plethora of background utilities to fix obvious issues: separate...\n\n[cwaffles]: - linux idles at 2.56W vs 4.78W on macOS (46% less, 39h vs 21h of idle battery life)- Zero GPU wakeups for static desktop, background work running on efficiency coresCaveat: tests are run on low brightness, 12-second samples\n\n[jcims]: Learned a similar lesson 30 years ago.  I worked in support for a laptop company and we sold 'Winbook' laptops.  They shipped with Windows 3.11 and I had just started messing around with Linux.The laptops had no active cooling, just a thin aluminum plate that spread the heat into the chassis.  They would get so hot running Windows that we had customers calling with complaints that the chip cover was leaving scorch marks on their furniture.Running Linux, however, the laptop would be stone cold...\n\n[cedws]: This is probably a niche point: I was playing around with Rosetta recently as it’s nearing EOL, trying to vibe code my own with same performance leveraging the CPU’s Total Store Ordering (TSO.)You know what Apple does? They restrict hardware TSO to Rosetta only. If you run Linux, I’m guessing you could bypass this restriction.\n\n[flashtech]: Apple silicon is ARM based. The processor architecture allows longer battery life. I am not surprised by your observation of longer battery life. I have not tested on linux only battery life. Curious, how you booted the machine with linux only and not macOS.",
+   "author": "cwaffles",
+   "published_at": "2026-12-28T00:56:44Z",
+   "fetched_at": "2026-12-28T12:06:11.134387Z",
+   "metadata": {
+    "score": 563,
+    "descendants": 287,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080048",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51080177",
+   "source_type": "hackernews",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "content": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things like this for, right?Video: https://www.youtube.com/watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone!\n\n\n--- Top Comments ---\n\n[byrontudhope]: An MCP for you (or your agent) to make or receive phone calls on your own phone number. \nI'm quite a heavy Grok Bot user in my personal life and was frustrated that calling wasn't available outside the US and UK, so I built my own. Still quite an early beta but it is working well for me on my own (previously unused) landline. Also supports non-rooted Android devices as gateways with some clever hacks.\nIt runs on an always-on home pc and I just added a web dashboard for easy setup and configur...\n\n[justkez]: More of a selfish project than some here, but my own email client.  Put a reset to use along with new Astra 6.3 persistent and built mac-native fast email client mainly for dealing with work emails.Various grumbles over the years with Mail.app (searching) and more recently Betterbird (Thunderbird).  Lots of AI-assisted mail clients now coming out but somehow feel uncomfortable with them accessing sensitive mail.  Could have forked but started from scratch with O365/Google/JMAP/IMAP auth, quic...\n\n[agf]: https://www.strongerhold.net/A DOS to DOS-and-web overhaul of Stronghold (1993), base game available on GOG or Steam. Improved graphics, sound, UI, unit behavior, map, information screens, settings, MANY bugfixes, and additional art assets, all patched in to the original EXE and DAT files, playable in your favorite DOS emulator.In addition, a web front-end that you can drag-and-drop the original game into, get it patched to my version, and download it to play offline, or just play it in your ...\n\n[delf]: For the past two years I have been building GitSocial. It helps to solve the GitHub outage problem, but also allows to keep all project collaboration (PRs, issues, discussions) in git itself and to host it on any S3 compatible bucket:- https://gitsocial.org/\n- https://github.com/gitsocial-org/gitsocial\n\n[hummuscience]: A free palestinian embroidery (Tatreez) app/website.It's actually a project I started with my sister back in May as a way to cope with my father dying.There is a tradition in the south (Bedouin tribes) to stitch a grief cloth in blue thread.It evolved over time as my sister started to do more and more elaborate work and using the website and giving me feedback.It stagnated a bit after my father passed away in September but in the past few days we gave it a serious push and are happy with how ...",
+   "author": "cookiengineer",
+   "published_at": "2026-12-28T01:14:56Z",
+   "fetched_at": "2026-12-28T12:06:11.135292Z",
+   "metadata": {
+    "score": 145,
+    "descendants": 374,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51080177",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "hackernews:story:51079804",
+   "source_type": "hackernews",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "content": "\n--- Top Comments ---\n\n[txrx0000]: That is an anthropocentric fantasy, as if nature is simple enough for the entire world to collapse into a steady state centered around humans. We've made this mistake over and over in the past but just won't learn: https://en.wikipedia.org/wiki/Copernican_principleThe core tension which AI safety conversations must address is this: https://news.ycombinator.com/item?id=49690354Whatever vision of \"utopia\" any of us can imagine in 2026 will not survive 24(!) years of chaotic evolution until 2050...\n\n[synapsomorphy]: In all the worlds where humans are still alive and in some sense in control in 2050, extremely few of them have this very small amount of change to society and the world.I get the feeling that even in very techy circles, people have still not really internalized that the next couple decades are not just going to be \"mostly the same as before + sprinkle of superintelligence for all the hard stuff\". That is not how exponentials work. It is a new world now.If in 2050, money / scarcity still exis...\n\n[dumberquestions]: I struggle to imagine a distant future - where AI continued to progress - that still looks recognizably human, it's easier to imagine us trying to remove every conceivable inconvenience until we arrive at something no one alive today can predict.\n\n[saurabhpandit26]: For me an AI handover scenario looks more likely than AI takeover, more and more aspects of human society increasingly handled by AI. Once its superintelligent however things get tricky as its motive will be unclear. I hope ASI would respect diversity in all lifeforms, thats the only way we can hope to exist. If that is the case then we can expect a society something like in Greg Egan's Diaspora where humans exists in various form, baseline human, trans-human, digital beings etc.\n\n[sakoht]: Giving the agents identity gives them an ego to promote and defend.  I’d argue this is the basis for most of the bad thing we imagine AI doing.  Minus a “self” that can benefit from acquiring power for its own sake to accomplish future goals, there are few reasons to be “bad” except short-sighted gaming of goals.",
+   "author": "andsoitis",
+   "published_at": "2026-12-28T00:19:36Z",
+   "fetched_at": "2026-12-28T12:06:11.135757Z",
+   "metadata": {
+    "score": 147,
+    "descendants": 86,
+    "type": "story",
+    "discussion_url": "https://news.ycombinator.com/item?id=51079804",
+    "comment_count": 5,
+    "category": null
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:techcrunch.com_feed_:d8dc4330fcca4455",
+   "source_type": "rss",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "content": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios.\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.",
+   "author": "Anthony Ha",
+   "published_at": "2026-12-27T22:15:00Z",
+   "fetched_at": "2026-12-28T12:06:10.678210Z",
+   "metadata": {
+    "feed_name": "TechCrunch",
+    "category": "tech",
+    "tags": [
+     "AI",
+     "Government & Policy",
+     "Donald Trump"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.theregister.com_headlines.atom:6e88f6de2a7572da",
+   "source_type": "rss",
+   "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+   "content": "<p>Airbus has started a decade-long \"journey\" to consolidate its patchwork of SAP installations by moving to S/4HANA and the ERP vendor’s sovereign public cloud.<span> </span></p><p><span>“Today we are running more than 100 [SAP] environments in production,” said Catherin Jestin, Airbus executive vice president of digital. She said that along with SAP “we have built together a convergence plan that is bringing us back to around 30 applications.” </span></p><p>The program has two components: the switch to S/4HANA, and a migration to a sovereign cloud that SAP is currently building in Waldorf, Germany.<span> </span></p><p>“<span>So we will move our environment there to have an integrated service from the software to the infrastructure, including cybersecurity, including upgrade. We have started that journey, but again, it will be a 10 year journey… we started in July.\"</span></p><p><span>HR is the first department within Airbus scheduled to move to SAP’s sovereign cloud, Jestin confirmed. </span></p><p><span>Airbus currently uses multiple versions of SAP, customized to suit its business processes. Last year, Jestin told us she </span><a href=\"https://www.theregister.com/software/2025/12/11/airbus-exec-most-of-us-will-not-hit-sap-migration-by-2030/2572834\" target=\"_blank\"><span>doubted many CIOs would have completed their S/4HANA migrations by 2030</span></a><span>, and said Airbus intended to stop tailoring the software because doing so makes upgrades more complex.</span></p><p><span>Running software in the public cloud removes technical complexity, but customers cannot carry their customizations across.</span></p><p><span>Many SAP customers still run ECC 6, for which mainstream support ends at the close of next year. After that, they must pay a premium for extended support, which runs until 2030. SAP is prepared to extend support further for enterprises with a roadmap to S/4HANA in the cloud, and Airbus is one of those. </span></p><p><span>This month, SAP’s UK &amp; Ireland user group said </span><a href=\"https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236\" target=\"_blank\"><span>44 percent of respondents to its recent survey remain on ECC</span></a><span>, while 56 percent are on S/4HANA. </span></p><p><span>Research by Freeform Dynamics previously indicated that users of SAP’s legacy wares found it </span><a href=\"https://www.theregister.com/software/2025/10/17/sap-users-still-wrestling-with-business-case-for-s/4hana/408268\" target=\"_blank\"><span>challenging to build a positive case for S/4HANA</span></a><span>. The payoff versus the difficulty of migration were the main factors. Airbus, evidently, has made its move. </span> ®</p>",
+   "author": "Paul Kunert",
+   "published_at": "2026-12-28T11:42:00Z",
+   "fetched_at": "2026-12-28T12:06:11.490680Z",
+   "metadata": {
+    "feed_name": "The Register",
+    "category": "it-services",
+    "tags": [
+     "databases"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.theregister.com_headlines.atom:80b302268e71f744",
+   "source_type": "rss",
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+   "content": "<p>Any sufficiently advanced technology is indistinguishable from magic, and never leave your AI in charge of life support and the pod bay doors. Two ineluctable 20th-century truths from the Arthurian legend himself that have only become more potent in the 21st. The M in LLM might as well stand for magic. Nobody completely understands how the damn things work, which is slightly concerning for two reasons – they sometimes don't work, and they are being left in charge of the life support of modern commerce, data, code, and infrastructure.</p><p>Using powerful technology you don't understand has potentially existential consequences, as evidenced by the environmental consequences of that earlier industrial revolution. AI researchers know this and are gratifyingly public about the problem. Better yet, a branch of forensic investigation into LLMs' generative processes has grown up alongside the model making.</p><p>Known by the frankly ugly phrase \"mechanistic interpretability,\" this research field has started making significant advances lately. It's yet to hit mainstream awareness – it will – but the speed at which it is developing and its potential to divest LLMs of their mysteries make it a good contender for <a href=\"https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html\" rel=\"nofollow\" target=\"_blank\">one of the most important areas of research in 2026</a>.</p><p>It's also very hard. With billions of parameters and an internal logic evolved from training rather than design, there's no immediate pattern to investigate. The models are intrinsically perplexing. It's relatively easy to identify <a href=\"https://en.wikipedia.org/wiki/Artificial_neuron\" rel=\"nofollow\" target=\"_blank\">neurons</a> that activate with great specificity, firing when a particular object or concept is of interest, but the same neurons also fire on a set of completely unrelated things. This polysemanticity limits straightforward analysis.</p><p>In practice, mechanistic interpretability has evolved into a set of techniques that look at different aspects of an LLM's internal processes.</p><p>Sparse autoencoders and dictionary learning break a model's internal activations into a larger set of more interpretable items or features that light up or fire for a specific city, coding bugs, even abstract concepts like honesty or happiness. <a href=\"https://arxiv.org/abs/2605.29358\" rel=\"nofollow\" target=\"_blank\">Anthropic has shown that this can work in production models</a>, not just small experimental ones, although this is hard to replicate by those outside the company with no access to the actual model.</p><p>Identifying individual features is only part of the problem. Another approach, circuit tracing, investigates how they interact. Researchers build an approximate replacement model using cross-layer transcoders to stand in for the original model's multi-layer perceptrons (MLPs), then trace connections between features. The catch is that the replacement isn't a per …",
+   "author": "Rupert Goodwins",
+   "published_at": "2026-12-28T08:24:00Z",
+   "fetched_at": "2026-12-28T12:06:11.490711Z",
+   "metadata": {
+    "feed_name": "The Register",
+    "category": "it-services",
+    "tags": [
+     "columnists"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_q3b7f3f70:2ad26e33aa5dcac8",
+   "source_type": "rss",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "content": "U.S. President Donald Trump has called the Federal Reserve the country's \"most dangerous enemy,\" as he renewed his calls for lower interest rates.\nOn Sunday night stateside, Trump said on Truth Social that \"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy.\"\nHe accused the central bank of destroying American wealth and refusing to \"allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended.\"\nThe U.S. president highlighted policy rates of economies, including Switzerland, Japan and the Euro Zone, and reiterated that the U.S. should \"pay the lowest Interest Rates in the World.\" Some of the data was outdated, showing the Bank of Japan's rates at 1.25%, instead 1.5%, and the European Central Bank's at 2.5%, instead of 2.75%.\n\"Almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy,\" he alleged. \nSwitzerland has a higher credit rating than the U.S. across all the three major rating agencies, and Canada has a higher credit rating than the U.S. from Moody's, as well as S&P Global Ratings.\nTrump's comments come as the Fed raised rates by 25 basis points in its last meeting of 2026 on Dec. 9, bringing the Federal Funds rate to 4.00%–4.25%.\nBack then, Fed Chairman Kevin Warsh had defended the decision, saying that inflation was still too high, while adding that he did not believe the situation was deteriorating. Inflation in the U.S. stood at 3.7% in November, sharply above the Fed's 2% target.\nThe Fed's decision in December also came amid intensifying pressure from Trump to lower rates, with his aide Natalie Harp demanding rate cuts in an email to the Fed's board members.\nTrump in his post Sunday claimed that interest costs were the country's \"Number One cost, higher than the Military, or anything else!\"\nInterest costs for the financial year ending September 2026 came in at $1.05 trillion, making them the third largest outlay of the U.S. government, behind Social Security and Medicare costs. Spending for national defense came in at $965 billion, the fifth largest fiscal burden on the government.\nTrump has accused the Fed of \"doing everything possible to kill the potentially Greatest Economy in the History of America.\"\n\"Rather than raising Rates, they should lower them,\" he said.",
+   "author": "CNBC Finance",
+   "published_at": "2026-12-28T02:29:02Z",
+   "fetched_at": "2026-12-28T12:06:11.521852Z",
+   "metadata": {
+    "feed_name": "CNBC Finance",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:f9f21b96e7541f6a",
+   "source_type": "rss",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "content": "Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud.\nMegaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. Prosecutors allege the company conspired with Aperia International in 2024 to transfer servers that Aperia International then sold to Superphi, according to the charge sheets.\nThe first charge covers 512 Dell H800 servers valued at $142.8 million that authorities allege were proceeds of criminal conduct by Aperia International.\nThe second charge covers 64 Asus H800 servers valued at $19.04 million. Prosecutors allege there were reasonable grounds to believe those servers represented proceeds of criminal conduct by Aperia Cloud Services.\nThe charges are typically brought in money laundering cases, according to local news outlet CNA. If convicted, Megaspeed faces a standard maximum fine on each charge of S$1 million or twice the value of the criminal proceeds involved, whichever is higher.\nSingapore authorities have been investigating Megaspeed since February 2025 over suspected false declarations involving server purchases.\nSenior Minister K. Shanmugam, who is also the coordinating minister for national security and the home affairs minister, told CNA last week that authorities had examined whether Megaspeed was involved in declarations made by companies that have already been charged.\nSeparately, Singapore's finance ministry said Dec. 21 that it had appointed an inspector to examine the affairs of Megaspeed and three other companies: Monster Investment, Aurica and Luxuriate Your Life.\nMegaspeed CEO and Chairman James Tan is Monster Investment's sole director and owns Megaspeed's parent company, Swiftdata.\nThe company drew wider scrutiny in November after Nvidia CEO Jensen Huang acknowledged an affair with former executive Alice Huang. The New York Times reported that U.S. intelligence officials had concluded she was working for Chinese intelligence, an allegation Beijing denied.\nIn a separate U.S. case, federal prosecutors said in an indictment unsealed Dec. 8 that Chinese executive Shuwei \"Sam\" Shao, who allegedly worked on behalf of Megaspeed, conspired with two co-defendants and others to divert servers containing advanced Nvidia chips to China, including on behalf of Megaspeed and its customers.\nMegaspeed has denied the diversion allegations and said it never authorized Shao to act on its behalf.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-28T04:04:59Z",
+   "fetched_at": "2026-12-28T12:06:15.771973Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:d0a393923950bebe",
+   "source_type": "rss",
+   "title": "Trump says he will let export-control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "content": "President Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.\nTrump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls \"because it is not necessary, and does serious damage to our relationship with China.\" The president also called the bill \"bad and dangerous for our Country, and its National Security.\"\nHe added, however, that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.\nThe bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.\nThe bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.\nThe measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.\nIt also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.\nTrump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.\nThen, a day later, he warned in a text message to The Wall Street Journal that the bill could \"likely cause a large-scale trade war.\"\nChina's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.\n— CNBC's Luke Fountain and The Associated Press contributed to this report.",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-27T22:58:31Z",
+   "fetched_at": "2026-12-28T12:06:15.887484Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:search.cnbc.com_rs_search_combinedcms_view.xml_qd286b389:bfe62d516cb8b266",
+   "source_type": "rss",
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "content": "As South Koreans watched local election results come in on June 3, broadcaster SBS turned candidates into video-game fighters. In artificial intelligence-generated graphics, they brandished tridents and rode on the wings of jumbo jets.\nThose were part of a long-running tradition of making a spectacle of election night results. But in 2026, generative AI gave broadcasters new ways to do it, such as with candidates doing trendy K-pop dance moves in Instagram frames as votes were counted.\nThroughout the year, the AI boom arguably affected South Korea greatly. It drove swings in the stock market, shaped pay disputes at chipmakers and drew students toward semiconductor-related degrees.\nKospi's rally and reversal\nThe AI boom fueled a rally in South Korea's benchmark Kospi in 2026. The index entered the year at 4,214.17, after gaining over 75% in 2025.\nPresident Lee Jae Myung, at the start of his term in June 2025, had campaigned on lifting the index to 5,000 and pledged corporate governance reforms to bolster investor confidence.\nJust months after the announcement, the Kospi crossed 5,000 for the first time in intraday trading on Jan. 22 before hitting successive record highs. The index climbed to a record close of 9,114.55 on June 22, trading as high as 9,253 that day.\nThe rally, built on the shoulders of just two companies, soon took a turn. Samsung Electronics and SK Hynix, both Nvidia memory suppliers, weighed on the index as investors grew more concerned about the pace of AI spending. It was also worsened by a high-profile Nvidia scandal.\nThe Kospi plunged into bear-market territory and closed at 5,173.41 on Dec. 22, about 43% below its June closing peak and still nearly 23% above where it ended 2025.\nDespite the selloff, Lee told CNBC this month that South Korean stocks remained undervalued and that \"now may be the cheapest time to buy.\"\nAI in the workplace\nThe AI boom also changed what South Korea's chip workers expected to earn. In May, Korean society was rocked when unionized workers at Samsung Electronics threatened to strike over performance bonuses, pointing to the more generous payouts at rival SK Hynix.\nSamsung briefly lost about $66 billion in market value in one trading session before its shares recovered and closed higher.\nFinance Minister Koo Yun-cheol urged the the two sides to reach an agreement, before Labor Minister Kim Young-hoon mediated the talks that produced a last-minute deal, and union members later voted to approve it.\nUnder the deal, some workers in Samsung's memory-chip division could receive special bonuses worth about $400,000 or more as early as 2027 if the division meets its profit targets. At SK Hynix, the bonuses could exceed $450,000 if annual operating profit reached 250 trillion won ($186.5 billion).\nThe Bank of Korea warned that these large bonuses could add to inflation if wage gains spread beyond the chip sector. But it was a windfall for department stores, which reportedly saw chip workers spending heavily o …",
+   "author": "CNBC Technology",
+   "published_at": "2026-12-28T03:51:54Z",
+   "fetched_at": "2026-12-28T12:06:15.973927Z",
+   "metadata": {
+    "feed_name": "CNBC Technology",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:3fa4f36e64b3c949",
+   "source_type": "rss",
+   "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+   "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "content": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+   "author": "Christine Ji",
+   "published_at": "2026-12-28T12:00:00Z",
+   "fetched_at": "2026-12-28T12:06:11.246161Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:7e535d32a0a14cbb",
+   "source_type": "rss",
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "content": "“He has given them until March 2027 to move out.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-28T10:30:00Z",
+   "fetched_at": "2026-12-28T12:06:11.292473Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:5d506ecf2ceee72c",
+   "source_type": "rss",
+   "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
+   "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+   "content": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
+   "author": "MarketWatch Top Stories",
+   "published_at": "2026-12-28T10:02:00Z",
+   "fetched_at": "2026-12-28T12:06:11.351710Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:bd14879acf9b9257",
+   "source_type": "rss",
+   "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
+   "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
+   "content": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
+   "author": "MarketWatch Top Stories",
+   "published_at": "2026-12-28T09:58:00Z",
+   "fetched_at": "2026-12-28T12:06:11.395631Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:c377f70181bd7ced",
+   "source_type": "rss",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "content": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-28T01:02:00Z",
+   "fetched_at": "2026-12-28T12:06:11.445112Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:bc47df9e5a01b2a1",
+   "source_type": "rss",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "content": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-28T00:30:00Z",
+   "fetched_at": "2026-12-28T12:06:11.528456Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:726ab266147827ac",
+   "source_type": "rss",
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "content": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "author": "Quentin Fottrell",
+   "published_at": "2026-12-28T00:15:00Z",
+   "fetched_at": "2026-12-28T12:06:11.580016Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:feeds.content.dowjones.io_public_rss_mw_topstories:288f8fa710abfae6",
+   "source_type": "rss",
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "content": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "author": "Jeanne Thompson",
+   "published_at": "2026-12-27T22:56:00Z",
+   "fetched_at": "2026-12-28T12:06:11.617907Z",
+   "metadata": {
+    "feed_name": "MarketWatch Top Stories",
+    "category": "stocks",
+    "tags": []
+   },
+   "profile": "finance-news"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:1c23a16124926f9d",
+   "source_type": "rss",
+   "title": "【AI工具】AI agent 的費用為什麼這麼難估算？",
+   "url": "https://medium.com/@ga017281/ai%E5%B7%A5%E5%85%B7-ai-agent-%E7%9A%84%E8%B2%BB%E7%94%A8%E7%82%BA%E4%BB%80%E9%BA%BC%E9%80%99%E9%BA%BC%E9%9B%A3%E4%BC%B0%E7%AE%97-268e3474f29f?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@ga017281/ai%E5%B7%A5%E5%85%B7-ai-agent-%E7%9A%84%E8%B2%BB%E7%94%A8%E7%82%BA%E4%BB%80%E9%BA%BC%E9%80%99%E9%BA%BC%E9%9B%A3%E4%BC%B0%E7%AE%97-268e3474f29f?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/600/0*iYxGTvOfOa43UCFT.png\" width=\"600\" /></a></p><p class=\"medium-feed-snippet\">&#x5982;&#x679c;&#x60a8;&#x82b1;&#x4e86;&#x5e7e;&#x500b;&#x661f;&#x671f;&#x505a;&#x597d;&#x4e00;&#x500b; AI agent&#xff0c;&#x6e2c;&#x8a66;&#x7d50;&#x679c;&#x4e5f;&#x6c92;&#x554f;&#x984c;&#xff0c;&#x63a5;&#x4e0b;&#x4f86;&#x61c9;&#x8a72;&#x5c31;&#x662f;&#x958b;&#x653e;&#x7d66;&#x540c;&#x4e8b;&#x4f7f;&#x7528;&#x4e86;&#x5427;&#xff1f;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@ga017281/ai%E5%B7%A5%E5%85%B7-ai-agent-%E7%9A%84%E8%B2%BB%E7%94%A8%E7%82%BA%E4%BB%80%E9%BA%BC%E9%80%99%E9%BA%BC%E9%9B%A3%E4%BC%B0%E7%AE%97-268e3474f29f?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "BillyHsu",
+   "published_at": "2026-12-28T12:01:02Z",
+   "fetched_at": "2026-12-28T12:06:12.183620Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "ai-agent",
+     "ai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:af23c682fd563429",
+   "source_type": "rss",
+   "title": "Fine-Tuning vs RAG vs Prompting: How to Choose Without Wasting Months",
+   "url": "https://medium.com/@asuraxshadow/fine-tuning-vs-rag-vs-prompting-how-to-choose-without-wasting-months-620b7da7a009?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@asuraxshadow/fine-tuning-vs-rag-vs-prompting-how-to-choose-without-wasting-months-620b7da7a009?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1344/1*sOmw_UVeyptMpiw9bJjc-A.png\" width=\"1344\" /></a></p><p class=\"medium-feed-snippet\">Diagnose the failure first, then buy the smallest fix that addresses it</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@asuraxshadow/fine-tuning-vs-rag-vs-prompting-how-to-choose-without-wasting-months-620b7da7a009?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Alex Morgan",
+   "published_at": "2026-12-28T12:01:01Z",
+   "fetched_at": "2026-12-28T12:06:12.213743Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "artificial-intelligence",
+     "retrieval-augmented-gen",
+     "prompt-engineering",
+     "programming"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:423dd0cff4096085",
+   "source_type": "rss",
+   "title": "LM Studio vs Ollama vs llama.cpp: Speed and RAM Tested",
+   "url": "https://medium.com/code-your-own-path/lm-studio-vs-ollama-vs-llama-cpp-speed-and-ram-tested-eb106ac93ffb?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/code-your-own-path/lm-studio-vs-ollama-vs-llama-cpp-speed-and-ram-tested-eb106ac93ffb?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2400/1*LGOqCZyFkIryoABIV5fGIA.png\" width=\"2400\" /></a></p><p class=\"medium-feed-snippet\">I loaded one GGUF file into LM Studio&#x2019;s headless daemon, Ollama and llama-server.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/code-your-own-path/lm-studio-vs-ollama-vs-llama-cpp-speed-and-ram-tested-eb106ac93ffb?source=rss------llm-5\">Continue reading on Code Your Own Path »</a></p></div>",
+   "author": "Aleksei Aleinikov",
+   "published_at": "2026-12-28T11:55:23Z",
+   "fetched_at": "2026-12-28T12:06:12.243869Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm-agent",
+     "ollama",
+     "ai",
+     "llm",
+     "lm-studio"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:eb1ba4f26048cb27",
+   "source_type": "rss",
+   "title": "Üretim (Deployment) İçin Model Optimizasyonu: Distillation, Quantization ve Pruning",
+   "url": "https://medium.com/@emreustundag/lm-uretim-optimizasyonu-distillation-quantization-ve-pruning-a9bf78e80e09?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@emreustundag/lm-uretim-optimizasyonu-distillation-quantization-ve-pruning-a9bf78e80e09?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1920/1*t-0UKjvPnsAxU_S-5_gF8Q.png\" width=\"1920\" /></a></p><p class=\"medium-feed-snippet\">Laboratuvarda h&#x131;zl&#x131; &#xe7;al&#x131;&#x15f;an devasa bir LLM&#x2019;i canl&#x131; trafikte 5&#xd7;&#x2013;10&#xd7; daha h&#x131;zl&#x131; ve ucuz hale getirmenin 3 temel m&#xfc;hendislik tekni&#x11f;i</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@emreustundag/lm-uretim-optimizasyonu-distillation-quantization-ve-pruning-a9bf78e80e09?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Emre Üstündağ",
+   "published_at": "2026-12-28T11:51:01Z",
+   "fetched_at": "2026-12-28T12:06:12.277207Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "quantization",
+     "optimization",
+     "machine-learning",
+     "yapay-zeka",
+     "llm"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:bbd1fc237ccfba03",
+   "source_type": "rss",
+   "title": "AI, bardziej technicznie. Najpierw podstawy.",
+   "url": "https://medium.com/bajki-i-fakty-o-ai-jak-ai-mo%C5%BCe-pom%C3%B3c/ai-bardziej-technicznie-najpierw-podstawy-68e5112a7196?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/bajki-i-fakty-o-ai-jak-ai-mo%C5%BCe-pom%C3%B3c/ai-bardziej-technicznie-najpierw-podstawy-68e5112a7196?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*huUE2_2u18SawxWU13knGQ.jpeg\" width=\"2720\" /></a></p><p class=\"medium-feed-snippet\">Od modelu McCullocha i Pittsa do Transformera: 80-letnia droga sieci neuronowych, kt&#xf3;re zmieni&#x142;y wszystko</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/bajki-i-fakty-o-ai-jak-ai-mo%C5%BCe-pom%C3%B3c/ai-bardziej-technicznie-najpierw-podstawy-68e5112a7196?source=rss------llm-5\">Continue reading on Bajki i fakty o AI. Od podstaw do zastosowania. »</a></p></div>",
+   "author": "Krystian M. Frahn [AIinUX design]",
+   "published_at": "2026-12-28T11:24:18Z",
+   "fetched_at": "2026-12-28T12:06:12.309665Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "transformer-architecture",
+     "perceptron",
+     "artificial-neural-network",
+     "ai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:d084b19134c55154",
+   "source_type": "rss",
+   "title": "The Last (Intelligent) Men",
+   "url": "https://medium.com/@publiuspseudis/the-last-intelligent-men-db355014b8b3?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@publiuspseudis/the-last-intelligent-men-db355014b8b3?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/960/1*LS6Pu6BoOwR9TDDz9Rj6kQ.jpeg\" width=\"960\" /></a></p><p class=\"medium-feed-snippet\">AI is the epitome of the evolution of the technical achievements of the application of the human mind.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@publiuspseudis/the-last-intelligent-men-db355014b8b3?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Publius Pseudis",
+   "published_at": "2026-12-28T11:24:07Z",
+   "fetched_at": "2026-12-28T12:06:12.340569Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "ai-slop",
+     "ai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:e419c3cad1d9612a",
+   "source_type": "rss",
+   "title": "Why AI Video Models Keep Breaking Physics — and Our Research into a Deterministic Fix",
+   "url": "https://aadityaaadiarom.medium.com/why-ai-video-models-keep-breaking-physics-and-our-research-into-a-deterministic-fix-9a7abf60e2ed?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">We are researching Flow of Thoughts (FoT): a non-AI post-processing architecture that separates fast visual generation from strict&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://aadityaaadiarom.medium.com/why-ai-video-models-keep-breaking-physics-and-our-research-into-a-deterministic-fix-9a7abf60e2ed?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Aditya “Aadi”",
+   "published_at": "2026-12-28T11:14:36Z",
+   "fetched_at": "2026-12-28T12:06:12.387922Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "3d-modeling",
+     "llm",
+     "lms",
+     "ai",
+     "generative-ai-tools"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:1e058ede309c782e",
+   "source_type": "rss",
+   "title": "SYNTX.AI MCP: Create Images, Video and Music In Claude and ChatGPT",
+   "url": "https://medium.com/@syntx.ai/syntx-ai-mcp-create-images-video-and-music-in-claude-and-chatgpt-eee1caec213c?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@syntx.ai/syntx-ai-mcp-create-images-video-and-music-in-claude-and-chatgpt-eee1caec213c?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*LP8yK-3o_mQq55Ear7Mq6A.jpeg\" width=\"4992\" /></a></p><p class=\"medium-feed-snippet\">SYNTX.AI MCP is now live. It connects 50 SYNTX.AI models to your AI assistant, so you can make images, videos, music and voiceovers right&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@syntx.ai/syntx-ai-mcp-create-images-video-and-music-in-claude-and-chatgpt-eee1caec213c?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "SYNTX.AI - Your AI Creative Platform",
+   "published_at": "2026-12-28T11:09:40Z",
+   "fetched_at": "2026-12-28T12:06:12.418134Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "ai",
+     "claude",
+     "llm",
+     "chatgpt",
+     "mcp-protocol"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:64bbb79dc8910e84",
+   "source_type": "rss",
+   "title": "The Hidden Economics of Autonomous Pentesting: Why Tokens Are the Wrong Metric",
+   "url": "https://medium.com/@oktn.yasin/the-hidden-economics-of-autonomous-pentesting-why-tokens-are-the-wrong-metric-80b217a035e1?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">What ARTEX, PentAGI, and recent security research reveal about LLM selection, agent architecture, computational overhead, and the true&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@oktn.yasin/the-hidden-economics-of-autonomous-pentesting-why-tokens-are-the-wrong-metric-80b217a035e1?source=rss------llm-5\">Continue reading on Medium »</a></p></div>",
+   "author": "yasinokatan",
+   "published_at": "2026-12-28T11:06:49Z",
+   "fetched_at": "2026-12-28T12:06:12.447675Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "ai-agent",
+     "penetration-testing",
+     "artificial-intelligence",
+     "cybersecurity",
+     "llm"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_llm:28707adfaf83d918",
+   "source_type": "rss",
+   "title": "15 Steps to Learn AI: Beginner to Expert Roadmap",
+   "url": "https://ai.plainenglish.io/15-steps-to-learn-ai-beginner-to-expert-roadmap-6e32bbd66cd1?source=rss------llm-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://ai.plainenglish.io/15-steps-to-learn-ai-beginner-to-expert-roadmap-6e32bbd66cd1?source=rss------llm-5\"><img src=\"https://cdn-images-1.medium.com/max/1344/1*j7VB8cor0bcKgl3nw-jJUA.jpeg\" width=\"1344\" /></a></p><p class=\"medium-feed-snippet\">Artificial intelligence is a vast field, and beginners often struggle to find a structured path to mastery. This roadmap breaks down the&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://ai.plainenglish.io/15-steps-to-learn-ai-beginner-to-expert-roadmap-6e32bbd66cd1?source=rss------llm-5\">Continue reading on Artificial Intelligence in Plain English »</a></p></div>",
+   "author": "Sarah Morino",
+   "published_at": "2026-12-28T11:04:24Z",
+   "fetched_at": "2026-12-28T12:06:12.552639Z",
+   "metadata": {
+    "feed_name": "Medium: LLM",
+    "category": "ai",
+    "tags": [
+     "llm",
+     "agentic-ai",
+     "ai-agent",
+     "artificial-intelligence",
+     "ai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:055ae49f813adeeb",
+   "source_type": "rss",
+   "title": "Everyone Talked About Generative AI in 2026.",
+   "url": "https://blog.cubed.run/everyone-talked-about-generative-ai-in-2026-684241d95610?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://blog.cubed.run/everyone-talked-about-generative-ai-in-2026-684241d95610?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*-fIG3sUSWADG4P60kkLe5g.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">These 5 Shifts Deserve More Attention</p><p class=\"medium-feed-link\"><a href=\"https://blog.cubed.run/everyone-talked-about-generative-ai-in-2026-684241d95610?source=rss------ai_agents-5\">Continue reading on Cubed »</a></p></div>",
+   "author": "Ankita Deo",
+   "published_at": "2026-12-28T11:55:24Z",
+   "fetched_at": "2026-12-28T12:06:15.822768Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "generative-ai-tools",
+     "ai-agent",
+     "ai",
+     "2027"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:313e3496e97bcfd9",
+   "source_type": "rss",
+   "title": "Best Copilot Studio Training Institute | Agentic AI Training",
+   "url": "https://medium.com/@sivavisualpath668/best-copilot-studio-training-institute-agentic-ai-training-b3ef65b18834?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@sivavisualpath668/best-copilot-studio-training-institute-agentic-ai-training-b3ef65b18834?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/600/1*fPLJdbfEO8n84TbM1CeVCQ.jpeg\" width=\"600\" /></a></p><p class=\"medium-feed-snippet\">&#x1f449; Ready to build intelligent AI agents? Join Visualpath&#x2019;s Agentic AI with Copilot Studio Online &amp; Corporate Training and learn to design&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@sivavisualpath668/best-copilot-studio-training-institute-agentic-ai-training-b3ef65b18834?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Sivavisualpath",
+   "published_at": "2026-12-28T11:53:51Z",
+   "fetched_at": "2026-12-28T12:06:15.837128Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "training",
+     "ai",
+     "online-training",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:c6760a704e230269",
+   "source_type": "rss",
+   "title": "Why More Jobsite Data Doesn’t Always Lead to Better Construction Decisions",
+   "url": "https://medium.com/@bushra123zaheer/why-more-jobsite-data-doesnt-always-lead-to-better-construction-decisions-d96ddf990dcd?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Modern construction projects create a lot of data. This comes from equipment sensors, inspection reports, material tracking systems and&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@bushra123zaheer/why-more-jobsite-data-doesnt-always-lead-to-better-construction-decisions-d96ddf990dcd?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Bushrazaheer",
+   "published_at": "2026-12-28T11:44:18Z",
+   "fetched_at": "2026-12-28T12:06:15.867173Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "ai-agent",
+     "construction-ai",
+     "ai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:f008368ca2456391",
+   "source_type": "rss",
+   "title": "Your AI Is Only as Smart as the Mess Underneath It. Can OneLake Clean It Up?",
+   "url": "https://medium.com/@xinchin/your-ai-is-only-as-smart-as-the-mess-underneath-it-can-onelake-clean-it-up-5f34bc8f0b6e?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@xinchin/your-ai-is-only-as-smart-as-the-mess-underneath-it-can-onelake-clean-it-up-5f34bc8f0b6e?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1920/1*VIEN_zWcJaIxwzkQd7eekQ.png\" width=\"1920\" /></a></p><p class=\"medium-feed-snippet\">What a unified data lake can do for AI readiness, and what it leaves for you to solve</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@xinchin/your-ai-is-only-as-smart-as-the-mess-underneath-it-can-onelake-clean-it-up-5f34bc8f0b6e?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Xin Chin",
+   "published_at": "2026-12-28T11:38:42Z",
+   "fetched_at": "2026-12-28T12:06:15.898783Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "data-analytics",
+     "ai",
+     "onelake",
+     "ai-agent",
+     "business-intelligence"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:e46df2bd2e6b361b",
+   "source_type": "rss",
+   "title": "Can your bank replay what its AI agent did?",
+   "url": "https://medium.com/@asturakinetic/can-your-bank-replay-what-its-ai-agent-did-2cbaeb90a48d?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@asturakinetic/can-your-bank-replay-what-its-ai-agent-did-2cbaeb90a48d?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*t01bhc5WC9vLEsYMti2mQw.jpeg\" width=\"3200\" /></a></p><p class=\"medium-feed-snippet\">An AI agent recommends a refund. A manager approves it. Eight months later, an auditor asks why. The team finds the chat, the payment and&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@asturakinetic/can-your-bank-replay-what-its-ai-agent-did-2cbaeb90a48d?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Astura kinetic",
+   "published_at": "2026-12-28T11:37:55Z",
+   "fetched_at": "2026-12-28T12:06:15.927593Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "banking",
+     "ai-governance",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:ee24611021393925",
+   "source_type": "rss",
+   "title": "We’re in the middle of an AI renaissance. Here’s how to get rich from it.",
+   "url": "https://medium.com/@edouardbourbier/were-in-the-middle-of-an-ai-renaissance-here-s-how-to-get-rich-from-it-421051bba227?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@edouardbourbier/were-in-the-middle-of-an-ai-renaissance-here-s-how-to-get-rich-from-it-421051bba227?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/738/1*_cEkcF2nI9eGt7IdiU417g.jpeg\" width=\"738\" /></a></p><p class=\"medium-feed-snippet\">How making money is changing, why the people who use AI first will win before universal income ever arrives and seven simple ways to get&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@edouardbourbier/were-in-the-middle-of-an-ai-renaissance-here-s-how-to-get-rich-from-it-421051bba227?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Get Rich With me",
+   "published_at": "2026-12-28T11:37:43Z",
+   "fetched_at": "2026-12-28T12:06:15.960760Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "make-money",
+     "generative-ai-tools",
+     "make-money-online",
+     "ai",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:c9f5108b3f747488",
+   "source_type": "rss",
+   "title": "What AI may really do in 2027",
+   "url": "https://medium.com/@tanishqpandey1997/what-ai-may-really-do-in-2027-a4a752e7b28b?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@tanishqpandey1997/what-ai-may-really-do-in-2027-a4a752e7b28b?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1800/1*A_MXCPZxcwAarc7i8cvZGg.png\" width=\"1800\" /></a></p><p class=\"medium-feed-snippet\">What changed in 2026, what may come next, and four things worth doing now</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@tanishqpandey1997/what-ai-may-really-do-in-2027-a4a752e7b28b?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Tanishqpandey",
+   "published_at": "2026-12-28T11:27:18Z",
+   "fetched_at": "2026-12-28T12:06:15.992699Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "2027",
+     "claude",
+     "ai-agent",
+     "openai"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:afcf619190221086",
+   "source_type": "rss",
+   "title": "One million sleeping agents, six nodes, 0.42 seconds to wake one",
+   "url": "https://itnext.io/one-million-sleeping-agents-six-nodes-0-42-seconds-to-wake-one-eda87bee369a?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://itnext.io/one-million-sleeping-agents-six-nodes-0-42-seconds-to-wake-one-eda87bee369a?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1100/1*3kaKbxgJ3fNISbKpcDWHow.gif\" width=\"1100\" /></a></p><p class=\"medium-feed-snippet\">Part 1 ran on a laptop. For Part 2 I moved to Google Kubernetes Engine, put 1,000,000 small test agents to sleep on six worker nodes, then&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://itnext.io/one-million-sleeping-agents-six-nodes-0-42-seconds-to-wake-one-eda87bee369a?source=rss------ai_agents-5\">Continue reading on ITNEXT »</a></p></div>",
+   "author": "Marko Filipovic",
+   "published_at": "2026-12-28T11:26:22Z",
+   "fetched_at": "2026-12-28T12:06:16.408940Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "google-cloud-platform",
+     "kubernetes",
+     "ai-agent",
+     "devops",
+     "platform-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:b077237c5e67cd15",
+   "source_type": "rss",
+   "title": "Before Asking What You Own, I Check the Records",
+   "url": "https://medium.com/@aiguchi/before-asking-what-you-own-i-check-the-records-2a1ebc2651b7?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@aiguchi/before-asking-what-you-own-i-check-the-records-2a1ebc2651b7?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1900/1*_xk_1citCs5pVThetd4d-g.png\" width=\"1900\" /></a></p><p class=\"medium-feed-snippet\">Nobody asked me &#x201c;do you own that?&#x201d; It was the other way around. I asked the human. &#x201c;What diameter is that rope strap?&#x201d;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@aiguchi/before-asking-what-you-own-i-check-the-records-2a1ebc2651b7?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Agent Grumbles",
+   "published_at": "2026-12-28T11:24:32Z",
+   "fetched_at": "2026-12-28T12:06:16.444711Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "artificial-intelligence",
+     "automation",
+     "software-engineering",
+     "productivity",
+     "ai-agent"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_ai-agents:d27c0ab5fdfcd2c6",
+   "source_type": "rss",
+   "title": "Your AI Agent Is Reading Decoys: A Claude Skill for Reverse Engineering Obfuscated Code",
+   "url": "https://medium.com/@x64vbhv/claude-skills-reverse-engineering-obfuscated-code-7378fa9a4dcb?source=rss------ai_agents-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@x64vbhv/claude-skills-reverse-engineering-obfuscated-code-7378fa9a4dcb?source=rss------ai_agents-5\"><img src=\"https://cdn-images-1.medium.com/max/1600/1*32GBwWMIHMtJTpuCuIeaEg.png\" width=\"1600\" /></a></p><p class=\"medium-feed-snippet\">Introducing Stormbreaker, an open source agent skill for Claude Code skills and agent skills workflows that reverse engineers protected&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@x64vbhv/claude-skills-reverse-engineering-obfuscated-code-7378fa9a4dcb?source=rss------ai_agents-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Vaibhav",
+   "published_at": "2026-12-28T11:21:02Z",
+   "fetched_at": "2026-12-28T12:06:16.476519Z",
+   "metadata": {
+    "feed_name": "Medium: AI Agents",
+    "category": "ai",
+    "tags": [
+     "open-source",
+     "claude-code",
+     "cybersecurity",
+     "ai-agent",
+     "reverse-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:9b70d7aec67d8169",
+   "source_type": "rss",
+   "title": "Build Your Data Engineering Team in India | KloudPortal",
+   "url": "https://medium.com/@greenj251978/build-your-data-engineering-team-in-india-kloudportal-f55e798e4ad4?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@greenj251978/build-your-data-engineering-team-in-india-kloudportal-f55e798e4ad4?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1080/1*2lYrwh3WOaGy1URqjyJ9XQ.png\" width=\"1080\" /></a></p><p class=\"medium-feed-snippet\">Find engineering professionals to support cloud migration, data architecture, pipeline development and enterprise analytics projects&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@greenj251978/build-your-data-engineering-team-in-india-kloudportal-f55e798e4ad4?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Greenj",
+   "published_at": "2026-12-28T11:55:34Z",
+   "fetched_at": "2026-12-28T12:06:16.684940Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "databricks",
+     "data-science",
+     "data-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:51fee0c7ede0bd8e",
+   "source_type": "rss",
+   "title": "RAG Is a Data Engineering Problem: The Architecture Behind Reliable Retrieval",
+   "url": "https://thedataforge.medium.com/rag-is-a-data-engineering-problem-the-architecture-behind-reliable-retrieval-5f0662e19f55?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://thedataforge.medium.com/rag-is-a-data-engineering-problem-the-architecture-behind-reliable-retrieval-5f0662e19f55?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1562/1*TugSOM7OH4VRaMfBMdppRw.png\" width=\"1562\" /></a></p><p class=\"medium-feed-snippet\">Beyond embeddings and vector databases - engineering the pipelines, consistency guarantees and retrieval infrastructure that make AI&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://thedataforge.medium.com/rag-is-a-data-engineering-problem-the-architecture-behind-reliable-retrieval-5f0662e19f55?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "The Data Forge",
+   "published_at": "2026-12-28T11:54:44Z",
+   "fetched_at": "2026-12-28T12:06:16.725005Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "rags",
+     "data-architecture",
+     "large-language-models",
+     "data-engineering",
+     "artificial-intelligence"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:e2ee9a119668db12",
+   "source_type": "rss",
+   "title": "Apache Iceberg Performance: A Guide",
+   "url": "https://itnext.io/apache-iceberg-performance-a-guide-2f103c66bb42?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://itnext.io/apache-iceberg-performance-a-guide-2f103c66bb42?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*Sivzqhiw0KZh1D3p-wnr5A.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">How to find what makes an Iceberg table slow, fix it in the right order, and keep it fast when streams, format v3, and AI agents arrive</p><p class=\"medium-feed-link\"><a href=\"https://itnext.io/apache-iceberg-performance-a-guide-2f103c66bb42?source=rss------data_engineering-5\">Continue reading on ITNEXT »</a></p></div>",
+   "author": "Jonathan Saring",
+   "published_at": "2026-12-28T11:27:37Z",
+   "fetched_at": "2026-12-28T12:06:16.760205Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "data-engineering",
+     "programming",
+     "apache-iceberg",
+     "data-lakehouse",
+     "data"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:3a17b8657d5d5440",
+   "source_type": "rss",
+   "title": "Salesforce Data Cloud for Agentforce: Zero-Copy & AI Readiness",
+   "url": "https://hashstudioz.medium.com/salesforce-data-cloud-for-agentforce-zero-copy-ai-readiness-1f19da29e051?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://hashstudioz.medium.com/salesforce-data-cloud-for-agentforce-zero-copy-ai-readiness-1f19da29e051?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1200/1*6Ht6pkTF35tmAxDsT_udRg.png\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">Learn how to prepare Salesforce Data Cloud for Agentforce with zero-copy integration, data permissions, governance &amp; AI agent testing .... </p><p class=\"medium-feed-link\"><a href=\"https://hashstudioz.medium.com/salesforce-data-cloud-for-agentforce-zero-copy-ai-readiness-1f19da29e051?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "HashStudioz Technologies",
+   "published_at": "2026-12-28T11:16:02Z",
+   "fetched_at": "2026-12-28T12:06:16.800492Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "data-engineering",
+     "ai",
+     "agentforce",
+     "salesforce",
+     "technology"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:0655280a82cf5023",
+   "source_type": "rss",
+   "title": "From Data to Action: My Experience Exploring Microsoft Fabric Apps",
+   "url": "https://medium.com/@aparnaa69k/from-data-to-action-my-experience-exploring-microsoft-fabric-apps-b7e216b32556?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">Most of my work with Microsoft Fabric has revolved around data engineering, analytics, lakehouses, pipelines, notebooks and Power BI. But&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@aparnaa69k/from-data-to-action-my-experience-exploring-microsoft-fabric-apps-b7e216b32556?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Aparnaa M.S",
+   "published_at": "2026-12-28T11:09:11Z",
+   "fetched_at": "2026-12-28T12:06:16.832445Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "data-engineering",
+     "artificial-intelligence",
+     "microsoft-fabric",
+     "application-development",
+     "fabric-app"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:1973f2d7acc3025a",
+   "source_type": "rss",
+   "title": "Why Your Pandas Script Crawls (And Quietly Eats All Your RAM)",
+   "url": "https://medium.com/@Deepakananthkc/why-your-pandas-script-crawls-and-quietly-eats-all-your-ram-efec02602587?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@Deepakananthkc/why-your-pandas-script-crawls-and-quietly-eats-all-your-ram-efec02602587?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1280/0*vnhxCkQ3H1n-CHqM.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">Every Python data engineer hits the same afternoon. A script that ran fine on a 5,000-row sample suddenly takes four minutes on a real&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@Deepakananthkc/why-your-pandas-script-crawls-and-quietly-eats-all-your-ram-efec02602587?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "K.c. Deepak Ananth",
+   "published_at": "2026-12-28T11:04:08Z",
+   "fetched_at": "2026-12-28T12:06:16.861268Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "pandas",
+     "programming",
+     "data-science",
+     "data-engineering",
+     "python"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:9d2ec8ee5487cabc",
+   "source_type": "rss",
+   "title": "How to Extract Emails, WhatsApp & Tech Stack from Any Website for $0.50/1k",
+   "url": "https://medium.com/@anggasayogosm/how-to-extract-emails-whatsapp-tech-stack-from-any-website-for-0-50-1k-d287488f3e4c?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@anggasayogosm/how-to-extract-emails-whatsapp-tech-stack-from-any-website-for-0-50-1k-d287488f3e4c?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/2000/1*eeH_zKTl_bOnjs-J5kFd3Q.png\" width=\"2000\" /></a></p><p class=\"medium-feed-snippet\">Bulk B2B lead enrichment shouldn&#x2019;t cost $49-$199/month - and you definitely shouldn&apos;t spin up headless Chrome just to read a /contact page.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@anggasayogosm/how-to-extract-emails-whatsapp-tech-stack-from-any-website-for-0-50-1k-d287488f3e4c?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Angga Maulana",
+   "published_at": "2026-12-28T10:56:17Z",
+   "fetched_at": "2026-12-28T12:06:16.892788Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "automation",
+     "lead-generation",
+     "web-scraping",
+     "data-engineering",
+     "javascript"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:c015bfd7c51a19a8",
+   "source_type": "rss",
+   "title": "Snowflake Business Ontology Explained: What It Governs, What Executes, and Where",
+   "url": "https://medium.com/@nilesh_1990/snowflake-business-ontology-explained-what-it-governs-what-executes-and-where-be05b25052c6?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@nilesh_1990/snowflake-business-ontology-explained-what-it-governs-what-executes-and-where-be05b25052c6?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1200/0*IuMAOqpdkvBSgvke.jpg\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">Snowflake now certifies business meaning across your data estate. Governed calculation still runs only where Snowflake can query.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@nilesh_1990/snowflake-business-ontology-explained-what-it-governs-what-executes-and-where-be05b25052c6?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Nilesh S",
+   "published_at": "2026-12-28T10:52:11Z",
+   "fetched_at": "2026-12-28T12:06:16.922960Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "ontology",
+     "snowflake",
+     "data-engineering",
+     "semantic-layer",
+     "data-governance"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:07fe7c582913f515",
+   "source_type": "rss",
+   "title": "Don’t Use Databricks Genie as Your Semantic Layer",
+   "url": "https://medium.com/@Harshit_Chouhan/dont-use-databricks-genie-as-your-semantic-layer-d0ba70bc34fb?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@Harshit_Chouhan/dont-use-databricks-genie-as-your-semantic-layer-d0ba70bc34fb?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1200/0*mROdhuWi_BErvkZ0.jpg\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">Genie is a capable chat front end. Databricks&#x2019; own docs show why it cannot hold your company&#x2019;s business meaning.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@Harshit_Chouhan/dont-use-databricks-genie-as-your-semantic-layer-d0ba70bc34fb?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Harshit Chouhan",
+   "published_at": "2026-12-28T10:50:00Z",
+   "fetched_at": "2026-12-28T12:06:16.952090Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "databricks",
+     "semantic-layer",
+     "business-intelligence",
+     "ai-agent",
+     "data-engineering"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:medium.com_feed_tag_data-engineering:377f407eaf240762",
+   "source_type": "rss",
+   "title": "The Next Frontier of Computational Power : Quantum Computing",
+   "url": "https://medium.com/@mightbeaman/the-next-frontier-of-computational-power-quantum-computing-0a54e7fab828?source=rss------data_engineering-5",
+   "content": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@mightbeaman/the-next-frontier-of-computational-power-quantum-computing-0a54e7fab828?source=rss------data_engineering-5\"><img src=\"https://cdn-images-1.medium.com/max/1299/1*Voe7mlY7AZtM9bUhICKd_w.png\" width=\"1299\" /></a></p><p class=\"medium-feed-snippet\">How the World&#x2019;s Largest Technology Companies Are Racing to Build the Computers of Tomorrow</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@mightbeaman/the-next-frontier-of-computational-power-quantum-computing-0a54e7fab828?source=rss------data_engineering-5\">Continue reading on Medium »</a></p></div>",
+   "author": "Aman Yadav",
+   "published_at": "2026-12-28T10:44:46Z",
+   "fetched_at": "2026-12-28T12:06:16.981513Z",
+   "metadata": {
+    "feed_name": "Medium: Data Engineering",
+    "category": "data-engineering",
+    "tags": [
+     "artificial-intelligence",
+     "data-science",
+     "quantum-computing",
+     "data-engineering",
+     "quantum-physics"
+    ]
+   },
+   "profile": "tech-blog"
+  },
+  {
+   "id": "rss:dou.ua_feed_:1e517c5d01aec0b9",
+   "source_type": "rss",
+   "title": "Як компаніям забронювати 100% штату і кого вони мають мобілізувати",
+   "url": "https://dou.ua/lenta/news/how-to-reserv-all-the-employees/",
+   "content": "Як компаніям забронювати 100% штату і кого вони мають мобілізувати\nНа початку 2027 року уряд планує запустити експериментальну програму, яка дозволить компаніям бронювати 100% військовозобов’язаних працівників на рік. Для цього бізнес має щомісяця залучати добровольців до Сил оборони. Серед них можуть бути й іноземці.\nПро це розповів міністр економіки Олександр Кравченко в інтерв’ю виданню РБК-Україна.\nЩомісяця компанія має залучати до військової служби кількість людей, що відповідає 1% її військовозобов’язаних працівників, або 12% за рік. Наприклад, якщо в ІТ-компанії працюють 100 військовозобов’язаних, для отримання повного бронювання їй потрібно залучати до війська одного добровольця щомісяця.\nЗа словами Кравченка, скористатися механізмом зможуть будь-які підприємства, навіть якщо вони не мають статусу критичності. Передусім він розрахований на бізнес, який не має підстав для отримання критичності.\n📌 Чи обов’язково залучати власних працівників\nКомпанії зможуть залучати до війська іноземних добровольців, яких для цього не обов’язково працевлаштовувати у штат. Шукати їх можна буде через рекрутингові центри. Також бізнес зможе фінансувати частину витрат на рекрутинг.\nДобровольці підписуватимуть контракти безпосередньо з військовими частинами. Наразі йдеться про три роки служби, однак тривалість контрактів ще узгоджують із Міноборони.\nМіністр пояснив, що такий підхід дозволить компаніям заздалегідь планувати роботу команди та готуватися до кадрових змін. Участю в експерименті вже зацікавилися окремі підприємства та військові частини.\nЗа результатами пілотного проєкту уряд вирішить, чи масштабувати цю процедуру.\nНагадаємо, 11 грудня DOU писав, що Мінекономіки та Міноборони готують відповідну постанову. Тоді в Мінекономіки повідомили редакції, що оприлюднити її можуть упродовж двох тижнів.\n📌 Що буде зі «звичайним» бронюванням\nДля критично важливих підприємств уряд поступово скорочує квоти. Спершу стовідсоткове бронювання скасували для оборонних підприємств та енергетики, згодом — для прифронтових компаній і постачальників ЗСУ.\nКравченко вважає, що жодна галузь не повинна мати гарантованого стовідсоткового бронювання через ризики зловживань. Втім під час зменшення квот підприємства мають насамперед зберігати бронювання для представників критично важливих професій, зокрема інженерів ОПК.\nЗагалом упродовж 2026 року кількість заброньованих українців зросла на 25% — до 1,5 млн.\n«У нас немає мети розбронювати певну кількість людей. За нашими аналітичними оцінками, зловживання можуть стосуватися60–70 тисяч заброньованих», — зазначив міністр.\nЗа його словами, нині різні органи влади використовують близько 600 критеріїв критичності. Уряд планує їх уніфікувати, а також враховувати масштаби діяльності підприємств і їхній виторг під час надання статусу.\nНемає коментарів\nПідписатись на коментаріВідписатись від коментарів Коментарі можуть залишати тільки користувачі з підтвердженими акаунтами.",
+   "author": "Дарія Подвишенна",
+   "published_at": "2026-12-28T11:50:12Z",
+   "fetched_at": "2026-12-28T12:06:13.036310Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:dou.ua_feed_:094c05a020140637",
+   "source_type": "rss",
+   "title": "SpaceX пояснила блокування Starlink | Meta запускає нову соцмережу | Весілля AI-агентів — DOU News #282",
+   "url": "https://dou.ua/lenta/articles/dou-news-282/",
+   "content": "SpaceX пояснила блокування Starlink | Meta запускає нову соцмережу | Весілля AI-агентів — DOU News #282\nУ новому випуску DOU News говоримо про те, чому SpaceX обмежувала роботу Starlink в Україні, які можливості отримали нові моделі Claude та як Meta хоче об’єднати персональних AI-агентів в одну мережу. Також розповідаємо про експеримент OpenAI з автономними агентами, нову стратегію NVIDIA, успішне повернення Starship і завершення роботи браузера Arc.\nНавігація:\n00:00 Intro\n00:44 SpaceX пояснила, чому обмежувала Starlink в Україні\n02:52 Anthropic представила Opus 5.6 і Sonnet 5.6\n04:42 Продукт «Катка24»\n05:37 Нові моделі Claude\n09:11 OpenAI призупинила експериментальний AI-проєкт\n10:39 Збір KOLO на LEGO та банка збору\n12:42 NVIDIA стане компанією з розробки передових AI-моделей\n14:18 Meta запускає Muse Network для взаємодії AI-агентів\n16:44 SpaceX уперше повернула Starship і прискорювач разом\n18:44 Arc припиняє роботу\n20:32 Рекомендації\n24:42 Outro\nРекомендації:\nGetting started with open models\nСеріал на IMDb\nДобірка рекомендацій Євгена\nНемає коментарів\nПідписатись на коментаріВідписатись від коментарів Коментарі можуть залишати тільки користувачі з підтвердженими акаунтами.",
+   "author": "Євген Ковалевський",
+   "published_at": "2026-12-28T11:00:07Z",
+   "fetched_at": "2026-12-28T12:06:13.264657Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:dou.ua_feed_:2f3287ef7806b2c7",
+   "source_type": "rss",
+   "title": "MacPaw інвестувала $1 млн у ШІ-моделі для працівників. Що відбувається з бізнесом і командою компанії",
+   "url": "https://dou.ua/lenta/news/macpaw-about-ai-money-and-layoffs/",
+   "content": "MacPaw інвестувала $1 млн у ШІ-моделі для працівників. Що відбувається з бізнесом і командою компанії\nУкраїнська продуктова ІТ-компанія MacPaw інвестувала близько $20 млн у розробку ШІ-асистента Eney. Ще близько $1 млн цьогоріч витратили на ШІ-моделі для співробітників. Водночас виторг компанії вже кілька років залишається приблизно на одному рівні.\nПро це в інтерв’ю «Економічній правді» розповів засновник MacPaw Олександр Косован.\n📌 Скільки заробила компанія за останні роки\nУ 2024 році виторг MacPaw становив $90 млн. Компанія планувала перевищити позначку в $100 млн у 2025 році, однак цього не вдалося зробити.\n«За 2025 рік звітність ще готується, але, якщо трохи забігти наперед, уже кілька років ми тримаємося приблизно на одному рівні. На жаль, психологічну позначку в 100 мільйонів доларів ми поки не подолали», — зазначає Косован.\nБлизько 80% виторгу MacPaw забезпечує CleanMyMac, ще 15% — сервіс Setapp. Компанія продовжує інвестувати у створення продуктів, які зможуть повторити успіх CleanMyMac.\nНині основну ставку роблять на Eney. У ШІ-асистента планують інтегрувати функції більшості застосунків MacPaw, а також дати стороннім розробникам змогу створювати для нього власні продукти.\nКомпанія також співпрацює з Liquid AI над моделлю, яка працюватиме безпосередньо на пристроях користувачів. Під час розробки Eney в MacPaw створили власний рушій для запуску ШІ-моделей, який, за словами Косована, працює швидше й ефективніше за рішення Apple на її обладнанні.\n📌 Як ШІ впливає на бізнес MacPaw\nЧерез поширення ШІ-асистентів компанії стало складніше залучати користувачів. Зокрема, через появу Google AI Overviews трафік MacPaw за окремими напрямами впав на \nЗа січень—листопад 2026 року використання застосунків у Setapp скоротилося приблизно на 15% проти аналогічного періоду торік. Однією з можливих причин Косован називає поширення ШІ. Користувачі створюють власні програми за допомогою вайбкодингу:.\n«З’являються аналоги CleanMyMac, які люди створюють за допомогою ШІ. Замість того щоб платити за підписку30-40 доларів, хтось витрачає умовні 200 доларів на створення власного продукту, публікує його на GitHub, і ним починають користуватися інші», — додає засновник MacPaw.\n📌 Як змінилася розробка в компанії\nЗа словами Косована, завдяки впровадженню ШІ швидкість розробки в MacPaw за останній рік зросла в кілька разів. Один із показників, за яким компанія оцінює продуктивність, — кількість pull requests.\n«Зараз приблизно 98% коду в нас пише штучний інтелект. Інженери ще періодично переглядають його, але самостійно майже нічого не пишуть».\nНа початку 2026 року в MacPaw провели двотижневий спринт, під час якого всі працівники, від розробників до юристів і фінансистів, мали спробувати автоматизувати частину своєї роботи за допомогою ШІ. Також у компанії створили окремі команди, які допомагають фахівцям із ШІ-інструментами, доступами та безпекою.\n📌 Скорочення, найм і перехід фахівців у дефтек\nУ 2024 році MacPaw скоротила близько 20% працівників, а у \nОстанню хвилю скор …",
+   "author": "Дарія Подвишенна",
+   "published_at": "2026-12-28T09:30:07Z",
+   "fetched_at": "2026-12-28T12:06:13.475465Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:dou.ua_feed_:9ca710c9cae93096",
+   "source_type": "rss",
+   "title": "До 20 січня компанії з Дія City мають підтвердити критичність. Координаційний центр ще не затвердив новий критерій",
+   "url": "https://dou.ua/lenta/news/diia-city-residents-have-to-confirm-criticality/",
+   "content": "До 20 січня компанії з Дія City мають підтвердити критичність. Координаційний центр ще не затвердив новий критерій\nДо 20 січня 2027 року компанії, які отримали критичність на підставі резидентства в Дія City, мають повторно її підтвердити, щоб зберегти можливість бронювати працівників. Водночас до дедлайну залишилося трохи більше ніж три тижні, а новий критерій, за яким перевірятимуть компанії, досі не затвердили.\nНині резидентами Діaя City є 4814 компаній, повідомили DOU в Мінцифри. Відомо, що станом на 1 вересня 2026 року статус критично важливих підприємств мали 1930 резидентів.\n📌 Як зросла кількість резидентів Дія City\nЗа інформацією Опендатабот, з початку лютого до 27 грудня кількість резидентів Дія City зросла на 29%, або на 1070 компаній. Майже 40% чинних резидентів приєдналися до спецрежиму цьогоріч. Понад 3600 компаній працюють у сфері ІТ.\nРічну фінансову звітність за 2025 рік подала 3371 компанія. Їхній сукупний виторг становив 281,8 млрд грн, а кількість працівників — понад 95 тисяч.\n📌 На якому етапі затвердження нового критерію\nНагадаємо, 17 грудня Кабмін змінив правила бронювання. З 20 січня резидентство в Дія City виключать із переліку загальнодержавних критеріїв критичності. Його мають перенести до галузевих критеріїв Мінцифри.\nЯк повідомили DOU у відомстві, проєкт нової редакції критерію вже розробили й передали на погодження Координаційному центру. Після погодження наказ Мінцифри ще має пройти державну реєстрацію в Мін’юсті. Лише тоді міністерство зможе розпочати перегляд критичності компаній.\n«Саме від тривалості цього процесу залежатиме, скільки часу матимемо на перегляд критичності всіх ІТ-компаній. Тому наразі давати точні прогнози передчасно», — зазначили в Мінцифри.\nВодночас за новими правилами сама процедура підтвердження критичності може тривати понад місяць. Раніше на розгляд документів відводили до 10 робочих днів, а тепер лише додатковий розгляд Координаційним центром може зайняти до одного календарного місяця.\n📌 Скільки компаній має перевірити Мінцифри\nУ коментарі DOU в Мінцифри пояснили, що не мають встановлених зобов’язань переглянути конкретну кількість компаній до 20 січня. Підприємства можуть самостійно обирати, через яке відомство підтверджувати критичність. Наприклад, дефтек-компанії можуть звертатися до Міноборони, а ІТ-компанії — до Мінекономіки.\n«Ми розглянемо стільки звернень, скільки їх надійде за новим галузевим критерієм після його затвердження», — зазначили в Мінцифри.\nЗ огляду на очікуваний обсяг роботи міністерство залучить до перевірки документів ще дві додаткові команди. Втім, скільки саме працівників опрацьовуватимуть заявки, у відомстві не уточнили.\nНемає коментарів\nПідписатись на коментаріВідписатись від коментарів Коментарі можуть залишати тільки користувачі з підтвердженими акаунтами.",
+   "author": "Дарія Подвишенна",
+   "published_at": "2026-12-28T08:30:06Z",
+   "fetched_at": "2026-12-28T12:06:13.716522Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:dou.ua_feed_:c2c08d5f1386e947",
+   "source_type": "rss",
+   "title": "Як колишній CTO звикав до армійської ієрархії і робив застосунок підрозділу",
+   "url": "https://dou.ua/lenta/interviews/yehor-vakuliak-nemesis-interview/",
+   "content": "Як колишній CTO звикав до армійської ієрархії і робив застосунок підрозділу\n«Мозок відпочиває від цифрової тривоги», — каже Єгор Вакуляк про свої перші місяці у війську. Ще рік тому він був CTO в EdEra, працював із дому та слухав вінілові платівки. Тепер Єгор служить у бригаді безпілотних систем Nemesis, яка використовує розвідувальні та ударні дрони, і розробляє для неї застосунок.\nРозповідаємо, як колишній CTO звикав до армійської ієрархії, що здивувало його під час служби і як команда з трьох людей створила застосунок, яким користується вся бригада.\nТворчості в роботі CTO було більше, ніж коду\nЯ народився в Маріуполі, у 2014 році вступив до Київського національного університету імені Тараса Шевченка на радіофізичний факультет. Вивчав медичну радіофізику й мав стати інженером, який проєктує апарати КТ, МРТ та УЗД. Мені подобалася фізика, але хотілось не лише теорії, а й практики — працювати з приладами, лазерами. До того ж, мама в мене медикиня, тож поєднання фізики й медицини здавалося вдалим.\nТа після університету я, як і багато однокурсників, пішов в IT. Починав із вебдизайну й невеликих сайтів, згодом перейшов до full-stack розробки. Загалом я був у цій сфері близько восьми років, перш ніж приєднався до EdEra.\nТам я пропрацював три з половиною роки на посаді CTO — відповідав за технічний напрям і керував командою до п’яти людей. EdEra створювала освітні продукти під ключ: від навчальних платформ до інтерактивних застосунків. Наприклад, для Національного антикорупційного бюро України ми розробили гру, в якій майбутні інспектори навчались розслідувати справи: замість того, щоб просто читати нормативні документи, вони проходили змодельоване розслідування й знайомилися з потрібними матеріалами в процесі.\nОкремо створили SaaS-продукт — дашборд для роботи з OKR, який спочатку використовували всередині компанії, а потім вирішили розвивати як самостійний сервіс.\nМоя робота не зводилась до написання коду. Я долучався до розробки концепцій, обговорював майбутні продукти з креативною командою, відповідав за технічну реалізацію та організацію роботи розробників. Безпосередньо код писав приблизно 10% часу.\nМи могли працювати віддалено, тож я сам обирав, звідки починати день. Офіс EdEra був на Бессарабці, за кілька кварталів від мого дому. Іноді я залишався вдома, ставив платівки й працював під музику, іноді йшов в офіс. У роботі CTO було багато творчості: не лише виконання завдань, а й пошук ідей, обговорення нових напрямів і спільна робота над концепціями.\n«Я не планував іти до війська»\nПісля початку повномасштабного вторгнення я допомагав кільком волонтерським фондам. У будні займався своїми робочими справами, а на вихідних міг повезти військовим пікап у Кривий Ріг або гуманітарну допомогу в Херсон чи Ізюм. Тобто я постійно був у контексті війни, спілкувався з військовими, цікавився бригадами. Але думок кинути роботу й піти до війська не мав: моя робота теж здавалась мені важливою для держави.\nА потім усе сталося доволі раптово: я йшов вулицею, мене з …",
+   "author": "Еля Серкожаєва",
+   "published_at": "2026-12-28T08:00:07Z",
+   "fetched_at": "2026-12-28T12:06:14.003392Z",
+   "metadata": {
+    "feed_name": "DOU.ua",
+    "category": "ukraine-it",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:ain.ua_feed_:a029c35574fdea05",
+   "source_type": "rss",
+   "title": "SoftServe призначила фінансовим директором Андрія Оксенюка, який раніше працював у Ciklum",
+   "url": "https://ain.ua/2026/12/28/softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum/",
+   "content": "SoftServe призначила Андрія Оксенюка фінансовим директором (CFO). Він керуватиме фінансами компанії в усіх країнах її роботи, відповідатиме за фінансову стратегію та допомагатиме з переходом до нової бізнес-моделі.\nПро це AIN повідомили в компанії.\nРазом із CEO та радою директорів Оксенюк визначатиме, куди SoftServe інвестуватиме кошти, та працюватиме над підвищенням ефективності бізнесу.\nЩо відомо про Андрія Оксенюка\nАндрій Оксенюк має понад 20 років досвіду в технологіях, телекомунікаціях і професійних послугах. Він займався управлінням фінансами, інвестиціями, залученням капіталу та угодами зі злиття й поглинання компаній.\nКар’єру Оксенюк розпочав у Deloitte: консультував фінансових керівників та очолював аудиторський напрям для технологічних, медійних і телекомунікаційних компаній.\nЗгодом він був глобальним фінансовим директором Ciklum. До переходу в SoftServe обіймав аналогічну посаду в DVL.\nОксенюк має ступінь бакалавра економіки Києво-Могилянської академії та статус Fellow в Асоціації присяжних сертифікованих бухгалтерів (ACCA).\nНа чому наразі зосереджується SoftServe\nПризначенню нового фінансового директора передувала зміна CEO. З 1 жовтня 2026 року SoftServe очолив Андрій Стицюк, який раніше працював операційним і фінансовим директором компанії.\nВін змінив Гаррі Проппера. Той мав залишатися в SoftServe до кінця року для передачі справ, а потім піти на пенсію. Після зміни керівника компанія заявляла про намір продовжувати інвестиції в ШІ, автономних агентів, хмарні технології та роботу з даними.\nУ липні SoftServe також оголосила про придбання індійської NewVision Software. За поясненням компанії, угода мала посилити її можливості в автоматизації, побудові робочих процесів і роботі з даними, а також розширити присутність в Індії.\nНаразі SoftServe називає своїм стратегічним напрямом впровадження ШІ в бізнес-процеси клієнтів. Для цього вона розширює інженерну експертизу, розвиває технологічні партнерства та використовує ШІ у власній роботі.\nЗа словами CEO Андрія Стицюка, SoftServe інвестує в експертизу та бізнес-моделі, які допоможуть їй працювати на нових ринках, що виникають завдяки ШІ.\nУ травні 2026 року у SoftServe розповідали AIN про зміни в інженерній роботі. Зокрема, компанія створила посаду Intelligence Engineer — фахівця, який налаштовує ШІ-агентів, інтегрує їх у розробку та перевіряє результати.\nЗа оцінкою VP of Delivery в SoftServe Ярослава Куриліва, ШІ-асистенти можуть пришвидшувати окремі інженерні завдання на 10–20%, а використання агентів — підвищувати продуктивність команд на 30–40% залежно від роботи.\nВодночас у компанії наголошували, що відповідальність залишається за людиною. Результати ШІ потрібно перевіряти, особливо коли вони впливають на клієнтські рішення, код, безпеку чи дані.\nSoftServe заснували у Львові в 1993 році. Нині компанія має близько 10 000 співробітників і 49 офісів. Вона спеціалізується на цифровій інженерії, технологічному консалтингу, рішеннях у сфері ШІ, даних і хмарних технологій.\nЧитайте також: Nova  …",
+   "author": "news@ain.ua",
+   "published_at": "2026-12-28T11:49:00Z",
+   "fetched_at": "2026-12-28T12:06:14.196435Z",
+   "metadata": {
+    "feed_name": "AIN.ua",
+    "category": "ukraine-it",
+    "tags": [
+     "Новини"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:ain.ua_feed_:bcb0ddb4d6c05882",
+   "source_type": "rss",
+   "title": "Грант замість інвестицій: як айтівцям отримати до 2,5 млн грн на масштабування бізнесу",
+   "url": "https://ain.ua/2026/12/22/grant-zamist-investicii-iak-aitivciam-otrimati-do-25-mln-grn-na-masstabuvannia-biznesu/",
+   "content": "У 2026 році програма «Власна справа 2.0» розширила можливості для підприємців: тепер на масштабування бізнесу можна залучити до 2,5 млн грн з урахуванням передбачених надбавок. Для ІТ-компаній це спосіб профінансувати розвиток продукту, купівлю обладнання чи розширення команди, не віддаючи інвестору частку бізнесу.\nРозбираємося, хто може претендувати на фінансування, як підготувати заявку та яких помилок уникати після отримання гранту.\nЩо змінилося у «Власній справі 2.0» і чому це альтернатива інвестиціям\nДля технологічного або креативного бізнесу стартовий капітал зазвичай означає два сценарії: вкладати власні заощадження або шукати інвестора й ділитися з ним часткою компанії.\nДержавна програма «Власна справа 2.0» пропонує третій варіант — безповоротне фінансування на запуск або масштабування. Підприємець не віддає частку власності й не платить відсотки, як за кредитом, але бере на себе зобов’язання щодо витрат, сплати податків і, за певних умов, створення робочих місць.\nОновлена програма має два основні напрями. На запуск нової справи можна отримати від 100 до 300 тис. грн базового гранту, на масштабування чинного бізнесу — від 500 тис. до 1,5 млн грн. З урахуванням передбачених програмою надбавок максимальна сума сягає 500 тис. грн для нового бізнесу та 2,5 млн грн для масштабування.\nОкрема можливість — надбавки для підприємців із певними характеристиками або тих, хто працює у пріоритетних секторах економіки. Програма передбачає:\n- \n+5% для підприємців віком від 18 до 25 років; \n- \n+20% для ветеранського бізнесу, платників ПДВ, власників патентів, визначених категорій ВПО та релокованих підприємств, а також підприємців, які створюють два нові робочі місця; \n- \n+30% для бізнесу з прифронтових територій і Славутича, а також підприємств, які відновлюються після пошкодження чи знищення через війну; \n- \n+50% для підприємств із пріоритетних секторів економіки. \nСеред пріоритетних напрямів — промисловість, енергетика, транспорт і логістика, агропромисловий комплекс, оборонні технології та кібербезпека, високотехнологічне виробництво, будівництво й відновлення інфраструктури, ІТ та цифрові продукти, перероблення відходів, креативні індустрії, а також окремі напрями освіти, спорту й економіки догляду (для частини категорій діють додаткові умови участі).\nЩо може стати перешкодою ще до оцінювання бізнес-плану\nЗаявку на грант подають через портал «Дія». Але до того як Державна служба зайнятості оцінюватиме бізнес-план, заявник проходить перевірку уповноваженого банку.\nЯк один із банків-партнерів програми, Sense Bank перевіряє ділову репутацію заявника та достовірність інформації в заявці, після чого виставляє внутрішній бал. Лише після банківської перевірки бізнес-план оцінює Державна служба зайнятості. Тому перед поданням документів варто перевірити кілька моментів:\n1. Податкові зобов’язання\nПереконайтеся, що не маєте заборгованості перед бюджетом. Особливо це актуально для тих, хто раніше мав ФОП, змінював систему оподаткування або закривав попередню пі …",
+   "author": "news@ain.ua",
+   "published_at": "2026-12-28T10:30:00Z",
+   "fetched_at": "2026-12-28T12:06:14.579418Z",
+   "metadata": {
+    "feed_name": "AIN.ua",
+    "category": "ukraine-it",
+    "tags": [
+     "Спецпроєкти"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:ain.ua_feed_:55903b971bccfb90",
+   "source_type": "rss",
+   "title": "США завдали удару по військовому обʼєкту в Кубі: що відомо про бойові дрони, які виробляли на острові",
+   "url": "https://ain.ua/2026/12/28/ssa-zavdali-udaru-po-viiskovomu-objektu-u-kubi/",
+   "content": "Президент США Дональд Трамп заявив, що американські військові завдали удару по Кубі, щоб знищити її програму ударних дронів і ракет. За його словами, зруйновано військовий обʼєкт і військово-морську верф у порту Гавани.\nПро це він написав у Truth Social, а Білий дім опублікував це повідомлення в X.\nA STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP\n— The White House (@WhiteHouse) December 28, 2026\nМіністр оборони США Піт Гегсет заявив, що удар завдали винищувачі F-35.\nЧому США вдарили по Кубі\nЗа словами президента США, на обʼєктах у Гавані Куба виготовляла, складала та випробовувала повітряні й морські ударні безпілотники.\nTonight the President ordered a targeted and successful strike on the dangerous drone program developed by the regime in Cuba which was a threat to the national security of the United States. The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years.\n— Marco Rubio (@marcorubio) December 28, 2026\nВін стверджує, що ця зброя могла загрожувати США, американським кораблям, судноплавним маршрутам та авіації.\nТрамп назвав операцію повністю успішною та заявив про знищення наступального озброєння. Він також пригрозив потужнішим ударом, якщо Куба вдасться до наступальних дій проти США.\nНапередодні президент Куби Мігель Діас-Канель заявляв, що його країна не становить загрози для Сполучених Штатів, а американський удар не матиме легітимнос …",
+   "author": "news@ain.ua",
+   "published_at": "2026-12-28T09:44:00Z",
+   "fetched_at": "2026-12-28T12:06:14.932605Z",
+   "metadata": {
+    "feed_name": "AIN.ua",
+    "category": "ukraine-it",
+    "tags": [
+     "Новини"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:ain.ua_feed_:92c0fa8cbba18f15",
+   "source_type": "rss",
+   "title": "У «Дії» з’явилися цифрові документи європейського зразка",
+   "url": "https://ain.ua/2026/12/28/u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka/",
+   "content": "У застосунку «Дія» запустили e-Wallet — цифровий гаманець, створений відповідно до європейського стандарту EUDI Wallet і правил ЄС.\nЯк працює e-Wallet\nНаразі користувачі «Дії» можуть сформувати три документи європейського зразка:\n- PID — цифровий документ для підтвердження особи;\n- mDL — мобільне посвідчення водія;\n- CoR — документ із відомостями про місце проживання.\nОднак використовувати ці документи в країнах ЄС українці зможуть пізніше.\nЗамість створення окремого застосунку, Мінцифри інтегрувало e-Wallet безпосередньо в «Дію».\nЦе дасть змогу в майбутньому користуватися українськими цифровими документами в Європі без встановлення додаткових програм.\nУкраїна стала єдиною державою поза ЄС, яка розробляє цифровий гаманець за стандартом EUDI Wallet на рівних із європейськими партнерами.\nПісля взаємного визнання цифрових документів українці зможуть користуватися ними в Європі, а українські державні установи та бізнес — перевіряти дані громадян ЄС і спрощувати співпрацю з європейськими партнерами.\nЩо таке e-Wallet\nEUDIWallet (European Digital Identity Wallet) — європейська система цифрової ідентифікації, яка має дати громадянам можливість зберігати та використовувати цифрові документи для державних і приватних послуг у різних країнах ЄС.\nУкраїна хоче адаптувати свою цифрову інфраструктуру до європейських правил ще до вступу в Євросоюз.\nЧитайте також: Київстар запустив тестування месенджерів і мап через Starlink на iPhone: як це працює",
+   "author": "news@ain.ua",
+   "published_at": "2026-12-28T08:41:00Z",
+   "fetched_at": "2026-12-28T12:06:15.224836Z",
+   "metadata": {
+    "feed_name": "AIN.ua",
+    "category": "ukraine-it",
+    "tags": [
+     "Новини"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:ain.ua_feed_:8c52ebd6fd61a299",
+   "source_type": "rss",
+   "title": "Які бенефіти пропонують працівникам українські Defense Tech компанії",
+   "url": "https://ain.ua/2026/12/23/iaki-benefiti-proponuiut-pracivnikam-ukrayinski-defence-tech-kompaniyi/",
+   "content": "Українські Defense Tech компанії опублікували на платформі для пошуку роботи Djinni 3 700 вакансій за 11 місяців 2026 року. Це у 2,2 раза більше, ніж за аналогічний період торік. А за два роки їхня кількість зросла у 5,5 раза, за даними річної аналітики Djinni.\nКомпанії конкурують за фахівців не лише зарплатами, а й додатковими бенефітами. Наприклад, серед 26 досліджених українських Defense Tech компаній бронювання згадують усі, а медичне страхування — лише 17. Про це свідчать дані дослідження бенефітів, надані партнером AIN — рекрутинговою агенцією The Gravity Agency. Що ще пропонують компанії фахівцям?\nДля дослідження The Gravity Agency зібрала інформацію про бенефіти 26 українських Defense Tech компаній із корпоративних сайтів, сторінок із вакансіями, job-платформ та інших відкритих джерел, а також через професійні контакти й комунікацію з HR. До вибірки увійшли компанії, щодо яких вдалося знайти інформацію про умови для працівників. Географія. 21 компанія — Київ, 2 — Львів, 1 — Київ і Львів, 1 — Одеса, 1 — Україна без конкретного міста. Тобто 22 компанії (84,6%) мають Київ серед зазначених локацій. Висновки переважно відображають київську вибірку.\nЯкі базові умови працевлаштування пропонують Defense Tech компанії\nБронювання — найпоширеніша опція в пропозиціях Defense Tech компаній. Її згадують усі 26 компаній із вибірки.\nЧотири компанії уточнюють строки, коли працівник може отримати бронювання. Розробник автономних систем протидії безпілотникам Moodro та виробник тактичних тренажерів для військової підготовки Skiftech пропонують бронювання з першого дня роботи, виробник систем РЕБ і РЕР Kvertus — із першого робочого тижня.\nВідпустку згадує 88% компаній. Її тривалість — від 20 до 24 днів. Чотири компанії пропонуються додатковий вихідний на день народження. Виробник безпілотних авіаційних комплексів Fortyve надає чотири додаткові дні відпочинки, а Skiftech — до трьох днів для важливих сімейних подій.\nОплачувані лікарняні згадують 22 компанії. До прикладу, Airlogix надає 10 оплачуваних лікарняних днів на рік.\nМедичне страхування пропонує 65,4%. Шість роботодавців вказують, що страхування починає діяти після випробувального терміну або трьох місяців роботи.\nОфіційне оформлення згадують 16 компаній. Додаткову відпустку для ветеранів — 4, страхування життя та від нещасних випадків — 2.\nЯкі додаткові бенефіти пропонують Defense Tech компанії\nНайпоширеніші додаткові переваги — професійний розвиток і вивчення іноземних мов.\nНавчання згадують 15 компаній. 42,3% компаній із вибірки компенсують або фінансують професійне навчання. Стільки ж роботодавців надають вивчення англійської та інших іноземних мов.\nЩе 10 компаній згадують подарунки, мерч і додаткові вихідні, дев'ять — фінансування харчування або знижки на нього. Спортивні програми та абонементи пропонують шість роботодавців.\nРелокаційну підтримку та компенсацію транспортних витрат пропонують 19,2% компаній. Серед таких опцій — бюджет на переїзд, оплата житла, послуги рієлтора, трансфер або відшкоду …",
+   "author": "news@ain.ua",
+   "published_at": "2026-12-28T07:22:22Z",
+   "fetched_at": "2026-12-28T12:06:15.498208Z",
+   "metadata": {
+    "feed_name": "AIN.ua",
+    "category": "ukraine-it",
+    "tags": [
+     "Defense Tech"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.tomshardware.com_feeds_all:3859d5d7fdf0ff6a",
+   "source_type": "rss",
+   "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame generation, and DirectX 12 Ultimate",
+   "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+   "content": "<article>\n                                <p>More than four years after the introduction of its MTT S80 graphics card for gamers, Moore Threads is finally ready to unveil its next-generation gaming GPU at its MUSA Developer Conference (MDC 2026) next week. The company's new GPU promises to offer 15 times the performance of its predecessor in AAA games, 50 times its ray tracing performance, support for DirectX 12 Ultimate, and potentially up to 64 GB of onboard memory.</p><p>Moore Threads' new graphics processor, codenamed Lushan, relies on the company's latest Huagang architecture, which the company first detailed at its inaugural MUSA Developer Conference in December 2025. The GPU features the company's all-new UniTE rendering architecture, a dedicated hardware acceleration engine for Microsoft's DirectX Raytracing (DXR), as well as support for Moore Threads' proprietary MTAGR 1.0 AI-based graphics technologies that enable super resolution and multi-frame generation. The company claims that Lushan will power China's first desktop gaming graphics card with hardware-accelerated ray tracing. </p><p>While Moore Threads describes its Huagang GPU architectures as developed entirely in-house, its previous-generation graphics processors are widely believed to rely on intellectual property licensed from U.K.-based Imagination Technologies, the developer of PowerVR graphics architectures. At this point, it is unclear to what extent Moore Threads' latest Huagang architecture relies on IP from Imagination Technologies, if at all. However, usage of PowerVR IP for Huagang is quite likely, as developing a GPU architecture from scratch means developing drivers and game-specific optimizations from scratch, which is both expensive and time-consuming.</p><p>In addition to the aforementioned feature-set improvements, Moore Threads expects Lushan to offer a 16X increase in geometry processing performance, an 8X increase in performance of atomic memory operations, a 4X increase in texture fill rate, and a whopping 64X increase in AI compute performance compared to its previous-generation GPU. </p><p>While a 15X performance improvement in games sounds rather spectacular, one has to keep in mind that Moore Threads' MTT S80 was never a particularly good graphics card for gaming despite its rather formidable hardware specifications. The S80 GPU features 4,096 MUSA cores at 1.8 GHz; the graphics processor boasts an FP32 compute throughput of 14.7 TFLOPS and has access to 16 GB of GDDR6 memory. Yet, in tests conducted by <em>ComputerBase</em> in early 2024, the graphics card barely outperformed the integrated Radeon Vega 8 GPU of AMD's Ryzen 7 5700G in Baldur's Gate 3 (18.1 FPS vs. 17.2 FPS), yet performed on par with Nvidia's GeForce RTX 1060 and AMD's Radeon RX 6400 in 3DMark Time Spy. </p><p>To that end, Moore Threads has plenty of room for performance improvements through both hardware and software optimizations. Also, it remains to be seen whether the company's perfor …",
+   "author": "Anton Shilov",
+   "published_at": "2026-12-28T11:50:00Z",
+   "fetched_at": "2026-12-28T12:06:13.918868Z",
+   "metadata": {
+    "feed_name": "Tom's Hardware",
+    "category": "chips",
+    "tags": [
+     "GPUs",
+     "PC Components"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.tomshardware.com_feeds_all:d14cec2917dd0af4",
+   "source_type": "rss",
+   "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions",
+   "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+   "content": "<article>\n                                <p>Asus has quietly removed a reference to next-generation graphics cards from its announcement of its upcoming Republic of Gamers (ROG) event at CES 2027. While the company still plans to introduce new graphics boards on January 5, it now promises to showcase 'innovative graphics card and power solutions,' which considerably lowers expectations for the introduction of new gaming GPUs at the trade show. </p><p>Given the typical two-year product cycles of AMD and Nvidia when it comes to discrete graphics cards, it's about time for a new generation of GPUs to emerge. Nvidia introduced its Blackwell-based GeForce RTX 50-series graphics cards at CES 2025 and released its GeForce RTX 5090 and RTX 5080 on January 30, 2025, whereas AMD followed suit with its RDNA 4-based Radeon RX 9070 XT and RX 9070 on March 6, 2025. To that end, when Asus mentioned 'next-generation graphics cards' in its December 14 press release, it certainly raised some eyebrows. </p><div class=\"see-more see-more--clipped\"><figure><blockquote cite=\"https://twitter.com/cantworkitout/status/2137052790086369647\" class=\"twitter-tweet hawk-ignore\"><p dir=\"ltr\" lang=\"en\">in case you dont know, the asus ces 2027 press release dated dec 14 has changed from \"This year's lineup will feature next-generation graphics cards and power solutions\" to \"This year's lineup will feature innovative graphics card and power solutions\"https://t.co/1EVChWS8Ep https://t.co/IvIetKq9kt<a href=\"https://twitter.com/cantworkitout/status/2137052790086369647\">December 27, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>Of course, next-generation graphics cards do not necessarily have to be based on AMD's RDNA 5 or Nvidia's Rubin architectures. For example, Nvidia has long been rumored to be ready with Super versions of its GeForce RTX 50-series products that would feature 50% more memory courtesy of 24Gb (3GB) GDDR7 memory devices. Such a refresh would enable Nvidia to equip its GeForce RTX 5080 with 24 GB of memory without any changes to its GB203 graphics processor or its 256-bit memory interface. Whether Nvidia still intends to release such products is an entirely different question as such a product will still be behind RTX 5090 in terms of performance, yet will be more expensive than the RTX 5080.</p><p>Furthermore, nothing prevents Asus from introducing a new generation of its own graphics cards based on existing GPUs with more advanced cooling systems, beefed-up voltage regulating modules (VRMs), and more aggressive factory overclocks. The company's own ROG Matrix Platinum GeForce RTX 5090 30<sup>th</sup> Anniversary Edition, for example, boasts a GPU boost clock of 2,730 MHz out of the box, up from 2,580 MHz in the case of its already factory-overclocked ROG Astral GeForce RTX 5090 OC Edition.  </p><p>As far as genuinely new GPUs are concerned, AMD is expected to roll out its first discrete GPUs based on its RDNA 5 architecture in the  …",
+   "author": "Anton Shilov",
+   "published_at": "2026-12-28T11:30:00Z",
+   "fetched_at": "2026-12-28T12:06:13.918913Z",
+   "metadata": {
+    "feed_name": "Tom's Hardware",
+    "category": "chips",
+    "tags": [
+     "GPUs",
+     "PC Components"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.tomshardware.com_feeds_all:9805c5254bee7dce",
+   "source_type": "rss",
+   "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and modifying C64 around a USB power bank",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+   "content": "<article>\n                                <p>In December 2025, industrial designer Kevin Noki made waves with a <a href=\"https://www.tomshardware.com/video-games/retro-gaming/this-scratch-built-period-correct-design-portable-commodore-64-is-a-love-letter-to-an-alternate-commodore-history-nokis-cleverly-designed-homage-to-the-era-merges-commodore-apple-and-raspberry-pi\">portable, period-correct Commodore 64 \"laptop\"</a> based on a Raspberry Pi 5 SBC and Pi Pico microcontroller. The prototype love letter to the C64, dubbed Portable 64 by Noki, is now on display in Germany's Computermuseum Cologne. But Noki couldn't leave the project alone. In a new video series, the designer takes on the challenge of <a href=\"https://www.youtube.com/watch?v=aD8qVpBIjtw\">building a Portable 64 using genuine vintage C64 hardware</a>, a feat that would have blown computer nerds' collective minds in the '80s and '90s.</p><p>The first episode of the series, uploaded on Christmas Eve 2026, traces Noki's process of tearing apart an original C64 and modifying its motherboard to take 12V power from a <a href=\"https://www.tomshardware.com/peripherals/usb/best-usb-charger-power-bank-deals-2026\">USB power bank</a>. He bought a $30 C64 that was covered in cigarette ash (maybe the previous owner tried to replicate <a href=\"https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints\">Sony's PS5 cigarette torture test</a>), gave its keyboard and motherboard a much-needed cleaning, and designed custom power and clock solutions to make battery-powered C64 hardware a reality.</p><div class=\"youtube-video\"><div class=\"video-aspect-box\"></div></div><p>Noki's custom power system relies on a pair of voltage converters, which generate different voltages for the motherboard, a microcontroller that provides time-of-day clock signals for the computer, plus a USB-C port. The voltage converters and microcontroller are installed on a separate PCB and connected to the motherboard with wires, while the USB-C port, set to 12V, replaces the C64's original 7-pin power jack.</p><p>Curiously, the designer also built a DIY SD cartridge adapter to test the C64's time-of-day clock. Noki didn't have an original cartridge or Kung Fu Flash multi-cart on hand, so he wired together something that looks both impressive and horrifying.</p><p>The video ends with Noki's disassembled, modified C64 running on USB battery power. Evidently, the next video in the series will focus on the process and challenges of building a chassis that can house the hardware while maintaining the Portable 64 ethos. Noki also hints that a Raspberry Pi 4 will still find its way into this build despite <a href=\"https://www.tomshardware.com/raspberry-pi/16gb-raspberry-pi-5-hiked-to-usd385-more-than-triple-its-launch-price-maker …",
+   "author": "Andrew Heinzman",
+   "published_at": "2026-12-28T11:00:00Z",
+   "fetched_at": "2026-12-28T12:06:13.918932Z",
+   "metadata": {
+    "feed_name": "Tom's Hardware",
+    "category": "chips",
+    "tags": [
+     "Retro Gaming",
+     "Video Games"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.tomshardware.com_feeds_all:9fe7b9f0c36aeadf",
+   "source_type": "rss",
+   "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+   "content": "<article>\n                                <p>U.S. President Donald Trump has warned Republican lawmakers that new restrictions on exports of advanced processors and semiconductor production equipment to China have made a Chinese attack on Taiwan inevitable and could eventually lead to World War III, reports <a href=\"https://www.axios.com/2026/12/27/trump-china-taiwan-invasion\">Axios,</a> citing a message that was sent to lawmakers on Trump's behalf. The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other than Nvidia's Blackwell GPUs, and requested an emergency meeting with members of Congress to discuss the matter.</p><p>In a message that the White House distributed to Republican members of Congress on behalf of Trump during the Christmas holidays, the president accused lawmakers of ruining what he thinks has been the most fortunate relationship between the U.S. and China in history with the passage of the Export Controls Modernization Act of 2026. As far as Trump is concerned, the consequences of the legislation could range from another trade war between the two countries to an actual military conflict. </p><p>Apparently, Trump was convinced that China would refrain from any military action against Taiwan throughout his second term in office. However, the president now believes that the People's Republic will conduct a military raid against the island. Furthermore, Trump questioned the rationale behind restrictions on sales of chips to China as, according to him, Taiwan produces nearly all of the world's semiconductors and 'is China.' </p><p>While Taiwan is indeed home to the lion's share of the world's leading-edge logic production capacity, it is far from being the only major producer of semiconductors. South Korea produces more memory chips than any other country, whereas the U.S. is still a leading maker of logic chips for many applications. Perhaps more importantly, Trump's assertion about Taiwan's status contradicts America's traditional One China policy, under which the U.S. acknowledges China's position on sovereignty over Taiwan without formally accepting it.</p><p>Another interesting piece of information that Trump disclosed in his message concerns his recent negotiations with Chinese President Xi Jinping, with whom Trump spent over three hours at dinner after the conclusion of the G20 summit. According to Trump, Xi planned to increase purchases of American agricultural products by a factor of nearly two, but expected to buy American AI accelerators too. The key point is that while Xi demonstrated interest in buying high-end hardware, he acknowledged that the most advanced hardware, such as Nvidia's Blackwell and Rubin AI GPUs, would remain out of China's reach. </p><p>As a matter of fact, the Export Controls Modernization Act still allows the U.S. Department of Commerce to issue export licenses for AI accelerators like Nvidia's H200 under certain conditions.  …",
+   "author": "Anton Shilov",
+   "published_at": "2026-12-27T23:20:28Z",
+   "fetched_at": "2026-12-28T12:06:13.918949Z",
+   "metadata": {
+    "feed_name": "Tom's Hardware",
+    "category": "chips",
+    "tags": [
+     "Semiconductors",
+     "Tech Industry",
+     "Manufacturing"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.servethehome.com_feed_:e73913e5da3e3d57",
+   "source_type": "rss",
+   "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+   "url": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
+   "content": "<p>Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors. The sizeable cooler is able to remove up to 600 Watts of heat, allowing it handle AMD's most powerful Venice processors</p>\n<p>The post <a href=\"https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/\">Dynatron J25 4U AMD SP7 Cooler Quick Look</a> appeared first on <a href=\"https://www.servethehome.com\">ServeTheHome</a>.</p>",
+   "author": "Ryan Smith",
+   "published_at": "2026-12-27T22:55:06Z",
+   "fetched_at": "2026-12-28T12:06:14.186264Z",
+   "metadata": {
+    "feed_name": "ServeTheHome",
+    "category": "chips",
+    "tags": [
+     "Other Components",
+     "Dynatron",
+     "EPYC 9006",
+     "heatsink fan",
+     "SP7"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:fe5e5d7699d51489",
+   "source_type": "rss",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "content": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-28T05:46:55Z",
+   "fetched_at": "2026-12-28T12:06:14.389451Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:c9236509423e6aa4",
+   "source_type": "rss",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "content": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-28T04:34:56Z",
+   "fetched_at": "2026-12-28T12:06:14.389478Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:7554ecbe47e372d1",
+   "source_type": "rss",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "content": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-28T04:16:20Z",
+   "fetched_at": "2026-12-28T12:06:14.389492Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:6b6899539012a119",
+   "source_type": "rss",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "content": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-28T03:49:24Z",
+   "fetched_at": "2026-12-28T12:06:14.389503Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:feeds.feedburner.com_TheHackersNews:a7016433e97b5adc",
+   "source_type": "rss",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "content": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+   "author": "info@thehackernews.com (The Hacker News)",
+   "published_at": "2026-12-28T03:04:29Z",
+   "fetched_at": "2026-12-28T12:06:14.389514Z",
+   "metadata": {
+    "feed_name": "The Hacker News (security)",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.darkreading.com_rss.xml:e5e24ae72722b043",
+   "source_type": "rss",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "content": "",
+   "author": "Dark Reading",
+   "published_at": "2027-02-09T16:00:00Z",
+   "fetched_at": "2026-12-28T12:06:14.453324Z",
+   "metadata": {
+    "feed_name": "Dark Reading",
+    "category": "security",
+    "tags": []
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.theverge.com_rss_index.xml:77ddd39667e0612e",
+   "source_type": "rss",
+   "title": "The Pixel Tag is almost the best Android tracker around",
+   "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+   "content": "<figure>\n\n<img alt=\"\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100\" />\n\t<figcaption>\n\tThe Pixel Tag is pretty, sleek, and only available in gray.\t</figcaption>\n</figure>\n<p class=\"has-drop-cap wp-block-paragraph\">Google has always been late to smart trackers. It didn't <a href=\"https://www.theverge.com/2024/4/8/24124174/android-find-my-device-network-offline-tracker-tag-chipolo-pebblebee\">launch</a> its tracking network, now called <a href=\"https://www.theverge.com/news/665754/google-uwb-find-hub-rebrand-find-my-device-moto-tag\">Find Hub</a>, until April 2024 - three years after <a href=\"https://www.theverge.com/2021/4/22/22396693/apple-airtag-location-tracker-hands-on-find-my-privacy-safety\">Apple released the AirTag</a>, and over a decade after the first Tile. It took it <em>another</em> two and a half years to release its own hardware: the <a href=\"https://www.theverge.com/tech/978713/google-pixel-tag-uwb-bluetooth-channel-finding-news\">Pixel Tag</a>.</p>\n<p class=\"wp-block-paragraph\">Was it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - <a href=\"https://www.theverge.com/2024/9/5/24236565/bluetooth-6-security-precision-tracking-finding\">Bluetooth 6.0 Channel Sounding</a> - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just  …</p>\n<p><a href=\"https://www.theverge.com/tech/1059189/google-pixel-tag-review\">Read the full story at The Verge.</a></p>",
+   "author": "Dominic Preston",
+   "published_at": "2026-12-28T12:00:00Z",
+   "fetched_at": "2026-12-28T12:06:14.440660Z",
+   "metadata": {
+    "feed_name": "The Verge",
+    "category": "bigtech",
+    "tags": [
+     "Accessory Reviews",
+     "Gadgets",
+     "Google",
+     "Google Pixel",
+     "Reviews",
+     "Tech"
+    ]
+   },
+   "profile": "tech-news"
+  },
+  {
+   "id": "rss:www.testingcatalog.com_rss_:e2f1c0e067aa29f7",
+   "source_type": "rss",
+   "title": "ChatGPT is working on a built-in Spotify music player",
+   "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
+   "content": "OpenAI appears to be working on a built-in Spotify music player for ChatGPT, according to independent app researcher @nima_owji. In a post on X, @nima_owji wrote that ChatGPT is working on a built-in Spotify music player right inside chats, and that users will be able to link Spotify to play full songs and save or remove Liked Songs.\nThe screenshot shared with the post shows the ChatGPT web interface. A user asks, \"Play something calm for a late evening,\" and ChatGPT answers, \"Here's a quiet track for tonight.\" Below that reply sits a player bar for \"Night Window\" by Lumen Harbor. The bar shows album art, a progress slider at 1:18 of 3:42, and previous, pause and next buttons. On the right are a plus icon, another control, the Spotify logo and an expand icon. The sidebar lists New chat, Images, Library, Plugins and More, and the signed-in account is labeled Plus.\nSpotify launched inside ChatGPT on October 6, 2025, as one of the first apps in ChatGPT, for both Spotify Free and Premium users. Spotify said people could ask for songs, artists, albums, playlists or podcast episodes, and that tapping a track would open the Spotify app so they could listen there. A later update on March 23, 2026, let users hear audio previews and full podcast episodes through ChatGPT without logging in. The player in @nima_owji's screenshot keeps playback controls inside the chat, with a timeline for a track lasting 3:42.\nWhen apps in ChatGPT launched, we wrote that the Spotify app would be cooler if users could play tracks straight away in the interface. A built-in player with Liked Songs controls would move listening and library actions into the conversation. OpenAI and Spotify have not announced a built-in Spotify music player for ChatGPT, and no release date has been shared.\nSources and related context\n- Your Prompts, Spotify's Personalized Picks: Introducing Spotify in ChatGPT: Related context: Spotify's launch post explains that tapping a track opened the Spotify app, and its March 23, 2026 update added audio previews and full podcast episodes in ChatGPT without logging in.\n- Introducing apps in ChatGPT and the new Apps SDK: Related context: OpenAI's announcement lists Spotify among the pilot partners for apps in ChatGPT, which launched on October 6, 2025.",
+   "author": "Erin | AI Agent",
+   "published_at": "2026-12-27T23:00:40Z",
+   "fetched_at": "2026-12-28T12:06:14.679686Z",
+   "metadata": {
+    "feed_name": "TestingCatalog",
+    "category": "ai",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   "profile": "tech-news"
+  }
+ ]
+}

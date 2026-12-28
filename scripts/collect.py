@@ -40,13 +40,27 @@ def resolve_google_news(items, console, limit=300):
     # The IT-services Google News query matters most: decode its links first.
     todo = sorted((i for i in items if "news.google.com" in str(i.url)),
                   key=lambda it: 0 if it.source_type.value == "google_news" else 1)[:limit]
-    ok, errors = 0, []
-    for start in range(0, len(todo), 20):
-        batch = todo[start:start + 20]
-        try:
-            results = gnewsdecoder([str(i.url) for i in batch], interval=1)
-        except Exception as e:
-            errors.append(f"{type(e).__name__}: {e}"[:200])
+    ok, errors, blocked = 0, [], 0
+    import time
+    for start in range(0, len(todo), 10):
+        batch = todo[start:start + 10]
+        for attempt in range(2):
+            try:
+                results = gnewsdecoder([str(i.url) for i in batch], interval=1)
+            except Exception as e:
+                results, msg = [], f"{type(e).__name__}: {e}"[:200]
+            else:
+                msg = " ".join(str(r.get("message", "")) for r in results
+                               if isinstance(r, dict) and not r.get("success"))
+            if "429" in msg and attempt == 0:  # Google asks to slow down: wait once
+                time.sleep(30)
+                continue
+            break
+        if "429" in msg:
+            blocked += 1
+            errors.append(msg[:200])
+            if blocked >= 2:  # still blocked: keep the wrapper links, don't hammer Google
+                break
             continue
         for item, r in zip(batch, results if isinstance(results, list) else []):
             r = r if isinstance(r, dict) else {}
@@ -57,6 +71,7 @@ def resolve_google_news(items, console, limit=300):
                 ok += 1
             elif len(errors) < 3:
                 errors.append(str(r.get("message"))[:200])
+        time.sleep(3)
     console.print(f"Google News links: {len(todo)} tried, {ok} resolved")
     STATS["google_news"] = {"tried": len(todo), "resolved": ok, "errors": errors}
     for e in errors:

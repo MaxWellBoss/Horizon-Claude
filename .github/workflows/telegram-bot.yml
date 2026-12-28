@@ -72,7 +72,7 @@ jobs:
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}"
-          git add -A state requests raw/poll triggers
+          git add -A state requests raw triggers
           git diff --cached --quiet && exit 0
           git commit -q -m "bot check: $KEY"
           ok=1

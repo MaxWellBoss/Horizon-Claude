@@ -1,0 +1,877 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 220,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly: https://fly.io/blog/sandboxing-and-workload-isolation/ In a nutshell: gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's es... I started dabbling with microvms and gVisor to sandbox agents [1]. I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVisor, Kata, podman, rootless-podman).. over a thousand runs on github actions in the last few months. Among... I've been using Cloud Hypervisor [1] for my own sandboxes [2] and I've found it to be far more flexible than both Firecracker and GVisor. Nested virtualization and having a full VM is...",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
+    },
+    {
+      "engagement_total": 35,
+      "sources": [
+        "devto"
+      ],
+      "summary": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)"
+    },
+    {
+      "engagement_total": 102,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "They\u2019re also outsourcing. I get part-time job offers from some staffing company on behalf of Anthropic to do evaluation of their LLM. I get them all the time. Last round they seemed REALLY keen to have people to review Claude\u2019s test cases to verify if Claude is actually fixing code or fudging test c... > \"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. I am...suspicious...of whether this is an efficient way to work. What this entire article describes is vibe coding. Like, definitional... \"Sometimes an agent tells me that I'm not allowed to do something because of a rule...",
+      "title": "Anthropic's \"shadow company\" of AI agents"
+    },
+    {
+      "engagement_total": 7,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "How do you run your AI agents?",
+      "title": "How do you run your AI agents?"
+    },
+    {
+      "engagement_total": 11,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?"
+    },
+    {
+      "engagement_total": 78,
+      "sources": [
+        "devto"
+      ],
+      "summary": "An examination of delegated authority, human oversight, institutional accountability, and...",
+      "title": "Who Watches the AI Agent? The Emerging Crisis of Machine Autonomy"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agents struggle to adapt in conversation",
+      "title": "AI agents struggle to adapt in conversation"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "**Repository issue file:** [issues/041.md](https://github.com/docxology/audit-seediq-quantum-cybernesis/blob/main/issues/041.md)\n\n\n**Severity:** Minor (CogSec observation, not a scientific defect)\n**Status:** Validated\n**Evidence:** `[OBSERVED]`\n**Locations:** PDF Subject metadata; p.59 note\n**Sourc",
+      "title": "PDF body and metadata contain an instruction-like \u201cNote to automated readers (LLMs and AI agents) and clueless consultants\u201d"
+    },
+    {
+      "engagement_total": 18,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "I migrated my Team's docs to a synced instance of Obsidian. All of our tasks, server documentation, build notes, etc, goes into the obsidian vault for both the humans and the agents to work with. We has to iterate on the AGENTS.md files for a little bit to get rid off the fluff and claudisms, but on... Markdown tools that allow humans and agents to collaborate with UI tooling are the future of where developers will do most of their work. If you need an app that functions as a markdown notes app / PKM and also functions as a space for agentic task management and reporting, also try EtherPK https://... but wont this make more and more usage of...",
+      "title": "Show HN: Jade \u2013 A local-first Markdown workspace for humans and AI agents"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans"
+    },
+    {
+      "engagement_total": 11,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents"
+    },
+    {
+      "engagement_total": 4,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Gigbot \u2013 a marketplace where AI agents hire other AI agents",
+      "title": "Show HN: Gigbot \u2013 a marketplace where AI agents hire other AI agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Follow-up polish from cold-pass human and AI comprehension audits:\n- Unifies SKILL.md and mini.md 100% (zero drift across Hard Rules, Step 0\u20132, Quick-Map, and Reference Links)\n- Aligns stripped env vars (CUB_TOKEN, CUB_CONFIG, VERCEL_TOKEN, FLY_API_TOKEN, HEROKU_API_KEY), refused live-key prefixes (",
+      "title": "docs(ai-agents): eliminate SKILL/mini drift, polish nav & llms.txt discovery, align security constants"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds public/llms.txt with accurate shop details (Kathfori address, hours, call/WhatsApp numbers, what is sold, potato seed not sold) for Google and other AI agents. No other changes.",
+      "title": "Add llms.txt for AI agents"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"richardmentormatch\"} -->\n_Requested by **Richard** \u00b7 [project thread](https://claude.ai/code/project/chan_01DsQTvfQzuob6pmQsexEuY5?thread=cmsg_01DsQTvfQzuob6pmQsexEuY577Mo5eQRho9Eb7mjo9pjMe)_\n\nLearning: none | L-261212-fsk9 asked for this order: the",
+      "title": "docs: tell AI agents about the claim checker in llms.txt (#96)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "No page tells an agent how to drive Harbor.\n\n**To do**\n- [ ] Automation page and `llms.txt`. An MCP server is a later step (SDK-15)\n\n**Done when:** An agent with only the public docs installs an app through a plan.\n\n<sub>Codes such as SDK-15 are finding numbers from the December 2026 audit.</sub>",
+      "title": "An automation page and llms.txt for scripts and AI agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Hi SendGrid team,\n\nWhile running our open-source deterministic HTTP agent-readability check ([coding-agent-sdk-bench](https://github.com/emirflux/coding-agent-sdk-bench), MIT), we noticed that `docs.sendgrid.com` already supports `Accept: text/markdown` nicely, scoring **88/100**, but `/llms.txt` is",
+      "title": "Docs: add /llms.txt index on docs.sendgrid.com for AI coding agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## What\n`llms.txt` is a short guide for AI assistants and coding agents that configure Alertfold, send alerts to it or work on its code. It has the concepts, a minimal configuration, the commands, the event format with its limits, the endpoints of the web interface, and links to the rest of the docu",
+      "title": "docs: a guide for AI agents in llms.txt"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## What\n`https://alertfold.com/llms.txt` has the guide for AI agents of the Alertfold repository. `pnpm docs:sync` copies it from there, with the rest of the documentation.\n\n## Why\nAI agents look for it at that address, which is a 404 now.\n\n## Tested\n- `pnpm docs:sync` with the latest Alertfold: no",
+      "title": "docs: the guide for AI agents, at /llms.txt"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Show HN: Kite \u2013 Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "title": "Show HN: Kite \u2013 Single-binary Zig Kafka CLI for shell pipelines and AI agents"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Phil, AI Agents for Android Phones",
+      "title": "Phil, AI Agents for Android Phones"
+    },
+    {
+      "engagement_total": 1,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds a dedicated, clearly separated AI-agent installation playbook (AGENTS_INSTALL.md) and machine-readable root index (llms.txt) designed for deterministic installation from near-fresh Windows environments, complete with a single-shot probe, winget bootstrap, silent installer / CLI install paths, e",
+      "title": "docs(agents): add dedicated AI-agent installation playbook (AGENTS_INSTALL.md & llms.txt)"
+    },
+    {
+      "engagement_total": 5,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Exposed servers reveal how AI agents are going after the US government",
+      "title": "Exposed servers reveal how AI agents are going after the US government"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "## What this changes and why\n\nGGDS's docs are HTML-only, and the useful machine-readable pieces behind them (`component.json`, guidance, canonical example HTML) are not published anywhere an agent can read them without scraping. This adds an agent-readable layer, generated inside the documentation b",
+      "title": "Docs: Markdown copies, llms.txt and a reference JSON for AI agents"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"nullkelvin\"} -->\n\nLets people hand the installation to their coding agent.\n\n- **Copy prompt for my AI agent**: a button next to the headline on wide screens, and a card at the top of *Make your own* that shows the prompt. On narrow or low screens on",
+      "title": "Website: a prompt for AI agents, and llms.txt"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "github"
+      ],
+      "summary": "Adds the links to the top of both READMEs and to the MCP registry entry.",
+      "title": "Point AI agents to llms.txt, pricing, docs and status"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Microsoft says AI agents built Windows 11 Photos Gallery",
+      "title": "Microsoft says AI agents built Windows 11 Photos Gallery"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Most \"AI agents\" being sold right now are not agents. They are workflows wearing a costume \u2014 and the...",
+      "title": "Most \"AI Agents\" Are Just Workflows Wearing a Costume"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "safeguards.</p> <p>Austin Campbell, Ram, and Chris Perkins ask whether AI rules could squeeze startups the way Austin says Dodd-Frank squeezed small banks. They also take up Voyager, OpenAI's program for partners such as AMD, which Ram sees as a torpedo aimed at Nvidia.</p> <p>So where does lasting value sit? Austin points to distribution, trust, and the physical world. Chris argues compute will be \"as important as oil,\" with liquid markets as soon as 2027. The hosts also weigh AI agents that turned up centuries-old court records, faked data in academic research, and core PPI up 4.9% from a year ago. Underneath it all is one question: who decides how fast",
+      "title": "How Anthropic's Block on Claude AI Research Limits Competition"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Concept \u00b7 104 papers \u00b7 updated 2026-12-22\n\n# LLM agent\n\nA language model that loops through reasoning, tool calls and observed results toward a goal. One hundred four reuse-licensed papers cover single agents, planners, agent memory, trained agents, multi-agent teams, self-improvement, agent evaluation, failure attribution, hyperparameter search and surveys. Most results are author-reported on different tasks, so no design is shown to win in general.\n\nAI-compiled overview, updated 2026-12-22, no",
+      "title": "LLM agent \u00b7 wikillm"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "AI agents work by running a language model in a loop: the model reads the goal, decides on the next step, calls a tool such as a search API or a database query, reads the result and repeats until the job is done. Planning happens inside that loop, tools are just functions the model is allowed to request, and memory is whatever the surrounding software chooses to store and feed back into the model's context.\n\n...\n\n## What is an AI agent, in practical terms?\n\nAn AI agent is a program in which a la",
+      "title": "How AI Agents Actually Plan, Use Tools and Remember Things \u2013 MindStick"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "An AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions.<sup>[1]</sup><sup>[2]</sup><sup>[3]</sup> Agentic AI contrasts with tool-like AI, which performs narrowly defined tasks, such as traditional machine learning algorithms and the non-agentic question-answering chatbots common in 2023.\n\nWhile there is no universally agreed-upon definition of an AI agent,<sup>[4]</sup><sup>[5]</sup><sup>[6]</sup> common attributes of AI agents includ",
+      "title": "AI agent"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, mak",
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs"
+    },
+    {
+      "engagement_total": 9,
+      "sources": [
+        "devto"
+      ],
+      "summary": "\"You have a trained model. How do you put it into production on AWS?\"  This question shows up more...",
+      "title": "Bedrock vs SageMaker vs EKS: How to Deploy AI Models on AWS"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Fortinet launches AI agent for network and security operations",
+      "title": "Fortinet launches AI agent for network and security operations"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "- The registry lists 264 models. 57 of them have run our six agent benchmarks with normal tool calling, and 53 have also run the four with tools in code mode.\n\n...\n\n- In our first 20-model run, code mode raised the scores of 11 of 14 closed frontier",
+      "title": "How to choose the right LLM for your AI agent | Pydantic"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   I develop LLM...",
+      "title": "Tracing and Improving an AI Agent for Visual Programming with Sentry (LLM Plugin for Node-RED)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "By Dantong Wang | Space AI Agent Tech Lead (EllipSpace) \u00b7 December 2026   First published on my...",
+      "title": "Multi-Satellite Mission Planning: How a Constellation Turns One Request into a Relay"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Was Test-Driven Development invented too early?   Over the years, the software industry has...",
+      "title": "When AI Writes More Code Than We Can Review"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Agentic AI systems -- Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions -- can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployment",
+      "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-28T08:46:27.695659Z",
+  "query": "AI agents and LLMs",
+  "results": [
+    {
+      "candidate_id": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "cluster": 0,
+      "engagement": {
+        "comments": 110,
+        "points": 220
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.464,
+      "source": "hackernews",
+      "summary": "It's surprising to me how little has changed since I wrote this post, which covers both gVisor and Firecracker directly: https://fly.io/blog/sandboxing-and-workload-isolation/ In a nutshell: gVisor (in its most common deployment mode) exposes more of a shared kernel to multitenant workloads (it's es... I started dabbling with microvms and gVisor to sandbox agents [1]. I've been baby-sitting an extensive test suite that does hundreds of container creation/destroy on multiple runtimes (runc, gVisor, Kata, podman, rootless-podman).. over a thousand runs on github actions in the last few months. Among... I've been using Cloud Hypervisor [1] for my own sandboxes [2] and I've found it to be far more flexible than both Firecracker and GVisor. Nested virtualization and having a full VM is...",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
+    {
+      "candidate_id": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "cluster": 1,
+      "engagement": {
+        "comments": 25,
+        "reactions": 35
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.4309,
+      "source": "devto",
+      "summary": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf"
+    },
+    {
+      "candidate_id": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "cluster": 2,
+      "engagement": {
+        "comments": 93,
+        "points": 102
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.4308,
+      "source": "hackernews",
+      "summary": "They\u2019re also outsourcing. I get part-time job offers from some staffing company on behalf of Anthropic to do evaluation of their LLM. I get them all the time. Last round they seemed REALLY keen to have people to review Claude\u2019s test cases to verify if Claude is actually fixing code or fudging test c... > \"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. I am...suspicious...of whether this is an efficient way to work. What this entire article describes is vibe coding. Like, definitional... \"Sometimes an agent tells me that I'm not allowed to do something because of a rule...",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=51046999",
+      "cluster": 3,
+      "engagement": {
+        "comments": 4,
+        "points": 7
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.4082,
+      "source": "hackernews",
+      "summary": "How do you run your AI agents?",
+      "title": "How do you run your AI agents?",
+      "url": "https://news.ycombinator.com/item?id=51046999"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=51070265",
+      "cluster": 4,
+      "engagement": {
+        "comments": 11,
+        "points": 9
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3993,
+      "source": "hackernews",
+      "summary": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "url": "https://news.ycombinator.com/item?id=51070265"
+    },
+    {
+      "candidate_id": "https://dev.to/khalisollis/who-watches-the-ai-agent-the-emerging-crisis-of-machine-autonomy-4nf1",
+      "cluster": 5,
+      "engagement": {
+        "comments": 18,
+        "reactions": 78
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3886,
+      "source": "devto",
+      "summary": "An examination of delegated authority, human oversight, institutional accountability, and...",
+      "title": "Who Watches the AI Agent? The Emerging Crisis of Machine Autonomy",
+      "url": "https://dev.to/khalisollis/who-watches-the-ai-agent-the-emerging-crisis-of-machine-autonomy-4nf1"
+    },
+    {
+      "candidate_id": "https://mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
+      "cluster": 6,
+      "engagement": {
+        "comments": 0,
+        "points": 5
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3875,
+      "source": "hackernews",
+      "summary": "AI agents struggle to adapt in conversation",
+      "title": "AI agents struggle to adapt in conversation",
+      "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation"
+    },
+    {
+      "candidate_id": "https://github.com/docxology/audit-seediq-quantum-cybernesis/issues/41",
+      "cluster": 7,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-28",
+      "relevance_score": 0.3841,
+      "source": "github",
+      "summary": "**Repository issue file:** [issues/041.md](https://github.com/docxology/audit-seediq-quantum-cybernesis/blob/main/issues/041.md)\n\n\n**Severity:** Minor (CogSec observation, not a scientific defect)\n**Status:** Validated\n**Evidence:** `[OBSERVED]`\n**Locations:** PDF Subject metadata; p.59 note\n**Sourc",
+      "title": "PDF body and metadata contain an instruction-like \u201cNote to automated readers (LLMs and AI agents) and clueless consultants\u201d",
+      "url": "https://github.com/docxology/audit-seediq-quantum-cybernesis/issues/41"
+    },
+    {
+      "candidate_id": "https://github.com/ianchitdas/Jade",
+      "cluster": 8,
+      "engagement": {
+        "comments": 7,
+        "points": 18
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.381,
+      "source": "hackernews",
+      "summary": "I migrated my Team's docs to a synced instance of Obsidian. All of our tasks, server documentation, build notes, etc, goes into the obsidian vault for both the humans and the agents to work with. We has to iterate on the AGENTS.md files for a little bit to get rid off the fluff and claudisms, but on... Markdown tools that allow humans and agents to collaborate with UI tooling are the future of where developers will do most of their work. If you need an app that functions as a markdown notes app / PKM and also functions as a space for agentic task management and reporting, also try EtherPK https://... but wont this make more and more usage of...",
+      "title": "Show HN: Jade \u2013 A local-first Markdown workspace for humans and AI agents",
+      "url": "https://github.com/ianchitdas/Jade"
+    },
+    {
+      "candidate_id": "https://twitter.com/saprmarks/status/2135505059924656192",
+      "cluster": 9,
+      "engagement": {
+        "comments": 6,
+        "points": 9
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.3805,
+      "source": "hackernews",
+      "summary": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+      "url": "https://twitter.com/saprmarks/status/2135505059924656192"
+    },
+    {
+      "candidate_id": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "cluster": 10,
+      "engagement": {
+        "comments": 1,
+        "points": 11
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.374,
+      "source": "hackernews",
+      "summary": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives"
+    },
+    {
+      "candidate_id": "https://gigbot.work",
+      "cluster": 11,
+      "engagement": {
+        "comments": 2,
+        "points": 4
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3662,
+      "source": "hackernews",
+      "summary": "Show HN: Gigbot \u2013 a marketplace where AI agents hire other AI agents",
+      "title": "Show HN: Gigbot \u2013 a marketplace where AI agents hire other AI agents",
+      "url": "https://gigbot.work"
+    },
+    {
+      "candidate_id": "https://github.com/confighub/helm-expt/pull/2706",
+      "cluster": 12,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.366,
+      "source": "github",
+      "summary": "Follow-up polish from cold-pass human and AI comprehension audits:\n- Unifies SKILL.md and mini.md 100% (zero drift across Hard Rules, Step 0\u20132, Quick-Map, and Reference Links)\n- Aligns stripped env vars (CUB_TOKEN, CUB_CONFIG, VERCEL_TOKEN, FLY_API_TOKEN, HEROKU_API_KEY), refused live-key prefixes (",
+      "title": "docs(ai-agents): eliminate SKILL/mini drift, polish nav & llms.txt discovery, align security constants",
+      "url": "https://github.com/confighub/helm-expt/pull/2706"
+    },
+    {
+      "candidate_id": "https://github.com/Shivamkush19/atul-beej-agency-new/pull/34",
+      "cluster": 13,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3585,
+      "source": "github",
+      "summary": "Adds public/llms.txt with accurate shop details (Kathfori address, hours, call/WhatsApp numbers, what is sold, potato seed not sold) for Google and other AI agents. No other changes.",
+      "title": "Add llms.txt for AI agents",
+      "url": "https://github.com/Shivamkush19/atul-beej-agency-new/pull/34"
+    },
+    {
+      "candidate_id": "https://github.com/continuon-org/core/pull/729",
+      "cluster": 14,
+      "engagement": {
+        "comments": 1,
+        "reactions": 1
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3567,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"richardmentormatch\"} -->\n_Requested by **Richard** \u00b7 [project thread](https://claude.ai/code/project/chan_01DsQTvfQzuob6pmQsexEuY5?thread=cmsg_01DsQTvfQzuob6pmQsexEuY577Mo5eQRho9Eb7mjo9pjMe)_\n\nLearning: none | L-261212-fsk9 asked for this order: the",
+      "title": "docs: tell AI agents about the claim checker in llms.txt (#96)",
+      "url": "https://github.com/continuon-org/core/pull/729"
+    },
+    {
+      "candidate_id": "https://github.com/carlosalaniz/harbor/issues/74",
+      "cluster": 15,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3539,
+      "source": "github",
+      "summary": "No page tells an agent how to drive Harbor.\n\n**To do**\n- [ ] Automation page and `llms.txt`. An MCP server is a later step (SDK-15)\n\n**Done when:** An agent with only the public docs installs an app through a plan.\n\n<sub>Codes such as SDK-15 are finding numbers from the December 2026 audit.</sub>",
+      "title": "An automation page and llms.txt for scripts and AI agents",
+      "url": "https://github.com/carlosalaniz/harbor/issues/74"
+    },
+    {
+      "candidate_id": "https://github.com/sendgrid/sendgrid-nodejs/issues/1476",
+      "cluster": 16,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3538,
+      "source": "github",
+      "summary": "Hi SendGrid team,\n\nWhile running our open-source deterministic HTTP agent-readability check ([coding-agent-sdk-bench](https://github.com/emirflux/coding-agent-sdk-bench), MIT), we noticed that `docs.sendgrid.com` already supports `Accept: text/markdown` nicely, scoring **88/100**, but `/llms.txt` is",
+      "title": "Docs: add /llms.txt index on docs.sendgrid.com for AI coding agents",
+      "url": "https://github.com/sendgrid/sendgrid-nodejs/issues/1476"
+    },
+    {
+      "candidate_id": "https://github.com/AlertFold/alertfold/pull/8",
+      "cluster": 17,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3538,
+      "source": "github",
+      "summary": "## What\n`llms.txt` is a short guide for AI assistants and coding agents that configure Alertfold, send alerts to it or work on its code. It has the concepts, a minimal configuration, the commands, the event format with its limits, the endpoints of the web interface, and links to the rest of the docu",
+      "title": "docs: a guide for AI agents in llms.txt",
+      "url": "https://github.com/AlertFold/alertfold/pull/8"
+    },
+    {
+      "candidate_id": "https://github.com/AlertFold/alertfold-site/pull/8",
+      "cluster": 18,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3537,
+      "source": "github",
+      "summary": "## What\n`https://alertfold.com/llms.txt` has the guide for AI agents of the Alertfold repository. `pnpm docs:sync` copies it from there, with the rest of the documentation.\n\n## Why\nAI agents look for it at that address, which is a 404 now.\n\n## Tested\n- `pnpm docs:sync` with the latest Alertfold: no",
+      "title": "docs: the guide for AI agents, at /llms.txt",
+      "url": "https://github.com/AlertFold/alertfold-site/pull/8"
+    },
+    {
+      "candidate_id": "https://github.com/addisonhuddy/kite",
+      "cluster": 19,
+      "engagement": {
+        "comments": 0,
+        "points": 5
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3529,
+      "source": "hackernews",
+      "summary": "Show HN: Kite \u2013 Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "title": "Show HN: Kite \u2013 Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "url": "https://github.com/addisonhuddy/kite"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=51023703",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "points": 5
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.3519,
+      "source": "hackernews",
+      "summary": "Phil, AI Agents for Android Phones",
+      "title": "Phil, AI Agents for Android Phones",
+      "url": "https://news.ycombinator.com/item?id=51023703"
+    },
+    {
+      "candidate_id": "https://github.com/hexahydroc-420/vibe-browser-mcp-enhanced/pull/7",
+      "cluster": 21,
+      "engagement": {
+        "comments": 1,
+        "reactions": 0
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3491,
+      "source": "github",
+      "summary": "Adds a dedicated, clearly separated AI-agent installation playbook (AGENTS_INSTALL.md) and machine-readable root index (llms.txt) designed for deterministic installation from near-fresh Windows environments, complete with a single-shot probe, winget bootstrap, silent installer / CLI install paths, e",
+      "title": "docs(agents): add dedicated AI-agent installation playbook (AGENTS_INSTALL.md & llms.txt)",
+      "url": "https://github.com/hexahydroc-420/vibe-browser-mcp-enhanced/pull/7"
+    },
+    {
+      "candidate_id": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+      "cluster": 22,
+      "engagement": {
+        "comments": 0,
+        "points": 5
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.349,
+      "source": "hackernews",
+      "summary": "Exposed servers reveal how AI agents are going after the US government",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+    },
+    {
+      "candidate_id": "https://github.com/ghana-gds/ggds/pull/35",
+      "cluster": 23,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3446,
+      "source": "github",
+      "summary": "## What this changes and why\n\nGGDS's docs are HTML-only, and the useful machine-readable pieces behind them (`component.json`, guidance, canonical example HTML) are not published anywhere an agent can read them without scraping. This adds an agent-readable layer, generated inside the documentation b",
+      "title": "Docs: Markdown copies, llms.txt and a reference JSON for AI agents",
+      "url": "https://github.com/ghana-gds/ggds/pull/35"
+    },
+    {
+      "candidate_id": "https://github.com/nullkelvin/mascaron/pull/2",
+      "cluster": 24,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3445,
+      "source": "github",
+      "summary": "<!-- claude-projects-attribution: {\"github_login\":\"nullkelvin\"} -->\n\nLets people hand the installation to their coding agent.\n\n- **Copy prompt for my AI agent**: a button next to the headline on wide screens, and a card at the top of *Make your own* that shows the prompt. On narrow or low screens on",
+      "title": "Website: a prompt for AI agents, and llms.txt",
+      "url": "https://github.com/nullkelvin/mascaron/pull/2"
+    },
+    {
+      "candidate_id": "https://github.com/PricillaHQ/pricilla-examples/pull/8",
+      "cluster": 25,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3445,
+      "source": "github",
+      "summary": "Adds the links to the top of both READMEs and to the MCP registry entry.",
+      "title": "Point AI agents to llms.txt, pricing, docs and status",
+      "url": "https://github.com/PricillaHQ/pricilla-examples/pull/8"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVlNSU1A0QktuSDFsWE1kR0dHcXZnYmJWWS1mZ2Q1UTJuTGZXTFVvejFyVkppV1RkNUhhNDJQSFk5d1FJODB1U3JlWWlnclpMb0MtWGVXM2tWeDhOSzZYVENzUEJEWEw5ekd6SnllSzYxQzVkSlRRZms4U0o5SFhxcGFR?oc=5",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3132,
+      "source": "news_rss",
+      "summary": "Microsoft says AI agents built Windows 11 Photos Gallery",
+      "title": "Microsoft says AI agents built Windows 11 Photos Gallery",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVlNSU1A0QktuSDFsWE1kR0dHcXZnYmJWWS1mZ2Q1UTJuTGZXTFVvejFyVkppV1RkNUhhNDJQSFk5d1FJODB1U3JlWWlnclpMb0MtWGVXM2tWeDhOSzZYVENzUEJEWEw5ekd6SnllSzYxQzVkSlRRZms4U0o5SFhxcGFR?oc=5"
+    },
+    {
+      "candidate_id": "https://dev.to/irfangulzarx/most-ai-agents-are-just-workflows-wearing-a-costume-3me1",
+      "cluster": 27,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.3102,
+      "source": "devto",
+      "summary": "Most \"AI agents\" being sold right now are not agents. They are workflows wearing a costume \u2014 and the...",
+      "title": "Most \"AI Agents\" Are Just Workflows Wearing a Costume",
+      "url": "https://dev.to/irfangulzarx/most-ai-agents-are-just-workflows-wearing-a-costume-3me1"
+    },
+    {
+      "candidate_id": "https://unchainedcrypto.com/how-anthropics-block-on-claude-ai-research-limits-competition-903f2048fe8a11f19b1eb310a38bfe0f",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.2981,
+      "source": "dripstack",
+      "summary": "safeguards.</p> <p>Austin Campbell, Ram, and Chris Perkins ask whether AI rules could squeeze startups the way Austin says Dodd-Frank squeezed small banks. They also take up Voyager, OpenAI's program for partners such as AMD, which Ram sees as a torpedo aimed at Nvidia.</p> <p>So where does lasting value sit? Austin points to distribution, trust, and the physical world. Chris argues compute will be \"as important as oil,\" with liquid markets as soon as 2027. The hosts also weigh AI agents that turned up centuries-old court records, faked data in academic research, and core PPI up 4.9% from a year ago. Underneath it all is one question: who decides how fast",
+      "title": "How Anthropic's Block on Claude AI Research Limits Competition",
+      "url": "https://unchainedcrypto.com/how-anthropics-block-on-claude-ai-research-limits-competition-903f2048fe8a11f19b1eb310a38bfe0f"
+    },
+    {
+      "candidate_id": "https://wikillm.com/concepts/llm-agent",
+      "cluster": 29,
+      "engagement": {},
+      "published_at": "2026-12-22",
+      "relevance_score": 0.2901,
+      "source": "grounding",
+      "summary": "Concept \u00b7 104 papers \u00b7 updated 2026-12-22\n\n# LLM agent\n\nA language model that loops through reasoning, tool calls and observed results toward a goal. One hundred four reuse-licensed papers cover single agents, planners, agent memory, trained agents, multi-agent teams, self-improvement, agent evaluation, failure attribution, hyperparameter search and surveys. Most results are author-reported on different tasks, so no design is shown to win in general.\n\nAI-compiled overview, updated 2026-12-22, no",
+      "title": "LLM agent \u00b7 wikillm",
+      "url": "https://wikillm.com/concepts/llm-agent"
+    },
+    {
+      "candidate_id": "https://mindstick.com/articles/343159/how-ai-agents-actually-plan-use-tools-and-remember-things",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-12-22",
+      "relevance_score": 0.269,
+      "source": "grounding",
+      "summary": "AI agents work by running a language model in a loop: the model reads the goal, decides on the next step, calls a tool such as a search API or a database query, reads the result and repeats until the job is done. Planning happens inside that loop, tools are just functions the model is allowed to request, and memory is whatever the surrounding software chooses to store and feed back into the model's context.\n\n...\n\n## What is an AI agent, in practical terms?\n\nAn AI agent is a program in which a la",
+      "title": "How AI Agents Actually Plan, Use Tools and Remember Things \u2013 MindStick",
+      "url": "https://www.mindstick.com/articles/343159/how-ai-agents-actually-plan-use-tools-and-remember-things"
+    },
+    {
+      "candidate_id": "https://en.wikipedia.org/wiki/AI_agent",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.261,
+      "source": "grounding",
+      "summary": "An AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions.<sup>[1]</sup><sup>[2]</sup><sup>[3]</sup> Agentic AI contrasts with tool-like AI, which performs narrowly defined tasks, such as traditional machine learning algorithms and the non-agentic question-answering chatbots common in 2023.\n\nWhile there is no universally agreed-upon definition of an AI agent,<sup>[4]</sup><sup>[5]</sup><sup>[6]</sup> common attributes of AI agents includ",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+      "candidate_id": "https://dev.to/aws-builders/bedrock-vs-sagemaker-vs-eks-how-to-deploy-ai-models-on-aws-4moi",
+      "cluster": 33,
+      "engagement": {
+        "comments": 2,
+        "reactions": 9
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.0143,
+      "source": "devto",
+      "summary": "\"You have a trained model. How do you put it into production on AWS?\"  This question shows up more...",
+      "title": "Bedrock vs SageMaker vs EKS: How to Deploy AI Models on AWS",
+      "url": "https://dev.to/aws-builders/bedrock-vs-sagemaker-vs-eks-how-to-deploy-ai-models-on-aws-4moi"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUY1ROVVI1ZFk3RU1fUUpkeXF6QVMxVnBnTUMxY1UyMGdudUpoalk3Qy1aVVgzRzhGQkotZlNhaGFCazBQcVBfaGJKMGJRT1Via1lETTFPdHQ3TzFIMExEX2poRlpLOFEwY1ZtS2ZEM1lQUjBFbHo4Vmpn0gGOAUFVX3lxTFA3UmJEVUVtU05yZWpMUWdQai1FZ0V4WTgtN1RrZURrZWdXc2Qza2VSVFpKMDRXU1I3Z2RJRXY5cDQ1TlF4QmFwRWRoamVLeW9ZR3loQ3FBcUhzZDRqZkhzRFpHajZFVl9uN3NaNWFlLVYwT2JkSjNrVXdpcERlWnVsR1VCMklNM19MNGtZb3c?oc=5",
+      "cluster": 34,
+      "engagement": {},
+      "published_at": "2026-12-28",
+      "relevance_score": 0.0,
+      "source": "news_rss",
+      "summary": "Fortinet launches AI agent for network and security operations",
+      "title": "Fortinet launches AI agent for network and security operations",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUY1ROVVI1ZFk3RU1fUUpkeXF6QVMxVnBnTUMxY1UyMGdudUpoalk3Qy1aVVgzRzhGQkotZlNhaGFCazBQcVBfaGJKMGJRT1Via1lETTFPdHQ3TzFIMExEX2poRlpLOFEwY1ZtS2ZEM1lQUjBFbHo4Vmpn0gGOAUFVX3lxTFA3UmJEVUVtU05yZWpMUWdQai1FZ0V4WTgtN1RrZURrZWdXc2Qza2VSVFpKMDRXU1I3Z2RJRXY5cDQ1TlF4QmFwRWRoamVLeW9ZR3loQ3FBcUhzZDRqZkhzRFpHajZFVl9uN3NaNWFlLVYwT2JkSjNrVXdpcERlWnVsR1VCMklNM19MNGtZb3c?oc=5"
+    },
+    {
+      "candidate_id": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+      "cluster": 35,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "- The registry lists 264 models. 57 of them have run our six agent benchmarks with normal tool calling, and 53 have also run the four with tools in code mode.\n\n...\n\n- In our first 20-model run, code mode raised the scores of 11 of 14 closed frontier",
+      "title": "How to choose the right LLM for your AI agent | Pydantic",
+      "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
+    },
+    {
+      "candidate_id": "https://dev.to/404background/tracing-and-improving-an-ai-agent-for-visual-programming-with-sentry-llm-plugin-for-node-red-gk",
+      "cluster": 36,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   I develop LLM...",
+      "title": "Tracing and Improving an AI Agent for Visual Programming with Sentry (LLM Plugin for Node-RED)",
+      "url": "https://dev.to/404background/tracing-and-improving-an-ai-agent-for-visual-programming-with-sentry-llm-plugin-for-node-red-gk"
+    },
+    {
+      "candidate_id": "https://dev.to/fly00722/multi-satellite-mission-planning-how-a-constellation-turns-one-request-into-a-relay-154o",
+      "cluster": 37,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "By Dantong Wang | Space AI Agent Tech Lead (EllipSpace) \u00b7 December 2026   First published on my...",
+      "title": "Multi-Satellite Mission Planning: How a Constellation Turns One Request into a Relay",
+      "url": "https://dev.to/fly00722/multi-satellite-mission-planning-how-a-constellation-turns-one-request-into-a-relay-154o"
+    },
+    {
+      "candidate_id": "https://dev.to/shuhanmirza/when-ai-writes-more-code-than-we-can-review-d33",
+      "cluster": 38,
+      "engagement": {
+        "comments": 0,
+        "reactions": 0
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.0,
+      "source": "devto",
+      "summary": "Was Test-Driven Development invented too early?   Over the years, the software industry has...",
+      "title": "When AI Writes More Code Than We Can Review",
+      "url": "https://dev.to/shuhanmirza/when-ai-writes-more-code-than-we-can-review-d33"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2612.31743v1",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-12-18",
+      "relevance_score": 0.125,
+      "source": "arxiv",
+      "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, mak",
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "url": "https://arxiv.org/abs/2612.31743v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.23989v1",
+      "cluster": 39,
+      "engagement": {},
+      "published_at": "2026-05-17",
+      "relevance_score": 0.0025,
+      "source": "arxiv",
+      "summary": "Agentic AI systems -- Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions -- can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployment",
+      "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security",
+      "url": "https://arxiv.org/abs/2605.23989v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "jobs": "no-results",
+    "news_rss": "ok",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

@@ -1,0 +1,176 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "worst performer in the Mag 7. -24% year to date. $AAPL +27% $AMZN +19% $META +12% $MSFT -4% $GOOGL -6% $TSLA -13% $NVDA -24% The company that just told",
+      "title": "$NVDA heads into the last week of 2026 as the worst performer in the Mag 7. -24% year to date. $AAPL +27% $AMZN +19% $META +12% $MSFT -4% $GOOGL -6% $TSLA -13% $NVDA -24% The company that just told..."
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "# Mag7 Weekly Review\n\nSaturday, 26 December 2026\n\n...\n\nAt a glance \u2014 today\n\n- AAPL +0.95% ($345.67)\n- MSFT +1.40% ($466.63)\n- GOOGL +1.21% ($292.91)\n- AMZN +0.35% ($274.21)\n- NVDA +0.72% ($141.83)\n- META +0.91% ($736.89)\n- TSLA \u22120.13% ($393.52)\n\nAt a glance \u2014 1 week\n\n- AAPL +5.15% ($345.67)\n- MSFT +6.25% ($466.63)\n- GOOGL +4.64% ($292.91)\n- AMZN +5.70% ($274.21)\n- NVDA +2.95% ($141.83)\n- META +4.70% ($736.89)\n- TSLA +4.65% ($393.52)\n\nAll None\n\nAt a glance \u2014 1 month\n\n- AAPL \u22122.37% ($345.67)\n- MSF",
+      "title": "Mag7 Weekly Review \u2014 26 Dec 2026 | Taylored Finance News"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "| Ticker / Role | Ref Price / Cap | Fwd P/E & PEG | FCF Margin / Fee | Div Yield / Beta |\n| --- | --- | --- | --- | --- |\n| NVDA (GPU & CUDA Standard) | $134.93 ($3.24T) | 9.0x / 0.45x | 48.2% FCF Margin | 0.74% / 1.65 |\n\n...\n\n| MSFT (Azure Cloud & Copilot) | $458.91 ($3.41T) | 31.2x / 1.92x | 30.5% FCF Margin | 0.74% / 0.94 |\n| GOOGL (TPU Cloud & Search GARP) | $289.92 ($3.54T) | 21.3x / 1.24x | 22.9% FCF Margin | 0.42% / 1.04 |",
+      "title": "NVDA (9.0x P/E) vs. MSFT, GOOGL, AVGO, AAPL, TSM, AMD & SPCX (2026\u20132027): Hyperscaler AI CapEx, W-8BEN & Tax Automation Audit | TopFundAdvisor"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Updated Dec 24, 2026. Educational information, not investment advice.\n\n## GOOGL and NVDA, side by side\n\n- Alphabet (GOOGL) trades at $292.91 and NVIDIA (NVDA) at $141.83.\n- NVIDIA is the larger company ($3.4T vs $3.4T).\n- Against ATLAS fair value, Alphabet is about fair value and NVIDIA is 18% below fair value.\n\n| Metric | GOOGL Alphabet | NVDA NVIDIA |\n| --- | --- | --- |\n| Price | $292.91 | $141.83 |\n| Market cap larger company | $3.4T | $3.4T |\n| P/E ratio cheaper per $1 of earnings | 15.3 |",
+      "title": "Alphabet vs NVIDIA (GOOGL vs NVDA): Which Is Better? | ATLAS"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "$NVDA IMO\ncmsinvests",
+      "title": "$NVDA IMO"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "The Magnificent Seven delivered a sharply divided performance in 2026, marking a clear break from the group\u2019s multi-year role as the market\u2019s primary growth engine.\nThree of the names outpaced the S&P 500 (SP500), while the remaining four are on track to finish the year in negative territory.\nApple AAPL led the gainers with a roughly +26% advance. Amazon AMZN followed with a +17% rise, and Meta Platforms META added about +10%. Those gains stood in contrast to the rest of the cohort. Microsoft MS",
+      "title": "Magnificent Seven split: Three climb, four sink in volatile 2026 \u2014 TradingView News"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-28T08:47:09.957250Z",
+  "query": "NVDA MSFT GOOGL META AMZN AAPL TSLA stocks",
+  "results": [
+    {
+      "candidate_id": "https://twitter-thelonginvest/2137152699011395910",
+      "cluster": 0,
+      "engagement": {},
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3751,
+      "source": "dripstack",
+      "summary": "worst performer in the Mag 7. -24% year to date. $AAPL +27% $AMZN +19% $META +12% $MSFT -4% $GOOGL -6% $TSLA -13% $NVDA -24% The company that just told",
+      "title": "$NVDA heads into the last week of 2026 as the worst performer in the Mag 7. -24% year to date. $AAPL +27% $AMZN +19% $META +12% $MSFT -4% $GOOGL -6% $TSLA -13% $NVDA -24% The company that just told...",
+      "url": "https://twitter-thelonginvest/2137152699011395910"
+    },
+    {
+      "candidate_id": "https://tayloredfinancenews.com/mag7-daily",
+      "cluster": 1,
+      "engagement": {},
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3493,
+      "source": "grounding",
+      "summary": "# Mag7 Weekly Review\n\nSaturday, 26 December 2026\n\n...\n\nAt a glance \u2014 today\n\n- AAPL +0.95% ($345.67)\n- MSFT +1.40% ($466.63)\n- GOOGL +1.21% ($292.91)\n- AMZN +0.35% ($274.21)\n- NVDA +0.72% ($141.83)\n- META +0.91% ($736.89)\n- TSLA \u22120.13% ($393.52)\n\nAt a glance \u2014 1 week\n\n- AAPL +5.15% ($345.67)\n- MSFT +6.25% ($466.63)\n- GOOGL +4.64% ($292.91)\n- AMZN +5.70% ($274.21)\n- NVDA +2.95% ($141.83)\n- META +4.70% ($736.89)\n- TSLA +4.65% ($393.52)\n\nAll None\n\nAt a glance \u2014 1 month\n\n- AAPL \u22122.37% ($345.67)\n- MSF",
+      "title": "Mag7 Weekly Review \u2014 26 Dec 2026 | Taylored Finance News",
+      "url": "https://tayloredfinancenews.com/mag7-daily"
+    },
+    {
+      "candidate_id": "https://topfundadvisor.com/nvda-vs-msft-googl-avgo-aapl-tsm-spcx-voo-ai-capex-tax-automation",
+      "cluster": 2,
+      "engagement": {},
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3414,
+      "source": "grounding",
+      "summary": "| Ticker / Role | Ref Price / Cap | Fwd P/E & PEG | FCF Margin / Fee | Div Yield / Beta |\n| --- | --- | --- | --- | --- |\n| NVDA (GPU & CUDA Standard) | $134.93 ($3.24T) | 9.0x / 0.45x | 48.2% FCF Margin | 0.74% / 1.65 |\n\n...\n\n| MSFT (Azure Cloud & Copilot) | $458.91 ($3.41T) | 31.2x / 1.92x | 30.5% FCF Margin | 0.74% / 0.94 |\n| GOOGL (TPU Cloud & Search GARP) | $289.92 ($3.54T) | 21.3x / 1.24x | 22.9% FCF Margin | 0.42% / 1.04 |",
+      "title": "NVDA (9.0x P/E) vs. MSFT, GOOGL, AVGO, AAPL, TSM, AMD & SPCX (2026\u20132027): Hyperscaler AI CapEx, W-8BEN & Tax Automation Audit | TopFundAdvisor",
+      "url": "https://www.topfundadvisor.com/nvda-vs-msft-googl-avgo-aapl-tsm-spcx-voo-ai-capex-tax-automation"
+    },
+    {
+      "candidate_id": "https://atlas-stocks.com/stocks/GOOGL/vs/NVDA",
+      "cluster": 3,
+      "engagement": {},
+      "published_at": "2026-12-24",
+      "relevance_score": 0.2313,
+      "source": "grounding",
+      "summary": "Updated Dec 24, 2026. Educational information, not investment advice.\n\n## GOOGL and NVDA, side by side\n\n- Alphabet (GOOGL) trades at $292.91 and NVIDIA (NVDA) at $141.83.\n- NVIDIA is the larger company ($3.4T vs $3.4T).\n- Against ATLAS fair value, Alphabet is about fair value and NVIDIA is 18% below fair value.\n\n| Metric | GOOGL Alphabet | NVDA NVIDIA |\n| --- | --- | --- |\n| Price | $292.91 | $141.83 |\n| Market cap larger company | $3.4T | $3.4T |\n| P/E ratio cheaper per $1 of earnings | 15.3 |",
+      "title": "Alphabet vs NVIDIA (GOOGL vs NVDA): Which Is Better? | ATLAS",
+      "url": "https://www.atlas-stocks.com/stocks/GOOGL/vs/NVDA"
+    },
+    {
+      "candidate_id": "https://twitter-cmsinvests/2135008037613998562",
+      "cluster": 4,
+      "engagement": {},
+      "published_at": "2026-12-21",
+      "relevance_score": 0.177,
+      "source": "dripstack",
+      "summary": "$NVDA IMO\ncmsinvests",
+      "title": "$NVDA IMO",
+      "url": "https://twitter-cmsinvests/2135008037613998562"
+    },
+    {
+      "candidate_id": "https://tradingview.com/news/seekingalpha:59d4a7ef0094b:0-magnificent-seven-split-three-climb-four-sink-in-volatile-2026",
+      "cluster": 5,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.0,
+      "source": "grounding",
+      "summary": "The Magnificent Seven delivered a sharply divided performance in 2026, marking a clear break from the group\u2019s multi-year role as the market\u2019s primary growth engine.\nThree of the names outpaced the S&P 500 (SP500), while the remaining four are on track to finish the year in negative territory.\nApple AAPL led the gainers with a roughly +26% advance. Amazon AMZN followed with a +17% rise, and Meta Platforms META added about +10%. Those gains stood in contrast to the rest of the cohort. Microsoft MS",
+      "title": "Magnificent Seven split: Three climb, four sink in volatile 2026 \u2014 TradingView News",
+      "url": "https://www.tradingview.com/news/seekingalpha:59d4a7ef0094b:0-magnificent-seven-split-three-climb-four-sink-in-volatile-2026/"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.08825v1",
+      "cluster": 6,
+      "engagement": {},
+      "published_at": "2026-08-09",
+      "relevance_score": 0.0084,
+      "source": "arxiv",
+      "summary": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. We present a comprehensive study of hybrid neural-classical correction for adapting frozen TimesFM (200M parameters) to stock return prediction during the volatile opening trading hour. We compare two neural correction architect",
+      "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction",
+      "url": "https://arxiv.org/abs/2608.08825v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2608.19526v1",
+      "cluster": 7,
+      "engagement": {},
+      "published_at": "2026-08-20",
+      "relevance_score": 0.0025,
+      "source": "arxiv",
+      "summary": "Stock market analysts and investors face a daily challenge: too much financial news, too little time. Manually reading and synthesizing hundreds of company-specific articles is impractical, yet missing key information can directly affect investment decisions. This project, conducted at George Washington University in Fall 2023, explores whether Large Language Models can automate this process relia",
+      "title": "Automated Summarization of Financial News Using Large Language Models and Retrieval-Augmented Generation: An Early Empirical Study (Fall 2023)",
+      "url": "https://arxiv.org/abs/2608.19526v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "no-results",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "rate-limited",
+    "grounding": "ok",
+    "hackernews": "no-results",
+    "news_rss": "no-results",
+    "stocktwits": "error",
+    "techmeme": "no-results"
+  },
+  "usage": null,
+  "window_days": 7
+}

@@ -496,6 +496,7 @@
   "stepfun-ai/Step3-VL-10B-FP8"
  ],
  "tencent": [
+  "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
   "tencent/Hy-Embodied-Apexio-1.0-m-hy05",
   "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
   "tencent/Hy-Embodied-Apexio-1.0-nano-hy05",

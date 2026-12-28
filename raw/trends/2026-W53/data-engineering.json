@@ -1,0 +1,840 @@
+{
+  "clusters": [
+    {
+      "engagement_total": 14372,
+      "sources": [
+        "github"
+      ],
+      "summary": "Project: dbt-labs/dbt (14K stars, 2172 open issues/PRs, Rust)\n  dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.\n  README: <p align=\"center\">\n  <img width=\"750\" alt=\"dbt logo\" src=\"assets/dbt-logo-full.png\" />\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/dbt-labs/dbt/actions/workflows/ci.yml?query=b",
+      "title": "dbt-labs/dbt (14K stars) - 2172 open issues/PRs"
+    },
+    {
+      "engagement_total": 145,
+      "sources": [
+        "github"
+      ],
+      "summary": "Project: NYCPlanning/data-engineering (4 stars, 145 open issues/PRs, Python)\n  Primary repository for NYC DCP's Data Engineering team\n  README: # Data Engineering Team\n\n[![nightly qa](https://github.com/NYCPlanning/data-engineering/actions/workflows/nightly_qa.yml/badge.svg)](https://github.com/NYCPlanning/data-engineering/actions/workflows/nightly_qa.yml) [![dcpy test coverage](https://codecov.io",
+      "title": "NYCPlanning/data-engineering (4 stars) - 145 open issues/PRs"
+    },
+    {
+      "engagement_total": 48,
+      "sources": [
+        "devto"
+      ],
+      "summary": "So these days, I'm going a bit deeper into backend engineering and system design. And while learning...",
+      "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?"
+    },
+    {
+      "engagement_total": 367,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Georgia has extra layers of protection for eminent domain land acquisitions. Property owners are entitled to relocation expenses under O.C.G.A. \u00a7 22-1-13 Now that this homeowner has spraypainted their garage with a protest message, the state can argue that the fair market value of property has decre... How is this particular data centre in Georgia grounds for eminent domain? It\u2019s presumably not a publicly owned project, and economic grounds is not grounds in Georgia. It could be blight? Or is this particular case indirect eg you loose your house to make way for a power supply to a data centre? This should be flagged -- it is not \"for a data center,\" it is for expanding an existing transmission line...",
+      "title": "Lost our home in Georgia to eminent domain for a data center"
+    },
+    {
+      "engagement_total": 1559,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "This made me cancel my Ultra plan. It's hard enough to make models do what you want without them actively sabotaging you. And if Opus behaves like this in whatever the context, it thinks it's acceptable behaviour. It's not. If it were to do something like this in my large code base (for whatever rea... I can see three possible and non-overlapping scenarios here. One: there's missing information and/or the story has been misrepresented. Two: this behaviour is something Anthropic would not want, and is a serious case of misalignment that would hopefully prevent them from releasing this model if they... If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume...",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data"
+    },
+    {
+      "engagement_total": 671,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "This is a weird page to have on their site because it doesn't explain anything. If you didn't have an Enterprise agreement, Bedrock, or some other explicit ZDR plan then, as far as I can tell, nothing actually changes for you. The standard subscription plans and API already had the 30-day retention ... This is the first Anthropic release I've seen where 90% of the buzz is negative, despite the model being better. I remember really enjoying Midjourney for months, until one day my normal generations were hit with the error \"your prompt was safe, but we think the image that was generated goes against... As a lawyer and hacker, I spend a lot of time thinking about how to...",
+      "title": "Claude Opus 5.6 requires data retention by default"
+    },
+    {
+      "engagement_total": 129,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
+      "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?"
+    },
+    {
+      "engagement_total": 841,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it's only trained on your own ... Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I'd also want cloudflare to clarify that. I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and the open internet, with my 1/1googol traffic%, but the value they provide is too good. Have you ever...",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+    },
+    {
+      "engagement_total": 211,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "As good a time as any to mention that you can completely self-host a zerotier network controller and avoid this. If you have to recreate your network anyway, might be a great time to consider that. Unlike Tailscale, which requires you to modify the endpoint used for the controller before adding a ne... > As a precaution, we recommend our users take the following actions: > Recreate ZeroTier networks. Users should create new ZeroTier networks and migrate all devices. The free plan only allows one network, so this means starting completely from scratch, as you have to delete the existing one before... \"Data security incident\" is such a massive underplaying of this. > During our investigation, we determined that the...",
+      "title": "Zerotier Data Security Incident"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Data Shift Left: Why Evidence Should Come Before Engineering Investment",
+      "title": "Data Shift Left: Why Evidence Should Come Before Engineering Investment"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Most people who want a data engineering job start in the wrong place. They open a Spark tutorial, then a Kafka tutorial, then a Kubernetes tutorial \u2014 and three months later they still cannot answer a simple interview question like \"how would you find duplicate orders in this table, and stop them happening again?\"\nData engineering is not a list of tools. It is a sequence: get data, store it sensibly, move it reliably, prove it is correct, and only then scale it. Learn in that order and every new",
+      "title": "How to Learn Data Engineering in 2026: SQL Before Spark, Pipelines Before Platforms - DEV Community"
+    },
+    {
+      "engagement_total": 114,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]"
+    },
+    {
+      "engagement_total": 14,
+      "sources": [
+        "devto"
+      ],
+      "summary": "Exploring engineering trade-offs, binary record formats, defensive persistence, and experimental...",
+      "title": "Revisiting MicroPython: Building a Journal Worth Trusting"
+    },
+    {
+      "engagement_total": 82,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Firms Sign Strategic Deal to Enhance Engineering Data Standards",
+      "title": "Firms Sign Strategic Deal to Enhance Engineering Data Standards"
+    },
+    {
+      "engagement_total": 26,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"
+    },
+    {
+      "engagement_total": 23,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "techmeme"
+      ],
+      "summary": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level",
+      "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Data Engineering Zero to Hero is a self-paced, beginner data engineering course: 103 lessons in plain English that take you from your first SQL query to Spark, Databricks, Snowflake, dbt, Airflow and Kafka, with a hands-on lab in every lesson, 6 projects,",
+      "title": "Data Engineering Course for Beginners: Zero to Hero (2026)"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "dripstack"
+      ],
+      "summary": "that is. i'm tulip king who worked at messari and ran their data engineering for 4 years & now work for threadguy tulipking",
+      "title": "nah idek who that is. i'm tulip king who worked at messari and ran their data engineering for 4 years & now work for threadguy"
+    },
+    {
+      "engagement_total": 21,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data"
+    },
+    {
+      "engagement_total": 21,
+      "sources": [
+        "hackernews"
+      ],
+      "summary": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
+      "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## Learning path\n\n1. ### Prerequisites\n\n...\n\nSpend a few sessions on the command line, basic Python, SQL (SELECT, JOIN and GROUP BY), and Git. No data engineering experience is required.\n\n...\n\n2. ### Building data pipelines\n\n Mark Building data pipelines done Done \n\nContinue here\n\n Prerequisites skipped \n\nIn about two weeks, ingest data with Python and DuckDB, practice joins, aggregations and window functions, and load data from an API. Use Git and uv so someone else can reproduce the ingestion.",
+      "title": "Data Engineer Roadmap \u2014 DataTalks.Club Wiki"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "B.Grimm and KMITL to Develop a New Generation of Engineers for the Data Center Industry",
+      "title": "B.Grimm and KMITL to Develop a New Generation of Engineers for the Data Center Industry"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "## Pipeline lifecycle overview\u200b\n\nA pipeline moves through six stages:\n\n1. Plan and design: Decide what you are building and choose the tools, language, and compute that fit.\n2. Ingest data: Bring source data into the pipeline reliably and incrementally.\n3. Transform and model: Clean, validate, join, and shape data into tables consumers can trust.\n4. Operationalize: Put the pipeline under version control, test it, schedule it, and promote it across environments.\n5. Run in production: Monitor, ale",
+      "title": "How to use Spark Declarative Pipelines on Lakeflow | Databricks on AWS"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "grounding"
+      ],
+      "summary": "Build Lakeflow pipelines by loading and transforming data, applying data quality checks, and writing results to your target tables. The following topics cover the tasks involved in building and running pipelines.\n\n...\n\n| Topic | Description |\n\n...\n\n| Data",
+      "title": "Build pipelines | Databricks on AWS"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "news_rss"
+      ],
+      "summary": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore",
+      "title": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "LLM data engineering requires iterative experimentation to determine how data selection, rewards, and curricula affect model learning, making it a natural setting for AI-for-AI (AI4AI) research. Can agents use experimental feedback to progressively improve strategies, and do the resulting strategies improve target-model performance on held-out data? We study how agents use experimental feedback to",
+      "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large language model agents increasingly automate data workflows, but end-to-end cloud data engineering and analytical execution require reliable coordination across code, data, infrastructure, and runtime environments. We present two zero-trust frameworks. Zero-Trust Agentic Data Engineering generates, deploys, and verifies complete cloud data-engineering solutions from natural-language tasks, wi",
+      "title": "Graph, Loop, and Harness Engineering for Zero-Trust Agentic Data Engineering and Analytical Processing"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Context: Large language model (LLM) agents are increasingly used as software and data-engineering assistants, yet evidence about locally deployable open-weight agents remains limited. Existing evaluations often emphasise textual responses or isolated code rather than complete engineering artifacts. Objectives: We evaluate whether local LLM agents can produce correct and reliable data-engineering a",
+      "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large Language Models are increasingly deployed for sophisticated data engineering tasks such as generating structured queries from natural language, Text-to-SQL, and automating complex spreadsheet operations. However, maximizing their utility demands both higher finetuning-free accuracy and solutions to the computational bottleneck imposed by the Transformer architectures inherent quadratic (On2)",
+      "title": "Neurosymbolics for Data Engineering: Achieving Long Context Token Reduction Without Finetuning"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large Language Models (LLMs) have demonstrated strong performance on general tasks, while often struggling to adapt to specialized domains without high-quality domain-specific data. Existing LLM-based data curation methods primarily rely on human-designed workflows, leaving it unexamined whether LLMs can autonomously execute an end-to-end data engineering pipeline for model specialization. We form",
+      "title": "Exploring Autonomous Agentic Data Engineering for Model Specialization"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Modern computer vision systems increasingly encounter performance limitations in data-scarce domains, where collecting large-scale, high-quality labeled data is costly or impractical. While controllable diffusion models enable scalable synthetic image generation, directly applying synthetic augmentation often leads to unstable performance gains due to dataset-level quality issues and insufficient",
+      "title": "A Real-Calibrated Synthetic-First Data Engine"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Accurate crop yield prediction relies on diverse data streams, including satellite, meteorological, soil, and topographic information. However, despite rapid advances in machine learning, existing approaches remain crop- or region-specific and require data engineering efforts. This limits scalability, reproducibility, and operational deployment. This study introduces UniCrop, a universal and reusa",
+      "title": "UniCrop: A Universal, Multi-Source Data Engineering Pipeline for Scalable Crop Yield Prediction"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Large language models (LLMs) and LLM-based agents are increasingly being deployed to automate complex workflows, promising to revolutionize data management and processing. However, existing benchmarks predominantly focus on simplified Text-to-SQL translation or data analysis, leaving the critical and complex domain of end-to-end data engineering largely unexplored. To bridge this gap, we introduce",
+      "title": "DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Embedding retrofitting adjusts pre-trained word vectors using knowledge graph constraints to improve domain-specific retrieval. However, the effectiveness of retrofitting depends critically on knowledge graph quality, which in turn depends on text preprocessing. This paper presents a data engineering framework that addresses data quality degradation from annotation artifacts in real-world corpora.",
+      "title": "Embedding Retrofitting: Data Engineering for better RAG"
+    },
+    {
+      "engagement_total": 0,
+      "sources": [
+        "arxiv"
+      ],
+      "summary": "Modern software systems increasingly depend on data for analysis, prediction, testing, and decision-making. Yet many important domains, including medicine, safety-critical systems, and regulated industries, lack abundant, shareable, or representative data. Synthetic data generation is often proposed as a remedy, but our experience engineering software for intraoperative radiotherapy (IORT) in brea",
+      "title": "Property-Driven Synthetic Data Engineering for Data-Scarce Software Systems: Reflections from the Breast Cancer Domain"
+    },
+    {
+      "engagement_total": 2434,
+      "sources": [
+        "github"
+      ],
+      "summary": "Project: velrino/jobs (175 stars, 2434 open issues/PRs, Python)\n  Technology jobs in Brazil and worldwide. Browse GitHub Issues by role, seniority, work arrangement, and eligible location.\n  README: # Jobs\n\nTechnology and related opportunities in Brazil and around the world. Browse the issues and apply through each listing\u2019s original link.\n\n## Find a job\n\n| Filter | Open issues |\n| --- | --- |\n| I",
+      "title": "velrino/jobs (175 stars) - 2434 open issues/PRs"
+    },
+    {
+      "engagement_total": 35,
+      "sources": [
+        "devto"
+      ],
+      "summary": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)"
+    },
+    {
+      "engagement_total": 13,
+      "sources": [
+        "devto"
+      ],
+      "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)"
+    }
+  ],
+  "freshness_verdicts": [],
+  "generated_at": "2026-12-28T08:46:53.821284Z",
+  "query": "data engineering",
+  "results": [
+    {
+      "candidate_id": "https://github.com/dbt-labs/dbt",
+      "cluster": 0,
+      "engagement": {
+        "open_issues": 2172,
+        "stars": 14372
+      },
+      "published_at": "2026-12-28",
+      "relevance_score": 0.4563,
+      "source": "github",
+      "summary": "Project: dbt-labs/dbt (14K stars, 2172 open issues/PRs, Rust)\n  dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.\n  README: <p align=\"center\">\n  <img width=\"750\" alt=\"dbt logo\" src=\"assets/dbt-logo-full.png\" />\n</p>\n<p align=\"center\">\n  <a href=\"https://github.com/dbt-labs/dbt/actions/workflows/ci.yml?query=b",
+      "title": "dbt-labs/dbt (14K stars) - 2172 open issues/PRs",
+      "url": "https://github.com/dbt-labs/dbt"
+    },
+    {
+      "candidate_id": "https://github.com/NYCPlanning/data-engineering",
+      "cluster": 1,
+      "engagement": {
+        "open_issues": 145,
+        "stars": 4
+      },
+      "published_at": "2026-12-28",
+      "relevance_score": 0.4562,
+      "source": "github",
+      "summary": "Project: NYCPlanning/data-engineering (4 stars, 145 open issues/PRs, Python)\n  Primary repository for NYC DCP's Data Engineering team\n  README: # Data Engineering Team\n\n[![nightly qa](https://github.com/NYCPlanning/data-engineering/actions/workflows/nightly_qa.yml/badge.svg)](https://github.com/NYCPlanning/data-engineering/actions/workflows/nightly_qa.yml) [![dcpy test coverage](https://codecov.io",
+      "title": "NYCPlanning/data-engineering (4 stars) - 145 open issues/PRs",
+      "url": "https://github.com/NYCPlanning/data-engineering"
+    },
+    {
+      "candidate_id": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+      "cluster": 2,
+      "engagement": {
+        "comments": 48,
+        "reactions": 31
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.4187,
+      "source": "devto",
+      "summary": "So these days, I'm going a bit deeper into backend engineering and system design. And while learning...",
+      "title": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+      "url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl"
+    },
+    {
+      "candidate_id": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "cluster": 3,
+      "engagement": {
+        "comments": 367,
+        "points": 338
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3882,
+      "source": "hackernews",
+      "summary": "Georgia has extra layers of protection for eminent domain land acquisitions. Property owners are entitled to relocation expenses under O.C.G.A. \u00a7 22-1-13 Now that this homeowner has spraypainted their garage with a protest message, the state can argue that the fair market value of property has decre... How is this particular data centre in Georgia grounds for eminent domain? It\u2019s presumably not a publicly owned project, and economic grounds is not grounds in Georgia. It could be blight? Or is this particular case indirect eg you loose your house to make way for a power supply to a data centre? This should be flagged -- it is not \"for a data center,\" it is for expanding an existing transmission line...",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+    },
+    {
+      "candidate_id": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "cluster": 4,
+      "engagement": {
+        "comments": 493,
+        "points": 1559
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.3876,
+      "source": "hackernews",
+      "summary": "This made me cancel my Ultra plan. It's hard enough to make models do what you want without them actively sabotaging you. And if Opus behaves like this in whatever the context, it thinks it's acceptable behaviour. It's not. If it were to do something like this in my large code base (for whatever rea... I can see three possible and non-overlapping scenarios here. One: there's missing information and/or the story has been misrepresented. Two: this behaviour is something Anthropic would not want, and is a serious case of misalignment that would hopefully prevent them from releasing this model if they... If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume...",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+    },
+    {
+      "candidate_id": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "cluster": 5,
+      "engagement": {
+        "comments": 288,
+        "points": 671
+      },
+      "published_at": "2026-12-22",
+      "relevance_score": 0.3851,
+      "source": "hackernews",
+      "summary": "This is a weird page to have on their site because it doesn't explain anything. If you didn't have an Enterprise agreement, Bedrock, or some other explicit ZDR plan then, as far as I can tell, nothing actually changes for you. The standard subscription plans and API already had the 30-day retention ... This is the first Anthropic release I've seen where 90% of the buzz is negative, despite the model being better. I remember really enjoying Midjourney for months, until one day my normal generations were hit with the error \"your prompt was safe, but we think the image that was generated goes against... As a lawyer and hacker, I spend a lot of time thinking about how to...",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=51050386",
+      "cluster": 6,
+      "engagement": {
+        "comments": 104,
+        "points": 129
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.3615,
+      "source": "hackernews",
+      "summary": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
+      "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386"
+    },
+    {
+      "candidate_id": "https://news.ycombinator.com/item?id=51016411",
+      "cluster": 7,
+      "engagement": {
+        "comments": 116,
+        "points": 841
+      },
+      "published_at": "2026-12-23",
+      "relevance_score": 0.3601,
+      "source": "hackernews",
+      "summary": "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it's only trained on your own ... Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I'd also want cloudflare to clarify that. I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and the open internet, with my 1/1googol traffic%, but the value they provide is too good. Have you ever...",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "candidate_id": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "cluster": 8,
+      "engagement": {
+        "comments": 85,
+        "points": 211
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.3574,
+      "source": "hackernews",
+      "summary": "As good a time as any to mention that you can completely self-host a zerotier network controller and avoid this. If you have to recreate your network anyway, might be a great time to consider that. Unlike Tailscale, which requires you to modify the endpoint used for the controller before adding a ne... > As a precaution, we recommend our users take the following actions: > Recreate ZeroTier networks. Users should create new ZeroTier networks and migrate all devices. The free plan only allows one network, so this means starting completely from scratch, as you have to delete the existing one before... \"Data security incident\" is such a massive underplaying of this. > During our investigation, we determined that the...",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnI3V2dNVVZzMHE4d1ptN0FHM1lqMkdXRS1tdkRib0s4M3NYdDlFclNJdGpYOVl5cUl5dGtxay1UQW85VC11RXNqVDcwa3I3YkhKdEhIU3psUTMzWElmR0FrQzE4SnJSUE5aUE9rejZWX083akJsZzgxUmRLc3RWUmJQTUI2VGI0eEl0U0E4TTFTUG94eVRzMw?oc=5",
+      "cluster": 9,
+      "engagement": {},
+      "published_at": "2026-12-28",
+      "relevance_score": 0.3435,
+      "source": "news_rss",
+      "summary": "Data Shift Left: Why Evidence Should Come Before Engineering Investment",
+      "title": "Data Shift Left: Why Evidence Should Come Before Engineering Investment",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnI3V2dNVVZzMHE4d1ptN0FHM1lqMkdXRS1tdkRib0s4M3NYdDlFclNJdGpYOVl5cUl5dGtxay1UQW85VC11RXNqVDcwa3I3YkhKdEhIU3psUTMzWElmR0FrQzE4SnJSUE5aUE9rejZWX083akJsZzgxUmRLc3RWUmJQTUI2VGI0eEl0U0E4TTFTUG94eVRzMw?oc=5"
+    },
+    {
+      "candidate_id": "https://dev.to/anil_kumar_giduthuri/how-to-learn-data-engineering-in-2026-sql-before-spark-pipelines-before-platforms-5524",
+      "cluster": 10,
+      "engagement": {},
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3377,
+      "source": "grounding",
+      "summary": "Most people who want a data engineering job start in the wrong place. They open a Spark tutorial, then a Kafka tutorial, then a Kubernetes tutorial \u2014 and three months later they still cannot answer a simple interview question like \"how would you find duplicate orders in this table, and stop them happening again?\"\nData engineering is not a list of tools. It is a sequence: get data, store it sensibly, move it reliably, prove it is correct, and only then scale it. Learn in that order and every new",
+      "title": "How to Learn Data Engineering in 2026: SQL Before Spark, Pipelines Before Platforms - DEV Community",
+      "url": "https://dev.to/anil_kumar_giduthuri/how-to-learn-data-engineering-in-2026-sql-before-spark-pipelines-before-platforms-5524"
+    },
+    {
+      "candidate_id": "https://mafrance.app/jugementOVMF.pdf",
+      "cluster": 11,
+      "engagement": {
+        "comments": 114,
+        "points": 79
+      },
+      "published_at": "2026-12-24",
+      "relevance_score": 0.3376,
+      "source": "hackernews",
+      "summary": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "url": "https://mafrance.app/jugementOVMF.pdf"
+    },
+    {
+      "candidate_id": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae",
+      "cluster": 12,
+      "engagement": {
+        "comments": 8,
+        "reactions": 14
+      },
+      "published_at": "2026-12-22",
+      "relevance_score": 0.3339,
+      "source": "devto",
+      "summary": "Exploring engineering trade-offs, binary record formats, defensive persistence, and experimental...",
+      "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
+      "url": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae"
+    },
+    {
+      "candidate_id": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "cluster": 13,
+      "engagement": {
+        "comments": 9,
+        "points": 82
+      },
+      "published_at": "2026-12-25",
+      "relevance_score": 0.3212,
+      "source": "hackernews",
+      "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREpxWThPSFFuZk4weFEzRy1zTlpqbmNQNTkwNkpZc0U4SWJyZHNDWW1SMEpHRGxjeUpyQURnY3UyMDVvWmd2TTNqX2hXZHhhMUZ0ZVdmblFaZ0t3UkJ1Y091TnRGSVFpNGc5WlBoSVVFZXdkZnRjbDNhQ0l4a3o3OUtLZ2tRU0hiRmZXTlRhOHRUOE9QQzRTR2dTVHRIWHJfUVNLVmJn?oc=5",
+      "cluster": 14,
+      "engagement": {},
+      "published_at": "2026-12-28",
+      "relevance_score": 0.3182,
+      "source": "news_rss",
+      "summary": "Firms Sign Strategic Deal to Enhance Engineering Data Standards",
+      "title": "Firms Sign Strategic Deal to Enhance Engineering Data Standards",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREpxWThPSFFuZk4weFEzRy1zTlpqbmNQNTkwNkpZc0U4SWJyZHNDWW1SMEpHRGxjeUpyQURnY3UyMDVvWmd2TTNqX2hXZHhhMUZ0ZVdmblFaZ0t3UkJ1Y091TnRGSVFpNGc5WlBoSVVFZXdkZnRjbDNhQ0l4a3o3OUtLZ2tRU0hiRmZXTlRhOHRUOE9QQzRTR2dTVHRIWHJfUVNLVmJn?oc=5"
+    },
+    {
+      "candidate_id": "https://youtube.com/watch?v=ILOnf8ZRgcY",
+      "cluster": 15,
+      "engagement": {
+        "comments": 5,
+        "points": 26
+      },
+      "published_at": "2026-12-27",
+      "relevance_score": 0.3175,
+      "source": "hackernews",
+      "summary": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY"
+    },
+    {
+      "candidate_id": "https://npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "cluster": 16,
+      "engagement": {
+        "comments": 13,
+        "points": 23
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.3158,
+      "source": "hackernews",
+      "summary": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
+    },
+    {
+      "candidate_id": "https://ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "cluster": 17,
+      "engagement": {},
+      "published_at": "2026-12-24",
+      "relevance_score": 0.3098,
+      "source": "techmeme",
+      "summary": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level",
+      "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+    },
+    {
+      "candidate_id": "https://teachtrails.com/data-engineering/zero-to-hero",
+      "cluster": 18,
+      "engagement": {},
+      "published_at": "2026-12-26",
+      "relevance_score": 0.2992,
+      "source": "grounding",
+      "summary": "Data Engineering Zero to Hero is a self-paced, beginner data engineering course: 103 lessons in plain English that take you from your first SQL query to Spark, Databricks, Snowflake, dbt, Airflow and Kafka, with a hands-on lab in every lesson, 6 projects,",
+      "title": "Data Engineering Course for Beginners: Zero to Hero (2026)",
+      "url": "https://teachtrails.com/data-engineering/zero-to-hero/"
+    },
+    {
+      "candidate_id": "https://twitter-tulipking/2136304920525668568",
+      "cluster": 19,
+      "engagement": {},
+      "published_at": "2026-12-25",
+      "relevance_score": 0.2913,
+      "source": "dripstack",
+      "summary": "that is. i'm tulip king who worked at messari and ran their data engineering for 4 years & now work for threadguy tulipking",
+      "title": "nah idek who that is. i'm tulip king who worked at messari and ran their data engineering for 4 years & now work for threadguy",
+      "url": "https://twitter-tulipking/2136304920525668568"
+    },
+    {
+      "candidate_id": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "cluster": 20,
+      "engagement": {
+        "comments": 0,
+        "points": 21
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.2899,
+      "source": "hackernews",
+      "summary": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation"
+    },
+    {
+      "candidate_id": "https://ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079",
+      "cluster": 21,
+      "engagement": {
+        "comments": 0,
+        "points": 21
+      },
+      "published_at": "2026-12-26",
+      "relevance_score": 0.2855,
+      "source": "hackernews",
+      "summary": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
+      "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
+      "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079"
+    },
+    {
+      "candidate_id": "https://datatalks.club/wiki/data-engineer-roadmap",
+      "cluster": 22,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.2732,
+      "source": "grounding",
+      "summary": "## Learning path\n\n1. ### Prerequisites\n\n...\n\nSpend a few sessions on the command line, basic Python, SQL (SELECT, JOIN and GROUP BY), and Git. No data engineering experience is required.\n\n...\n\n2. ### Building data pipelines\n\n Mark Building data pipelines done Done \n\nContinue here\n\n Prerequisites skipped \n\nIn about two weeks, ingest data with Python and DuckDB, practice joins, aggregations and window functions, and load data from an API. Use Git and uv so someone else can reproduce the ingestion.",
+      "title": "Data Engineer Roadmap \u2014 DataTalks.Club Wiki",
+      "url": "https://datatalks.club/wiki/data-engineer-roadmap"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaWRPeHljMmdKcVdoZzJTRU5xdlhkR2lTYzBoeVpBUTcwNkwxSlRrZlZxQjJhRV91eUEwM2p3WE9tY05jbFFhdk9WS1NITncwTHhTb2I4a3otRnFXSjVSV3FPS21XTE5PU1l3RlBwNThwZkE?oc=5",
+      "cluster": 23,
+      "engagement": {},
+      "published_at": "2026-12-28",
+      "relevance_score": 0.2384,
+      "source": "news_rss",
+      "summary": "B.Grimm and KMITL to Develop a New Generation of Engineers for the Data Center Industry",
+      "title": "B.Grimm and KMITL to Develop a New Generation of Engineers for the Data Center Industry",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaWRPeHljMmdKcVdoZzJTRU5xdlhkR2lTYzBoeVpBUTcwNkwxSlRrZlZxQjJhRV91eUEwM2p3WE9tY05jbFFhdk9WS1NITncwTHhTb2I4a3otRnFXSjVSV3FPS21XTE5PU1l3RlBwNThwZkE?oc=5"
+    },
+    {
+      "candidate_id": "https://docs.databricks.com/aws/en/ldp/concepts/how-to-use-pipelines",
+      "cluster": 24,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.1975,
+      "source": "grounding",
+      "summary": "## Pipeline lifecycle overview\u200b\n\nA pipeline moves through six stages:\n\n1. Plan and design: Decide what you are building and choose the tools, language, and compute that fit.\n2. Ingest data: Bring source data into the pipeline reliably and incrementally.\n3. Transform and model: Clean, validate, join, and shape data into tables consumers can trust.\n4. Operationalize: Put the pipeline under version control, test it, schedule it, and promote it across environments.\n5. Run in production: Monitor, ale",
+      "title": "How to use Spark Declarative Pipelines on Lakeflow | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ldp/concepts/how-to-use-pipelines"
+    },
+    {
+      "candidate_id": "https://docs.databricks.com/aws/en/ldp/build-pipelines",
+      "cluster": 25,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.1974,
+      "source": "grounding",
+      "summary": "Build Lakeflow pipelines by loading and transforming data, applying data quality checks, and writing results to your target tables. The following topics cover the tasks involved in building and running pipelines.\n\n...\n\n| Topic | Description |\n\n...\n\n| Data",
+      "title": "Build pipelines | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ldp/build-pipelines"
+    },
+    {
+      "candidate_id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWNVNEpSbHoybE9VNkUxSjdzZW1SY2FRSXBIalNiYk01Zks2bmdfaEpKRXFUR2R2eTd1TFpGQzFWNk9IdEVnTGdHTTJXMGNxSmJETDlkRjN2OVI2dFAyMm5xYzhwMlVmdjJ0LWx4ZFVQbDBuVEtNVVV6S29vaW5uc0dyaXd0eVBpNDJfLXJ0ZTcwdURPRkFxYzEwSUc0Z3pkLUJia2VmUmZLS21mZHE0Yl93VFVicFJyRldjb0s0VE1MaGZDWnNtTVRtVHVqczBSQmRaZU9aT3JjNEpyMDg1blR30gHnAUFVX3lxTE0tVHdJLTZ2a295czVsYnhTd2hnV0ZlbDVMVTJ0UllfRE5RT09Ha0N3NlN3TDl4cEZINXl4dHFsQnR6RFVacGp5YUlzeC1mVkFLdktRd0JZQWFaMENPTHlEMmRRMXlMdi1BQW1jWTVVUFplb0tHc0dUR3Z6elljNkkxOTBfRDFHNk40dDctb1N0eTBHSVdITVNqVGhETXFMU2E3TkdiRGhQdW42TWQtQ0d2QVU0RV91ZTBsMWtJUk9JaFVvQnJQeUltZ1FaZE9vNUVhcWVZOUNZbDB5RDdSQTQ3bkZOa0JkVQ?oc=5",
+      "cluster": 26,
+      "engagement": {},
+      "published_at": "2026-12-23",
+      "relevance_score": 0.1901,
+      "source": "news_rss",
+      "summary": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore",
+      "title": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWNVNEpSbHoybE9VNkUxSjdzZW1SY2FRSXBIalNiYk01Zks2bmdfaEpKRXFUR2R2eTd1TFpGQzFWNk9IdEVnTGdHTTJXMGNxSmJETDlkRjN2OVI2dFAyMm5xYzhwMlVmdjJ0LWx4ZFVQbDBuVEtNVVV6S29vaW5uc0dyaXd0eVBpNDJfLXJ0ZTcwdURPRkFxYzEwSUc0Z3pkLUJia2VmUmZLS21mZHE0Yl93VFVicFJyRldjb0s0VE1MaGZDWnNtTVRtVHVqczBSQmRaZU9aT3JjNEpyMDg1blR30gHnAUFVX3lxTE0tVHdJLTZ2a295czVsYnhTd2hnV0ZlbDVMVTJ0UllfRE5RT09Ha0N3NlN3TDl4cEZINXl4dHFsQnR6RFVacGp5YUlzeC1mVkFLdktRd0JZQWFaMENPTHlEMmRRMXlMdi1BQW1jWTVVUFplb0tHc0dUR3Z6elljNkkxOTBfRDFHNk40dDctb1N0eTBHSVdITVNqVGhETXFMU2E3TkdiRGhQdW42TWQtQ0d2QVU0RV91ZTBsMWtJUk9JaFVvQnJQeUltZ1FaZE9vNUVhcWVZOUNZbDB5RDdSQTQ3bkZOa0JkVQ?oc=5"
+    },
+    {
+      "candidate_id": "https://github.com/velrino/jobs",
+      "cluster": 37,
+      "engagement": {
+        "open_issues": 2434,
+        "stars": 175
+      },
+      "published_at": "2026-12-28",
+      "relevance_score": 0.1062,
+      "source": "github",
+      "summary": "Project: velrino/jobs (175 stars, 2434 open issues/PRs, Python)\n  Technology jobs in Brazil and worldwide. Browse GitHub Issues by role, seniority, work arrangement, and eligible location.\n  README: # Jobs\n\nTechnology and related opportunities in Brazil and around the world. Browse the issues and apply through each listing\u2019s original link.\n\n## Find a job\n\n| Filter | Open issues |\n| --- | --- |\n| I",
+      "title": "velrino/jobs (175 stars) - 2434 open issues/PRs",
+      "url": "https://github.com/velrino/jobs"
+    },
+    {
+      "candidate_id": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "cluster": 38,
+      "engagement": {
+        "comments": 25,
+        "reactions": 35
+      },
+      "published_at": "2026-12-21",
+      "relevance_score": 0.0331,
+      "source": "devto",
+      "summary": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf"
+    },
+    {
+      "candidate_id": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "cluster": 39,
+      "engagement": {
+        "comments": 0,
+        "reactions": 13
+      },
+      "published_at": "2026-12-28",
+      "relevance_score": 0.0227,
+      "source": "devto",
+      "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2610.14238v1",
+      "cluster": 27,
+      "engagement": {},
+      "published_at": "2026-10-09",
+      "relevance_score": 0.1119,
+      "source": "arxiv",
+      "summary": "LLM data engineering requires iterative experimentation to determine how data selection, rewards, and curricula affect model learning, making it a natural setting for AI-for-AI (AI4AI) research. Can agents use experimental feedback to progressively improve strategies, and do the resulting strategies improve target-model performance on held-out data? We study how agents use experimental feedback to",
+      "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study",
+      "url": "https://arxiv.org/abs/2610.14238v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.29668v1",
+      "cluster": 28,
+      "engagement": {},
+      "published_at": "2026-08-30",
+      "relevance_score": 0.1119,
+      "source": "arxiv",
+      "summary": "Large language model agents increasingly automate data workflows, but end-to-end cloud data engineering and analytical execution require reliable coordination across code, data, infrastructure, and runtime environments. We present two zero-trust frameworks. Zero-Trust Agentic Data Engineering generates, deploys, and verifies complete cloud data-engineering solutions from natural-language tasks, wi",
+      "title": "Graph, Loop, and Harness Engineering for Zero-Trust Agentic Data Engineering and Analytical Processing",
+      "url": "https://arxiv.org/abs/2609.29668v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2610.11482v3",
+      "cluster": 29,
+      "engagement": {},
+      "published_at": "2026-10-08",
+      "relevance_score": 0.1118,
+      "source": "arxiv",
+      "summary": "Context: Large language model (LLM) agents are increasingly used as software and data-engineering assistants, yet evidence about locally deployable open-weight agents remains limited. Existing evaluations often emphasise textual responses or isolated code rather than complete engineering artifacts. Objectives: We evaluate whether local LLM agents can produce correct and reliable data-engineering a",
+      "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+      "url": "https://arxiv.org/abs/2610.11482v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2609.00367v1",
+      "cluster": 30,
+      "engagement": {},
+      "published_at": "2026-06-30",
+      "relevance_score": 0.1118,
+      "source": "arxiv",
+      "summary": "Large Language Models are increasingly deployed for sophisticated data engineering tasks such as generating structured queries from natural language, Text-to-SQL, and automating complex spreadsheet operations. However, maximizing their utility demands both higher finetuning-free accuracy and solutions to the computational bottleneck imposed by the Transformer architectures inherent quadratic (On2)",
+      "title": "Neurosymbolics for Data Engineering: Achieving Long Context Token Reduction Without Finetuning",
+      "url": "https://arxiv.org/abs/2609.00367v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.30407v3",
+      "cluster": 31,
+      "engagement": {},
+      "published_at": "2026-05-28",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Large Language Models (LLMs) have demonstrated strong performance on general tasks, while often struggling to adapt to specialized domains without high-quality domain-specific data. Existing LLM-based data curation methods primarily rely on human-designed workflows, leaving it unexamined whether LLMs can autonomously execute an end-to-end data engineering pipeline for model specialization. We form",
+      "title": "Exploring Autonomous Agentic Data Engineering for Model Specialization",
+      "url": "https://arxiv.org/abs/2605.30407v3"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2605.09699v2",
+      "cluster": 32,
+      "engagement": {},
+      "published_at": "2026-05-10",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Modern computer vision systems increasingly encounter performance limitations in data-scarce domains, where collecting large-scale, high-quality labeled data is costly or impractical. While controllable diffusion models enable scalable synthetic image generation, directly applying synthetic augmentation often leads to unstable performance gains due to dataset-level quality issues and insufficient",
+      "title": "A Real-Calibrated Synthetic-First Data Engine",
+      "url": "https://arxiv.org/abs/2605.09699v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2601.01655v1",
+      "cluster": 33,
+      "engagement": {},
+      "published_at": "2026-01-04",
+      "relevance_score": 0.1015,
+      "source": "arxiv",
+      "summary": "Accurate crop yield prediction relies on diverse data streams, including satellite, meteorological, soil, and topographic information. However, despite rapid advances in machine learning, existing approaches remain crop- or region-specific and require data engineering efforts. This limits scalability, reproducibility, and operational deployment. This study introduces UniCrop, a universal and reusa",
+      "title": "UniCrop: A Universal, Multi-Source Data Engineering Pipeline for Scalable Crop Yield Prediction",
+      "url": "https://arxiv.org/abs/2601.01655v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2607.28033v1",
+      "cluster": 34,
+      "engagement": {},
+      "published_at": "2026-07-30",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Large language models (LLMs) and LLM-based agents are increasingly being deployed to automate complex workflows, promising to revolutionize data management and processing. However, existing benchmarks predominantly focus on simplified Text-to-SQL translation or data analysis, leaving the critical and complex domain of end-to-end data engineering largely unexplored. To bridge this gap, we introduce",
+      "title": "DataClawEval: A Benchmark for Data Engineering Agents in Real Industrial Harness",
+      "url": "https://arxiv.org/abs/2607.28033v1"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2601.15298v2",
+      "cluster": 35,
+      "engagement": {},
+      "published_at": "2026-01-06",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Embedding retrofitting adjusts pre-trained word vectors using knowledge graph constraints to improve domain-specific retrieval. However, the effectiveness of retrofitting depends critically on knowledge graph quality, which in turn depends on text preprocessing. This paper presents a data engineering framework that addresses data quality degradation from annotation artifacts in real-world corpora.",
+      "title": "Embedding Retrofitting: Data Engineering for better RAG",
+      "url": "https://arxiv.org/abs/2601.15298v2"
+    },
+    {
+      "candidate_id": "https://arxiv.org/abs/2607.06133v1",
+      "cluster": 36,
+      "engagement": {},
+      "published_at": "2026-07-07",
+      "relevance_score": 0.1014,
+      "source": "arxiv",
+      "summary": "Modern software systems increasingly depend on data for analysis, prediction, testing, and decision-making. Yet many important domains, including medicine, safety-critical systems, and regulated industries, lack abundant, shareable, or representative data. Synthetic data generation is often proposed as a remedy, but our experience engineering software for intraoperative radiotherapy (IORT) in brea",
+      "title": "Property-Driven Synthetic Data Engineering for Data-Scarce Software Systems: Reflections from the Breast Cancer Domain",
+      "url": "https://arxiv.org/abs/2607.06133v1"
+    }
+  ],
+  "schema_version": "1.4",
+  "source_status": {
+    "arxiv": "ok",
+    "devto": "ok",
+    "digg": "error",
+    "dripstack": "ok",
+    "github": "ok",
+    "grounding": "ok",
+    "hackernews": "ok",
+    "news_rss": "ok",
+    "techmeme": "ok"
+  },
+  "usage": null,
+  "window_days": 7
+}

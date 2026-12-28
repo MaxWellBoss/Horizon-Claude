@@ -1,5 +1,7 @@
 name: Send digest to Telegram
 
+# Sends telegram/*.txt files that a push ADDS. Editing a file that was already
+# sent does not send it again; to resend, run this workflow by hand with the file name.
 on:
   push:
     branches: [main]
@@ -7,69 +9,46 @@ on:
       - 'telegram/*.txt'
   workflow_dispatch:
     inputs:
-      day:
-        description: 'Date to resend (YYYY-MM-DD). Empty = newest file.'
+      file:
+        description: 'File to (re)send, e.g. 2026-12-28 or 2026-12-28-tech-week. Empty = newest file.'
         required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-send
+  cancel-in-progress: false
 
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_EXTRA_CHAT_IDS: ${{ secrets.TELEGRAM_EXTRA_CHAT_IDS }}
-          DAY: ${{ inputs.day }}
+          FILE: ${{ inputs.file }}
           BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
         run: |
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
             echo "Telegram secrets are not set"; exit 1
           fi
-          if [ -n "$DAY" ]; then
-            FILES="telegram/$DAY.txt"
-          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
-            FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'telegram/*.txt' | sort)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ -n "$FILE" ]; then FILES="telegram/${FILE%.txt}.txt"; else FILES=$(ls telegram/*.txt | sort | tail -1); fi
+          elif git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(git diff --name-only --diff-filter=A "$BEFORE" "$SHA" -- 'telegram/*.txt' | sort)
           else
-            FILES=$(ls telegram/*.txt | sort | tail -1)
+            FILES=$(git diff --name-only --diff-filter=A "$SHA~1" "$SHA" -- 'telegram/*.txt' | sort)
           fi
-          [ -z "$FILES" ] && { echo "Nothing to send"; exit 0; }
-          for FILE in $FILES; do
-          echo "Sending $FILE"
-          python3 - "$FILE" <<'EOF'
-          import json, os, sys, urllib.request
-          sys.path.insert(0, "scripts")
-          from tg_format import convert
-          text = convert(open(sys.argv[1], encoding="utf-8").read().strip())
-          chunks, cur = [], ""
-          parts = []
-          for block in text.split("\n\n"):
-              parts += [block] if len(block) <= 3900 else block.split("\n")  # never cut inside a line
-          for block in parts:
-              if len(cur) + len(block) + 2 > 3900 and cur:
-                  chunks.append(cur); cur = ""
-              cur = (cur + "\n\n" + block) if cur else block
-          if cur: chunks.append(cur)
-          import re
-          url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage"
-          main = os.environ["TELEGRAM_CHAT_ID"].strip()
-          extra = [c for c in re.split(r"[\s,;]+", os.environ.get("TELEGRAM_EXTRA_CHAT_IDS", "")) if c and c != main]
-          for n, chat in enumerate([main] + extra):
-              try:
-                  for c in chunks:
-                      body = json.dumps({"chat_id": chat, "text": c, "parse_mode": "HTML",
-                                         "disable_web_page_preview": True}).encode()
-                      req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
-                      urllib.request.urlopen(req).read()
-                  print(f"Chat {n}: sent {len(chunks)} message(s)")
-              except Exception as e:
-                  if n == 0:
-                      raise  # Max's own chat must work
-                  print(f"Chat {n}: failed ({e}); the person may not have pressed Start")
-          EOF
-          done
+          [ -z "$FILES" ] && { echo "No new files to send"; exit 0; }
+          echo "Sending: $FILES"
+          python3 scripts/tg_send.py $FILES

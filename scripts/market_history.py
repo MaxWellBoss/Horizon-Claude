@@ -70,10 +70,16 @@ def main():
         if now is None:
             continue
         c = {}
-        for label, days in (("week_pct", 7), ("month_pct", 30)):
+        for label, days in (("week", 7), ("month", 30)):
             old = value_before(days, col)
-            if old:
-                c[label] = round((now / old - 1) * 100, 2)
+            if old is None:
+                continue
+            if col in ("ust2y", "ust10y"):      # yields: change in basis points
+                c[f"{label}_bp"] = round((now - old) * 100, 1)
+            elif col in ("vix", "fear_greed"):  # indexes of fear: change in points
+                c[f"{label}_pts"] = round(now - old, 2)
+            elif old:
+                c[f"{label}_pct"] = round((now / old - 1) * 100, 2)
         if c:
             changes[col] = c
     snap["history_changes"] = changes or f"not enough history yet ({len(rows)} day(s) stored)"

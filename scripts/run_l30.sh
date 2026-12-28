@@ -23,8 +23,9 @@ mkdir -p "$(dirname "$OUT")"
 # Parallel's free anonymous search (no account needed).
 WEB=auto
 if [ -z "${EXA_API_KEY:-}${SERPER_API_KEY:-}${BRAVE_API_KEY:-}" ]; then WEB=parallel-mcp; fi
-if timeout 900 python3 -I "$L30" "$QUERY" --research-only --emit=json --days "$DAYS" \
-     --web-backend "$WEB" --no-browser-cookies --save-dir /tmp/l30 > "$OUT.tmp" 2> "$OUT.log"; then
+if timeout "${L30_TIMEOUT:-420}" python3 -I "$L30" "$QUERY" --research-only --emit=json --days "$DAYS" \
+     --web-backend "$WEB" --no-browser-cookies --save-dir /tmp/l30 > "$OUT.tmp" 2> "$OUT.log" \
+   && python3 -c 'import json,sys; json.load(open(sys.argv[1]))' "$OUT.tmp" 2>/dev/null; then
   mv "$OUT.tmp" "$OUT"
 else
   echo "failed: $QUERY"; tail -20 "$OUT.log"; rm -f "$OUT.tmp"

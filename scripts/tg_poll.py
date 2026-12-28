@@ -51,8 +51,8 @@ def call(method, **params):
 def reply(text, chat=None):
     try:
         call("sendMessage", chat_id=chat or CHAT_ID, text=text, disable_web_page_preview="true")
-    except urllib.error.HTTPError as e:  # e.g. the person blocked the bot
-        print(f"reply failed: {e.code}")
+    except Exception as e:  # blocked bot, timeout, network: never stop the check
+        print(f"reply failed: {type(e).__name__} {getattr(e, 'code', '')}")
 
 
 def slugify(text, fallback):
@@ -62,9 +62,9 @@ def slugify(text, fallback):
 
 def parse_topic(text):
     text = text.strip()
-    m = re.match(r"^/deep(?:@\w+)?\s*(.*)$", text, re.S | re.I)
+    m = re.match(r"^/deep(?:@\w+)?(?:\s+(.*))?$", text, re.S | re.I)
     if m:
-        return m.group(1).strip()
+        return (m.group(1) or "").strip()
     m = re.match(r"^(deep(?:\s*dive)?|розбір)\s*[:\-]\s*(.+)$", text, re.S | re.I)
     if m:
         return m.group(2).strip()
@@ -75,6 +75,8 @@ def recent_existing(slug):
     """Return the name of a deep dive on the same topic from the last REUSE_DAYS days."""
     cutoff = dt.date.today() - dt.timedelta(days=REUSE_DAYS)
     for f in sorted(Path("raw/deep").glob(f"*-{slug}.json"), reverse=True):
+        if f.stem[11:] != slug:  # "ai-agents" must not match "agents"
+            continue
         try:
             day = dt.date.fromisoformat(f.name[:10])
         except ValueError:
@@ -82,6 +84,11 @@ def recent_existing(slug):
         if day >= cutoff:
             return f.stem
     return None
+
+
+def is_cmd(text, *names):
+    """True for "/name", "/name@bot" or "/name args" — not for "/nameX"."""
+    return any(re.match(rf"^/{n}(?:@\w+)?(?:\s|$)", text, re.I) for n in names)
 
 
 def main():
@@ -104,17 +111,17 @@ def main():
         chat = str(msg.get("chat", {}).get("id"))
         text = (msg.get("text") or "").strip()
         if chat not in ALLOWED:
-            if text.lower().startswith(("/start", "/id")):
+            if is_cmd(text, "start", "id"):
                 reply(f"Ваш chat ID: {chat}\nПередайте цей номер власнику бота, "
                       "щоб отримувати дайджест.", chat)
             continue  # nobody else can send commands
-        if text.lower().startswith("/id"):
+        if is_cmd(text, "id"):
             reply(f"Ваш chat ID: {chat}", chat)
             continue
-        if text.lower().startswith(("/help", "/start")):
+        if is_cmd(text, "help", "start"):
             reply(HELP, chat)
             continue
-        if re.match(r"^/news(@\w+)?\b", text, re.I):
+        if is_cmd(text, "news"):
             news = True
             reply("Прийнято: свіжі новини за сьогодні. Денний випуск прийде за ~25 хв.", chat)
             continue

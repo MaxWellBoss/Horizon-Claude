@@ -10,6 +10,7 @@ Claude task that reads the JSON written here. See ROUTINE.md.
 import argparse
 import asyncio
 import json
+from pydantic import HttpUrl
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -47,15 +48,17 @@ def resolve_google_news(items, console, limit=300):
         except Exception as e:
             errors.append(f"{type(e).__name__}: {e}"[:200])
             continue
-        for item, r in zip(batch, results):
-            url = r.get("decoded_url") if isinstance(r, dict) else None
+        for item, r in zip(batch, results if isinstance(results, list) else []):
+            r = r if isinstance(r, dict) else {}
+            url = r.get("decoded_url")
             if r.get("success") and url:
                 item.metadata["google_news_url"] = str(item.url)
-                item.url = url
+                item.url = HttpUrl(url)
                 ok += 1
             elif len(errors) < 3:
                 errors.append(str(r.get("message"))[:200])
     console.print(f"Google News links: {len(todo)} tried, {ok} resolved")
+    STATS["google_news"] = {"tried": len(todo), "resolved": ok, "errors": errors}
     for e in errors:
         console.print(f"  decode error: {e}")
     return items
@@ -69,15 +72,21 @@ DATE_ONLY_FEEDS = ("Olshansk/rss-feeds",)
 EXTRA_HOURS = 30
 
 
-def previous_urls(out_path: Path) -> set:
-    files = sorted(f for f in out_path.parent.glob("20*.json") if f.name < out_path.name)
-    if not files:
-        return set()
-    try:
-        data = json.loads(files[-1].read_text(encoding="utf-8"))
-        return {i.get("url") for i in data.get("items", [])}
-    except Exception:
-        return set()
+def previous_urls(out_path: Path, files: int = 2) -> set:
+    """URLs of the newest earlier raw files (by their generated_at), to skip repeats."""
+    found = []
+    for f in out_path.parent.glob("20*.json"):
+        if f.resolve() == out_path.resolve():
+            continue
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+            found.append((data.get("generated_at", ""), data))
+        except Exception:
+            continue
+    urls = set()
+    for _, data in sorted(found, key=lambda x: x[0], reverse=True)[:files]:
+        urls |= {i.get("url") for i in data.get("items", [])}
+    return urls
 
 
 async def fetch_date_only(config, storage, console, since):
@@ -99,8 +108,13 @@ async def fetch_date_only(config, storage, console, since):
     return await orch.fetch_all_sources(since)
 
 
+STATS = {}  # counters written into the output file (see "extras")
+
 THIN = 300          # characters: below this an item has no real text
 ENRICH_LIMIT = 150  # pages per run
+# Sites that always refuse GitHub's servers (403): don't try to open them.
+NO_FETCH = ("news.google.com", "medium.com", "marketwatch.com",
+            "bleepingcomputer.com", "darkreading.com")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
@@ -114,7 +128,8 @@ async def enrich_thin(items, console):
     import trafilatura
 
     todo = [i for i in items
-            if len(i.content or "") < THIN and "news.google.com" not in str(i.url)][:ENRICH_LIMIT]
+            if len(i.content or "") < THIN
+            and not any(d in str(i.url) for d in NO_FETCH)][:ENRICH_LIMIT]
     sem = asyncio.Semaphore(12)
     ok = 0
 
@@ -125,7 +140,7 @@ async def enrich_thin(items, console):
                 r = await client.get(str(item.url))
                 if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
                     return
-                text = await asyncio.to_thread(trafilatura.extract, r.text,
+                text = await asyncio.to_thread(trafilatura.extract, r.content,
                                                include_comments=False, include_tables=False)
                 if text and len(text) > len(item.content or ""):
                     item.content = text[:MAX_CONTENT_CHARS]
@@ -137,6 +152,7 @@ async def enrich_thin(items, console):
                                  headers={"User-Agent": UA}) as client:
         await asyncio.gather(*(one(client, i) for i in todo))
     console.print(f"Thin items: {len(todo)} tried, {ok} filled with article text")
+    STATS["thin_items"] = {"tried": len(todo), "filled": ok}
 
 
 # Open-weight releases: the model repo on Hugging Face is the primary source.
@@ -164,7 +180,7 @@ def drop_seo(items, console):
 HF_STATE = Path(__file__).resolve().parent.parent / "state" / "hf_models.json"
 
 
-async def fetch_hf_models(since, console):
+async def fetch_hf_models(console):
     """New public model repos of the leading labs.
 
     Hugging Face gives the date a repo was created, often weeks before it is
@@ -214,11 +230,9 @@ async def fetch_hf_models(since, console):
                     metadata={"feed_name": "Hugging Face: new models", "category": "ai",
                               "likes": m.get("likes", 0)}))
         await asyncio.gather(*(org(o) for o in HF_ORGS))
-    if seen:
-        HF_STATE.parent.mkdir(exist_ok=True)
-        HF_STATE.write_text(json.dumps({**known, **seen}, indent=1, sort_keys=True))
     console.print(f"Hugging Face new models: {len(out)}")
-    return out
+    STATS["huggingface"] = {"orgs": len(seen), "new_models": len(out)}
+    return out, ({**known, **seen} if seen else None)
 
 
 def main() -> None:
@@ -235,22 +249,30 @@ def main() -> None:
 
     since = datetime.now(timezone.utc) - timedelta(hours=args.hours)
     items = asyncio.run(orchestrator.fetch_all_sources(since))
+    report = orchestrator.last_fetch_report
+    if report and report.all_failed:
+        console.print("All sources failed")
+        sys.exit(2)
     try:
         extra = asyncio.run(fetch_date_only(config, storage, console,
                                             since - timedelta(hours=EXTRA_HOURS)))
         seen = {str(i.url) for i in items} | previous_urls(Path(args.out))
         new = [i for i in extra if str(i.url) not in seen]
         console.print(f"Date-only feeds: {len(extra)} in the longer window, {len(new)} new")
+        STATS["date_only_feeds"] = {"found": len(extra), "new": len(new)}
         items += new
     except Exception as e:  # never break the main collection
         console.print(f"Date-only feeds skipped: {e}")
+    hf_state = None
     try:
-        items += asyncio.run(fetch_hf_models(since, console))
+        hf_items, hf_state = asyncio.run(fetch_hf_models(console))
+        items += hf_items
     except Exception as e:
         console.print(f"Hugging Face skipped: {e}")
     items = drop_seo(items, console)
-    items = orchestrator.merge_cross_source_duplicates(items)
+    # decode first, so a Google News copy of an RSS story merges with it
     items = resolve_google_news(items, console)
+    items = orchestrator.merge_cross_source_duplicates(items)
     try:
         asyncio.run(enrich_thin(items, console))
     except Exception as e:
@@ -265,18 +287,24 @@ def main() -> None:
         data.pop("processing", None)
         out.append(data)
 
-    report = orchestrator.last_fetch_report
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "window_hours": args.hours,
         "item_count": len(out),
         "fetch_report": report.to_dict() if report else None,
+        "extras": STATS,
         "items": out,
     }
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     console.print(f"Saved {len(out)} items to {out_path}")
+    if hf_state:  # only after the output is safely written
+        HF_STATE.parent.mkdir(exist_ok=True)
+        HF_STATE.write_text(json.dumps(hf_state, indent=1, sort_keys=True))
+    if not out:
+        console.print("No items collected")
+        sys.exit(3)
 
 
 if __name__ == "__main__":

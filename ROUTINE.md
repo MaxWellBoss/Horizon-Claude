@@ -16,8 +16,8 @@ Max asked for fresh news in the middle of the day. Do step 0 (setup), then this 
 1. KEY = `DAY-HHMM` with the current Budapest time, e.g. `2026-12-07-1530`.
    Write the time to `triggers/KEY.txt`, commit and push. This starts
    "Morning data" in intraday mode: it collects news since midnight into
-   `raw/KEY.json` and pushes `raw/KEY.done`. Wait for it (git pull every
-   60 s, up to 20 min).
+   `raw/KEY.json` and pushes `raw/KEY.done` (or `raw/KEY.failed`). Wait with
+   the one-command loop from step 0.5 (with KEY instead of DAY), up to 20 min.
 2. Leave out every item whose URL or story is already in today's
    `docs/digests/DAY.md` or in an earlier intraday issue of today
    (`docs/digests/DAY-*.md`). Only new news.
@@ -44,12 +44,19 @@ GitHub's own schedule is not reliable, so you start the collection yourself.
 
 - If `raw/DAY.done` already exists, the data is ready: go to step 1.
 - Otherwise write the current time to `triggers/DAY.txt`, commit and push.
-  The push starts the GitHub workflow "Morning data", which collects the news,
-  reads Telegram bot requests, runs last30days for pending deep dives and, on
-  Monday, for the weekly Trends. At the end it pushes `raw/DAY.done`.
-- Wait: run `git pull` every 60 seconds until `raw/DAY.done` exists, for up to
-  35 minutes. If it never appears, go on with whatever exists (and the
-  WebSearch fallback in step 1), and say so at the top of the digest.
+  The push starts the GitHub workflow "Morning data": it collects the news
+  and the market data (on Monday also the weekly screen) and pushes
+  `raw/DAY.done`, or `raw/DAY.failed` with the reason if the collection failed.
+- Wait with ONE command (it checks every 60 s, up to 10 minutes; run it again
+  up to 3 times if it ends with "still waiting"):
+
+  ```
+  for i in $(seq 1 10); do git pull -q; [ -f raw/DAY.done ] && echo READY && break; [ -f raw/DAY.failed ] && cat raw/DAY.failed && break; sleep 60; done; [ -f raw/DAY.done ] || [ -f raw/DAY.failed ] || echo "still waiting"
+  ```
+
+- `raw/DAY.failed`: follow "If something blocks you" with its text, then go on
+  with the WebSearch fallback in step 1. If nothing appears after 35 minutes,
+  do the same and say so at the top of the digest.
 
 ## If something blocks you
 
@@ -319,7 +326,9 @@ drivers from the news), how Europe trades now, what futures show.
 Fear & Greed 32 (fear) · крипто Fear & Greed 25 (fear)
 
 (If `history_changes` in the file has data, add a line "**За тиждень / місяць:**"
-with S&P 500, Nasdaq, VIX, UST 10Y, Brent, Bitcoin — only values from that field.)
+with S&P 500, Nasdaq, VIX, UST 10Y, Brent, Bitcoin — only values from that field.
+Units as the field names say: `_pct` in %, `_bp` (yields) in б.п., `_pts`
+(VIX, Fear & Greed) in пунктах.)
 
 **Валюти (офіційні курси):**
 

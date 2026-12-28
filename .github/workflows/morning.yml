@@ -1,8 +1,10 @@
-name: Morning data (news, Trends, pending deep dives; intraday news)
+name: Morning data (news, market, Monday trends, pending deep dives; intraday news)
 
-# Started by the Claude digest task: it pushes triggers/<date>.txt.
-# The schedule is only a best-effort early start, GitHub may skip it.
-# Writes raw/<date>.done at the end, so Claude knows the data is complete.
+# Started by the Claude digest task: it pushes triggers/<date>.txt (morning)
+# or triggers/<date>-<HHMM>.txt (intraday). No schedule: GitHub ran it 6-20 h
+# late, so the morning digest got stale data.
+# Writes raw/<key>.done when the news is saved, or raw/<key>.failed with the
+# reason, so Claude never waits for nothing.
 
 on:
   push:
@@ -10,8 +12,6 @@ on:
     paths:
       - 'triggers/*.txt'
       - '!triggers/poll-*.txt'   # bot checks have their own workflow
-  schedule:
-    - cron: '15 7 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -26,39 +26,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Check out this repo
+      - name: Check out this repo (latest main, not the trigger commit)
         uses: actions/checkout@v4
         with:
           path: digest
-          fetch-depth: 2
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
 
-      - name: What to do today
+      - name: What to do
         id: plan
         working-directory: digest
         env:
           EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
         run: |
           DAY=$(TZ=Europe/Budapest date +%F)
           KEY=$DAY; MODE=morning
           HOURS=24; [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && HOURS=72
           if [ "$EVENT" = "push" ]; then
-            # A trigger named triggers/<DAY>-<HHMM>.txt asks for an intraday run.
-            # Files added by the newest commit (two commits are fetched, see checkout).
-            ADDED=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- triggers/ 2>/dev/null || true)
-            T=$(printf '%s\n' $ADDED | grep -E '^triggers/[0-9-]+\.txt$' | head -1)
+            # Trigger files added anywhere in this push (all its commits).
+            if git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE $SHA"; else RANGE="$SHA~1 $SHA"; fi
+            ADDED=$(git diff --name-only --diff-filter=A $RANGE -- triggers/ 2>/dev/null || true)
+            T=$(printf '%s\n' $ADDED | grep -E '^triggers/[0-9-]+\.txt$' | sort | tail -1)
             K=$(basename "${T:-x}" .txt)
             if echo "$K" | grep -Eq "^${DAY}-[0-9]{4}$"; then
               KEY=$K; MODE=intraday; HOURS=$(( $(TZ=Europe/Budapest date +%-H) + 1 ))
             fi
           fi
-          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "key=$KEY" >> "$GITHUB_OUTPUT"
-          echo "mode=$MODE" >> "$GITHUB_OUTPUT"; echo "hours=$HOURS" >> "$GITHUB_OUTPUT"
-          echo "Mode $MODE, key $KEY, $HOURS hours"
-          if [ -f "raw/$KEY.done" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
           WEEK=$(TZ=Europe/Budapest date +%G-W%V)
-          echo "week=$WEEK" >> "$GITHUB_OUTPUT"
-          if [ "$MODE" = "morning" ] && [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && [ ! -d "raw/trends/$WEEK" ]; then
-            echo "trends=true" >> "$GITHUB_OUTPUT"; fi
+          MONDAY=false; [ "$MODE" = "morning" ] && [ "$(TZ=Europe/Budapest date +%u)" = "1" ] && MONDAY=true
+          {
+            echo "day=$DAY"; echo "key=$KEY"; echo "mode=$MODE"; echo "hours=$HOURS"; echo "week=$WEEK"
+            echo "monday=$MONDAY"
+            [ -f "raw/$KEY.done" ] && echo "done=true"
+            [ "$MONDAY" = "true" ] && [ ! -f "raw/market/week-$WEEK.json" ] && echo "screen=true"
+            [ "$MONDAY" = "true" ] && [ ! -d "raw/trends/$WEEK" ] && echo "trends=true"
+          } >> "$GITHUB_OUTPUT"
+          echo "Mode $MODE, key $KEY, $HOURS hours, week $WEEK"
 
       # ---------- news (Horizon) ----------
       - name: Check out Horizon (pinned)
@@ -68,11 +74,15 @@ jobs:
           repository: Thysrael/Horizon
           ref: 78a00e0881d19e877e5ef7a8264a15083072838c
           path: horizon
+          persist-credentials: false
 
       - uses: astral-sh/setup-uv@v5
         if: steps.plan.outputs.done != 'true'
+        with:
+          version: '0.14.0'
 
       - name: Collect news
+        id: news
         if: steps.plan.outputs.done != 'true'
         working-directory: horizon
         continue-on-error: true
@@ -80,7 +90,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           uv sync --frozen
-          uv run --with googlenewsdecoder python ../digest/scripts/collect.py \
+          uv run --with googlenewsdecoder==0.2.2 python ../digest/scripts/collect.py \
             --config ../digest/config/config.json \
             --out ../digest/raw/${{ steps.plan.outputs.key }}.json \
             --hours ${{ steps.plan.outputs.hours }}
@@ -92,87 +102,121 @@ jobs:
         continue-on-error: true
         run: |
           python3 scripts/market.py raw/market/${{ steps.plan.outputs.key }}.json
-          # history (one row per US trading day) and week/month changes
-          python3 scripts/market_history.py raw/market/${{ steps.plan.outputs.key }}.json
+          # history: one row per US trading day, from morning runs only
+          if [ "${{ steps.plan.outputs.mode }}" = "morning" ]; then
+            python3 scripts/market_history.py raw/market/${{ steps.plan.outputs.key }}.json
+          fi
           # Monday: weekly S&P 500 screen for "Ринок за тиждень"
-          if [ "${{ steps.plan.outputs.trends }}" = "true" ]; then
+          if [ "${{ steps.plan.outputs.screen }}" = "true" ]; then
             python3 scripts/market_weekly.py raw/market/week-${{ steps.plan.outputs.week }}.json || true
           fi
 
-      # ---------- Telegram bot commands ----------
-      - name: Read bot messages
-        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
+      # ---------- save the news first, so nothing later can lose it ----------
+      - name: Mark done (or failed) and commit
+        if: always() && steps.plan.outputs.done != 'true'
         working-directory: digest
-        continue-on-error: true
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_EXTRA_CHAT_IDS: ${{ secrets.TELEGRAM_EXTRA_CHAT_IDS }}
-          NEW_REQUESTS: /tmp/new_requests
-          NEWS_FLAG: /tmp/news_flag
-        run: python3 scripts/tg_poll.py
+          TOKEN: ${{ github.token }}
+          KEY: ${{ steps.plan.outputs.key }}
+          OUTCOME: ${{ steps.news.outcome }}
+        run: |
+          OUT=raw/$KEY.json
+          if python3 -c "import json,sys; d=json.load(open('$OUT')); sys.exit(0 if d.get('item_count') else 1)" 2>/dev/null; then
+            date -u +%FT%TZ > raw/$KEY.done
+          else
+            echo "News collection failed (step: $OUTCOME). See the Actions log of run $GITHUB_RUN_ID." > raw/$KEY.failed
+          fi
+          python3 scripts/prune.py
+          git config user.name "horizon-bot"
+          git config user.email "horizon-bot@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          git add -A raw triggers state data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "${{ steps.plan.outputs.mode }} data: $KEY"
+          ok=1
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && { ok=0; break; }; sleep 5; done
+          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}"  # drop the token
+          [ $ok = 0 ] || { echo "Push failed 5 times"; exit 1; }
 
-      # ---------- last30days: Trends (Monday) + pending deep dives ----------
-      - name: Check out last30days (pinned)
-        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
-        uses: actions/checkout@v4
+      - name: Anything for last30days?
+        id: l30
+        if: always() && steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
+        working-directory: digest
+        run: |
+          N=0
+          for f in requests/*.txt; do [ -f "$f" ] && [ ! -f "raw/deep/$(basename "$f" .txt).json" ] && N=$((N+1)); done
+          if [ "$N" -gt 0 ] || [ "${{ steps.plan.outputs.trends }}" = "true" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
+          echo "pending deep dives: $N, trends: ${{ steps.plan.outputs.trends }}"
+    outputs:
+      l30: ${{ steps.l30.outputs.run }}
+      trends: ${{ steps.plan.outputs.trends }}
+      week: ${{ steps.plan.outputs.week }}
+      key: ${{ steps.plan.outputs.key }}
+
+  # Third-party tools run here, with a read-only token and no push rights.
+  last30days:
+    needs: morning
+    if: needs.morning.outputs.l30 == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: digest
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
         with:
           repository: mvanhorn/last30days-skill
           ref: f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7
           path: l30
-
+          persist-credentials: false
       - uses: actions/setup-python@v5
-        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         with:
           python-version: '3.12'
-
       - name: Trends and pending deep dives
-        if: steps.plan.outputs.done != 'true' && steps.plan.outputs.mode == 'morning'
         working-directory: digest
         continue-on-error: true
         env:
           LAST30DAYS_CONFIG_DIR: ''
-          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}   # read-only in this job
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
         run: |
-          pip install -q yt-dlp
-          # Free keyless CLIs that last30days uses when present (best effort).
-          for c in techmeme arxiv yahoo-finance digg news-rss; do
-            npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
-              && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
-          done
-          export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
-          slug () { echo "$1" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]\+/-/g; s/^-//; s/-$//' | cut -c1-50; }
-          # Deep dives: every request without data yet (bot or chat).
-          for f in requests/*.txt; do
-            [ -f "$f" ] || continue
-            name=$(basename "$f" .txt)
-            [ -f "raw/deep/$name.json" ] && continue
-            bash scripts/run_l30.sh "$(head -1 "$f")" 30 "raw/deep/$name.json"
-          done
-          # Weekly Trends on Monday.
-          if [ "${{ steps.plan.outputs.trends }}" = "true" ]; then
-            WEEK=${{ steps.plan.outputs.week }}
-            D=$(python3 -c "import json;print(json.load(open('config/trends.json'))['days'])")
-            python3 -c "import json;[print(t['query']) for t in json.load(open('config/trends.json'))['topics']]" |
-            while read -r Q; do
-              bash scripts/run_l30.sh "$Q" "$D" "raw/trends/$WEEK/$(slug "$Q").json"
-            done
-          fi
+          bash scripts/l30_setup.sh
+          bash scripts/l30_jobs.sh "${{ needs.morning.outputs.trends }}" "${{ needs.morning.outputs.week }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: l30
+          path: |
+            digest/raw/deep/
+            digest/raw/trends/
+          if-no-files-found: ignore
 
-      - name: Mark done and commit
-        if: steps.plan.outputs.done != 'true'
-        working-directory: digest
+  save-last30days:
+    needs: [morning, last30days]
+    if: always() && needs.last30days.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: l30
+          path: raw/
+      - name: Commit last30days data
         run: |
-          date -u +%FT%TZ > raw/${{ steps.plan.outputs.key }}.done
-          find raw -maxdepth 1 -name '*.json' -mtime +14 -delete || true
-          find raw/market -name '*.json' -mtime +14 -delete 2>/dev/null || true
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
-          git add -A raw requests state data
+          git add -A raw/deep raw/trends
           git diff --cached --quiet && exit 0
-          git commit -m "${{ steps.plan.outputs.mode }} data: ${{ steps.plan.outputs.key }}"
-          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          git commit -q -m "last30days data: ${{ needs.morning.outputs.key }}"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
+          echo "Push failed 5 times"; exit 1

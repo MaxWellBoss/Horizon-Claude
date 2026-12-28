@@ -7,9 +7,14 @@ Short run. Most of the time there are no commands: then finish fast.
 2. Write the time to `triggers/poll-KEY.txt`, commit, push. This starts the
    GitHub workflow "Telegram bot check": it reads the bot, answers Max, collects
    30 days of data for each `/deep`, and pushes `raw/poll/KEY.json`.
-3. Wait: `git pull` every 30 seconds until `raw/poll/KEY.json` exists, up to
-   20 minutes (collecting a deep dive can take 5–15 minutes).
-4. Read it: `{"deep": [{"name": …, "data": true|false}], "news": true|false}`.
+3. Wait with ONE command (checks every 30 s, up to 10 minutes; run it again
+   once if it ends with "still waiting" — a deep dive can take 5–15 minutes):
+
+   ```
+   for i in $(seq 1 20); do git pull -q; [ -f raw/poll/KEY.json ] && cat raw/poll/KEY.json && break; sleep 30; done; [ -f raw/poll/KEY.json ] || echo "still waiting"
+   ```
+4. Read it: `{"deep": [{"name": …, "data": true|false}], "news": true|false}`
+   (plus `"error"` if reading the bot failed: then email Max with it).
    - Nothing (`deep` empty and `news` false): finish with "Нових команд немає".
      Do not read any other file.
    - For each `deep` item: follow `DEEP_DIVE.md` ("Links", "How to write a

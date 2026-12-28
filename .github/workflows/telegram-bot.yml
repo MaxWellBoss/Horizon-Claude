@@ -1,9 +1,9 @@
 name: Telegram bot check
 
-# Started by the "Horizon bot check" Claude task: it pushes triggers/poll-<DAY>-<HHMM>.txt
-# (GitHub's own schedule is unreliable, a push starts at once).
+# Started by the "Horizon bot check" Claude task: it pushes triggers/poll-<DAY>-<HHMM>.txt.
 # Reads new bot commands, collects 30 days of data for each /deep, and writes
-# raw/poll/<KEY>.json so Claude knows what to make.
+# raw/poll/<KEY>.json ({"deep": [...], "news": bool}) so Claude knows what to make.
+# This is the only place that reads the bot.
 on:
   push:
     branches: [main]
@@ -21,27 +21,32 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 10
+    outputs:
+      key: ${{ steps.key.outputs.key }}
+      deep: ${{ steps.poll.outputs.has_new }}
     steps:
-      - name: Check out this repo
+      - name: Check out this repo (latest main)
         uses: actions/checkout@v4
         with:
-          path: digest
-          fetch-depth: 2
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Which check is this
         id: key
-        working-directory: digest
+        env:
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
         run: |
-          # Files added by the newest commit (two commits are fetched, see checkout).
-          ADDED=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- triggers/ 2>/dev/null || true)
-          T=$(printf '%s\n' $ADDED | grep -E '^triggers/poll-.*\.txt$' | head -1)
+          if git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE $SHA"; else RANGE="$SHA~1 $SHA"; fi
+          ADDED=$(git diff --name-only --diff-filter=A $RANGE -- triggers/ 2>/dev/null || true)
+          T=$(printf '%s\n' $ADDED | grep -E '^triggers/poll-.*\.txt$' | sort | tail -1)
           K=$(basename "${T:-poll-manual-$(date -u +%H%M)}" .txt); K=${K#poll-}
           echo "key=$K" >> "$GITHUB_OUTPUT"; echo "Check $K"
 
       - name: Read new messages
         id: poll
-        working-directory: digest
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -51,60 +56,109 @@ jobs:
         run: |
           python3 scripts/tg_poll.py
           if [ -s /tmp/new_requests ]; then echo "has_new=true" >> "$GITHUB_OUTPUT"; fi
+          mkdir -p /tmp/poll && cp /tmp/new_requests /tmp/news_flag /tmp/poll/ 2>/dev/null || true
 
-      - name: Check out last30days (pinned)
+      - name: Save the bot state (and the summary if there is no /deep)
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+          KEY: ${{ steps.key.outputs.key }}
+          HAS_NEW: ${{ steps.poll.outputs.has_new }}
+          POLL: ${{ steps.poll.outcome }}
+        run: |
+          # With new /deep topics the summary is written after their data is collected.
+          if [ "$HAS_NEW" != "true" ]; then python3 scripts/poll_summary.py "$KEY" "$POLL"; fi
+          python3 scripts/prune.py
+          git config user.name "horizon-bot"
+          git config user.email "horizon-bot@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          git add -A state requests raw/poll triggers
+          git diff --cached --quiet && exit 0
+          git commit -q -m "bot check: $KEY"
+          ok=1
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && { ok=0; break; }; sleep 5; done
+          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}"
+          [ $ok = 0 ] || { echo "Push failed 5 times"; exit 1; }
+
+      - uses: actions/upload-artifact@v4
         if: steps.poll.outputs.has_new == 'true'
-        uses: actions/checkout@v4
+        with:
+          name: poll
+          path: /tmp/poll/
+
+  # Third-party tools run here, with a read-only token and no push rights.
+  last30days:
+    needs: poll
+    if: needs.poll.outputs.deep == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: digest
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
         with:
           repository: mvanhorn/last30days-skill
           ref: f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7
           path: l30
-
+          persist-credentials: false
       - uses: actions/setup-python@v5
-        if: steps.poll.outputs.has_new == 'true'
         with:
           python-version: '3.12'
-
+      - uses: actions/download-artifact@v4
+        with:
+          name: poll
+          path: /tmp/poll
       - name: Collect 30 days per topic
-        if: steps.poll.outputs.has_new == 'true'
         working-directory: digest
+        continue-on-error: true
         env:
           LAST30DAYS_CONFIG_DIR: ''
-          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}   # read-only in this job
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
         run: |
-          pip install -q yt-dlp
-          # Free keyless CLIs that last30days uses when present (best effort).
-          for c in techmeme arxiv yahoo-finance digg news-rss; do
-            npx -y @mvanhorn/printing-press-library@0.1.27 install $c --cli-only >/tmp/pp-$c.log 2>&1 \
-              && echo "installed $c" || { echo "could not install $c"; tail -3 /tmp/pp-$c.log; }
-          done
-          export PATH="$HOME/.local/bin:$HOME/go/bin:$PATH"
-          while read -r name || [ -n "$name" ]; do
-            [ -z "$name" ] && continue
-            bash scripts/run_l30.sh "$(head -1 "requests/$name.txt")" 30 "raw/deep/$name.json"
-          done < /tmp/new_requests
+          bash scripts/l30_setup.sh
+          bash scripts/l30_jobs.sh false "" /tmp/poll/new_requests
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep
+          path: digest/raw/deep/
+          if-no-files-found: ignore
 
+  summary:
+    needs: [poll, last30days]
+    if: always() && needs.poll.outputs.deep == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: poll
+          path: /tmp/poll
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: deep
+          path: raw/deep/
       - name: Write the summary for Claude and commit
-        working-directory: digest
+        env:
+          KEY: ${{ needs.poll.outputs.key }}
         run: |
-          python3 - "${{ steps.key.outputs.key }}" <<'EOF'
-          import json, os, sys
-          from pathlib import Path
-          names = [l.strip() for l in open("/tmp/new_requests") if l.strip()] if os.path.exists("/tmp/new_requests") else []
-          news = os.path.exists("/tmp/news_flag") and open("/tmp/news_flag").read().strip() == "yes"
-          deep = [{"name": n, "data": os.path.exists(f"raw/deep/{n}.json")} for n in names]
-          Path("raw/poll").mkdir(parents=True, exist_ok=True)
-          Path(f"raw/poll/{sys.argv[1]}.json").write_text(json.dumps({"deep": deep, "news": news}, ensure_ascii=False))
-          print("summary:", deep, "news:", news)
-          EOF
-          find raw/poll -name '*.json' -mtime +7 -delete || true
+          NEW_REQUESTS=/tmp/poll/new_requests NEWS_FLAG=/tmp/poll/news_flag python3 scripts/poll_summary.py "$KEY" ok
           git config user.name "horizon-bot"
           git config user.email "horizon-bot@users.noreply.github.com"
-          git add -A state requests raw
+          git add -A raw/deep raw/poll
           git diff --cached --quiet && exit 0
-          git commit -m "bot check: ${{ steps.key.outputs.key }}"
-          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          git commit -q -m "bot check data: $KEY"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
+          echo "Push failed 5 times"; exit 1

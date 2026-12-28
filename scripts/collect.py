@@ -195,6 +195,27 @@ def drop_seo(items, console):
 HF_STATE = Path(__file__).resolve().parent.parent / "state" / "hf_models.json"
 
 
+PRE_RELEASE = re.compile(r"(alpha|beta|nightly|preview|[-.]rc\d*\b|dev\d+)", re.I)
+
+
+def clean_releases(items, console):
+    """GitHub releases: drop pre-releases, cut the page menu from the text."""
+    keep, dropped = [], 0
+    for i in items:
+        if i.source_type.value == "github" or "/releases/tag/" in str(i.url):
+            text = i.content or ""
+            if PRE_RELEASE.search(i.title) or "Pre-release" in text[:400]:
+                dropped += 1
+                continue
+            cut = re.search(r"(What's Changed|Changelog|Release notes|## |Highlights|Features|Bug fixes)", text)
+            if cut:
+                i.content = text[cut.start():]
+        keep.append(i)
+    console.print(f"Pre-releases dropped: {dropped}")
+    STATS["pre_releases_dropped"] = dropped
+    return keep
+
+
 async def fetch_hf_models(console):
     """New public model repos of the leading labs.
 
@@ -285,6 +306,7 @@ def main() -> None:
     except Exception as e:
         console.print(f"Hugging Face skipped: {e}")
     items = drop_seo(items, console)
+    items = clean_releases(items, console)
     # decode first, so a Google News copy of an RSS story merges with it
     items = resolve_google_news(items, console)
     items = orchestrator.merge_cross_source_duplicates(items)

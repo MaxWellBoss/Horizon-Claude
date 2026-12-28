@@ -9,8 +9,9 @@ This script runs in GitHub Actions just before sending:
   Повна версія: https://…                         -> <a href="…">Повна версія</a>
   any other URL                                    -> <a href="…">посилання</a>
 
-  Short lines without a bullet, link or final period (title, "Головне:",
-  section names) become <b>bold</b>.
+  ## Heading                                      -> <b>Heading</b>
+  (older files without "## " markers: short lines without a bullet, link or
+  final period become bold, a guess that misses some lines)
 
 Usage: python3 scripts/tg_format.py telegram/DAY.txt  (prints HTML to stdout)
 """
@@ -35,9 +36,13 @@ def is_heading(line):
             and not URL.search(t) and not t.endswith((".", "!", "?")))
 
 
-def convert_line(line):
+def convert_line(line, explicit=False):
+    if line.startswith("## "):
+        return f"<b>{html.escape(line[3:].strip())}</b>"
     urls = URL.findall(line)
     if not urls:
+        if explicit:
+            return html.escape(line)
         return f"<b>{html.escape(line.strip())}</b>" if is_heading(line) else html.escape(line)
 
     # "Повна версія: URL" and similar "Label: URL" lines
@@ -82,7 +87,8 @@ def convert_line(line):
 
 
 def convert(text):
-    return "\n".join(convert_line(l) for l in text.splitlines())
+    explicit = any(l.startswith("## ") for l in text.splitlines())
+    return "\n".join(convert_line(l, explicit) for l in text.splitlines())
 
 
 if __name__ == "__main__":

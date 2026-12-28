@@ -17,7 +17,6 @@ Input:
   (and intraday ones) — the main input, already filtered and linked;
 - the last30days files in `raw/trends/<ISO week>/` — what people discussed
   most and how strongly (engagement), see `DEEP_DIVE.md` for the file format;
-- Perplexity summaries in `inbox/perplexity/` from the past week, if any;
 - 2–4 WebSearch queries only to fill a clear gap.
 
 Page `docs/weekly/tech-<ISO week>.md`. This is the ANALYSIS of the week, not

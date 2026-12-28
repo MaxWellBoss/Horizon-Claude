@@ -1,4 +1,4 @@
-"""Turn a digest page (docs/digests/DAY.md and similar) into an HTML email.
+"""Turn a digest page (docs/digests/DAY.md and similar) into an HTML email (CSS classes in <head>).
 
 Usage: python3 scripts/email_html.py docs/digests/2026-12-11.md > /tmp/email.html
 
@@ -48,18 +48,20 @@ BOX = {  # blocks that open with a bold label: colored cards
 
 
 def inline(text):
-    """Markdown inline -> HTML (escape first, then links, bold, italics)."""
-    out, pos = [], 0
-    for m in re.finditer(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", text):
-        out.append(_fmt(html.escape(text[pos:m.start()], quote=False)))
-        out.append(f'<a href="{html.escape(m.group(2))}">'
-                   f"{_fmt(html.escape(m.group(1), quote=False))}</a>")
-        pos = m.end()
-    out.append(_fmt(html.escape(text[pos:], quote=False)))
-    s = "".join(out)
-    # bare URLs left in text
-    s = re.sub(r'(?<!["=>])(https?://[^\s<]+)', _bare_link, s)
-    return s
+    """Markdown inline -> HTML. Links and bare URLs become placeholders first, so
+    bold/italic that contain a link still pair up; then escape, format, restore."""
+    links = []
+
+    def keep(html_link):
+        links.append(html_link)
+        return f"\x00{len(links) - 1}\x00"
+
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+                  lambda m: keep(f'<a href="{html.escape(m.group(2))}">'
+                                 f'{_fmt(html.escape(m.group(1), quote=False))}</a>'), text)
+    text = re.sub(r"(https?://[^\s<\x00]+)", lambda m: keep(_bare_link(m)), text)
+    s = _fmt(html.escape(text, quote=False))
+    return re.sub(r"\x00(\d+)\x00", lambda m: links[int(m.group(1))], s)
 
 
 def _bare_link(m):
@@ -68,7 +70,7 @@ def _bare_link(m):
     while url and (url[-1] in ".,;:!?»”'" or (url[-1] == ")" and url.count("(") < url.count(")"))):
         tail = url[-1] + tail
         url = url[:-1]
-    return f'<a href="{url}">посилання</a>{tail}'
+    return f'<a href="{html.escape(url)}">посилання</a>{html.escape(tail)}'
 
 
 def _fmt(s):

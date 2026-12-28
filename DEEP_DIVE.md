@@ -1,7 +1,9 @@
-# last30days briefs: weekly Trends and deep dives
+# last30days briefs: deep dives (and the input for "Tech за тиждень")
 
 The data comes from [last30days](https://github.com/mvanhorn/last30days-skill),
-run by `.github/workflows/trends.yml`. Each JSON file has:
+run by the `last30days` jobs in `morning.yml` (weekly topics on Monday,
+deep dives requested in the morning) and `telegram-bot.yml` (`/deep` from the bot).
+Each JSON file has:
 
 - `query`, `window_days`, `generated_at`
 - `results`: items with `source`, `title`, `url`, `summary`, `published_at`,
@@ -54,37 +56,6 @@ everything it lists.
 
 If a JSON file is missing or has fewer than 5 results, run 2–3 WebSearch
 queries on the topic for the last 30 days instead, and say so in the brief.
-
-## Weekly Trends (Monday) — replaced by "Tech за тиждень" in WEEKLY.md; kept for reference
-
-Input: all files in `raw/trends/<ISO week>/` (e.g. `raw/trends/2026-W50/`).
-Topics and sections are in `config/trends.json`.
-
-Output `docs/trends/<ISO week>.md`:
-
-```
----
-title: "Тренди тижня — <ISO week>"
----
-
-# Тренди тижня — DD.MM–DD.MM.YYYY
-
-**Головне:** 3–5 bullets across all sections, each one finding from below, ending with its link.
-
-## <section>
-(2–4 findings per section, format above)
-```
-
-Telegram: `telegram/<DAY>-trends.txt`, plain text, up to ~7000 characters,
-top 1–2 findings per section, plus the link
-`https://maxwellboss.github.io/Horizon-Claude/trends/<ISO week>.html`.
-Every finding line MUST end with a link (see "Links" below), e.g.:
-`• Title — one short sentence. Hacker News 882 бали. https://original-article…`
-If a section has no real finding, write one line saying so, with no filler.
-
-Email subject: `Horizon — тренди тижня <ISO week>`.
-
-Add a line at the top of the `## Тренди тижня` list in `docs/index.md`.
 
 ## Deep dive (on request)
 

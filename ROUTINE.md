@@ -181,9 +181,8 @@ means (good or bad, for whom).
   🟠 needs attention; no mark if neutral. Judge the tone in the story's own
   context: for the market, for the companies involved.)
 
-(Monday only, inside "Головне": add 2–4 bullets starting with "Тиждень:" —
-the most important things of the past week, each with a link to an earlier
-issue or the source.)
+(Monday: "Головне" covers the weekend only. The past week is covered by the
+weekly reports, so no "Тиждень:" bullets here.)
 
 **Сигнали для NIX:** (only if something today touches `config/theses.md`: AI
 services and how AI changes outsourcing and IT services. Nothing else —

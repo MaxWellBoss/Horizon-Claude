@@ -20,10 +20,9 @@ Input:
 - Perplexity summaries in `inbox/perplexity/` from the past week, if any;
 - 2–4 WebSearch queries only to fill a clear gap.
 
-Page `docs/weekly/tech-<ISO week>.md`. Format: a numbered weekly digest in
-the style Max likes (the "AGI Digest" style): 25–35 numbered items in
-thematic groups, each item 1–3 concrete sentences with links hidden in the
-key words.
+Page `docs/weekly/tech-<ISO week>.md`. This is the ANALYSIS of the week, not
+a second news digest: Max already read every news item in the daily issues,
+so do not retell them. Target: 8–12 thousand characters.
 
 ```
 ---
@@ -34,17 +33,13 @@ title: "Tech за тиждень — <ISO week>"
 
 **Тиждень одним реченням:** …
 
-### <Group name chosen for this week>
+### 5 подій тижня
 
-1/ [Company](primary url) did X: concrete facts (price, numbers, who can use
-it, from when). Why it matters in one sentence. A second
-[link on another key word](url) where it helps.
+1/ **Event in a few words** — one sentence on why it mattered for the week
+(not what happened in detail). [Source](primary url)
 
-2/ …
-
-### <Next group>
-
-13/ …
+2/ … (exactly 5: the breakthroughs and strategic moves that changed
+something; skip everything that was just "another release")
 
 ### Тренди тижня і їхній вплив
 
@@ -69,7 +64,8 @@ Keep the blank lines between the parts: each part is its own paragraph.
 
 ### Інструменти тижня
 
-N/ [tool](GitHub url) — what it does and for whom, one sentence.
+N/ [tool](GitHub url) — what it does and for whom, one sentence. At most 3,
+only the most useful of the week.
 
 ### Як справдилися прогнози
 
@@ -85,22 +81,18 @@ impact on outsourcing and IT services (see `config/theses.md`).
 ```
 
 Rules:
-- Groups are chosen each week from what happened, 4–6 groups, for example:
-  "Великі релізи та фронтир-моделі", "AI-інструменти, агенти та розробка",
-  "AI-гіганти, продукти та інфраструктура", "AI, суспільство та безпека",
-  "Роботи й фізичний світ", "IT services і outsourcing". Numbering runs
-  through the whole page (1/ … 35/).
+- Do not repeat the daily news: no groups of numbered news items. The value
+  is in the connections: trends, what changed, what it means.
 - Cover Max's request: AI/ML breakthroughs, strategic moves of big tech,
-  emerging trends and their impact. Real breakthroughs, not every release.
+  emerging trends and their impact.
 - Primary source first (company post, release, paper); media as a second link.
 - One sober sentence when a claim is shaky: benchmarks, forecasts, leaks,
-  a company's own numbers. For incidents, the practical lesson.
+  a company's own numbers.
 - Every number and fact comes from a linked source. Copy URLs exactly.
-- Each numbered item is 2–3 full sentences: what happened, the key number,
-  why it matters. Never just a headline or a fragment.
+- Numbering runs through the whole page (1/ … N/): events, trends, tools.
 
-Telegram `telegram/<DAY>-tech-week.txt`: the full report as on the page (every
-numbered item with its text and primary link, the trends with all their parts), and
+Telegram `telegram/<DAY>-tech-week.txt`: the full report as on the page (the
+5 events, the trends with all their parts, tools, forecasts, NIX), and
 the link `https://maxwellboss.github.io/Horizon-Claude/weekly/tech-<ISO week>.html`.
 Email subject: `Horizon — tech за тиждень <ISO week>` (HTML letter: `scripts/email_html.py`, see ROUTINE step 7).
 Add a line at the top of the `## Тижневі огляди` list in `docs/index.md`.

@@ -9,6 +9,7 @@ Claude task that reads the JSON written here. See ROUTINE.md.
 
 import argparse
 import asyncio
+import html
 import json
 from pydantic import HttpUrl
 import re
@@ -134,6 +135,17 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 
+TAG = re.compile(r"<[^>]+>")
+
+
+def plain_len(item):
+    """Length of the real text: Google News puts only an <a> tag with the
+    title in content, which looks long but says nothing more than the title."""
+    text = TAG.sub(" ", html.unescape(item.content or ""))
+    title = (item.title or "").strip()
+    return len(" ".join(text.split()).replace(title, "", 1).strip())
+
+
 async def enrich_thin(items, console):
     """Fetch the article text for items that came with only a title.
 
@@ -143,7 +155,7 @@ async def enrich_thin(items, console):
     import trafilatura
 
     todo = [i for i in items
-            if len(i.content or "") < THIN
+            if plain_len(i) < THIN
             and not any(d in str(i.url) for d in NO_FETCH)][:ENRICH_LIMIT]
     sem = asyncio.Semaphore(12)
     ok = 0
@@ -157,7 +169,7 @@ async def enrich_thin(items, console):
                     return
                 text = await asyncio.to_thread(trafilatura.extract, r.content,
                                                include_comments=False, include_tables=False)
-                if text and len(text) > len(item.content or ""):
+                if text and len(text) > plain_len(item):
                     item.content = text[:MAX_CONTENT_CHARS]
                     ok += 1
             except Exception:

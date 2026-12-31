@@ -43,10 +43,17 @@ THEMES = [
 FUN = Path("data/fun.csv")
 
 
+def key(text):
+    """Compare by the first words only: the log sometimes has a shortened or
+    reworded name ("історичний факт" without its bracket)."""
+    return " ".join(str(text or "").lower().replace("«", "").replace("»", "").split()[:2])
+
+
 def pick(options, start, used):
+    used = {key(u) for u in used if u}
     for k in range(len(options)):
         cand = options[(start + k) % len(options)]
-        if cand not in used:
+        if key(cand) not in used:
             return cand
     return options[start % len(options)]
 

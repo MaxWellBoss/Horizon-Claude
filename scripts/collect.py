@@ -124,9 +124,43 @@ async def fetch_date_only(config, storage, console, since):
     return await orch.fetch_all_sources(since)
 
 
+async def retry_google_news(config, storage, console, since):
+    """Google News search answers 429 now and then: one more try, alone, after a pause."""
+    import time
+    from src.models import Config
+    time.sleep(45)
+    d = config.model_dump(mode="json")
+    for key, val in d["sources"].items():
+        if key == "google_news":
+            continue
+        if isinstance(val, dict) and "enabled" in val:
+            val["enabled"] = False
+        elif isinstance(val, list):
+            for v in val:
+                if isinstance(v, dict):
+                    v["enabled"] = False
+    for val in d["sources"].values():  # nested lists such as reddit.subreddits
+        if isinstance(val, dict):
+            for v in val.values():
+                if isinstance(v, list):
+                    for x in v:
+                        if isinstance(x, dict) and "enabled" in x:
+                            x["enabled"] = False
+    orch = HorizonOrchestrator(Config(**d), storage, console=console)
+    return await orch.fetch_all_sources(since)
+
+
+def google_news_failed(report):
+    try:
+        return any(s.get("source") == "Google News" and s.get("status") != "success"
+                   for s in report.to_dict().get("sources", []))
+    except Exception:
+        return False
+
+
 STATS = {}  # counters written into the output file (see "extras")
 
-THIN = 300          # characters: below this an item has no real text
+THIN = 600          # characters: below this an item has only a short summary
 ENRICH_LIMIT = 150  # pages per run
 # Sites that always refuse GitHub's servers (403): don't try to open them.
 NO_FETCH = ("news.google.com", "medium.com", "marketwatch.com",
@@ -301,6 +335,16 @@ def main() -> None:
     if report and report.all_failed:
         console.print("All sources failed")
         sys.exit(2)
+    if report and google_news_failed(report):
+        try:
+            again = asyncio.run(retry_google_news(config, storage, console, since))
+            seen = {str(i.url) for i in items}
+            items += [i for i in again if str(i.url) not in seen]
+            console.print(f"Google News retry: {len(again)} items")
+            STATS["google_news_retry"] = len(again)
+        except Exception as e:
+            console.print(f"Google News retry failed: {e}")
+            STATS["google_news_retry"] = f"failed: {type(e).__name__}"
     try:
         extra = asyncio.run(fetch_date_only(config, storage, console,
                                             since - timedelta(hours=EXTRA_HOURS)))
@@ -348,7 +392,9 @@ def main() -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     console.print(f"Saved {len(out)} items to {out_path}")
-    if hf_state:  # only after the output is safely written
+    morning = len(Path(args.out).stem) == 10  # DAY.json; DAY-HHMM.json is intraday or a test
+    if hf_state and morning:  # only after the output is safely written, and only in
+        # the morning run, so models first seen in a test or intraday run still reach a digest
         HF_STATE.parent.mkdir(exist_ok=True)
         HF_STATE.write_text(json.dumps(hf_state, indent=1, sort_keys=True))
     if not out:

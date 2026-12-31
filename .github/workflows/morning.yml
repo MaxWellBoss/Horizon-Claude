@@ -53,6 +53,12 @@ jobs:
             K=$(basename "${T:-x}" .txt)
             if echo "$K" | grep -Eq "^${DAY}-[0-9]{4}$"; then
               KEY=$K; MODE=intraday; HOURS=$(( $(TZ=Europe/Budapest date +%-H) + 1 ))
+            elif [ "$K" != "$DAY" ]; then
+              # No trigger added (e.g. a prune commit deleted old ones), or a trigger
+              # for another day: do nothing, so today's raw/DAY.done is not written
+              # early with the wrong data.
+              echo "No trigger for today in this push (got '$K'): nothing to do"
+              echo "done=true" >> "$GITHUB_OUTPUT"; exit 0
             fi
           fi
           WEEK=$(TZ=Europe/Budapest date +%G-W%V)
@@ -86,6 +92,7 @@ jobs:
         if: steps.plan.outputs.done != 'true'
         working-directory: horizon
         continue-on-error: true
+        timeout-minutes: 20   # Claude waits 35 min: .failed must come before that
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |

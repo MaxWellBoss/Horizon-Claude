@@ -77,9 +77,14 @@ python3 scripts/news.py prev docs/digests/<previous issue>.md   # what the last 
 ```
 
 - Shortlist from the index (usually 40–60 numbers), then `show` them to write.
-- The digest runs on weekdays only. On Monday the file covers 72 hours (the
-  weekend too): keep the same limits, so the bar for an item is higher, and
+- The digest runs on weekdays only. On Monday the file covers 72 hours
+  (from Friday morning: the weekend and the rest of Friday): keep the same limits, so the bar for an item is higher, and
   call the issue `Horizon — DD.MM.YYYY (з вихідними)`.
+- The first lines of the index list sources that failed or came back empty
+  (e.g. "Google News failure"). If a failed source feeds a section (Google
+  News feeds "IT services"), run 1–2 WebSearch queries for that section and
+  say at the top of the digest which source failed.
+- Items marked HEADLINE-ONLY have no real text: see step 2.
 - If the file is missing, or has fewer than 15 items, the collection failed or
   was thin. Then use WebSearch (standard mode) to fill in the last 24 hours for
   each section below, 1–2 searches per section. Note this at the top of the
@@ -102,7 +107,7 @@ python3 scripts/news.py prev docs/digests/<previous issue>.md   # what the last 
   the best link and mention the other sources.
 - Leave out stories already covered in the previous issue (`news.py prev`),
   unless there is real new information (then say what is new).
-- **Headline-only items** (text under ~300 characters even after collection):
+- **Headline-only items** (marked HEADLINE-ONLY in the index):
   keep one only if it is a major model release or touches `config/theses.md`,
   and never in "Сигнали для NIX". Write only what the title says; never fill
   gaps with guesses.
@@ -223,7 +228,8 @@ markets, macro, currencies and general tech never go here.)
   Never shorten or retype a link.
 - Every item ALWAYS has a link that opens the original (article, post,
   announcement), in the page, in Telegram and in the email. For Hacker News
-  items give the article and the discussion link. Write "Hacker News", not "HN".
+  items the page gives the article and the discussion link; Telegram keeps
+  one link per line (the article). Write "Hacker News", not "HN".
 - **"Головне" is a summary of items below, never extra news.** Each bullet is
   ONE story (do not merge several stories into one bullet), and that story
   MUST also appear as a full `###` item in its section, with its link. If a
@@ -251,7 +257,8 @@ markets, macro, currencies and general tech never go here.)
     Run `python3 scripts/fun_pick.py DAY` (add `--intraday` for an intraday
     issue). It prints today's format and theme for each, and the last 10
     jokes and predictions: do not repeat their punchlines or images. Then
-    append a row to `data/fun.csv` with the formats and themes it printed
+    append a row to `data/fun.csv` with the formats and themes exactly as it
+    printed them and the FULL joke and prediction texts, not summaries
     (`date,joke_format,joke_theme,pred_format,pred_theme,joke,prediction`).
     Rules for both: original (never copied from the internet), kind, clean,
     1–2 short sentences, Ukrainian. Not about tragedies, illness, health,
@@ -310,8 +317,7 @@ Movers: 3–8, from `watchlist` in the file (`change_pct`), any |move| ≥ 2%,
 plus other tickers that are in today's news with a clear move. A mover
 without a news reason gets "без окремої новини" and no link. Ukrainian number
 style (comma for decimals, space for thousands, real minus sign). No NIX
-angle, no prediction-market odds, no calendar of the week. If the file is
-missing, write the section from the news only, without numbers, and say so.
+angle, no prediction-market odds, no calendar of the week.
 
 Telegram:
 
@@ -401,7 +407,7 @@ python3 scripts/email_html.py docs/digests/DAY.md > /tmp/email.html
 wc -c /tmp/email.html
 ```
 
-- To: maxxwellboss@gmail.com · Subject: `Horizon — DD.MM.YYYY`
+- To: the address given in the task prompt · Subject: `Horizon — DD.MM.YYYY`
 - `htmlBody`: the WHOLE content of `/tmp/email.html`, exactly as the script
   wrote it (about 30–45 KB). This is required: no attachment instead of the
   body, no "simplified" letter, no shortened or retyped HTML, no notes about

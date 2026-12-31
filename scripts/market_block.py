@@ -103,12 +103,15 @@ def main():
             dec = 4 if "EUR" in name else 2
             print(f"| {label} | {last(rfc, name, dec)} | {chg(rfc, name)} |")
     ytd = " · ".join(f"{k} {ua(v.get('ytd_pct'), 1, True)}%" for k, v in etf.items() if v.get("ytd_pct") is not None)
+    if all(abs(v.get("ytd_pct") or 0) < 0.05 for v in etf.values()):
+        ytd = ""  # first days of January: the year has no trading days yet
     fg = m.get("fear_greed") or {}
     fgc = m.get("fear_greed_crypto") or {}
     fg_txt = f"Fear & Greed {fg.get('score')} ({fg_zone(fg['score'])[1]})" if fg.get("score") is not None else ""
     if fgc.get("score") is not None:
         fg_txt += f" · крипто {fgc['score']} ({fg_zone(fgc['score'])[1]})"
-    print(f"\n**З початку року:** {ytd}" + (f" · {fg_txt}" if fg_txt else ""))
+    if ytd or fg_txt:
+        print("\n" + " · ".join(x for x in (f"**З початку року:** {ytd}" if ytd else "", fg_txt) if x))
     if hist:
         names = [("spx", "S&P 500"), ("nasdaq100", "Nasdaq 100"), ("vix", "VIX"),
                  ("ust10y", "UST 10Y"), ("brent", "Brent"), ("btc", "Біткоїн")]

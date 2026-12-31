@@ -8,6 +8,7 @@ The index has the number, source, category, date, title, URL, text length,
 engagement (points, comments) and the first ~200 characters of the text.
 """
 
+import html
 import json
 import re
 import sys
@@ -36,19 +37,51 @@ def engagement(it):
     return " · ".join(dict.fromkeys(parts))
 
 
+TAG = re.compile(r"<[^>]+>")
+THIN = 300
+
+
+def plain(it):
+    """Readable text without HTML (Google News items carry only an <a> tag) and
+    without the title repeated at the start."""
+    text = re.sub(r"\s+", " ", html.unescape(TAG.sub(" ", it.get("content") or ""))).strip()
+    title = (it.get("title") or "").strip()
+    return text[len(title):].strip(" -–—|") if title and text.startswith(title) else text
+
+
+def sources_status(data):
+    """Failed or empty sources and collection stats, so the writer knows what is missing."""
+    lines = []
+    rep = data.get("fetch_report") or {}
+    for v in rep.get("sources", []) if isinstance(rep, dict) else []:
+        status = str(v.get("status", "")).lower()
+        if status != "success" or not v.get("item_count"):
+            err = f": {str(v.get('error'))[:80]}" if v.get("error") else ""
+            lines.append(f"{v.get('source')} {status or 'empty'}, {v.get('item_count')} items{err}")
+    if lines:
+        print("SOURCES FAILED OR EMPTY: " + "; ".join(lines))
+    if data.get("extras"):
+        print("Collection stats: " + json.dumps(data["extras"], ensure_ascii=False)[:600])
+
+
 def index(path):
     data, items = load(path)
     print(f"{len(items)} items, window {data.get('window_hours')} h, generated {data.get('generated_at', '')[:16]}")
+    sources_status(data)
+    thin = 0
     for n, it in enumerate(items, 1):
         m = it.get("metadata") or {}
-        text = re.sub(r"\s+", " ", it.get("content") or "").strip()
+        text = plain(it)
         head = f"#{n} [{source(it)}|{m.get('category') or it.get('profile') or '-'}] " \
                f"{(it.get('published_at') or '')[:10]} | {it.get('title', '').strip()}"
         eng = engagement(it)
         print(head)
-        print(f"   {it.get('url')} | {len(text)} ch" + (f" | {eng}" if eng else ""))
+        flag = " | HEADLINE-ONLY" if len(text) < THIN else ""
+        thin += bool(flag)
+        print(f"   {it.get('url')} | {len(text)} ch{flag}" + (f" | {eng}" if eng else ""))
         if text:
             print(f"   {text[:SNIPPET]}")
+    print(f"({thin} of {len(items)} items are HEADLINE-ONLY: under {THIN} characters of real text)")
 
 
 def show(path, numbers):
@@ -64,7 +97,7 @@ def show(path, numbers):
         print(it.get("url", ""))
         m = it.get("metadata") or {}
         if m.get("google_news_url"):
-            print(f"(via Google News)")
+            print("(via Google News)")
         if engagement(it):
             print(engagement(it))
         print((it.get("content") or "").strip())

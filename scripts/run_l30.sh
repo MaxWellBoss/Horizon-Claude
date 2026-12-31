@@ -7,7 +7,7 @@ export LAST30DAYS_ALLOW_ENGINE_PLAN=1
 # Free keyless sources that last30days keeps off by default.
 export INCLUDE_SOURCES="${INCLUDE_SOURCES:-dripstack,devto}"
 # Not useful for this digest, and they only fail without a paid key.
-export EXCLUDE_SOURCES="${EXCLUDE_SOURCES:-instagram,tiktok,threads,pinterest,instagram_comments,tiktok_comments}"
+export EXCLUDE_SOURCES="${EXCLUDE_SOURCES:-instagram,tiktok,threads,pinterest,instagram_comments,tiktok_comments,digg,stocktwits}"
 # Reddit and YouTube block GitHub's servers. With a ScrapeCreators key they work
 # through it; without the key they are switched off, so briefs do not report them as failed.
 if [ -n "${SCRAPECREATORS_API_KEY:-}" ]; then

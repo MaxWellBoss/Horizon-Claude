@@ -42,7 +42,7 @@ jobs:
           if git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE $SHA"; else RANGE="$SHA~1 $SHA"; fi
           ADDED=$(git diff --name-only --diff-filter=A $RANGE -- triggers/ 2>/dev/null || true)
           T=$(printf '%s\n' $ADDED | grep -E '^triggers/poll-.*\.txt$' | sort | tail -1)
-          K=$(basename "${T:-poll-manual-$(date -u +%H%M)}" .txt); K=${K#poll-}
+          K=$(basename "${T:-poll-$(TZ=Europe/Budapest date +%F-%H%M)}" .txt); K=${K#poll-}
           echo "key=$K" >> "$GITHUB_OUTPUT"; echo "Check $K"
 
       - name: Read new messages

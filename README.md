@@ -55,8 +55,9 @@ in `data/fun.csv` to avoid repeats.
 
 Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
 
-- **Tech за тиждень:** a numbered weekly digest (25–35 items in groups chosen for the week):
-  AI/ML breakthroughs, big tech moves, trends and their impact, tools of the week.
+- **Tech за тиждень:** analysis of the week, not a second news list: the week in one
+  sentence, 5 events, 3–4 trends (with evidence and what to watch), tools of the week,
+  how the forecasts did, what it means for NIX.
 - **Ринок за тиждень:** 5 value stocks near 52-week lows, 5 momentum stocks,
   sectors, trends and risks. Not investment advice.
 
@@ -66,7 +67,7 @@ Every Monday ([`WEEKLY.md`](WEEKLY.md)), in `docs/weekly/`:
   The *Horizon bot check* Claude task runs on weekdays at ~11:42, 14:42, 17:42 and
   pushes `triggers/poll-<key>.txt`; the push starts `telegram-bot.yml`, which
   reads the bot, collects data and writes `raw/poll/<key>.json`; Claude then
-  writes the brief or issue (`BOT_CHECK.md`). The morning run also reads the bot.
+  writes the brief or issue (`BOT_CHECK.md`).
   Result: about 25 min after the next check.
 - **Chat:** ask Claude "розбір: <topic>" or "свіжі новини" for an immediate run.
 - Why a push: GitHub cannot react to Telegram by itself, and GitHub's own
@@ -90,7 +91,7 @@ Extra email recipients are kept in the Claude task, not in this public repo.
   for each topic in `config/trends.json`; the results feed «Tech за тиждень».
 - **Deep dive on request:** bot `/deep <topic>` or chat "розбір: <topic>" (see `DEEP_DIVE.md`).
 - Extra free sources (DripStack, dev.to) are switched on in `scripts/run_l30.sh` (`INCLUDE_SOURCES`).
-- Web search: Exa, then Serper if their keys are set; without keys, Parallel.
+- Web search: last30days picks among Exa, Serper and Brave (whichever keys are set); without keys, Parallel.
   Reddit and YouTube are off without a ScrapeCreators key.
 
 ## Change things

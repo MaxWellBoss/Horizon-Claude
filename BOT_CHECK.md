@@ -24,5 +24,5 @@ Short run. Most of the time there are no commands: then finish fast.
      `python3 scripts/check_links.py …`, push, email
      (subject `Horizon — розбір: <topic>`).
    - If `news` is true: follow the "Intraday run" section of `ROUTINE.md`.
-5. Never end silently: if something fails, email Max (maxxwellboss@gmail.com)
+5. Never end silently: if something fails, email Max (the address in the task prompt)
    with the exact error.

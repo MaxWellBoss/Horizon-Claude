@@ -30,7 +30,7 @@ API = f"https://api.telegram.org/bot{TOKEN}"
 STATE = Path("state/telegram_offset")
 REUSE_DAYS = 3
 PAGES = "https://maxwellboss.github.io/Horizon-Claude"
-WHEN = ("Команди бот забирає під час перевірок у будні: ~10:00, 12:00, 15:00, 18:00. "
+WHEN = ("Команди бот забирає під час перевірок у будні: ~11:45, 14:45, 17:45 (за Будапештом). "
         "Результат приходить приблизно через 25 хв після перевірки.")
 
 HELP = (

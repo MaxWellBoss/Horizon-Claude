@@ -40,10 +40,12 @@ def chunks(text):
     return out
 
 
-def send(token, chat, text):
+def send(token, chat, text, html_mode=True):
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    body = json.dumps({"chat_id": chat, "text": text, "parse_mode": "HTML",
-                       "disable_web_page_preview": True}).encode()
+    payload = {"chat_id": chat, "text": text, "disable_web_page_preview": True}
+    if html_mode:
+        payload["parse_mode"] = "HTML"
+    body = json.dumps(payload).encode()
     for attempt in range(5):
         try:
             req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
@@ -60,12 +62,19 @@ def send(token, chat, text):
             if e.code >= 500 and attempt < 4:
                 time.sleep(3)
                 continue
+            if e.code == 400 and html_mode:
+                # Telegram rejected the HTML (broken tag): send this part as plain
+                # text rather than lose it
+                plain = re.sub(r"<[^>]+>", "", text)
+                plain = plain.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"').replace("&amp;", "&")
+                return send(token, chat, plain, html_mode=False)
             raise
         except (urllib.error.URLError, TimeoutError):
             if attempt < 4:
                 time.sleep(3)
                 continue
             raise
+    raise RuntimeError(f"Telegram kept answering 429 for chat {chat}: part not sent")
 
 
 def main() -> None:

@@ -26,4 +26,5 @@ jobs:
           git add reports/feeds.md
           git diff --cached --quiet && exit 0
           git commit -m "feed check"
-          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
+          echo "::error::push failed 5 times"; exit 1
